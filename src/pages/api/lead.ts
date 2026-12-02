@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 
 export const prerender = false;
 
-const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'marketing_consent'];
+const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version'];
 
 // Receives the Add / Claim / Contact forms and forwards them as JSON to
 // LEAD_WEBHOOK_URL (for example an n8n webhook that emails you and logs to a sheet).
@@ -12,7 +12,13 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   const lead: Record<string, string> = { received: new Date().toISOString(), page: request.headers.get('referer') ?? '' };
   for (const f of FIELDS) lead[f] = String(form.get(f) ?? '').slice(0, 2000).trim();
   if (!lead.email || !lead.name) return new Response('Please fill in your name and email.', { status: 400 });
+  if (lead.kind !== 'contact' && lead.terms_consent !== 'yes') return new Response('Please agree to the terms to submit your listing.', { status: 400 });
+  // Consent record: what was agreed, when, and the exact wording shown.
+  lead.terms_consent = lead.terms_consent === 'yes' ? 'yes' : 'no';
+  lead.terms_consent_at = lead.terms_consent === 'yes' ? lead.received : '';
   lead.marketing_consent = lead.marketing_consent === 'yes' ? 'yes' : 'no';
+  lead.marketing_consent_at = lead.marketing_consent === 'yes' ? lead.received : '';
+  if (lead.marketing_consent !== 'yes') lead.marketing_text = '';
 
   const env = (locals as any).runtime?.env ?? {};
   const hook = env.LEAD_WEBHOOK_URL ?? import.meta.env.LEAD_WEBHOOK_URL;

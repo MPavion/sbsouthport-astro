@@ -1,6 +1,10 @@
 ---
 interface Props { kind: 'add' | 'claim' | 'contact'; listing?: string; }
 const { kind, listing = '' } = Astro.props;
+// Exact wording is sent with each submission so the consent record shows what the person agreed to.
+const TERMS_TEXT = 'I agree to the SB Southport terms of use, including emails about my listing (for example to check my details are correct).';
+const MARKETING_TEXT = 'Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.';
+const CONSENT_VERSION = '2026-12-02';
 ---
 <form class="lead" method="post" action="/api/lead/">
   <input type="hidden" name="kind" value={kind} />
@@ -17,8 +21,15 @@ const { kind, listing = '' } = Astro.props;
     <label>What does the business do?<input name="category" /></label>
   </>)}
   <label>{kind === 'contact' ? 'Message' : 'Anything to add or correct?'}<textarea name="message" rows="4"></textarea></label>
+  <input type="hidden" name="consent_version" value={CONSENT_VERSION} />
+  {kind !== 'contact' && (<>
+    <input type="hidden" name="terms_text" value={TERMS_TEXT} />
+    <label class="check"><input type="checkbox" name="terms_consent" value="yes" required />
+      <span>I agree to the SB Southport <a href="/terms/" target="_blank">terms of use</a>, including emails about my listing (for example to check my details are correct).</span></label>
+  </>)}
+  <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
   <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
-    <span>Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.</span></label>
+    <span>{MARKETING_TEXT} (optional)</span></label>
   <button class="btn" type="submit">Send</button>
   <p class="muted" style="font-size:.85rem">We use these details to update the directory and reply to you. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>
