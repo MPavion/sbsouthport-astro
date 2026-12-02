@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, isMobile, activeOfficers, ownerFromHtml, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
+import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, isMobile, activeOfficers, ownerFromHtml, feedLink, headlinesFromFeed, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
 
 test('finds mailto and visible emails, drops junk', () => {
   const html = `<a href="mailto:Info@JoesPlumbing.co.uk?subject=hi">Email</a> or sales [at] joesplumbing.co.uk
@@ -84,4 +84,25 @@ test('finds an owner or manager named on a website', () => {
 test('does not take ordinary words as a name', () => {
   assert.equal(ownerFromHtml('<p>Ask the owner: they will help.</p>'), null);
   assert.deepEqual(ownerFromHtml('<p>OWNER - Dave Brown</p>'), { name: 'Dave Brown', role: 'owner' });
+});
+
+test('finds the news feed but not the comments feed', () => {
+  const html = '<link rel="alternate" type="application/rss+xml" title="Comments Feed" href="https://acme.co.uk/comments/feed/"><link rel="alternate" type="application/rss+xml" href="/feed/">';
+  assert.equal(feedLink(html, 'https://acme.co.uk/'), 'https://acme.co.uk/feed/');
+  assert.equal(feedLink('<p>no feed</p>', 'https://acme.co.uk/'), null);
+});
+
+test('takes recent headlines only, newest first', () => {
+  const now = Date.parse('2026-12-01');
+  const rss = `<rss><channel>
+    <item><title><![CDATA[Old news]]></title><link>https://acme.co.uk/old</link><pubDate>Mon, 01 Jan 2024 10:00:00 +0000</pubDate></item>
+    <item><title>Winter offer &amp; more</title><link>https://acme.co.uk/winter</link><pubDate>Sat, 01 Nov 2026 10:00:00 +0000</pubDate><description>Long article text</description></item>
+    <item><title>New van</title><link>https://acme.co.uk/van</link><pubDate>Sun, 15 Nov 2026 10:00:00 +0000</pubDate></item>
+  </channel></rss>`;
+  assert.deepEqual(headlinesFromFeed(rss, 3, now), [
+    { title: 'New van', url: 'https://acme.co.uk/van', date: '2026-11-15' },
+    { title: 'Winter offer & more', url: 'https://acme.co.uk/winter', date: '2026-11-01' },
+  ]);
+  const atom = '<feed><entry><title>Hello</title><link href="https://acme.co.uk/hello"/><updated>2026-11-20T09:00:00Z</updated></entry></feed>';
+  assert.equal(headlinesFromFeed(atom, 3, now)[0].url, 'https://acme.co.uk/hello');
 });

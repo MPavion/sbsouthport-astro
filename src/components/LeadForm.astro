@@ -5,7 +5,8 @@ const { kind, listing = '' } = Astro.props;
 // Exact wording is sent with each submission so the consent record shows what the person agreed to.
 const TERMS_TEXT = `I agree to the ${site.siteName} terms of use, including emails about my listing (for example to check my details are correct).`;
 const MARKETING_TEXT = site.marketingOptInText;
-const CONSENT_VERSION = '2026-12-02';
+const PUBLISH_TEXT = 'I am allowed to share these details, and I agree to them being shown on the listing. Anyone I have named in the team has agreed to be shown.';
+const CONSENT_VERSION = '2026-12-02b';
 ---
 <form class="lead" method="post" action="/api/lead/">
   <input type="hidden" name="kind" value={kind} />
@@ -20,6 +21,17 @@ const CONSENT_VERSION = '2026-12-02';
     <label>Address<input name="address" /></label>
     <label>Website<input type="url" name="website" placeholder="https://" /></label>
     <label>What does the business do?<input name="category" /></label>
+  </>)}
+  {kind !== 'contact' && (<>
+    <fieldset class="extras">
+      <legend>Optional: show more on your listing</legend>
+      <label>News or offers to show<textarea name="news" rows="3" placeholder="For example: new opening hours from January, 10% off for new customers"></textarea></label>
+      <label>Team members to show (name and role)<textarea name="team" rows="2" placeholder="Jane Smith, Owner"></textarea></label>
+      <label>Your social media pages<textarea name="socials" rows="2" placeholder="Facebook, Instagram or LinkedIn page links"></textarea></label>
+      <input type="hidden" name="publish_text" value={PUBLISH_TEXT} />
+      <label class="check"><input type="checkbox" name="publish_consent" value="yes" />
+        <span>{PUBLISH_TEXT} (needed if you fill in news or team)</span></label>
+    </fieldset>
   </>)}
   <label>{kind === 'contact' ? 'Message' : 'Anything to add or correct?'}<textarea name="message" rows="4"></textarea></label>
   <input type="hidden" name="consent_version" value={CONSENT_VERSION} />

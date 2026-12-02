@@ -172,6 +172,36 @@ export function ownerFromHtml(html) {
   return null;
 }
 
+/** The site's own news feed (RSS or Atom), from the homepage's <link rel="alternate">. */
+export function feedLink(html, base) {
+  for (const m of html.matchAll(/<link\b[^>]*>/gi)) {
+    const tag = m[0];
+    if (!/rel=["']alternate["']/i.test(tag) || !/type=["']application\/(rss|atom)\+xml["']/i.test(tag)) continue;
+    if (/comments/i.test(tag)) continue; // WordPress also lists a comments feed
+    const href = tag.match(/href=["']([^"']+)["']/i)?.[1];
+    if (!href) continue;
+    try { const u = new URL(href.replace(/&amp;/g, '&'), base); if (hostOf(u.href) === hostOf(base)) return u.href; } catch {}
+  }
+  return null;
+}
+
+const unescapeXml = (t) => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, "'").replace(/&#8211;/g, '–').replace(/\s+/g, ' ').trim();
+
+/** Headlines only (title, link, date) from an RSS or Atom feed: newest first, last 12 months, at most `max`. */
+export function headlinesFromFeed(xml, max = 3, now = Date.now()) {
+  const out = [];
+  for (const m of xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)) {
+    const it = m[0];
+    const title = unescapeXml(it.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? '');
+    const link = unescapeXml(it.match(/<link\b[^>]*>([\s\S]*?)<\/link>/i)?.[1] ?? '') || (it.match(/<link\b[^>]*href=["']([^"']+)["']/i)?.[1] ?? '');
+    const raw = it.match(/<(pubDate|published|updated|dc:date)\b[^>]*>([\s\S]*?)<\/\1>/i)?.[2];
+    const t = raw ? Date.parse(raw.trim()) : NaN;
+    if (!title || !/^https?:\/\//.test(link) || Number.isNaN(t) || now - t > 365 * 864e5) continue;
+    out.push({ title: title.slice(0, 160), url: link, date: new Date(t).toISOString().slice(0, 10) });
+  }
+  return out.sort((a, b) => b.date.localeCompare(a.date)).slice(0, max);
+}
+
 /** Blocks private and local addresses, so a listing's website can't point the job at internal hosts. */
 export function isPublicHttpUrl(url) {
   try {

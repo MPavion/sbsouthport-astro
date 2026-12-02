@@ -133,6 +133,24 @@ export default config({
         emailSource: fields.text({ label: 'Where the email came from' }),
         emailStatus: fields.text({ label: 'Email check', description: 'valid, risky, domain-ok, invalid or unknown' }),
         websiteStatus: fields.text({ label: 'Website check', description: 'ok, dead or parked' }),
+        ownerNews: fields.array(
+          fields.object({
+            title: fields.text({ label: 'Headline' }),
+            date: fields.date({ label: 'Date' }),
+            text: fields.text({ label: 'Text', multiline: true }),
+            link: fields.url({ label: 'Link (optional)' }),
+          }),
+          { label: 'News from the owner', description: 'News or offers the business sent us to show on its listing', itemLabel: (p) => p.fields.title.value || 'News item' },
+        ),
+        team: fields.array(
+          fields.object({ name: fields.text({ label: 'Name' }), role: fields.text({ label: 'Role' }) }),
+          { label: 'Team', description: 'Only add people the owner told us have agreed to be shown', itemLabel: (p) => p.fields.name.value || 'Person' },
+        ),
+        newsFeedUrl: fields.url({ label: 'Their news feed', description: 'Found by the monthly check' }),
+        latestNews: fields.array(
+          fields.object({ title: fields.text({ label: 'Headline' }), url: fields.url({ label: 'Link' }), date: fields.text({ label: 'Date' }) }),
+          { label: 'Latest from their website', description: 'Headlines from their own news feed, refreshed by the monthly check', itemLabel: (p) => p.fields.title.value || 'Headline' },
+        ),
         contactName: fields.text({ label: 'Owner or manager', description: 'From Companies House (directors) or their website' }),
         contactRole: fields.text({ label: 'Their role' }),
         contactSource: fields.text({ label: 'Name found on', description: 'companies-house, website or owner' }),

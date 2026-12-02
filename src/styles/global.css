@@ -56,6 +56,8 @@ form.lead { display: grid; gap: 12px; max-width: 560px; }
 form.lead label { display: grid; gap: 4px; font-weight: 600; font-size: 0.92rem; }
 form.lead input, form.lead textarea, form.lead select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-weight: 400; }
 form.lead .check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
+form.lead fieldset.extras { border: 1px solid #dde3e6; border-radius: 8px; padding: 12px 14px; display: grid; gap: 12px; }
+form.lead fieldset.extras legend { font-weight: 600; padding: 0 6px; }
 .pager { display: flex; justify-content: space-between; margin-top: 24px; }
 .prose { max-width: 720px; }
 .breadcrumb { font-size: 0.88rem; color: var(--muted); margin-bottom: 8px; }

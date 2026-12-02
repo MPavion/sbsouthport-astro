@@ -14,7 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
 import {
-  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, normaliseName, organisationTypeFor,
+  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, feedLink, headlinesFromFeed, normaliseName, organisationTypeFor,
   isOwnSite, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
 import { site, localPostcode } from './lib/site.mjs';
@@ -37,6 +37,14 @@ async function fetchPage(url) {
   } catch (e) {
     return { ok: false, status: e.cause?.code ?? e.name ?? 'error' };
   }
+}
+
+async function fetchFeed(url) {
+  if (!isPublicHttpUrl(url)) return null;
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml' }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
+    return r.ok ? (await r.text()).slice(0, 600_000) : null;
+  } catch { return null; }
 }
 
 const mxCache = new Map();
@@ -120,6 +128,13 @@ async function enrich(d) {
       // A contact form, for possible later use: contact pages first, then the homepage.
       const form = pages.find((p) => hasContactForm(p.html));
       if (form) d.contactFormUrl = form.url;
+      // Their own news feed: headlines and links only, never the article text.
+      const feed = feedLink(home.html, home.finalUrl);
+      if (feed) {
+        d.newsFeedUrl = feed;
+        const f = await fetchFeed(feed);
+        if (f) d.latestNews = headlinesFromFeed(f);
+      }
       // Owner or manager named on the site (Companies House, below, takes priority for companies).
       const owner = ownerFromHtml(html);
       if (owner && d.contactSource !== 'companies-house') { d.contactName = owner.name; d.contactRole = owner.role; d.contactSource = 'website'; }
