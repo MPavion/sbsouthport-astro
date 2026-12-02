@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, isMobile, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
+import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, isMobile, activeOfficers, ownerFromHtml, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
 
 test('finds mailto and visible emails, drops junk', () => {
   const html = `<a href="mailto:Info@JoesPlumbing.co.uk?subject=hi">Email</a> or sales [at] joesplumbing.co.uk
@@ -64,4 +64,24 @@ test('finds UK phone numbers and tells mobiles apart', () => {
   assert.deepEqual(p, ['07700 900123', '01704 123456', '01514 960000']);
   assert.ok(isMobile('07700 900123'));
   assert.ok(!isMobile('01704 123456'));
+});
+
+test('takes current directors from Companies House, not resigned or corporate ones', () => {
+  const o = activeOfficers([
+    { name: "O'BRIEN, Mary-Jane", officer_role: 'director' },
+    { name: 'SMITH, John', officer_role: 'director', resigned_on: '2020-01-01' },
+    { name: 'ACME SECRETARIES LTD', officer_role: 'corporate-secretary' },
+  ]);
+  assert.deepEqual(o, [{ name: "Mary-Jane O'Brien", role: 'director' }]);
+});
+
+test('finds an owner or manager named on a website', () => {
+  assert.deepEqual(ownerFromHtml('<p>Owner: <b>Jane Smith</b></p>'), { name: 'Jane Smith', role: 'owner' });
+  assert.deepEqual(ownerFromHtml('<h3>Tom Jones</h3><p>Managing Director</p>'), { name: 'Tom Jones', role: 'managing director' });
+  assert.equal(ownerFromHtml('<p>Our manager will call you back.</p>'), null);
+});
+
+test('does not take ordinary words as a name', () => {
+  assert.equal(ownerFromHtml('<p>Ask the owner: they will help.</p>'), null);
+  assert.deepEqual(ownerFromHtml('<p>OWNER - Dave Brown</p>'), { name: 'Dave Brown', role: 'owner' });
 });

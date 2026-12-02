@@ -14,7 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
 import {
-  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, normaliseName, organisationTypeFor,
+  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, normaliseName, organisationTypeFor,
   isOwnSite, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
 import { site, localPostcode } from './lib/site.mjs';
@@ -88,7 +88,10 @@ async function companiesHouse(d) {
     if (hit) co = await ch(`/company/${hit.company_number}`);
   }
   if (!co) return { organisationType: 'not-found' };
+  const people = co.company_status === 'active'
+    ? activeOfficers((await ch(`/company/${co.company_number}/officers?items_per_page=20`))?.items) : [];
   return {
+    people,
     companyNumber: co.company_number,
     organisationType: organisationTypeFor(co.type, co.company_name, co.subtype) ?? `other:${co.type}`,
     companyStatus: co.company_status,
@@ -117,6 +120,9 @@ async function enrich(d) {
       // A contact form, for possible later use: contact pages first, then the homepage.
       const form = pages.find((p) => hasContactForm(p.html));
       if (form) d.contactFormUrl = form.url;
+      // Owner or manager named on the site (Companies House, below, takes priority for companies).
+      const owner = ownerFromHtml(html);
+      if (owner && d.contactSource !== 'companies-house') { d.contactName = owner.name; d.contactRole = owner.role; d.contactSource = 'website'; }
       // Extra phone numbers, mobiles kept apart from landlines.
       const known = new Set([d.phone, d.mobile].map((x) => x && normaliseUkPhone(x)).filter(Boolean));
       const extra = phonesFromHtml(html).filter((n) => !known.has(n));
@@ -143,6 +149,12 @@ async function enrich(d) {
   const co = await companiesHouse(d);
   if (co) {
     if (co.companyNumber) d.companyNumber = co.companyNumber;
+    if (co.people?.length) {
+      d.contactName = co.people[0].name;
+      d.contactRole = co.people[0].role;
+      d.contactSource = 'companies-house';
+      d.officers = co.people.slice(0, 4).map((p) => p.name).join(', ');
+    }
     d.organisationType = co.organisationType;
     if (['dissolved', 'liquidation', 'converted-closed', 'removed'].includes(co.companyStatus)) {
       d.status = 'closed';

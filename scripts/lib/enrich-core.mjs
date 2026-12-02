@@ -142,6 +142,36 @@ export function phonesFromHtml(html) {
   return [...out];
 }
 
+/** "SMITH, John Paul" (Companies House style) -> "John Paul Smith". */
+export function officerName(raw) {
+  const [last, first] = String(raw).split(',').map((x) => x.trim());
+  const cap = (w) => w.toLowerCase().replace(/(^|[\s'-])\p{L}/gu, (c) => c.toUpperCase());
+  return first ? `${cap(first.replace(/^(mr|mrs|ms|miss|dr)\.?\s+/i, ''))} ${cap(last)}` : cap(last);
+}
+
+/** Active people in charge, from a Companies House officers list: directors, LLP members and the like, never companies. */
+export function activeOfficers(items = []) {
+  return items
+    .filter((o) => !o.resigned_on && !/corporate|secretary/.test(o.officer_role ?? ''))
+    .map((o) => ({ name: officerName(o.name), role: (o.officer_role ?? '').replace(/-/g, ' ') }));
+}
+
+// Roles match in any case; names must be capitalised, so the name part of the pattern stays case-sensitive.
+const ROLE = 'owner|co-owner|founder|co-founder|proprietor|managing director|director|manager|principal|practice manager'
+  .replace(/[a-z]/g, (c) => `[${c}${c.toUpperCase()}]`);
+const NAME = "([A-Z][a-z'\\-]+(?:\\s[A-Z][a-z'\\-]+){1,2})";
+
+/** An owner or manager named on the website, e.g. "Owner: Jane Smith" or "Jane Smith, Managing Director". */
+export function ownerFromHtml(html) {
+  // Tag boundaries become "|" so a name in one heading and a role in the next still pair up.
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<\/?(?:b|strong|em|i|span|a)\b[^>]*>/gi, '').replace(/<[^>]+>/g, ' | ').replace(/&nbsp;|&amp;/g, ' ').replace(/\s+/g, ' ');
+  const a = text.match(new RegExp(`\\b(${ROLE})(?:\\s*(?:[:\\-–|,]|\\bis\\b)\\s*)+${NAME}`));
+  if (a && !/^(The|Our|Your|And|Of)\b/.test(a[2])) return { name: a[2], role: a[1].toLowerCase() };
+  const b = text.match(new RegExp(`${NAME}(?:\\s*(?:[,\\-–|(]|is (?:the |our )?)\\s*)+(${ROLE})\\b`));
+  if (b && !/^(The|Our|Your|Meet|About|Contact)\b/.test(b[1])) return { name: b[1], role: b[2].toLowerCase() };
+  return null;
+}
+
 /** Blocks private and local addresses, so a listing's website can't point the job at internal hosts. */
 export function isPublicHttpUrl(url) {
   try {
