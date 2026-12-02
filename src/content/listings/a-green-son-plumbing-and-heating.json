@@ -13,8 +13,8 @@
   "phone": "",
   "email": "",
   "website": "http://www.southport-heating.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/southportheatingandplumbing/",
+  "instagram": "https://www.instagram.com/southport_heating/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

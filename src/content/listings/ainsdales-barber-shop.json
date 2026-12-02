@@ -11,10 +11,10 @@
   "lat": "53.6025679",
   "lng": "-3.0365029",
   "phone": "+44 1704 574560",
-  "email": "",
+  "email": "info@ainsdalebarbers.live-website.com",
   "website": "http://ainsdalebarbers.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ainsdalesbarbershop",
+  "instagram": "https://www.instagram.com/ainsdalebarbers/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "enrichedAt": "2026-12-02"
 }

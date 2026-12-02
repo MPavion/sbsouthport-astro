@@ -11,11 +11,11 @@
   "lat": "53.655412",
   "lng": "-2.999009",
   "phone": "+44 1704 548119",
-  "email": "",
+  "email": "pauline@barfordhouse.co.uk",
   "website": "https://barfordhouse.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/BarfordHouse",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/BarfordHouse",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

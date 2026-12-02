@@ -11,13 +11,13 @@
   "lat": "53.6453295",
   "lng": "-3.0050442",
   "phone": "+44 1704 538861",
-  "email": "",
+  "email": "southport.eastbankstreet@cashconverters.com",
   "website": "https://cashconverters.co.uk/stores/southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/CashConvertersUK/",
+  "instagram": "https://www.instagram.com/cashconverters.uk/",
+  "twitter": "https://twitter.com/cash_converters",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCUBWt35tuBR5VbvYv_XF8BQ/featured",
   "hours": {
     "Monday": "10:00 AM - 05:30 PM",
     "Tuesday": "10:00 AM - 05:30 PM",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

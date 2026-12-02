@@ -11,10 +11,10 @@
   "lat": "53.6390419",
   "lng": "-2.9875371",
   "phone": "+44 1704 536286",
-  "email": "",
+  "email": "mail@cedarscaregroup.co.uk",
   "website": "http://www.cedarscaregroup.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/CedarsCareGroup/",
+  "instagram": "https://www.instagram.com/cedarscare/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

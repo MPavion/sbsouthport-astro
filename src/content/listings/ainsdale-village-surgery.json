@@ -13,11 +13,11 @@
   "phone": "+44 1704 395820",
   "email": "",
   "website": "https://ainsdalevillagesurgery.nhs.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/SouthportandFormbyHealth",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/SAF_Health",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@southportandformbyhealth/",
   "hours": {
     "Monday": "08:00 AM - 06:30 PM",
     "Tuesday": "08:00 AM - 08:00 PM",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

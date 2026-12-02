@@ -11,7 +11,7 @@
   "lat": "53.6525549",
   "lng": "-3.0021542",
   "phone": "+44 1704 531229",
-  "email": "",
+  "email": "stmaries.southport@rcaol.org.uk",
   "website": "https://stmariessouthport.org.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

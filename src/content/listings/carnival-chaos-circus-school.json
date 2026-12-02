@@ -14,7 +14,7 @@
   "email": "",
   "website": "https://linktr.ee/carnivalchaos",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/carnival_chaos_circus_school",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

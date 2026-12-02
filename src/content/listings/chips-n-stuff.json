@@ -13,7 +13,7 @@
   "phone": "+44 1704 551286",
   "email": "",
   "website": "https://facebook.com/CHIPS-N-STUFF-236449210237105/?ref=page_internal",
-  "facebook": "",
+  "facebook": "https://facebook.com/CHIPS-N-STUFF-236449210237105/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,6 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "enrichedAt": "2026-12-02"
 }

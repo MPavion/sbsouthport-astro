@@ -11,9 +11,9 @@
   "lat": "53.6510727",
   "lng": "-3.0036111",
   "phone": "+44 1704 330399",
-  "email": "",
+  "email": "info@aat.ltd",
   "website": "http://www.anythingalltrades.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Anythingalltrades",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

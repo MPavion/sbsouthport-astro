@@ -13,7 +13,7 @@
   "phone": "+44 1704 540009",
   "email": "",
   "website": "http://www.opticiansliverpool.co.uk/",
-  "facebook": "",
+  "facebook": "http://www.facebook.com/BattyandDexterOpticians/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

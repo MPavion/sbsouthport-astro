@@ -13,9 +13,9 @@
   "phone": "+44 1704 214164",
   "email": "",
   "website": "http://www.visitsouthport.com/things-to-do/botanic-gardens-p56922",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/visitsouthport",
+  "instagram": "https://www.instagram.com/visitsouthport/",
+  "twitter": "https://twitter.com/visitsouthport",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

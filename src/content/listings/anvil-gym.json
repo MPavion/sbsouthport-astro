@@ -11,10 +11,10 @@
   "lat": "53.6440851",
   "lng": "-2.9632926",
   "phone": "+44 7511 152482",
-  "email": "",
+  "email": "admin@anvilgym.co.uk",
   "website": "https://anvilgym.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/anvilgym",
+  "instagram": "https://instagram.com/anvilgymsouthport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

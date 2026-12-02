@@ -15,7 +15,7 @@
   "website": "http://www.ainsdalestjohns.com/",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/AinsdaleStJohns",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

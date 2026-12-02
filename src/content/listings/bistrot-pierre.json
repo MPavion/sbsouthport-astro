@@ -11,10 +11,10 @@
   "lat": "53.6490916",
   "lng": "-3.0046268",
   "phone": "+44 1704 773290",
-  "email": "",
+  "email": "derby@pierre94.co.uk",
   "website": "https://bistrotpierre.co.uk/locations/southport/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/BistrotPierre",
+  "instagram": "https://instagram.com/bistrotpierre",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }
