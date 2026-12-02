@@ -4,6 +4,10 @@
 
 The Southport small business directory (sbsouthport.com), built with [Astro](https://astro.build) and edited through [Keystatic](https://keystatic.com).
 
+## New owner? Start at /setup/
+
+Open **yoursite/setup/** once the site is live. It lists every key and service the site needs (admin sign-in, form delivery, Companies House key, optional email checking), shows which are done, and links straight to where each one goes. Town name, colours and your business details are under **Site settings** in the admin, so no code needs editing.
+
 ## For the site owner: everyday editing
 
 Go to **sbsouthport.com/keystatic** and sign in with GitHub.

@@ -18,6 +18,8 @@ This repo is a template: everything specific to one town lives in **`site.config
 
 ## 2. Edit `site.config.json`
 
+Once the admin sign-in works you can change all of these under **Site settings** in the admin instead, and **/setup/** shows what is still to do.
+
 | Setting | What to put | Liverpool example |
 |---|---|---|
 | `siteName` | Full name of the site | `SB Liverpool` |
