@@ -72,14 +72,14 @@ async function verifyEmail(email) {
 }
 
 // Companies House allows 600 requests per 5 minutes for the whole key, so every worker
-// shares one queue: one call at most every 520 ms (about 115 a minute).
+// shares one queue: one call at most every 600 ms (100 a minute, safely under the limit).
 let chNext = 0;
 let chGate = Promise.resolve();
 function chTurn() {
   chGate = chGate.then(async () => {
     const wait = chNext - Date.now();
     if (wait > 0) await sleep(wait);
-    chNext = Date.now() + 520;
+    chNext = Date.now() + 600;
   });
   return chGate;
 }
