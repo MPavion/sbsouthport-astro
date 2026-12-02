@@ -6,11 +6,11 @@
   "categories": [
     "coffee-shops"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Unit A, 1 Chapel St, Southport PR8 1AE",
+  "postcode": "PR8 1AE",
+  "lat": "53.646446",
+  "lng": "-3.005881",
+  "phone": "+44 333 003 5883",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "07:00 AM - 06:00 PM",
+    "Tuesday": "07:00 AM - 06:00 PM",
+    "Wednesday": "07:00 AM - 06:00 PM",
+    "Thursday": "07:00 AM - 06:00 PM",
+    "Friday": "07:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "09:00 AM - 06:00 PM"
   },
   "image": null,
   "companyNumber": "",

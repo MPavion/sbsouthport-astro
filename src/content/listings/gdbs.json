@@ -6,11 +6,11 @@
   "categories": [
     "accountant"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "17 Markham Dr, Southport PR8 6XR",
+  "postcode": "PR8 6XR",
+  "lat": "53.6262713",
+  "lng": "-2.9760715",
+  "phone": "+44 7885 464041",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

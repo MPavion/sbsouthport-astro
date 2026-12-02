@@ -6,10 +6,10 @@
   "categories": [
     "skin-care-clinic"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "28 Hoghton St, Southport PR9 0PA",
+  "postcode": "PR9 0PA",
+  "lat": "53.6485238",
+  "lng": "-3.0005373",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

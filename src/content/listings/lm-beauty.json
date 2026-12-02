@@ -6,11 +6,11 @@
   "categories": [
     "make-up-artist"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "311-317 Lord St, Southport PR8 1NY",
+  "postcode": "PR8 1NY",
+  "lat": "53.6485571",
+  "lng": "-3.0066377",
+  "phone": "+44 7515 530525",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "10:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 07:30 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "electronics-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "8 Princes St, Southport PR8 1EZ",
+  "postcode": "PR8 1EZ",
+  "lat": "53.6454368",
+  "lng": "-3.0056779",
+  "phone": "+44 1704 536901",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:30 AM - 05:30 PM",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 05:30 PM",
+    "Saturday": "09:30 AM - 05:30 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

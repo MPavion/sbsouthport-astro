@@ -6,10 +6,10 @@
   "categories": [
     "plumber"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "110 Norwood Rd, Southport PR8 6HQ",
+  "postcode": "PR8 6HQ",
+  "lat": "53.6434579",
+  "lng": "-2.9755015",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

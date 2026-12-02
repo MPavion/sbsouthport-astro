@@ -6,10 +6,10 @@
   "categories": [
     "wine-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "169 Lord St, Southport PR8 1PF",
+  "postcode": "PR8 1PF",
+  "lat": "53.6467724",
+  "lng": "-3.0089268",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 12:00 AM",
+    "Tuesday": "08:00 AM - 12:00 AM",
+    "Wednesday": "08:00 AM - 12:00 AM",
+    "Thursday": "08:00 AM - 12:00 AM",
+    "Friday": "08:00 AM - 02:00 AM",
+    "Saturday": "08:00 AM - 02:00 AM",
+    "Sunday": "08:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

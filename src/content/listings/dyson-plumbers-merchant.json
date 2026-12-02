@@ -6,11 +6,11 @@
   "categories": [
     "plumbing-supply-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "59 Brighton Rd, Southport PR8 4DD",
+  "postcode": "PR8 4DD",
+  "lat": "53.6280619",
+  "lng": "-3.0106477",
+  "phone": "+44 1704 563693",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

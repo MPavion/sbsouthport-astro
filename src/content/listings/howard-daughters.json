@@ -6,11 +6,11 @@
   "categories": [
     "painter"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "164 Linaker St, Southport PR8 5DF",
+  "postcode": "PR8 5DF",
+  "lat": "53.6372623",
+  "lng": "-3.005783",
+  "phone": "+44 7961 996479",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

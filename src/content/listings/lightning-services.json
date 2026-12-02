@@ -6,11 +6,11 @@
   "categories": [
     "car-repair-and-maintenance"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "113A Sefton St, Southport PR8 5DD",
+  "postcode": "PR8 5DD",
+  "lat": "53.63779",
+  "lng": "-3.001381",
+  "phone": "+44 1704 808805",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 05:30 PM",
+    "Tuesday": "08:00 AM - 05:30 PM",
+    "Wednesday": "08:00 AM - 05:30 PM",
+    "Thursday": "08:00 AM - 05:30 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

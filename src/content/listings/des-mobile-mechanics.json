@@ -6,11 +6,11 @@
   "categories": [
     "vehicle-repair-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "16 Glenpark Dr, Southport PR9 9FA",
+  "postcode": "PR9 9FA",
+  "lat": "53.671648",
+  "lng": "-2.9579669",
+  "phone": "+44 7709 064001",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 AM",
+    "Tuesday": "09:00 AM - 05:00 AM",
+    "Wednesday": "09:00 AM - 05:00 AM",
+    "Thursday": "09:00 AM - 05:00 AM",
+    "Friday": "09:00 AM - 12:00 AM",
+    "Saturday": "10:00 AM - 01:00 AM",
+    "Sunday": "10:00 AM - 01:00 AM"
   },
   "image": null,
   "companyNumber": "",

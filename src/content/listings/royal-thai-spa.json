@@ -6,11 +6,11 @@
   "categories": [
     "thai-massage-therapist"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "137 Eastbank St, Southport PR8 1DQ",
+  "postcode": "PR8 1DQ",
+  "lat": "53.643495",
+  "lng": "-3.002449",
+  "phone": "+44 1704 512462",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 08:00 PM",
+    "Tuesday": "10:00 AM - 08:00 PM",
+    "Wednesday": "10:00 AM - 08:00 PM",
+    "Thursday": "10:00 AM - 08:00 PM",
+    "Friday": "10:00 AM - 08:00 PM",
+    "Saturday": "10:00 AM - 08:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

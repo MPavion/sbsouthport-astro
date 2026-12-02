@@ -6,11 +6,11 @@
   "categories": [
     "sports-accessories-wholesaler"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Banks Service Station, 40 Church Rd, Banks, Southport PR9 8ET",
+  "postcode": "PR9 8ET",
+  "lat": "53.6813475",
+  "lng": "-2.9213886",
+  "phone": "+44 114 225 9521",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

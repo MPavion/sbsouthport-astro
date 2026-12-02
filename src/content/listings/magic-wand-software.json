@@ -6,11 +6,11 @@
   "categories": [
     "software-company"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "146 Kew Rd, Southport PR8 4JF",
+  "postcode": "PR8 4JF",
+  "lat": "53.6249834",
+  "lng": "-3.0035384",
+  "phone": "+44 345 055 9716",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 AM",
+    "Wednesday": "09:00 AM - 05:30 AM",
+    "Thursday": "09:00 AM - 05:30 AM",
+    "Friday": "09:00 AM - 05:30 AM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

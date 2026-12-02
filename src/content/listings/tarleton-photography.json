@@ -6,11 +6,11 @@
   "categories": [
     "wedding-photographer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "16 Bold St, Southport PR9 0DB",
+  "postcode": "PR9 0DB",
+  "lat": "53.6509003",
+  "lng": "-3.0029381",
+  "phone": "+44 7429 640010",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

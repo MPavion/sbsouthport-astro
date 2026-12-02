@@ -6,11 +6,11 @@
   "categories": [
     "pet-supply-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "165 Eastbank St, Southport PR8 6TH",
+  "postcode": "PR8 6TH",
+  "lat": "53.6425708",
+  "lng": "-3.0013412",
+  "phone": "+44 7886 282399",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "01:00 PM - 03:00 PM"
   },
   "image": null,
   "companyNumber": "",

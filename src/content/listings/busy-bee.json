@@ -6,11 +6,11 @@
   "categories": [
     "fish-and-chips-takeaway"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "567 Liverpool Rd, Ainsdale, Southport PR8 3LU",
+  "postcode": "PR8 3LU",
+  "lat": "53.60269",
+  "lng": "-3.034317",
+  "phone": "+44 1704 576972",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:30 AM - 02:00 PM",
+    "Tuesday": "11:30 AM - 02:00 PM",
+    "Wednesday": "11:30 AM - 02:00 PM",
+    "Thursday": "11:30 AM - 02:00 PM",
+    "Friday": "11:30 AM - 02:00 PM",
+    "Saturday": "11:30 AM - 02:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

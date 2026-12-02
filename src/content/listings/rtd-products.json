@@ -6,11 +6,11 @@
   "categories": [
     "electronics-manufacturer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Units 10-11, AK Business Park, Russell Rd, Southport PR9 7SA",
+  "postcode": "PR9 7SA",
+  "lat": "53.643746",
+  "lng": "-2.963891",
+  "phone": "+44 1704 507696",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

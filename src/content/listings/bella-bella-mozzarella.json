@@ -6,10 +6,10 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "75 Churchill Ave, Southport PR9 9PX",
+  "postcode": "PR9 9PX",
+  "lat": "53.6636712",
+  "lng": "-2.9755554",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 PM - 11:00 PM",
+    "Tuesday": "12:00 PM - 11:00 PM",
+    "Wednesday": "12:00 PM - 11:00 PM",
+    "Thursday": "12:00 PM - 11:00 PM",
+    "Friday": "12:00 PM - 11:00 PM",
+    "Saturday": "12:00 PM - 11:00 PM",
+    "Sunday": "12:00 PM - 11:00 PM"
   },
   "image": null,
   "companyNumber": "",

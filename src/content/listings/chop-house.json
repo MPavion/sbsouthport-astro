@@ -6,10 +6,10 @@
   "categories": [
     "bars"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "22 Scarisbrick Ave, Southport PR8 1NW",
+  "postcode": "PR8 1NW",
+  "lat": "53.6480145",
+  "lng": "-3.0084778",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "24 hours open",
+    "Friday": "06:00 PM - 04:00 AM",
+    "Saturday": "06:00 PM - 04:00 AM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,10 +6,10 @@
   "categories": [
     "bars"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "290 Scarisbrick New Rd, Southport PR8 5HW",
+  "postcode": "PR8 5HW",
+  "lat": "53.6317139",
+  "lng": "-2.9687516",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:30 AM - 10:30 PM",
+    "Tuesday": "11:30 AM - 10:30 PM",
+    "Wednesday": "11:30 AM - 10:30 PM",
+    "Thursday": "11:30 AM - 10:30 PM",
+    "Friday": "11:30 AM - 10:30 PM",
+    "Saturday": "11:30 AM - 10:30 PM",
+    "Sunday": "11:30 AM - 10:30 PM"
   },
   "image": null,
   "companyNumber": "",

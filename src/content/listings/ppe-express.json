@@ -6,11 +6,11 @@
   "categories": [
     "medical-supply-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "1 King St, Southport PR8 1LB",
+  "postcode": "PR8 1LB",
+  "lat": "53.6457941",
+  "lng": "-3.0072433",
+  "phone": "+44 1704 533500",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

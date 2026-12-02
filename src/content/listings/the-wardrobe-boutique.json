@@ -6,11 +6,11 @@
   "categories": [
     "womens-clothing-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "116 Station Rd, Ainsdale, Southport PR8 3HL",
+  "postcode": "PR8 3HL",
+  "lat": "53.6022275",
+  "lng": "-3.0414755",
+  "phone": "+44 1704 620146",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:30 AM - 04:00 PM",
+    "Thursday": "10:30 AM - 04:00 PM",
+    "Friday": "10:30 AM - 04:00 PM",
+    "Saturday": "10:30 AM - 02:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "gym"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "199 Wennington Rd, Southport PR9 7AH",
+  "postcode": "PR9 7AH",
+  "lat": "53.6444503",
+  "lng": "-2.9698318",
+  "phone": "+44 7494 164081",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "06:00 AM - 08:00 PM",
+    "Tuesday": "06:00 AM - 08:00 PM",
+    "Wednesday": "06:00 AM - 08:00 PM",
+    "Thursday": "06:00 AM - 08:00 PM",
+    "Friday": "06:00 AM - 08:00 PM",
+    "Saturday": "11:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

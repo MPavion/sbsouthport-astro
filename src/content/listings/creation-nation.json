@@ -6,11 +6,11 @@
   "categories": [
     "event-management-company"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "College Cl, Southport PR8 4DG",
+  "postcode": "PR8 4DG",
+  "lat": "53.6278476",
+  "lng": "-3.0131634",
+  "phone": "+44 7933 217294",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "barber-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "152 Scarisbrick New Rd, Southport PR8 6LR",
+  "postcode": "PR8 6LR",
+  "lat": "53.6356531",
+  "lng": "-2.9792968",
+  "phone": "+44 7845 799255",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:00 AM - 06:00 PM",
+    "Thursday": "10:00 AM - 07:00 PM",
+    "Friday": "10:00 AM - 07:00 PM",
+    "Saturday": "09:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

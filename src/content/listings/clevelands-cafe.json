@@ -6,10 +6,10 @@
   "categories": [
     "cafes"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Garrick Parade, Southport PR8 1RP",
+  "postcode": "PR8 1RP",
+  "lat": "53.644743",
+  "lng": "-3.0124352",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 03:30 PM",
+    "Tuesday": "10:00 AM - 03:30 PM",
+    "Wednesday": "10:00 AM - 03:30 PM",
+    "Thursday": "10:00 AM - 03:30 PM",
+    "Friday": "10:00 AM - 03:30 PM",
+    "Saturday": "10:00 AM - 03:30 PM",
+    "Sunday": "10:00 AM - 03:30 PM"
   },
   "image": null,
   "companyNumber": "",

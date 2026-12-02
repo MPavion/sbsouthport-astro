@@ -6,11 +6,11 @@
   "categories": [
     "fish-and-chips-takeaway"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "117 Manchester Rd, Southport PR9 9BD",
+  "postcode": "PR9 9BD",
+  "lat": "53.6502531",
+  "lng": "-2.9880181",
+  "phone": "+44 1704 535717",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "11:30 AM - 01:30 PM",
+    "Wednesday": "11:30 AM - 01:30 PM",
+    "Thursday": "11:30 AM - 01:30 PM",
+    "Friday": "11:30 AM - 01:30 PM",
+    "Saturday": "11:30 AM - 01:30 PM",
+    "Sunday": "05:00 PM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

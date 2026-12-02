@@ -6,11 +6,11 @@
   "categories": [
     "dental-clinic"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "7 Leamington Rd, Ainsdale, Southport PR8 3LB",
+  "postcode": "PR8 3LB",
+  "lat": "53.6017067",
+  "lng": "-3.0367306",
+  "phone": "+44 1704 575718",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

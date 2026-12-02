@@ -6,11 +6,11 @@
   "categories": [
     "pest-control-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "42 Crescent Rd, Birkdale, Southport PR8 4SS",
+  "postcode": "PR8 4SS",
+  "lat": "53.62913",
+  "lng": "-3.017255",
+  "phone": "+44 7510 735813",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "07:00 AM - 12:00 AM",
+    "Wednesday": "07:00 AM - 12:00 AM",
+    "Thursday": "07:00 AM - 12:00 AM",
+    "Friday": "07:00 AM - 12:00 AM",
+    "Saturday": "07:00 AM - 12:00 AM",
+    "Sunday": "07:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

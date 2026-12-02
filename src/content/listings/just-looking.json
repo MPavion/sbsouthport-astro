@@ -6,10 +6,10 @@
   "categories": [
     "clothing-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "169 Lord St, Southport PR8 1PF",
+  "postcode": "PR8 1PF",
+  "lat": "53.6466936",
+  "lng": "-3.0088431",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:30 AM - 05:30 PM",
+    "Tuesday": "09:30 AM - 05:30 PM",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 05:30 PM",
+    "Saturday": "09:30 AM - 05:30 PM",
+    "Sunday": "11:00 AM - 04:30 PM"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "shoe-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "187 Lord St, Southport PR8 1PF",
+  "postcode": "PR8 1PF",
+  "lat": "53.6468738",
+  "lng": "-3.0084745",
+  "phone": "+44 1704 532755",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:30 AM - 05:30 PM",
+    "Tuesday": "09:30 AM - 05:30 PM",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "11:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

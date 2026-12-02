@@ -6,10 +6,10 @@
   "categories": [
     "medical-clinic"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Unit 1, 56 Station Rd, Ainsdale, Southport PR8 3HW",
+  "postcode": "PR8 3HW",
+  "lat": "53.6024447",
+  "lng": "-3.0381726",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "24 hours open",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

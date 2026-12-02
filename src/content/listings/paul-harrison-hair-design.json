@@ -6,11 +6,11 @@
   "categories": [
     "hairdresser"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "195 Lord St, Southport PR8 1PF",
+  "postcode": "PR8 1PF",
+  "lat": "53.6469865",
+  "lng": "-3.0084137",
+  "phone": "+44 7943 987459",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 06:30 PM",
+    "Tuesday": "09:00 AM - 06:30 PM",
+    "Wednesday": "09:00 AM - 06:30 PM",
+    "Thursday": "09:00 AM - 06:30 PM",
+    "Friday": "09:00 AM - 06:30 PM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

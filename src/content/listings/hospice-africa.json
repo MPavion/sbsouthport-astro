@@ -6,10 +6,10 @@
   "categories": [
     "discount-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "207A Heathfield Rd, Ainsdale, Southport PR8 3HE",
+  "postcode": "PR8 3HE",
+  "lat": "53.6053768",
+  "lng": "-3.0257836",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 04:00 PM",
+    "Tuesday": "10:00 AM - 04:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "10:00 AM - 04:00 PM",
+    "Friday": "10:00 AM - 04:00 PM",
+    "Saturday": "10:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "cattery"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "16 Cross St, Southport PR8 1HZ",
+  "postcode": "PR8 1HZ",
+  "lat": "53.6407535",
+  "lng": "-3.0059282",
+  "phone": "+44 7886 863307",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 PM - 10:00 AM",
+    "Tuesday": "08:00 PM - 10:00 AM",
+    "Wednesday": "08:00 PM - 10:00 AM",
+    "Thursday": "08:00 PM - 10:00 AM",
+    "Friday": "08:00 PM - 10:00 AM",
+    "Saturday": "08:00 PM - 10:00 AM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

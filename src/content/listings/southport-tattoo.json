@@ -6,10 +6,10 @@
   "categories": [
     "tattoo-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "78 Shakespeare St, Southport PR8 5AJ",
+  "postcode": "PR8 5AJ",
+  "lat": "53.6396672",
+  "lng": "-3.0044524",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "11:00 AM - 05:00 PM",
+    "Wednesday": "11:00 AM - 05:00 PM",
+    "Thursday": "11:00 AM - 05:00 PM",
+    "Friday": "11:00 AM - 05:00 PM",
+    "Saturday": "11:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

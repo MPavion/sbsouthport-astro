@@ -6,11 +6,11 @@
   "categories": [
     "bicycle-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "12 Cambridge Walks, Southport PR8 1EN",
+  "postcode": "PR8 1EN",
+  "lat": "53.6470028",
+  "lng": "-3.0056685",
+  "phone": "+44 1704 535123",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 05:00 PM",
+    "Wednesday": "12:00 PM - 05:00 PM",
+    "Thursday": "12:00 PM - 05:00 PM",
+    "Friday": "12:00 PM - 05:00 PM",
+    "Saturday": "12:00 PM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

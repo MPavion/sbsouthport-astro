@@ -6,10 +6,10 @@
   "categories": [
     "mental-health-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Victoria Leisure Club, Promenade, Southport PR9 0DS",
+  "postcode": "PR9 0DS",
+  "lat": "53.6506145",
+  "lng": "-3.0071396",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 10:00 PM",
+    "Tuesday": "08:00 AM - 10:30 PM",
+    "Wednesday": "08:00 AM - 10:00 PM",
+    "Thursday": "08:00 AM - 10:00 PM",
+    "Friday": "08:00 AM - 10:00 PM",
+    "Saturday": "08:00 AM - 10:00 PM",
+    "Sunday": "08:00 AM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

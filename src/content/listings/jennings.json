@@ -6,11 +6,11 @@
   "categories": [
     "greengrocer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "34 Liverpool Rd, Birkdale, Southport PR8 4AY",
+  "postcode": "PR8 4AY",
+  "lat": "53.6336448",
+  "lng": "-3.01296",
+  "phone": "+44 1704 550355",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 04:30 PM",
+    "Tuesday": "08:00 AM - 04:30 PM",
+    "Wednesday": "08:00 AM - 04:30 PM",
+    "Thursday": "08:30 AM - 04:30 PM",
+    "Friday": "08:30 AM - 04:30 PM",
+    "Saturday": "08:00 AM - 04:30 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

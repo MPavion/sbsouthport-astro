@@ -6,11 +6,11 @@
   "categories": [
     "coffee-shops"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Unit 10, Central 12 Retail Park, Merseyside PR9 0TQ",
+  "postcode": "PR9 0TQ",
+  "lat": "53.645369",
+  "lng": "-2.9955071",
+  "phone": "+44 333 003 5883",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

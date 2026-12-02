@@ -6,11 +6,11 @@
   "categories": [
     "engineer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "36 Virginia St, Southport PR8 6RU",
+  "postcode": "PR8 6RU",
+  "lat": "53.6430244",
+  "lng": "-2.998921",
+  "phone": "+44 1704 539094",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:30 AM - 05:30 PM",
+    "Tuesday": "09:30 AM - 05:30 PM",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 05:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

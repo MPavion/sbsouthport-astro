@@ -6,11 +6,11 @@
   "categories": [
     "psychic-medium"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "2 Gladstone Rd, Southport PR9 7AW",
+  "postcode": "PR9 7AW",
+  "lat": "53.6437592",
+  "lng": "-2.9706782",
+  "phone": "+44 1704 226398",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:00 AM - 04:00 PM",
+    "Tuesday": "11:00 AM - 04:00 PM",
+    "Wednesday": "11:00 AM - 04:00 PM",
+    "Thursday": "11:00 AM - 04:00 PM",
+    "Friday": "11:00 AM - 04:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

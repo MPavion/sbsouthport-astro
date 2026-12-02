@@ -6,11 +6,11 @@
   "categories": [
     "nursery-school"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "627-629 Liverpool Rd, Ainsdale, Southport PR8 3NG",
+  "postcode": "PR8 3NG",
+  "lat": "53.5989913",
+  "lng": "-3.0339832",
+  "phone": "+44 1704 570289",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "07:00 AM - 06:00 PM",
+    "Tuesday": "07:00 AM - 06:00 PM",
+    "Wednesday": "07:00 AM - 06:00 PM",
+    "Thursday": "07:00 AM - 06:00 PM",
+    "Friday": "07:00 AM - 06:00 PM",
+    "Saturday": "07:00 AM - 06:00 PM",
+    "Sunday": "07:00 AM - 06:00 PM"
   },
   "image": null,
   "companyNumber": "",

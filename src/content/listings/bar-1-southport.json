@@ -6,10 +6,10 @@
   "categories": [
     "bars"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "1 Bath St, Southport PR9 0DP",
+  "postcode": "PR9 0DP",
+  "lat": "53.6500538",
+  "lng": "-3.0060287",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:00 AM - 08:00 PM",
+    "Tuesday": "11:00 AM - 08:00 PM",
+    "Wednesday": "11:00 AM - 08:00 PM",
+    "Thursday": "11:00 AM - 08:00 PM",
+    "Friday": "11:00 AM - 11:00 PM",
+    "Saturday": "11:00 AM - 11:00 PM",
+    "Sunday": "11:00 AM - 11:00 PM"
   },
   "image": null,
   "companyNumber": "",

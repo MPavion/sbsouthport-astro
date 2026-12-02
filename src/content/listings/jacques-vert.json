@@ -6,11 +6,11 @@
   "categories": [
     "clothing-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Inside Beales(Boothroyds, 295-309 Lord St, Southport PR8 1NY",
+  "postcode": "PR8 1NY",
+  "lat": "53.6482563",
+  "lng": "-3.0063868",
+  "phone": "+44 1704 535037",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "11:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

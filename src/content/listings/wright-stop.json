@@ -6,10 +6,10 @@
   "categories": [
     "confectionery-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "8 Wright St, Southport PR9 0TL",
+  "postcode": "PR9 0TL",
+  "lat": "53.648169",
+  "lng": "-2.9997705",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

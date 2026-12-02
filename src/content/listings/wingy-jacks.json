@@ -6,11 +6,11 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
+  "address": "11 West St, Southport PR8",
   "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "lat": "53.6474255",
+  "lng": "-3.0093433",
+  "phone": "+44 1704 201988",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:30 AM - 09:30 PM",
+    "Tuesday": "24 hours open",
+    "Wednesday": "11:30 AM - 09:30 PM",
+    "Thursday": "11:30 AM - 09:30 PM",
+    "Friday": "11:30 AM - 10:00 PM",
+    "Saturday": "11:30 AM - 10:00 PM",
+    "Sunday": "11:30 AM - 09:30 PM"
   },
   "image": null,
   "companyNumber": "",

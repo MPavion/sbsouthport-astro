@@ -6,11 +6,11 @@
   "categories": [
     "chinese-takeaway"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "1 Clifford Rd, Southport PR8 4JR",
+  "postcode": "PR8 4JR",
+  "lat": "53.6228311",
+  "lng": "-3.012132",
+  "phone": "+44 1704 567919",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:30 AM - 01:30 PM",
+    "Tuesday": "11:30 AM - 01:30 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "11:30 AM - 01:30 PM",
+    "Friday": "11:30 AM - 01:30 PM",
+    "Saturday": "04:30 AM - 10:30 PM",
+    "Sunday": "04:30 AM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

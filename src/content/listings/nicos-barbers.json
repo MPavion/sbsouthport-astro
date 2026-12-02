@@ -6,10 +6,10 @@
   "categories": [
     "barber-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "4, Crown Buildings, Liverpool Rd, Southport PR8 3BY",
+  "postcode": "PR8 3BY",
+  "lat": "53.6173217",
+  "lng": "-3.0159249",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 01:00 PM",
+    "Tuesday": "08:30 AM - 01:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "08:30 AM - 01:00 PM",
+    "Friday": "08:30 AM - 01:00 PM",
+    "Saturday": "08:30 AM - 01:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

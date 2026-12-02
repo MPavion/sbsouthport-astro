@@ -6,11 +6,11 @@
   "categories": [
     "heating-contractor"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "25 Shaftesbury Rd, Southport PR8 4PS",
+  "postcode": "PR8 4PS",
+  "lat": "53.6203731",
+  "lng": "-3.0128743",
+  "phone": "+44 7803 045906",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "07:00 AM - 07:00 PM",
+    "Tuesday": "07:00 AM - 07:00 PM",
+    "Wednesday": "07:00 AM - 07:00 PM",
+    "Thursday": "07:00 AM - 07:00 PM",
+    "Friday": "07:00 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

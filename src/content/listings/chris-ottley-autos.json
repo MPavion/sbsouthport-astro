@@ -6,11 +6,11 @@
   "categories": [
     "car-repair-and-maintenance"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Entrance between 2 houses, 61A Virginia St, Southport PR8 6SJ",
+  "postcode": "PR8 6SJ",
+  "lat": "53.6431336",
+  "lng": "-2.9959663",
+  "phone": "+44 1704 533334",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

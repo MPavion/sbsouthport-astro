@@ -6,11 +6,11 @@
   "categories": [
     "car-detailing-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Newton St, Southport PR9 7AS",
+  "postcode": "PR9 7AS",
+  "lat": "53.6478183",
+  "lng": "-2.9655542",
+  "phone": "+44 7594 648416",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 08:00 PM",
+    "Tuesday": "09:00 AM - 08:00 PM",
+    "Wednesday": "09:00 AM - 08:00 PM",
+    "Thursday": "09:00 AM - 08:00 PM",
+    "Friday": "09:00 AM - 08:00 PM",
+    "Saturday": "09:00 AM - 07:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
   },
   "image": null,
   "companyNumber": "",

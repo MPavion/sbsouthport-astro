@@ -6,11 +6,11 @@
   "categories": [
     "roofing-contractor"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Adelphi Chambers, Hoghton St, Southport PR9 0NZ",
+  "postcode": "PR9 0NZ",
+  "lat": "53.6487162",
+  "lng": "-3.0005511",
+  "phone": "+44 1704 540765",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,10 +6,10 @@
   "categories": [
     "off-license"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "35 Nevill St, Southport PR9 0DE",
+  "postcode": "PR9 0DE",
+  "lat": "53.649615",
+  "lng": "-3.0061009",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 11:00 PM",
+    "Tuesday": "08:00 AM - 11:00 PM",
+    "Wednesday": "08:00 AM - 11:00 PM",
+    "Thursday": "08:00 AM - 11:00 PM",
+    "Friday": "08:00 AM - 11:00 PM",
+    "Saturday": "08:00 AM - 11:00 PM",
+    "Sunday": "08:00 AM - 11:00 PM"
   },
   "image": null,
   "companyNumber": "",

@@ -6,10 +6,10 @@
   "categories": [
     "roofing-contractor"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Fylde Rd, Marshside, Southport PR9 4SF",
+  "postcode": "PR9 4SF",
+  "lat": "53.6716421",
+  "lng": "-2.9631011",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 07:00 PM",
+    "Tuesday": "10:00 AM - 07:00 PM",
+    "Wednesday": "10:00 AM - 07:00 PM",
+    "Thursday": "10:00 AM - 07:00 PM",
+    "Friday": "10:00 AM - 07:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "cafes"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "23 Chapel St, Southport PR8 1AE",
+  "postcode": "PR8 1AE",
+  "lat": "53.6470316",
+  "lng": "-3.0045243",
+  "phone": "+44 7723 629784",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "08:00 AM - 06:00 PM"
   },
   "image": null,
   "companyNumber": "",

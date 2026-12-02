@@ -6,11 +6,11 @@
   "categories": [
     "electrician"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "45 Moss Ln, Churchtown, Southport PR9 7QS",
+  "postcode": "PR9 7QS",
+  "lat": "53.6537766",
+  "lng": "-2.959594",
+  "phone": "+44 20 8419 8307",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 11:30 PM",
+    "Tuesday": "12:00 AM - 11:30 PM",
+    "Wednesday": "12:00 AM - 11:30 PM",
+    "Thursday": "12:00 AM - 11:30 PM",
+    "Friday": "12:00 AM - 11:30 PM",
+    "Saturday": "12:00 AM - 11:30 PM",
+    "Sunday": "12:00 AM - 11:30 PM"
   },
   "image": null,
   "companyNumber": "",

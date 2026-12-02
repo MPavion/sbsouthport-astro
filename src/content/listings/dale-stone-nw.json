@@ -6,11 +6,11 @@
   "categories": [
     "concrete-product-supplier"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "18 Hart St, Southport PR8 6BT",
+  "postcode": "PR8 6BT",
+  "lat": "53.6430931",
+  "lng": "-2.9858039",
+  "phone": "+44 7860 550581",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 05:00 PM",
+    "Tuesday": "08:30 AM - 05:00 PM",
+    "Wednesday": "08:30 AM - 05:00 PM",
+    "Thursday": "08:30 AM - 05:00 PM",
+    "Friday": "08:30 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

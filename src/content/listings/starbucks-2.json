@@ -6,10 +6,10 @@
   "categories": [
     "coffee-shops"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Marine Parade, Southport PR9 1SA",
+  "postcode": "PR9 1SA",
+  "lat": "53.6518839",
+  "lng": "-3.0105126",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "06:30 AM - 09:00 PM",
+    "Tuesday": "06:30 AM - 09:00 PM",
+    "Wednesday": "06:30 AM - 09:00 PM",
+    "Thursday": "06:30 AM - 09:00 PM",
+    "Friday": "06:30 AM - 09:00 PM",
+    "Saturday": "07:00 AM - 08:00 PM",
+    "Sunday": "08:00 AM - 07:00 PM"
   },
   "image": null,
   "companyNumber": "",

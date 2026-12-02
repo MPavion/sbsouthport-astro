@@ -6,11 +6,11 @@
   "categories": [
     "website-designer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "71 Norwood Cres, Southport PR9 7DU",
+  "postcode": "PR9 7DU",
+  "lat": "53.6484079",
+  "lng": "-2.9776527",
+  "phone": "+44 7907 022848",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "08:00 AM - 08:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

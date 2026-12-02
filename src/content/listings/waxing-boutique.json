@@ -6,11 +6,11 @@
   "categories": [
     "waxing-hair-removal-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Birkdale, Southport PR8 4EW",
+  "postcode": "PR8 4EW",
+  "lat": "53.6336031",
+  "lng": "-3.0034046",
+  "phone": "+44 7443 460096",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 08:30 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 08:30 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "10:00 AM - 03:00 PM"
   },
   "image": null,
   "companyNumber": "",

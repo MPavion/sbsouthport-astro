@@ -6,10 +6,10 @@
   "categories": [
     "nail-salon"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Swirls & Pincurls, 282 Liverpool Rd, Southport PR8 4PE",
+  "postcode": "PR8 4PE",
+  "lat": "53.6191015",
+  "lng": "-3.0158267",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "24 hours open",
+    "Friday": "24 hours open",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "commercial-photographer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Lakeside Centre, Southport PR9 0LA",
+  "postcode": "PR9 0LA",
+  "lat": "53.659411",
+  "lng": "-2.997831",
+  "phone": "+44 7702 137041",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 08:00 PM",
+    "Tuesday": "09:00 AM - 08:00 PM",
+    "Wednesday": "09:00 AM - 08:00 PM",
+    "Thursday": "09:00 AM - 08:00 PM",
+    "Friday": "09:00 AM - 08:00 PM",
+    "Saturday": "09:00 AM - 08:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

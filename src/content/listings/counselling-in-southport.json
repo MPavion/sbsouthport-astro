@@ -6,11 +6,11 @@
   "categories": [
     "counsellor"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Total Physiotherapy, 141 Cambridge Rd, Churchtown, Southport PR9 7LN",
+  "postcode": "PR9 7LN",
+  "lat": "53.6614093",
+  "lng": "-2.965545",
+  "phone": "+44 7751 335976",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "09:00 AM - 12:00 AM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

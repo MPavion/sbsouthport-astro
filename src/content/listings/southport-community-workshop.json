@@ -6,11 +6,11 @@
   "categories": [
     "non-profit-organization"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "109 Eastbank St, Southport PR8 1DG",
+  "postcode": "PR8 1DG",
+  "lat": "53.6444383",
+  "lng": "-3.0033338",
+  "phone": "+44 1704 532237",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:30 AM - 04:30 PM",
+    "Tuesday": "09:30 AM - 04:30 PM",
+    "Wednesday": "09:30 AM - 04:30 PM",
+    "Thursday": "09:30 AM - 04:30 PM",
+    "Friday": "09:30 AM - 04:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

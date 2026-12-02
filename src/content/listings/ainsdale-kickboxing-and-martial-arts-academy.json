@@ -6,11 +6,11 @@
   "categories": [
     "kickboxing-school"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "8 Orchard Ln, Southport PR8 3RA",
+  "postcode": "PR8 3RA",
+  "lat": "53.595123",
+  "lng": "-3.0318343",
+  "phone": "+44 7979 770036",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "05:30 PM - 07:00 AM",
+    "Wednesday": "24 hours open",
+    "Thursday": "24 hours open",
+    "Friday": "06:00 PM - 07:00 AM",
+    "Saturday": "10:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

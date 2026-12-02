@@ -6,11 +6,11 @@
   "categories": [
     "mens-clothing-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "The Mews, 15a Off Liverpool Road The Mews) car park via, 52 Alma Rd, Birkdale, Southport PR8 4AS",
+  "postcode": "PR8 4AS",
+  "lat": "53.6345466",
+  "lng": "-3.0126915",
+  "phone": "+44 7760 656628",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 12:00 PM",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:00 AM - 02:00 PM",
+    "Thursday": "05:00 PM - 08:00 PM",
+    "Friday": "10:00 AM - 03:00 PM",
+    "Saturday": "10:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

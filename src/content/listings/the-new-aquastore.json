@@ -6,11 +6,11 @@
   "categories": [
     "aquarium-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "71 Churchill Ave, Southport PR9 9PX",
+  "postcode": "PR9 9PX",
+  "lat": "53.6635302",
+  "lng": "-2.9756581",
+  "phone": "+44 1704 213075",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "01:30 AM - 06:00 PM",
+    "Wednesday": "10:00 AM - 06:00 PM",
+    "Thursday": "10:00 AM - 06:00 PM",
+    "Friday": "10:00 AM - 06:00 PM",
+    "Saturday": "10:00 AM - 05:30 PM",
+    "Sunday": "11:00 AM - 04:00 PM"
   },
   "image": null,
   "companyNumber": "",

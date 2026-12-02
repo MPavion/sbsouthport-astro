@@ -6,11 +6,11 @@
   "categories": [
     "vehicle-restoration-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "26 Philip Dr, Southport PR8 3HG",
+  "postcode": "PR8 3HG",
+  "lat": "53.6073059",
+  "lng": "-3.0219058",
+  "phone": "+44 7513 006963",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

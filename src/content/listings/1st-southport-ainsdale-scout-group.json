@@ -6,10 +6,10 @@
   "categories": [
     "corporate-office"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "The Scout Hut, Pinfold Ln, Southport PR8 3QH",
+  "postcode": "PR8 3QH",
+  "lat": "53.5917133",
+  "lng": "-3.0415395",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "06:00 PM - 09:00 PM",
+    "Tuesday": "06:00 PM - 09:00 PM",
+    "Wednesday": "06:00 PM - 09:00 PM",
+    "Thursday": "24 hours open",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

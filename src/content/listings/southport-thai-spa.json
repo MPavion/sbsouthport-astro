@@ -6,11 +6,11 @@
   "categories": [
     "thai-massage-therapist"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "16 Post Office Ave, Southport PR9 0US",
+  "postcode": "PR9 0US",
+  "lat": "53.6486383",
+  "lng": "-3.0027475",
+  "phone": "+44 1704 514061",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 09:00 PM",
+    "Tuesday": "10:00 AM - 09:00 PM",
+    "Wednesday": "10:00 AM - 09:00 PM",
+    "Thursday": "10:00 AM - 09:00 PM",
+    "Friday": "10:00 AM - 09:00 PM",
+    "Saturday": "10:00 AM - 09:00 PM",
+    "Sunday": "10:00 AM - 09:00 PM"
   },
   "image": null,
   "companyNumber": "",

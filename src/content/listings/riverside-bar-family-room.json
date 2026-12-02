@@ -6,10 +6,10 @@
   "categories": [
     "bars"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "408 Gravel Ln, Banks, Southport PR9 8DB",
+  "postcode": "PR9 8DB",
+  "lat": "53.6670971",
+  "lng": "-2.9020904",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "05:00 PM - 11:00 PM",
+    "Tuesday": "05:00 PM - 11:00 PM",
+    "Wednesday": "05:00 PM - 11:00 PM",
+    "Thursday": "05:00 PM - 11:00 PM",
+    "Friday": "05:00 PM - 11:00 PM",
+    "Saturday": "12:00 PM - 11:00 PM",
+    "Sunday": "12:00 PM - 11:00 PM"
   },
   "image": null,
   "companyNumber": "",

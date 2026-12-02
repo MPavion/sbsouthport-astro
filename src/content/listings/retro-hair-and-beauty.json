@@ -6,11 +6,11 @@
   "categories": [
     "hairdresser"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "213 Heathfield Rd, Ainsdale, Southport PR8 3HE",
+  "postcode": "PR8 3HE",
+  "lat": "53.6053242",
+  "lng": "-3.0258486",
+  "phone": "+44 1704 807117",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "10:00 AM - 03:00 PM",
+    "Tuesday": "10:00 AM - 03:00 PM",
+    "Wednesday": "10:00 AM - 03:00 PM",
+    "Thursday": "10:00 AM - 03:00 PM",
+    "Friday": "10:00 AM - 03:00 PM",
+    "Saturday": "10:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "deli"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "164 Rufford Rd, Crossens, Southport PR9 8HU",
+  "postcode": "PR9 8HU",
+  "lat": "53.6718175",
+  "lng": "-2.9481956",
+  "phone": "+44 1704 617974",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 10:00 PM",
+    "Tuesday": "09:00 AM - 10:00 PM",
+    "Wednesday": "09:00 AM - 10:00 PM",
+    "Thursday": "09:00 AM - 11:00 PM",
+    "Friday": "09:00 AM - 11:00 PM",
+    "Saturday": "10:00 AM - 11:00 PM",
+    "Sunday": "10:00 AM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

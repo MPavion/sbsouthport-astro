@@ -6,11 +6,11 @@
   "categories": [
     "guitar-instructor"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "96 Stafford Rd, Southport PR8 4LY",
+  "postcode": "PR8 4LY",
+  "lat": "53.6200947",
+  "lng": "-3.010764",
+  "phone": "+44 7737 038659",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 10:00 PM",
+    "Tuesday": "09:00 AM - 10:00 PM",
+    "Wednesday": "09:00 AM - 10:00 PM",
+    "Thursday": "09:00 AM - 10:00 PM",
+    "Friday": "09:00 AM - 10:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

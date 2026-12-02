@@ -6,11 +6,11 @@
   "categories": [
     "internet-marketing-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Hesketh Mt, 92-96 Lord St, Southport PR8 1JR",
+  "postcode": "PR8 1JR",
+  "lat": "53.6463344",
+  "lng": "-3.0073965",
+  "phone": "+44 845 116 6800",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:00 AM - 07:30 PM",
+    "Tuesday": "11:00 AM - 07:30 PM",
+    "Wednesday": "11:00 AM - 07:30 PM",
+    "Thursday": "11:00 AM - 07:30 PM",
+    "Friday": "11:00 AM - 07:30 PM",
+    "Saturday": "12:00 PM - 03:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

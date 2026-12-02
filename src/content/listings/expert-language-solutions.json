@@ -6,11 +6,11 @@
   "categories": [
     "translation-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "82A High Park Rd, Southport PR9 7QL",
+  "postcode": "PR9 7QL",
+  "lat": "53.6504069",
+  "lng": "-2.9653907",
+  "phone": "+44 151 324 4992",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

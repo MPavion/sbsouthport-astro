@@ -6,11 +6,11 @@
   "categories": [
     "off-license"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "82 Shakespeare St, Southport PR8 5AJ",
+  "postcode": "PR8 5AJ",
+  "lat": "53.6395948",
+  "lng": "-3.0046298",
+  "phone": "+44 1704 540217",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 06:00 PM",
+    "Tuesday": "08:30 AM - 06:00 PM",
+    "Wednesday": "08:30 AM - 06:00 PM",
+    "Thursday": "08:30 AM - 06:00 PM",
+    "Friday": "08:30 AM - 06:00 PM",
+    "Saturday": "08:30 AM - 06:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

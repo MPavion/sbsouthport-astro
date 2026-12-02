@@ -6,11 +6,11 @@
   "categories": [
     "beauty-salon"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "20 Glebe Ln, Banks, Southport PR9 8EU",
+  "postcode": "PR9 8EU",
+  "lat": "53.6821577",
+  "lng": "-2.923005",
+  "phone": "+44 7784 157596",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 08:00 PM",
+    "Friday": "09:00 AM - 08:00 PM",
+    "Saturday": "09:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

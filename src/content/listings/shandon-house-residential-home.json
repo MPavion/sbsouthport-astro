@@ -6,11 +6,11 @@
   "categories": [
     "assisted-living-facility"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "20 Crescent Rd, Southport PR8 4SR",
+  "postcode": "PR8 4SR",
+  "lat": "53.6294003",
+  "lng": "-3.01408",
+  "phone": "+44 1704 564801",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 AM - 11:30 PM",
+    "Tuesday": "12:00 AM - 11:30 PM",
+    "Wednesday": "12:00 AM - 11:30 PM",
+    "Thursday": "12:00 AM - 11:30 PM",
+    "Friday": "12:00 AM - 11:30 PM",
+    "Saturday": "12:00 AM - 11:30 PM",
+    "Sunday": "12:00 AM - 11:30 PM"
   },
   "image": null,
   "companyNumber": "",

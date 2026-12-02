@@ -6,11 +6,11 @@
   "categories": [
     "vehicle-repair-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "80A Duke St, Southport PR8 5BT",
+  "postcode": "PR8 5BT",
+  "lat": "53.6388707",
+  "lng": "-3.0058643",
+  "phone": "+44 1704 544573",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

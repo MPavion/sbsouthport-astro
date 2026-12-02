@@ -6,11 +6,11 @@
   "categories": [
     "cake-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "22 Market St, Southport PR8 1HJ",
+  "postcode": "PR8 1HJ",
+  "lat": "53.6457148",
+  "lng": "-3.0068158",
+  "phone": "+44 7502 106834",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:00 AM - 03:00 PM",
+    "Tuesday": "11:00 AM - 03:00 PM",
+    "Wednesday": "11:00 AM - 03:00 PM",
+    "Thursday": "11:00 AM - 03:00 PM",
+    "Friday": "11:00 AM - 03:00 PM",
+    "Saturday": "11:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

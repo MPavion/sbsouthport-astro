@@ -6,10 +6,10 @@
   "categories": [
     "convenience-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "73, 75 Manchester Rd, Southport PR9 9BH",
+  "postcode": "PR9 9BH",
+  "lat": "53.6498939",
+  "lng": "-2.9924901",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "06:30 AM - 10:00 PM",
+    "Tuesday": "06:30 AM - 10:00 PM",
+    "Wednesday": "06:30 AM - 10:00 PM",
+    "Thursday": "06:30 AM - 10:00 PM",
+    "Friday": "06:30 AM - 10:30 PM",
+    "Saturday": "06:30 AM - 10:30 PM",
+    "Sunday": "06:30 AM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

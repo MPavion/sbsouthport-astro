@@ -6,11 +6,11 @@
   "categories": [
     "car-repair-and-maintenance"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "3 St Luke's Rd, Southport PR9 0SH",
+  "postcode": "PR9 0SH",
+  "lat": "53.6448135",
+  "lng": "-2.9889922",
+  "phone": "+44 1704 531398",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "home-goods-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Central 12 Shopping Park, Derby Rd, Southport PR9 0TQ",
+  "postcode": "PR9 0TQ",
+  "lat": "53.6451017",
+  "lng": "-2.9969911",
+  "phone": "+44 1704 502250",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "09:00 AM - 07:00 PM",
+    "Sunday": "11:00 AM - 04:30 PM"
   },
   "image": null,
   "companyNumber": "",

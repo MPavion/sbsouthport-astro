@@ -6,10 +6,10 @@
   "categories": [
     "vehicle-parts-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "Town Ln., Southport PR8 5JH",
+  "postcode": "PR8 5JH",
+  "lat": "53.6331144",
+  "lng": "-2.972018",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

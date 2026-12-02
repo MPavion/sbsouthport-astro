@@ -6,11 +6,11 @@
   "categories": [
     "hairdresser"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "189A Liverpool Rd, Southport PR8 4NZ",
+  "postcode": "PR8 4NZ",
+  "lat": "53.6219342",
+  "lng": "-3.0122112",
+  "phone": "+44 1704 564600",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 07:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "09:00 AM - 07:30 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

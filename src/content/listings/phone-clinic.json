@@ -6,11 +6,11 @@
   "categories": [
     "mobile-phone-repair-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "14 a, Eastbank St, Southport PR8 1DT",
+  "postcode": "PR8 1DT",
+  "lat": "53.6459245",
+  "lng": "-3.0059139",
+  "phone": "+44 1704 808290",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:30 AM - 05:30 PM",
+    "Tuesday": "09:30 AM - 05:30 PM",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 05:30 PM",
+    "Saturday": "09:30 AM - 05:30 PM",
+    "Sunday": "09:30 AM - 05:30 PM"
   },
   "image": null,
   "companyNumber": "",

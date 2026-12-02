@@ -6,10 +6,10 @@
   "categories": [
     "carpet-cleaning-service"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "39 Ribble Ave, Southport PR9 8NA",
+  "postcode": "PR9 8NA",
+  "lat": "53.6710455",
+  "lng": "-2.9523266",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "06:00 AM - 09:00 PM",
+    "Tuesday": "06:00 AM - 05:00 PM",
+    "Wednesday": "06:00 AM - 09:00 PM",
+    "Thursday": "06:00 AM - 09:00 PM",
+    "Friday": "06:00 AM - 09:00 PM",
+    "Saturday": "06:00 AM - 06:00 PM",
+    "Sunday": "08:00 AM - 12:00 PM"
   },
   "image": null,
   "companyNumber": "",

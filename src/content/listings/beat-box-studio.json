@@ -6,11 +6,11 @@
   "categories": [
     "pilates-studio"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "190A Sussex Rd, Southport PR8 6DQ",
+  "postcode": "PR8 6DQ",
+  "lat": "53.6422635",
+  "lng": "-2.9763534",
+  "phone": "+44 7772 586721",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 09:30 PM",
+    "Tuesday": "08:00 AM - 09:30 PM",
+    "Wednesday": "08:00 AM - 09:30 PM",
+    "Thursday": "08:00 AM - 09:30 PM",
+    "Friday": "08:00 AM - 09:30 PM",
+    "Saturday": "08:00 AM - 09:30 PM",
+    "Sunday": "08:00 AM - 09:30 PM"
   },
   "image": null,
   "companyNumber": "",

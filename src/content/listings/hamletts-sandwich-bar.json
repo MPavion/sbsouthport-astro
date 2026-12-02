@@ -6,11 +6,11 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "8 Union St, Southport PR9 0QE",
+  "postcode": "PR9 0QE",
+  "lat": "53.6507318",
+  "lng": "-2.9996764",
+  "phone": "+44 1704 514446",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:30 AM - 02:30 PM",
+    "Tuesday": "08:30 AM - 02:30 PM",
+    "Wednesday": "08:30 AM - 02:30 PM",
+    "Thursday": "08:30 AM - 02:30 PM",
+    "Friday": "08:30 AM - 02:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

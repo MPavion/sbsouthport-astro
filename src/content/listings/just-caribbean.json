@@ -6,11 +6,11 @@
   "categories": [
     "tour-operator"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Just Travel Ltd,, 9B Hoghton Street,, Southport PR8 9QA",
+  "postcode": "PR8 9QA",
+  "lat": "53.6501088",
+  "lng": "-2.9980538",
+  "phone": "+44 1704 778187",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "10:00 AM - 03:00 PM",
+    "Sunday": "10:00 AM - 03:00 PM"
   },
   "image": null,
   "companyNumber": "",

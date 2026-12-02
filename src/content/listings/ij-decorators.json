@@ -6,11 +6,11 @@
   "categories": [
     "painter"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "flat 2, 82 Scarisbrick New Rd, Southport PR8 6PJ",
+  "postcode": "PR8 6PJ",
+  "lat": "53.6377547",
+  "lng": "-2.9861406",
+  "phone": "+44 7808 082150",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "08:00 AM - 08:00 PM",
+    "Saturday": "08:00 AM - 08:00 PM",
+    "Sunday": "08:00 AM - 08:00 PM"
   },
   "image": null,
   "companyNumber": "",

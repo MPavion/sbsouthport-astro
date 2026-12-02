@@ -6,10 +6,10 @@
   "categories": [
     "tobacco-supplier"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
+  "address": "141b Bispham Rd, Southport PR9 7BL",
+  "postcode": "PR9 7BL",
+  "lat": "53.6477768",
+  "lng": "-2.9695443",
   "phone": "",
   "email": "",
   "website": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 12:00 AM",
+    "Tuesday": "08:00 AM - 12:00 AM",
+    "Wednesday": "08:00 AM - 12:00 AM",
+    "Thursday": "08:00 AM - 12:00 AM",
+    "Friday": "08:00 AM - 12:00 AM",
+    "Saturday": "08:00 AM - 12:00 AM",
+    "Sunday": "08:00 AM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

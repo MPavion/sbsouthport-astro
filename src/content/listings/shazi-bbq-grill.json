@@ -6,11 +6,11 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "51 London St, Southport PR9 0TH",
+  "postcode": "PR9 0TH",
+  "lat": "53.6476761",
+  "lng": "-3.0025839",
+  "phone": "+44 1704 501850",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 PM - 12:00 AM",
+    "Tuesday": "12:00 PM - 12:00 AM",
+    "Wednesday": "12:00 PM - 12:00 AM",
+    "Thursday": "12:00 PM - 12:00 AM",
+    "Friday": "12:00 PM - 01:00 AM",
+    "Saturday": "12:00 PM - 01:00 AM",
+    "Sunday": "12:00 PM - 12:00 AM"
   },
   "image": null,
   "companyNumber": "",

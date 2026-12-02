@@ -6,11 +6,11 @@
   "categories": [
     "fish-and-chips-takeaway"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "14 New Cut Ln, Halsall, Southport PR8 3DN",
+  "postcode": "PR8 3DN",
+  "lat": "53.6149583",
+  "lng": "-3.0104129",
+  "phone": "+44 1704 568611",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "04:30 AM - 10:00 PM",
+    "Wednesday": "04:30 AM - 10:00 PM",
+    "Thursday": "04:30 AM - 10:00 PM",
+    "Friday": "04:30 AM - 10:00 PM",
+    "Saturday": "04:30 AM - 10:00 PM",
+    "Sunday": "05:00 PM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

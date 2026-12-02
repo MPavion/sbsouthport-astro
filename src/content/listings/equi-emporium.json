@@ -6,11 +6,11 @@
   "categories": [
     "equestrian-store"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "38 Liverpool Rd, Birkdale, Southport PR8 4AY",
+  "postcode": "PR8 4AY",
+  "lat": "53.6334057",
+  "lng": "-3.0130296",
+  "phone": "+44 7770 660876",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 03:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "24 hours open",
+    "Friday": "12:00 PM - 03:00 PM",
+    "Saturday": "12:00 PM - 03:30 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

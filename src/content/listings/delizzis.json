@@ -6,11 +6,11 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "41 Tulketh St, Southport PR8 1AG",
+  "postcode": "PR8 1AG",
+  "lat": "53.6456898",
+  "lng": "-3.0035554",
+  "phone": "+44 1704 549988",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:30 AM - 03:30 PM",
+    "Wednesday": "09:30 AM - 03:30 PM",
+    "Thursday": "09:30 AM - 03:30 PM",
+    "Friday": "09:30 AM - 03:30 PM",
+    "Saturday": "09:30 AM - 04:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

@@ -6,11 +6,11 @@
   "categories": [
     "bars"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "668 Liverpool Rd, Ainsdale, Southport PR8 3NA",
+  "postcode": "PR8 3NA",
+  "lat": "53.6024344",
+  "lng": "-3.0351169",
+  "phone": "+44 1704 607447",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "11:30 AM - 10:00 PM",
+    "Wednesday": "11:30 AM - 10:00 PM",
+    "Thursday": "11:30 AM - 10:00 PM",
+    "Friday": "11:30 AM - 11:00 PM",
+    "Saturday": "11:30 AM - 11:00 PM",
+    "Sunday": "11:30 AM - 09:00 PM"
   },
   "image": null,
   "companyNumber": "",

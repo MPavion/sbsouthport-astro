@@ -6,11 +6,11 @@
   "categories": [
     "vehicle-parts-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "134A Virginia St, Southport PR8 6SP",
+  "postcode": "PR8 6SP",
+  "lat": "53.6434516",
+  "lng": "-2.9931035",
+  "phone": "+44 1704 540030",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 04:00 PM",
+    "Tuesday": "09:00 AM - 04:00 PM",
+    "Wednesday": "09:00 AM - 04:00 PM",
+    "Thursday": "09:00 AM - 04:00 PM",
+    "Friday": "09:00 AM - 04:00 PM",
+    "Saturday": "09:00 AM - 12:30 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

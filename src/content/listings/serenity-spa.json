@@ -6,11 +6,11 @@
   "categories": [
     "beauty-salon"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "130 Manchester Rd, Southport PR9 9BH",
+  "postcode": "PR9 9BH",
+  "lat": "53.6501202",
+  "lng": "-2.986466",
+  "phone": "+44 1704 547744",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "09:30 AM - 05:00 PM",
+    "Wednesday": "09:30 AM - 08:00 PM",
+    "Thursday": "09:30 AM - 08:00 PM",
+    "Friday": "09:30 AM - 06:00 PM",
+    "Saturday": "09:30 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

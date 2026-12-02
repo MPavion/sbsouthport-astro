@@ -6,11 +6,11 @@
   "categories": [
     "photographer"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "Haig Ave, Southport PR8 6JX",
+  "postcode": "PR8 6JX",
+  "lat": "53.6391392",
+  "lng": "-2.9744672",
+  "phone": "+44 7534 725749",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "11:00 AM - 05:00 PM",
+    "Tuesday": "11:00 AM - 05:00 PM",
+    "Wednesday": "11:00 AM - 05:00 PM",
+    "Thursday": "11:00 AM - 05:00 PM",
+    "Friday": "11:00 AM - 05:00 PM",
+    "Saturday": "11:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

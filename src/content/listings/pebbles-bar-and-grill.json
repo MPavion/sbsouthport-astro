@@ -6,11 +6,11 @@
   "categories": [
     "restaurants"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "51 Station Rd, Ainsdale, Southport PR8 3HH",
+  "postcode": "PR8 3HH",
+  "lat": "53.6019613",
+  "lng": "-3.0417907",
+  "phone": "+44 1704 576845",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "12:00 PM - 10:00 PM",
+    "Tuesday": "12:00 PM - 10:00 PM",
+    "Wednesday": "12:00 PM - 10:00 PM",
+    "Thursday": "12:00 PM - 10:00 PM",
+    "Friday": "12:00 PM - 12:00 AM",
+    "Saturday": "12:00 PM - 12:00 AM",
+    "Sunday": "02:00 PM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

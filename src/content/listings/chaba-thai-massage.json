@@ -6,11 +6,11 @@
   "categories": [
     "thai-massage-therapist"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "72 Tulketh St, Southport PR8 1BX",
+  "postcode": "PR8 1BX",
+  "lat": "53.644759",
+  "lng": "-3.0020274",
+  "phone": "+44 1704 534447",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "09:00 AM - 10:00 PM",
+    "Tuesday": "09:00 AM - 10:00 PM",
+    "Wednesday": "09:00 AM - 10:00 PM",
+    "Thursday": "09:00 AM - 10:00 PM",
+    "Friday": "09:00 AM - 10:00 PM",
+    "Saturday": "09:00 AM - 10:00 PM",
+    "Sunday": "09:00 AM - 10:00 PM"
   },
   "image": null,
   "companyNumber": "",

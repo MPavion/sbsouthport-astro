@@ -6,11 +6,11 @@
   "categories": [
     "childrens-clothing-shop"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "7 Weld Parade, Birkdale, Southport PR8 2DT",
+  "postcode": "PR8 2DT",
+  "lat": "53.6347336",
+  "lng": "-3.015195",
+  "phone": "+44 1704 563634",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "24 hours open",
+    "Tuesday": "10:00 AM - 04:30 PM",
+    "Wednesday": "10:00 AM - 04:30 PM",
+    "Thursday": "10:00 AM - 04:30 PM",
+    "Friday": "10:00 AM - 04:30 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",

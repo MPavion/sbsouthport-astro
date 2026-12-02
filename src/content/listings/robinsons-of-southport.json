@@ -6,11 +6,11 @@
   "categories": [
     "air-conditioning-system-supplier"
   ],
-  "address": "",
-  "postcode": "",
-  "lat": "",
-  "lng": "",
-  "phone": "",
+  "address": "185 Portland St, Southport PR8 6LU",
+  "postcode": "PR8 6LU",
+  "lat": "53.6366192",
+  "lng": "-2.9961771",
+  "phone": "+44 7801 617408",
   "email": "",
   "website": "",
   "facebook": "",
@@ -19,13 +19,13 @@
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
   },
   "image": null,
   "companyNumber": "",
