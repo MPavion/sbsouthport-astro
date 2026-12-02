@@ -11,10 +11,10 @@
   "lat": "53.6456146",
   "lng": "-2.996415",
   "phone": "",
-  "email": "",
+  "email": "dean.garrett@c12shopping.co.uk",
   "website": "https://c12shopping.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/central12southport/",
+  "instagram": "https://www.instagram.com/central12southport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

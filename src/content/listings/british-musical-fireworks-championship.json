@@ -13,9 +13,9 @@
   "phone": "+44 344 800 0509",
   "email": "",
   "website": "https://visitsouthport.com/whats-on/british-musical-fireworks-championship-p169661",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/visitsouthport",
+  "instagram": "https://www.instagram.com/visitsouthport/",
+  "twitter": "https://twitter.com/visitsouthport",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

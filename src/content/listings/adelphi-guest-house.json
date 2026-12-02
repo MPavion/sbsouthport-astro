@@ -11,11 +11,11 @@
   "lat": "53.6516275",
   "lng": "-3.0046458",
   "phone": "+44 7761 347470",
-  "email": "",
+  "email": "stay@adelphisouthport.co.uk",
   "website": "https://adelphisouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/pages/Adelphi-Guest-House-Southport/157546697639812",
+  "instagram": "https://www.instagram.com/adelphisouthport/",
+  "twitter": "https://twitter.com/Adelphi_",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

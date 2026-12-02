@@ -11,7 +11,7 @@
   "lat": "53.642741",
   "lng": "-2.999479",
   "phone": "+44 1704 541931",
-  "email": "",
+  "email": "ainsdalecarcentre@hotmail.co.uk",
   "website": "http://www.ainsdalecarcentre.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

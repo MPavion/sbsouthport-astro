@@ -13,10 +13,10 @@
   "phone": "+44 1704 543858",
   "email": "",
   "website": "https://amr-audio.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/AbbingdonMusicResearch",
+  "instagram": "https://www.instagram.com/amr_audio/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/amr-audio/",
   "youtube": "",
   "hours": {
     "Monday": "09:30 AM - 05:30 PM",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

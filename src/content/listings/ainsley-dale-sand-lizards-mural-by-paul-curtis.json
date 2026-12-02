@@ -11,13 +11,13 @@
   "lat": "53.6073063",
   "lng": "-3.0608654",
   "phone": "",
-  "email": "",
+  "email": "paulcurtisartwork@gmail.com",
   "website": "http://www.paulcurtisartwork.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/PaulCurtisArtwork/",
+  "instagram": "https://www.instagram.com/paulcurtisartwork/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/in/paul-curtis-artwork-3a760612b/",
+  "youtube": "https://www.youtube.com/channel/UCA3q9TQSRWTTiGqJBnifDxg",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

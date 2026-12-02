@@ -11,13 +11,13 @@
   "lat": "53.6420016",
   "lng": "-2.9804066",
   "phone": "+44 7980 521267",
-  "email": "",
+  "email": "info@babyballet.co.uk",
   "website": "https://babyballet.co.uk/babyballet-school/southport-formby-crosby/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/babyballetUK",
+  "instagram": "https://www.instagram.com/babyballetworld/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@babyballetWorld",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

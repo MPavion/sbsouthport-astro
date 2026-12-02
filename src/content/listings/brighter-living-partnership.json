@@ -11,11 +11,11 @@
   "lat": "53.6427317",
   "lng": "-2.9744634",
   "phone": "+44 1704 517810",
-  "email": "",
+  "email": "info@brighterliving.org.uk",
   "website": "http://brighterliving.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/brighterlivingpartnership/",
+  "instagram": "https://www.instagram.com/brighterliving/",
+  "twitter": "https://twitter.com/BrighterL",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

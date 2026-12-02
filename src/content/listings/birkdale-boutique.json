@@ -11,7 +11,7 @@
   "lat": "53.6347901",
   "lng": "-3.0153345",
   "phone": "+44 1704 569697",
-  "email": "",
+  "email": "cathy@birkdaleboutique.co.uk",
   "website": "https://birkdaleboutique.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

@@ -13,10 +13,10 @@
   "phone": "+44 1704 324247",
   "email": "",
   "website": "https://anytimefitness.co.uk/gyms/uk-0225/southport-north-west-pr8-1rn/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "http://www.facebook.com/AnytimeFitnessUK",
+  "instagram": "https://www.instagram.com/anytimefitnessukie/",
+  "twitter": "https://x.com/ATFitnessUK",
+  "linkedin": "https://www.linkedin.com/company/anytime-fitness-uk",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

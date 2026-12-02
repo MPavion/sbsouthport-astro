@@ -13,8 +13,8 @@
   "phone": "+44 1704 469206",
   "email": "",
   "website": "https://arjohnson-heating-plumbing.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/A-R-Johnson-Plumbing-and-Heating-Ltd-1524784844463496/",
+  "instagram": "https://www.instagram.com/arjohnsonplumbingheating/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "enrichedAt": "2026-12-02"
 }

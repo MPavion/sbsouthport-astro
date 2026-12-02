@@ -11,13 +11,13 @@
   "lat": "53.6293958",
   "lng": "-2.9889107",
   "phone": "",
-  "email": "",
+  "email": "advice_centre@bidfood.co.uk",
   "website": "https://bidfood.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/BidfoodUK/",
+  "instagram": "https://www.instagram.com/bidfooduk/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/bidfooduk/",
+  "youtube": "https://www.youtube.com/channel/UC1esepmKtRxwG6tLk-jMYAw",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }

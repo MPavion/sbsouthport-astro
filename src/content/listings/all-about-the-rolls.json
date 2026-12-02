@@ -13,7 +13,7 @@
   "phone": "",
   "email": "",
   "website": "https://facebook.com/about.rolls",
-  "facebook": "",
+  "facebook": "https://facebook.com/about.rolls",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,6 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "enrichedAt": "2026-12-02"
 }

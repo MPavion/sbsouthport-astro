@@ -11,13 +11,13 @@
   "lat": "53.6357131",
   "lng": "-3.0000079",
   "phone": "+44 1704 320640",
-  "email": "",
+  "email": "hello@britanniait.co.uk",
   "website": "https://britanniait.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/britanniait",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://x.com/britanniait",
+  "linkedin": "https://www.linkedin.com/company/britanniaitservices",
+  "youtube": "https://www.youtube.com/@britanniaitservices",
   "hours": {
     "Monday": "08:00 AM - 06:00 PM",
     "Tuesday": "08:00 AM - 06:00 PM",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-02"
 }
