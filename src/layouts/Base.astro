@@ -1,9 +1,12 @@
 ---
+import { site, town } from '../lib/site';
 import '../styles/global.css';
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
-const { title, description = 'Find local businesses in Southport: shops, trades, restaurants and services, with phone numbers, opening hours and maps.', noindex = false, jsonld } = Astro.props;
+const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const fullTitle = title.includes('SB Southport') ? title : `${title} | SB Southport`;
+const fullTitle = title.includes(site.siteName) ? title : `${title} | ${site.siteName}`;
+const c = site.colours;
+const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}}`;
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -17,16 +20,17 @@ const fullTitle = title.includes('SB Southport') ? title : `${title} | SB Southp
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="SB Southport" />
+    <meta property="og:site_name" content={site.siteName} />
+    <style set:html={themeCss}></style>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title="SB Southport news" href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.siteName} news`} href="/rss.xml" />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <slot name="head" />
   </head>
   <body>
     <header class="site">
       <div class="wrap">
-        <a href="/" class="logo">SB <span>Southport</span></a>
+        <a href="/" class="logo">{site.logoFirst} <span>{site.logoSecond}</span></a>
         <nav class="main">
           <a href="/categories/">Categories</a>
           <a href="/map/">Map</a>
@@ -40,8 +44,8 @@ const fullTitle = title.includes('SB Southport') ? title : `${title} | SB Southp
     <footer class="site">
       <div class="wrap cols">
         <div>
-          <strong>SB Southport</strong>
-          <p>The free directory of Southport's small businesses.</p>
+          <strong>{site.siteName}</strong>
+          <p>The free directory of {town}'s small businesses.</p>
         </div>
         <div>
           <a href="/about/">About</a><br />

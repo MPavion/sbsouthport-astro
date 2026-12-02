@@ -1,5 +1,7 @@
 # SB Southport
 
+> **Other towns:** this repo is a template. Everything specific to Southport is in `site.config.json`. See [LAUNCH-A-NEW-TOWN.md](LAUNCH-A-NEW-TOWN.md) to start SB Liverpool or any other town.
+
 The Southport small business directory (sbsouthport.com), built with [Astro](https://astro.build) and edited through [Keystatic](https://keystatic.com).
 
 ## For the site owner: everyday editing
@@ -31,6 +33,7 @@ To run it now: GitHub → Actions → Enrich listings → Run workflow.
 | News posts (Markdoc) | `src/content/posts/` |
 | Page templates | `src/pages/` |
 | Styles | `src/styles/global.css` |
+| Town settings (name, domain, postcodes, colours, map) | `site.config.json` |
 | Admin panel setup | `keystatic.config.ts` |
 | Old WordPress URL redirects | `public/_redirects` |
 | Monthly enrichment and outreach export | `scripts/enrich_listings.mjs`, `scripts/export_outreach.mjs`, `.github/workflows/enrich-listings.yml` |

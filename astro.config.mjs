@@ -4,9 +4,10 @@ import sitemap from '@astrojs/sitemap';
 import markdoc from '@astrojs/markdoc';
 import keystatic from '@keystatic/astro';
 import cloudflare from '@astrojs/cloudflare';
+import site from './site.config.json' with { type: 'json' };
 
 export default defineConfig({
-  site: 'https://sbsouthport.com',
+  site: site.siteUrl,
   trailingSlash: 'always',
   output: 'static',
   adapter: cloudflare({ imageService: 'passthrough' }),

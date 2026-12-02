@@ -1,4 +1,5 @@
 ---
+import { site, town } from '../lib/site';
 import Base from '../layouts/Base.astro';
 import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, publishedPosts, categoryMap } from '../lib/data';
@@ -8,11 +9,11 @@ const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
 const posts = (await publishedPosts()).slice(0, 4);
 ---
-<Base title="SB Southport: Southport's small business directory">
+<Base title={`${site.siteName}: ${town}'s small business directory`}>
   <section class="hero">
     <div class="wrap">
-      <h1>Find local businesses in Southport</h1>
-      <p>{listings.length.toLocaleString('en-GB')} Southport shops, trades, restaurants and services, with phone numbers, opening hours and maps.</p>
+      <h1>Find local businesses in {town}</h1>
+      <p>{listings.length.toLocaleString('en-GB')} {town} shops, trades, restaurants and services, with phone numbers, opening hours and maps.</p>
       <form class="searchbox" action="/search/" method="get">
         <input name="q" placeholder="Plumber, café, hairdresser…" aria-label="Search businesses" />
         <button class="btn" type="submit">Search</button>
@@ -30,7 +31,7 @@ const posts = (await publishedPosts()).slice(0, 4);
       <div class="grid">{featured.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>
     </>)}
     {posts.length > 0 && (<>
-      <h2>Latest Southport news</h2>
+      <h2>Latest {town} news</h2>
       <div class="grid">
         {posts.map((p) => (
           <article class="card">
@@ -40,7 +41,7 @@ const posts = (await publishedPosts()).slice(0, 4);
         ))}
       </div>
     </>)}
-    <h2>Run a Southport business?</h2>
+    <h2>Run a {town} business?</h2>
     <div class="notice">
       Listings are free. <a href="/add-business/">Add your business</a>, or <a href="/claim/">claim your existing listing</a> to correct your details and add a photo.
     </div>

@@ -1,7 +1,8 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 ---
-<Base title="Search Southport businesses" noindex>
+<Base title={`Search ${town} businesses`} noindex>
   <Fragment slot="head">
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <script src="/pagefind/pagefind-ui.js" is:inline></script>

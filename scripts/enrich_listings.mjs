@@ -3,7 +3,7 @@
 // For each listing:
 //  1. Website: checks it still loads (dead or parked sites are flagged for review).
 //  2. Email and social profiles: read from the homepage and up to 3 contact/about pages.
-//  3. Companies House: matches by company number, or by exact name with a PR8/PR9 address, to record the
+//  3. Companies House: matches by company number, or by exact name with a postcode in the site's districts, to record the
 //     organisation type (company, LLP, CIC, co-op, charity) used for the PECR split in Martin's Leads,
 //     and marks dissolved companies as closed.
 //  4. Email check: the email domain must accept mail (MX record); Reoon or ZeroBounce are used if a key is set.
@@ -17,6 +17,7 @@ import {
   emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, normaliseName, organisationTypeFor,
   isOwnSite, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
+import { site, localPostcode } from './lib/site.mjs';
 
 const DIR = 'src/content/listings';
 const LIMIT = Number(process.env.ENRICH_LIMIT ?? 800);
@@ -24,7 +25,7 @@ const MAX_AGE = Number(process.env.ENRICH_MAX_AGE_DAYS ?? 90) * 864e5;
 const CH_KEY = process.env.COMPANIES_HOUSE_API_KEY;
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const UA = 'Mozilla/5.0 (compatible; SBSouthportBot/1.0; +https://sbsouthport.com/about/)';
+const UA = `Mozilla/5.0 (compatible; ${site.siteName.replace(/\W/g, '')}Bot/1.0; +${site.siteUrl}/about/)`;
 
 async function fetchPage(url) {
   if (!isPublicHttpUrl(url)) return { ok: false, status: 'blocked' };
@@ -83,7 +84,7 @@ async function companiesHouse(d) {
   if (!co) {
     const res = await ch(`/search/companies?q=${encodeURIComponent(d.name)}&items_per_page=10`);
     const want = normaliseName(d.name);
-    const hit = (res?.items ?? []).find((it) => normaliseName(it.title ?? '') === want && /^PR(8|9)\b/i.test(it.address?.postal_code ?? it.address_snippet?.match(/PR\d \d\w\w/)?.[0] ?? ''));
+    const hit = (res?.items ?? []).find((it) => normaliseName(it.title ?? '') === want && localPostcode.test((it.address?.postal_code ?? it.address_snippet?.match(/[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\b/i)?.[0] ?? '').trim()));
     if (hit) co = await ch(`/company/${hit.company_number}`);
   }
   if (!co) return { organisationType: 'not-found' };

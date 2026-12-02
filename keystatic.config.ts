@@ -1,4 +1,5 @@
 import { config, collection, fields } from '@keystatic/core';
+import site from './site.config.json';
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
 const day = (label: string) =>
@@ -7,10 +8,10 @@ const day = (label: string) =>
 export default config({
   // Locally the admin edits files on disk; on the live site it saves to GitHub.
   storage: import.meta.env.PROD
-    ? { kind: 'github', repo: 'MPavion/sbsouthport-astro' }
+    ? { kind: 'github', repo: site.githubRepo as `${string}/${string}` }
     : { kind: 'local' },
   ui: {
-    brand: { name: 'SB Southport' },
+    brand: { name: site.siteName },
     navigation: {
       Directory: ['listings', 'categories'],
       News: ['posts'],

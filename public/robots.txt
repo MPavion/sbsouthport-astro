@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /keystatic/
-Disallow: /api/
-Sitemap: https://sbsouthport.com/sitemap-index.xml

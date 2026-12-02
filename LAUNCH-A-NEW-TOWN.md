@@ -1,0 +1,52 @@
+# Launching a directory for a new town
+
+This repo is a template: everything specific to one town lives in **`site.config.json`**. A new town (for example SB Liverpool) is a fresh copy of the repo with that file changed and its own listings.
+
+## 1. Copy the repo (5 minutes)
+
+1. On GitHub, create a new **private** repository, for example `sbliverpool-astro`, and leave it empty.
+2. Copy this repo into it **without the Southport listings**. Either ask Claude to do it, or on a computer with git:
+   ```sh
+   git clone https://github.com/MPavion/sbsouthport-astro sbliverpool-astro
+   cd sbliverpool-astro
+   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/*
+   touch src/content/listings/.gitkeep src/content/categories/.gitkeep src/content/posts/.gitkeep
+   echo "" > public/_redirects
+   git init && git add -A && git commit -m "New town from SB template"
+   git remote add origin https://github.com/MPavion/sbliverpool-astro && git push -u origin main
+   ```
+
+## 2. Edit `site.config.json`
+
+| Setting | What to put | Liverpool example |
+|---|---|---|
+| `siteName` | Full name of the site | `SB Liverpool` |
+| `logoFirst`, `logoSecond` | The two halves of the logo | `SB`, `Liverpool` |
+| `town` | Town name used in page titles and text | `Liverpool` |
+| `siteUrl` | The domain, with https:// and no slash at the end | `https://sbliverpool.com` |
+| `githubRepo` | The new repo, owner/name | `MPavion/sbliverpool-astro` |
+| `postcodeDistricts` | Postcode districts that count as local | `["L1","L2","L3",...]` |
+| `companiesHouseLocations` | Town words Companies House search should use | `["liverpool"]` |
+| `map` | Centre of the town and the zoom level | `{"lat":53.4084,"lng":-2.9916,"zoom":12}` |
+| `colours` | Brand colours | any hex colours |
+| `operator` | Who runs the site, for the privacy policy | the company that owns it |
+| `marketingOptInText` | Wording of the optional marketing box on forms | as is, or your own |
+
+Also change `name` in `wrangler.toml` to the new site name.
+
+## 3. Add the Companies House key and seed listings
+
+1. In the new repo: Settings → Secrets and variables → Actions → New secret `COMPANIES_HOUSE_API_KEY`.
+2. Settings → Actions → General → tick "Allow GitHub Actions to create and approve pull requests".
+3. Actions → **Seed a new town** → Run workflow. It adds every active local company as a hidden listing and opens a pull request. Merge it.
+4. Actions → **Enrich listings** → Run workflow. This finds websites' emails and confirms which are incorporated (run it a few times for a big town; it does 800 per run).
+
+Companies House only lists registered companies. Shops, trades and sole traders also come from the "Add your business" form, the claim campaign in Martin's Leads, and adding them by hand in the admin.
+
+## 4. Put it live
+
+Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new domain, and set up the Keystatic GitHub sign-in for the new repo. Set `LEAD_WEBHOOK_URL` so the new town's forms reach you, and tag them with the town in n8n.
+
+## Keeping towns in step
+
+Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects` and `src/content/`), or ask Claude to do it.

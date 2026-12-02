@@ -1,10 +1,11 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
 ---
 <Base title="Contact us">
   <div class="wrap">
-    <h1>Contact SB Southport</h1>
+    <h1>Contact {site.siteName}</h1>
     <LeadForm kind="contact" />
   </div>
 </Base>

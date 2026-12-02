@@ -1,10 +1,11 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 ---
-<Base title="About SB Southport">
+<Base title={`About ${site.siteName}`}>
   <div class="wrap prose">
-    <h1>About SB Southport</h1>
-    <p>SB Southport is a free directory of the small businesses that keep Southport going: trades, shops, cafés, salons, professional services and more.</p>
+    <h1>About {site.siteName}</h1>
+    <p>{site.siteName} is a free directory of the small businesses that keep {town} going: trades, shops, cafés, salons, professional services and more.</p>
     <p>Every listing is free. Business owners can <a href="/claim/">claim their listing</a> to correct details and add a photo, or <a href="/add-business/">add a new business</a>.</p>
     <p>Listing details come from public sources, including Companies House, and from business owners themselves. If something is wrong, <a href="/contact/">let us know</a> and we'll fix it.</p>
   </div>

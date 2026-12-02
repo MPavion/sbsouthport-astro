@@ -1,7 +1,8 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 ---
-<Base title="Map of Southport businesses">
+<Base title={`Map of ${town} businesses`}>
   <Fragment slot="head">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" />
@@ -10,12 +11,14 @@ import Base from '../../layouts/Base.astro';
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin="" defer></script>
   </Fragment>
   <div class="wrap">
-    <h1>Map of Southport businesses</h1>
+    <h1>Map of {town} businesses</h1>
+    <div id="mapcfg" data-lat={site.map.lat} data-lng={site.map.lng} data-zoom={site.map.zoom}></div>
     <div id="bigmap" class="map" style="height:70vh"></div>
   </div>
   <script is:inline>
     addEventListener('load', async () => {
-      const m = L.map('bigmap').setView([53.6452, -3.0055], 13);
+      const cfg = document.getElementById('mapcfg').dataset;
+      const m = L.map('bigmap').setView([Number(cfg.lat), Number(cfg.lng)], Number(cfg.zoom));
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(m);
       const rows = await fetch('/listings.json').then((r) => r.json());
       const g = L.markerClusterGroup();

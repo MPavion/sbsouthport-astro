@@ -1,9 +1,10 @@
 ---
+import { site, town } from '../lib/site';
 interface Props { kind: 'add' | 'claim' | 'contact'; listing?: string; }
 const { kind, listing = '' } = Astro.props;
 // Exact wording is sent with each submission so the consent record shows what the person agreed to.
-const TERMS_TEXT = 'I agree to the SB Southport terms of use, including emails about my listing (for example to check my details are correct).';
-const MARKETING_TEXT = 'Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.';
+const TERMS_TEXT = `I agree to the ${site.siteName} terms of use, including emails about my listing (for example to check my details are correct).`;
+const MARKETING_TEXT = site.marketingOptInText;
 const CONSENT_VERSION = '2026-12-02';
 ---
 <form class="lead" method="post" action="/api/lead/">
@@ -25,7 +26,7 @@ const CONSENT_VERSION = '2026-12-02';
   {kind !== 'contact' && (<>
     <input type="hidden" name="terms_text" value={TERMS_TEXT} />
     <label class="check"><input type="checkbox" name="terms_consent" value="yes" required />
-      <span>I agree to the SB Southport <a href="/terms/" target="_blank">terms of use</a>, including emails about my listing (for example to check my details are correct).</span></label>
+      <span>I agree to the {site.siteName} <a href="/terms/" target="_blank">terms of use</a>, including emails about my listing (for example to check my details are correct).</span></label>
   </>)}
   <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
   <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />

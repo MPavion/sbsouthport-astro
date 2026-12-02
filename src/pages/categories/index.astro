@@ -1,14 +1,15 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import { categoriesWithCounts } from '../../lib/data';
 const cats = (await categoriesWithCounts()).sort((a, b) => a.name.localeCompare(b.name));
 const groups = new Map<string, typeof cats>();
 for (const c of cats) { const k = c.name[0].toUpperCase(); groups.set(k, [...(groups.get(k) ?? []), c]); }
 ---
-<Base title="All business categories in Southport">
+<Base title={`All business categories in ${town}`}>
   <div class="wrap">
     <h1>All categories</h1>
-    <p class="muted">{cats.length} categories of Southport business.</p>
+    <p class="muted">{cats.length} categories of {town} business.</p>
     {[...groups].map(([letter, list]) => (
       <>
         <h2>{letter}</h2>

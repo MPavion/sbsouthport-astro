@@ -1,4 +1,5 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import { publishedPosts } from '../../lib/data';
 export async function getStaticPaths({ paginate }) {
@@ -6,9 +7,9 @@ export async function getStaticPaths({ paginate }) {
 }
 const { page } = Astro.props;
 ---
-<Base title={page.currentPage > 1 ? `Southport news, page ${page.currentPage}` : 'Southport news'}>
+<Base title={page.currentPage > 1 ? `${town} news, page ${page.currentPage}` : `${town} news`}>
   <div class="wrap">
-    <h1>Southport news</h1>
+    <h1>{town} news</h1>
     <div class="grid" style="margin-top:20px">
       {page.data.map((p) => (
         <article class="card">

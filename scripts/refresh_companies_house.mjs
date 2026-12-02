@@ -1,10 +1,11 @@
 // Monthly data refresh from Companies House (free API, Open Government Licence).
 // 1. Marks listings whose company is dissolved/liquidated as "closed".
-// 2. Adds companies incorporated in the last 45 days with a Southport (PR8/PR9)
-//    registered address as HIDDEN listings for review in the admin.
+// 2. Adds companies incorporated in the last 45 days with a registered address in the site's
+//    postcode districts (site.config.json) as HIDDEN listings for review in the admin.
 // Needs COMPANIES_HOUSE_API_KEY (create one free at developer.company-information.service.gov.uk).
 import fs from 'node:fs';
 import path from 'node:path';
+import { site, localPostcode } from './lib/site.mjs';
 
 const KEY = process.env.COMPANIES_HOUSE_API_KEY;
 if (!KEY) { console.error('COMPANIES_HOUSE_API_KEY not set'); process.exit(1); }
@@ -44,17 +45,17 @@ for (const f of files) {
   }
 }
 
-// 2. new incorporations in Southport
-const from = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+// 2. new incorporations in the town
+const from = process.env.INCORPORATED_SINCE ?? new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
 const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-for (const loc of ['southport']) {
+for (const loc of site.companiesHouseLocations) {
   let start = 0;
   while (true) {
     const res = await ch(`/advanced-search/companies?location=${loc}&company_status=active&incorporated_from=${from}&size=100&start_index=${start}`);
     const items = res?.items ?? [];
     for (const co of items) {
       const pc = co.registered_office_address?.postal_code ?? '';
-      if (!/^PR(8|9)\s/i.test(pc) || known.has(co.company_number)) continue;
+      if (!localPostcode.test(pc.trim()) || known.has(co.company_number)) continue;
       const name = co.company_name.replace(/\bLIMITED\b|\bLTD\.?\b/gi, 'Ltd').replace(/\s+/g, ' ').trim()
         .toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
       let slug = slugify(name), n = 2;

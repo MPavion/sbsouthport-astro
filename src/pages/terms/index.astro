@@ -1,11 +1,12 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 ---
 <Base title="Terms of use">
   <div class="wrap prose">
     <h1>Terms of use</h1>
     <p><em>Draft: have this checked before launch.</em></p>
-    <p>SB Southport is provided free as a guide to local businesses. We try to keep listings accurate but can't guarantee them; please check details with the business directly.</p>
+    <p>{site.siteName} is provided free as a guide to local businesses. We try to keep listings accurate but can't guarantee them; please check details with the business directly.</p>
     <p>A listing is not an endorsement. Business owners are responsible for the information and photos they send us, and must own or have permission to use them.</p>
     <h2>Emails about your listing</h2>
     <p>When you add or claim a listing, you agree that we may email you about that listing: for example to check your details are still correct, to tell you about changes to how listings work, or when your listing is about to expire. These emails never contain offers or advertising. Marketing emails are separate and only sent if you tick the optional box on the form; you can unsubscribe from either at any time.</p>

@@ -1,4 +1,5 @@
 ---
+import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 ---
 <Base title="Privacy policy">
@@ -6,7 +7,7 @@ import Base from '../../layouts/Base.astro';
     <h1>Privacy policy</h1>
     <p><em>Draft: have this checked before launch, and update the operator's name and contact details.</em></p>
     <h2>Who we are</h2>
-    <p>SB Southport (sbsouthport.com) is operated by [OPERATOR NAME], [ADDRESS]. Contact: [EMAIL].</p>
+    <p>{site.siteName} ({new URL(site.siteUrl).host}) is operated by {site.operator.name}, {site.operator.address}. Contact: {site.operator.email}.</p>
     <h2>Business listings</h2>
     <p>We publish business contact details (name, address, phone, website, opening hours) taken from public sources such as Companies House and from business owners. Our lawful basis is legitimate interests: helping people find local businesses. Any business can ask us to correct or remove its listing through our <a href="/contact/">contact page</a>.</p>
     <h2>Forms</h2>

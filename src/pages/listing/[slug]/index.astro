@@ -1,4 +1,5 @@
 ---
+import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import { liveListings, categoryMap, DAYS, telHref, hostOf } from '../../../lib/data';
 export async function getStaticPaths() {
@@ -12,7 +13,7 @@ const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map(
 const hours = d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
 const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
-const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in Southport.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
+const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
@@ -23,7 +24,7 @@ const jsonld = {
   ...(d.lat && d.lng && { geo: { '@type': 'GeoCoordinates', latitude: Number(d.lat), longitude: Number(d.lng) } }),
 };
 ---
-<Base title={`${d.name}, Southport`} description={desc.slice(0, 160)} jsonld={jsonld}>
+<Base title={`${d.name}, ${town}`} description={desc.slice(0, 160)} jsonld={jsonld}>
   <div class="wrap" data-pagefind-body>
     <div class="breadcrumb" data-pagefind-ignore>
       <a href="/">Home</a> ›

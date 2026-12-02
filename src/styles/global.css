@@ -1,8 +1,5 @@
 :root {
-  --teal: #1a748e;
-  --teal-dark: #135a6e;
-  --teal-light: #55c4d7;
-  --amber: #d38e31;
+  /* Brand colours (--teal, --teal-dark, --teal-light, --amber) come from site.config.json via Base.astro */
   --ink: #1d2730;
   --muted: #5b6770;
   --line: #e2e7ea;
