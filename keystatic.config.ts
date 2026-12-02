@@ -132,7 +132,7 @@ export default config({
         }),
         emailSource: fields.text({ label: 'Where the email came from' }),
         emailStatus: fields.text({ label: 'Email check', description: 'valid, risky, domain-ok, invalid or unknown' }),
-        websiteStatus: fields.text({ label: 'Website check', description: 'ok, dead or parked' }),
+        websiteStatus: fields.text({ label: 'Website check', description: 'ok, dead, parked or unreachable (blocks automated checks; probably fine)' }),
         ownerNews: fields.array(
           fields.object({
             title: fields.text({ label: 'Headline' }),

@@ -43,7 +43,12 @@ const EMAIL_RE = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}/gi;
 /** Emails on a page: mailto links first, then any visible addresses (incl. simple "[at]" obfuscation). */
 export function emailsFromHtml(html) {
   const out = new Set();
-  for (const m of html.matchAll(/href=["']mailto:([^"'?#]+)/gi)) out.add(decodeURIComponent(m[1]).trim().toLowerCase());
+  for (const m of html.matchAll(/href=["']mailto:([^"'?#]+)/gi)) {
+    let v = m[1];
+    try { v = decodeURIComponent(v); } catch {}
+    v = v.trim().toLowerCase();
+    if (/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}$/.test(v)) out.add(v); // skips "mailto:" with no or broken address
+  }
   const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/\s*(\[at\]|\(at\)|\sat\s)\s*/gi, (m) => (/at/i.test(m) && /[\[(]/.test(m) ? '@' : m))
     .replace(/\s*(\[dot\]|\(dot\))\s*/gi, '.');
@@ -56,7 +61,7 @@ export function bestEmail(emails, website) {
   if (!emails.length) return null;
   const host = hostOf(website ?? '') ?? '';
   const domain = host.split('.').slice(-3).join('.');
-  const sameDomain = emails.filter((e) => host && (e.endsWith('@' + host) || e.split('@')[1].endsWith(domain)));
+  const sameDomain = emails.filter((e) => host && e.includes('@') && (e.endsWith('@' + host) || e.split('@')[1].endsWith(domain)));
   const pool = sameDomain.length ? sameDomain : emails;
   const role = pool.find((e) => /^(info|hello|enquiries|enquiry|contact|office|admin|sales|bookings?|reception)@/.test(e));
   return role ?? pool[0];

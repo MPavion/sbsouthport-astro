@@ -16,7 +16,7 @@ jobs:
         with: { node-version: 22 }
       - run: node scripts/refresh_companies_house.mjs
         env:
-          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY || secrets.COMPANIES_HOUSE_API }}
       - id: summary
         run: echo "text=$(cat refresh-summary.txt)" >> "$GITHUB_OUTPUT" && rm refresh-summary.txt
       - uses: peter-evans/create-pull-request@v7

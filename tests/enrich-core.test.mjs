@@ -106,3 +106,8 @@ test('takes recent headlines only, newest first', () => {
   const atom = '<feed><entry><title>Hello</title><link href="https://acme.co.uk/hello"/><updated>2026-11-20T09:00:00Z</updated></entry></feed>';
   assert.equal(headlinesFromFeed(atom, 3, now)[0].url, 'https://acme.co.uk/hello');
 });
+
+test('ignores empty or broken mailto links', () => {
+  assert.deepEqual(emailsFromHtml('<a href="mailto:">Email</a><a href="mailto:%E0%A4%A">x</a><a href="mailto:info">y</a>'), []);
+  assert.equal(bestEmail(['info'], 'https://acme.co.uk'), 'info'); // never throws
+});

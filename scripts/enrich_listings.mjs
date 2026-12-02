@@ -112,8 +112,11 @@ async function enrich(d) {
   if (d.website && isOwnSite(d.website)) {
     const home = await fetchPage(d.website);
     if (!home.ok) {
-      d.websiteStatus = 'dead';
-      notes.push(`website ${home.status}`);
+      // Gone for good (no such domain, nothing listening, page removed) vs. probably fine but
+      // refusing automated visits (403/429, firewalls, slow or fussy servers).
+      const gone = ['ENOTFOUND', 'ECONNREFUSED', 'ERR_TLS_CERT_ALTNAME_INVALID', 404, 410].includes(home.status);
+      d.websiteStatus = gone ? 'dead' : 'unreachable';
+      if (gone) notes.push(`website ${home.status}`);
     } else if (PARKED.test(home.html)) {
       d.websiteStatus = 'parked';
     } else {
@@ -188,7 +191,7 @@ const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json'))
   .sort((a, b) => (a.d.enrichedAt ?? '').localeCompare(b.d.enrichedAt ?? ''))
   .slice(0, LIMIT);
 
-const stats = { checked: 0, emails: 0, deadSites: 0, closed: 0, incorporated: 0 };
+const stats = { checked: 0, emails: 0, deadSites: 0, unreachable: 0, closed: 0, incorporated: 0 };
 const review = [];
 const queue = [...files];
 async function worker() {
@@ -199,6 +202,7 @@ async function worker() {
     stats.checked++;
     if (!hadEmail && item.d.email) stats.emails++;
     if (item.d.websiteStatus === 'dead' || item.d.websiteStatus === 'parked') stats.deadSites++;
+    if (item.d.websiteStatus === 'unreachable') stats.unreachable++;
     if (item.d.status === 'closed') stats.closed++;
     if (['company', 'cic', 'coop', 'charity'].includes(item.d.organisationType)) stats.incorporated++;
     if (notes.length) review.push(`- ${item.d.name} (${item.f.replace('.json', '')}): ${notes.join(', ')}`);
@@ -209,8 +213,9 @@ async function worker() {
 await Promise.all(Array.from({ length: CH_KEY ? 2 : 6 }, worker));
 
 const summary = [
+  ...(CH_KEY ? [] : ['**No Companies House key was found, so company types and directors were not checked.**', '']),
   `Enrichment ${today}: ${stats.checked} listings checked, ${stats.emails} new emails found, ` +
-    `${stats.incorporated} confirmed incorporated, ${stats.deadSites} dead or parked websites, ${stats.closed} marked closed.`,
+    `${stats.incorporated} confirmed incorporated, ${stats.deadSites} dead or parked websites, ${stats.unreachable} websites that block automated checks (left as they are), ${stats.closed} marked closed.`,
   ...(review.length ? ['', 'Needs a look:', ...review.slice(0, 200)] : []),
 ].join('\n');
 console.log(summary);
