@@ -71,15 +71,28 @@ async function verifyEmail(email) {
   return 'domain-ok'; // the domain accepts mail; the mailbox itself is unchecked
 }
 
+// Companies House allows 600 requests per 5 minutes for the whole key, so every worker
+// shares one queue: one call at most every 520 ms (about 115 a minute).
+let chNext = 0;
+let chGate = Promise.resolve();
+function chTurn() {
+  chGate = chGate.then(async () => {
+    const wait = chNext - Date.now();
+    if (wait > 0) await sleep(wait);
+    chNext = Date.now() + 520;
+  });
+  return chGate;
+}
+
 async function ch(url) {
   if (!CH_KEY) return null;
   for (let i = 0; i < 4; i++) {
+    await chTurn();
     const r = await fetch('https://api.company-information.service.gov.uk' + url, {
       headers: { Authorization: 'Basic ' + Buffer.from(CH_KEY + ':').toString('base64') },
     }).catch(() => null);
-    await sleep(550); // Companies House allows 600 requests per 5 minutes
     if (!r) continue;
-    if (r.status === 429) { await sleep(60000); continue; }
+    if (r.status === 429) { chNext = Date.now() + 60000; continue; } // over the limit: everyone waits a minute
     if (r.status === 404) return null;
     if (r.ok) return r.json();
   }
@@ -209,8 +222,8 @@ async function worker() {
     if (JSON.stringify(item.d) !== before) fs.writeFileSync(path.join(DIR, item.f), JSON.stringify(item.d, null, 2) + '\n');
   }
 }
-// Websites are fetched 6 at a time; Companies House calls are paced inside ch().
-await Promise.all(Array.from({ length: CH_KEY ? 2 : 6 }, worker));
+// Websites are fetched 6 at a time; Companies House calls share one paced queue (chTurn).
+await Promise.all(Array.from({ length: 6 }, worker));
 
 const summary = [
   ...(CH_KEY ? [] : ['**No Companies House key was found, so company types and directors were not checked.**', '']),
