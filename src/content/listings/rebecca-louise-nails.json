@@ -1,0 +1,36 @@
+{
+  "name": "Rebecca Louise Nails",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nail-salon"
+  ],
+  "address": "Hillside Rd, Southport PR8 4QB",
+  "postcode": "PR8 4QB",
+  "lat": "53.6216624",
+  "lng": "-3.0237819",
+  "phone": "+44 7718 130402",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

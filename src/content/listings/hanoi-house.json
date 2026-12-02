@@ -1,0 +1,36 @@
+{
+  "name": "Hanoi House",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "141 Manchester Rd, Southport PR9 9BD",
+  "postcode": "PR9 9BD",
+  "lat": "53.6505098",
+  "lng": "-2.9868783",
+  "phone": "+44 1704 500084",
+  "email": "",
+  "website": "https://hanoi-house.co.uk/?utm_source=GMBwebsite",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "05:00 PM - 10:00 PM",
+    "Tuesday": "05:00 PM - 10:00 PM",
+    "Wednesday": "05:00 PM - 10:00 PM",
+    "Thursday": "05:00 PM - 10:00 PM",
+    "Friday": "05:00 PM - 10:00 PM",
+    "Saturday": "05:00 PM - 10:00 PM",
+    "Sunday": "05:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

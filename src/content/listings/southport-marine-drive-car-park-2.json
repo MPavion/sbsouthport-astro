@@ -1,0 +1,36 @@
+{
+  "name": "Southport Marine Drive Car Park",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-park"
+  ],
+  "address": "Southport PR8 1SQ",
+  "postcode": "PR8 1SQ",
+  "lat": "53.6546389",
+  "lng": "-3.0122607",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

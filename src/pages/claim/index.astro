@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import LeadForm from '../../components/LeadForm.astro';
+---
+<Base title="Claim your listing">
+  <div class="wrap">
+    <h1>Claim your free listing</h1>
+    <p class="muted">Tell us which business is yours and what needs changing. We'll check and update it, and you can send a photo you own to show on your listing.</p>
+    <LeadForm kind="claim" />
+  </div>
+  <script is:inline>
+    const p = new URLSearchParams(location.search).get('listing');
+    if (p) document.querySelector('input[name=business]').value = p;
+  </script>
+</Base>

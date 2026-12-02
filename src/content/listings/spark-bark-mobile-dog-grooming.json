@@ -1,0 +1,36 @@
+{
+  "name": "Spark & Bark Mobile Dog Grooming",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pet-groomer"
+  ],
+  "address": "Garstang Rd, Southport PR9 9XD",
+  "postcode": "PR9 9XD",
+  "lat": "53.6724192",
+  "lng": "-2.969779",
+  "phone": "+44 7854 279092",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

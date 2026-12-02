@@ -1,0 +1,36 @@
+{
+  "name": "J L S Electrical",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electrician"
+  ],
+  "address": "9 North Rd, Southport PR9 8LX",
+  "postcode": "PR9 8LX",
+  "lat": "53.6699345",
+  "lng": "-2.9493945",
+  "phone": "+44 1704 507348",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Southport Star Amateur Boxing Club",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "boxing-gym"
+  ],
+  "address": "Millar's Pace, Southport PR9 9FU",
+  "postcode": "PR9 9FU",
+  "lat": "53.6737518",
+  "lng": "-2.9611577",
+  "phone": "+44 7943 212649",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

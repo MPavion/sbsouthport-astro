@@ -1,0 +1,36 @@
+{
+  "name": "Hayley Trevalyan",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "counsellor"
+  ],
+  "address": "157 Waterloo Rd, Birkdale, Southport PR8 3AU",
+  "postcode": "PR8 3AU",
+  "lat": "53.6139689",
+  "lng": "-3.0197675",
+  "phone": "+44 7742 087768",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 08:00 PM",
+    "Tuesday": "09:00 AM - 08:00 PM",
+    "Wednesday": "09:00 AM - 08:00 PM",
+    "Thursday": "09:00 AM - 08:00 PM",
+    "Friday": "09:00 AM - 08:00 PM",
+    "Saturday": "09:00 AM - 08:00 PM",
+    "Sunday": "09:00 AM - 08:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

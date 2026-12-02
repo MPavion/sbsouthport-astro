@@ -1,0 +1,36 @@
+{
+  "name": "BS 406 JD",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "adult-social-care"
+  ],
+  "address": "18 Bank Square, Southport PR9 0DG",
+  "postcode": "PR9 0DG",
+  "lat": "53.6524468",
+  "lng": "-3.0039322",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

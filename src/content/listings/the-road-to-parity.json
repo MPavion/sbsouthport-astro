@@ -1,0 +1,36 @@
+{
+  "name": "The Road to Parity",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "non-profit-organization"
+  ],
+  "address": "4, Westminster Chambers, 106 Lord St, Southport PR8 1LF",
+  "postcode": "PR8 1LF",
+  "lat": "53.6467255",
+  "lng": "-3.0070066",
+  "phone": "+44 1704 533708",
+  "email": "",
+  "website": "https://theroadtoparity.org/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

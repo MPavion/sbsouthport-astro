@@ -1,0 +1,36 @@
+{
+  "name": "The Whistle Stop Café",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cafes"
+  ],
+  "address": "59-61 London St, Southport PR9 0TH",
+  "postcode": "PR9 0TH",
+  "lat": "53.647291",
+  "lng": "-3.0018314",
+  "phone": "",
+  "email": "",
+  "website": "https://facebook.com/The-Whistle-Stop-Cafe-101582541459419/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 03:00 PM",
+    "Tuesday": "09:00 AM - 03:00 PM",
+    "Wednesday": "09:00 AM - 03:00 PM",
+    "Thursday": "09:00 AM - 03:00 PM",
+    "Friday": "09:00 AM - 03:00 PM",
+    "Saturday": "09:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

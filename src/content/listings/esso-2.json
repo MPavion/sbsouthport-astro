@@ -1,0 +1,36 @@
+{
+  "name": "Esso",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "petrol-station"
+  ],
+  "address": "2 Preston New Rd, Southport PR9 8PD",
+  "postcode": "PR9 8PD",
+  "lat": "53.6622474",
+  "lng": "-2.9650487",
+  "phone": "+44 7821 702031",
+  "email": "",
+  "website": "https://esso.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 11:00 PM",
+    "Tuesday": "07:00 AM - 11:00 PM",
+    "Wednesday": "07:00 AM - 11:00 PM",
+    "Thursday": "07:00 AM - 11:00 PM",
+    "Friday": "07:00 AM - 11:00 PM",
+    "Saturday": "07:00 AM - 11:00 PM",
+    "Sunday": "07:00 AM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

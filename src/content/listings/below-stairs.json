@@ -1,0 +1,36 @@
+{
+  "name": "Below Stairs",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "store"
+  ],
+  "address": "70 Botanic Rd, Southport PR9 7NA",
+  "postcode": "PR9 7NA",
+  "lat": "53.659196",
+  "lng": "-2.9631595",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "11:00 AM - 04:00 PM",
+    "Tuesday": "11:00 AM - 04:00 PM",
+    "Wednesday": "11:00 AM - 04:00 PM",
+    "Thursday": "11:00 AM - 04:00 PM",
+    "Friday": "11:00 AM - 04:00 PM",
+    "Saturday": "11:00 AM - 04:00 PM",
+    "Sunday": "11:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

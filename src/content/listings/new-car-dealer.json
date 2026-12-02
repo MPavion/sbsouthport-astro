@@ -1,0 +1,36 @@
+{
+  "name": "New Car Dealer",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-dealer"
+  ],
+  "address": "42-44 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6590946",
+  "lng": "-2.9634245",
+  "phone": "+44 1704 827491",
+  "email": "",
+  "website": "http://www.newcardealer.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

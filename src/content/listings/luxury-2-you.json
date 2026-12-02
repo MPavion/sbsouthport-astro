@@ -1,0 +1,36 @@
+{
+  "name": "Luxury 2 You",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "furniture-wholesaler"
+  ],
+  "address": "Taylors Barn, Banks, Southport PR9 8HJ",
+  "postcode": "PR9 8HJ",
+  "lat": "53.685206",
+  "lng": "-2.9309605",
+  "phone": "+44 7446 333333",
+  "email": "",
+  "website": "https://luxury2you.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

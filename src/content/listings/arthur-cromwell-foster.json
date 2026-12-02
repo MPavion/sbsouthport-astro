@@ -1,0 +1,36 @@
+{
+  "name": "Arthur Cromwell & Foster",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "tax-consultant"
+  ],
+  "address": "42 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.658678",
+  "lng": "-2.964262",
+  "phone": "+44 330 133 2373",
+  "email": "",
+  "website": "http://www.acftax.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 08:00 PM",
+    "Tuesday": "07:30 AM - 08:00 PM",
+    "Wednesday": "07:30 AM - 08:00 PM",
+    "Thursday": "07:30 AM - 08:00 PM",
+    "Friday": "07:30 AM - 08:00 PM",
+    "Saturday": "07:30 AM - 08:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

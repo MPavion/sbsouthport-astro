@@ -1,0 +1,36 @@
+{
+  "name": "Abc Global Go Local",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "convenience-shop"
+  ],
+  "address": "13 Union St, Southport PR9 0QF",
+  "postcode": "PR9 0QF",
+  "lat": "53.6502819",
+  "lng": "-2.9994569",
+  "phone": "+44 1704 885687",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 10:00 PM",
+    "Tuesday": "08:00 AM - 10:00 PM",
+    "Wednesday": "08:00 AM - 10:00 PM",
+    "Thursday": "08:00 AM - 10:00 PM",
+    "Friday": "08:00 AM - 10:00 PM",
+    "Saturday": "08:00 AM - 10:00 PM",
+    "Sunday": "09:00 AM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

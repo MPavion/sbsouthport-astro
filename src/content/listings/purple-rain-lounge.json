@@ -1,0 +1,36 @@
+{
+  "name": "Purple Rain Lounge",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Queen Anne St, Southport PR8 1EH",
+  "postcode": "PR8 1EH",
+  "lat": "53.6456433",
+  "lng": "-3.005852",
+  "phone": "",
+  "email": "",
+  "website": "https://linktr.ee/purplerainlounge",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "02:00 PM - 12:00 AM",
+    "Friday": "02:00 PM - 02:00 AM",
+    "Saturday": "02:00 PM - 02:00 AM",
+    "Sunday": "12:00 PM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

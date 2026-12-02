@@ -1,0 +1,36 @@
+{
+  "name": "Transform Ladies Fitness",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gym"
+  ],
+  "address": "26a Virginia St, Southport PR8 6RZ",
+  "postcode": "PR8 6RZ",
+  "lat": "53.6427287",
+  "lng": "-2.9994736",
+  "phone": "+44 7521 197672",
+  "email": "",
+  "website": "http://www.transformfit.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 09:00 PM",
+    "Tuesday": "06:00 AM - 09:00 PM",
+    "Wednesday": "06:00 AM - 09:00 PM",
+    "Thursday": "06:00 AM - 09:00 PM",
+    "Friday": "06:00 AM - 09:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "10:00 AM - 12:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

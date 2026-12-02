@@ -1,0 +1,36 @@
+{
+  "name": "Purely Slice",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "37 Liverpool Rd, Birkdale, Southport PR8 4AG",
+  "postcode": "PR8 4AG",
+  "lat": "53.6333323",
+  "lng": "-3.0123738",
+  "phone": "+44 1704 525626",
+  "email": "",
+  "website": "https://purelyslice.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 10:00 PM",
+    "Wednesday": "12:00 PM - 10:00 PM",
+    "Thursday": "12:00 PM - 10:00 PM",
+    "Friday": "12:00 PM - 10:00 PM",
+    "Saturday": "12:00 PM - 10:00 PM",
+    "Sunday": "12:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

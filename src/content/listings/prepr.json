@@ -1,0 +1,36 @@
+{
+  "name": "Prepr",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cooking-class"
+  ],
+  "address": "Chester Rd, Southport PR9 7HD",
+  "postcode": "PR9 7HD",
+  "lat": "53.6523528",
+  "lng": "-2.9715958",
+  "phone": "+44 7469 895568",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Jd Paving Specialist",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "paving-contractor"
+  ],
+  "address": "4 Chorley Cl, Banks, Southport PR9 8AU",
+  "postcode": "PR9 8AU",
+  "lat": "53.6757192",
+  "lng": "-2.9321966",
+  "phone": "+44 7779 802183",
+  "email": "",
+  "website": "http://www.jdpavingspecialist.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

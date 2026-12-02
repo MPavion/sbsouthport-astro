@@ -1,0 +1,36 @@
+{
+  "name": "Rebel Martial Arts",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "martial-arts-club"
+  ],
+  "address": "51a Weld Rd, Birkdale, Southport PR8 2DS",
+  "postcode": "PR8 2DS",
+  "lat": "53.6344476",
+  "lng": "-3.0142874",
+  "phone": "",
+  "email": "",
+  "website": "http://www.rebelmartialarts.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "07:00 PM - 08:30 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "08:00 PM - 10:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

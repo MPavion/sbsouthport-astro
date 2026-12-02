@@ -1,0 +1,36 @@
+{
+  "name": "Scoozi",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pizza-delivery"
+  ],
+  "address": "68 Tulketh St, Southport PR8 1BX",
+  "postcode": "PR8 1BX",
+  "lat": "53.6448964",
+  "lng": "-3.0021839",
+  "phone": "+44 7398 813114",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "04:00 PM - 10:00 PM",
+    "Tuesday": "04:00 PM - 10:00 PM",
+    "Wednesday": "04:00 PM - 10:00 PM",
+    "Thursday": "04:00 PM - 10:00 PM",
+    "Friday": "04:00 PM - 10:00 PM",
+    "Saturday": "04:00 PM - 10:00 PM",
+    "Sunday": "04:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

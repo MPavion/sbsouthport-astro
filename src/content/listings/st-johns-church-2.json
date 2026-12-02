@@ -1,0 +1,36 @@
+{
+  "name": "St Johns Church",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "church"
+  ],
+  "address": "198 Rufford Rd, Crossens, Southport PR9 8JH",
+  "postcode": "PR9 8JH",
+  "lat": "53.6734278",
+  "lng": "-2.9480635",
+  "phone": "",
+  "email": "",
+  "website": "https://stjohncrossens.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:00 PM - 11:00 AM",
+    "Thursday": "24 hours open",
+    "Friday": "08:45 AM - 10:30 AM",
+    "Saturday": "24 hours open",
+    "Sunday": "10:00 PM - 11:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

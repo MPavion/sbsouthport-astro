@@ -1,0 +1,36 @@
+{
+  "name": "Blossom Beauty By Grace",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "21 Forest Rd, Southport PR8 6ST",
+  "postcode": "PR8 6ST",
+  "lat": "53.642754",
+  "lng": "-2.9904349",
+  "phone": "+44 7541 033493",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:30 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "08:30 AM - 06:30 PM",
+    "Saturday": "09:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

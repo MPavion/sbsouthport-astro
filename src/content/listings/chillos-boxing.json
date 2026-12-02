@@ -1,0 +1,36 @@
+{
+  "name": "Chillos Boxing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "boxing-ring"
+  ],
+  "address": "18 Mosley St, Southport PR8 5AZ",
+  "postcode": "PR8 5AZ",
+  "lat": "53.6356384",
+  "lng": "-3.0070208",
+  "phone": "+44 7399 225384",
+  "email": "",
+  "website": "https://chillosboxingacademy.com/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "11:00 AM - 08:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 02:30 AM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Easy Pass (Automatic)",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "driving-school"
+  ],
+  "address": "5 Mellors Cl, Southport PR8 6EJ",
+  "postcode": "PR8 6EJ",
+  "lat": "53.6394349",
+  "lng": "-2.9707755",
+  "phone": "+44 7860 262259",
+  "email": "",
+  "website": "http://www.easypass.site/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

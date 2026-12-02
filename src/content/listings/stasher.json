@@ -1,0 +1,36 @@
+{
+  "name": "Stasher",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "luggage-storage-facility"
+  ],
+  "address": "3 Hoghton St, Southport PR9 0TE",
+  "postcode": "PR9 0TE",
+  "lat": "53.6479263",
+  "lng": "-3.0026251",
+  "phone": "+44 20 3355 3544",
+  "email": "",
+  "website": "https://stasher.com/search?stashpointId=f533a7a56fb1",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "09:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

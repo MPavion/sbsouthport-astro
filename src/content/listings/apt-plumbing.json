@@ -1,0 +1,36 @@
+{
+  "name": "Apt Plumbing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "plumber"
+  ],
+  "address": "308 Preston New Rd, Southport PR9 8NX",
+  "postcode": "PR9 8NX",
+  "lat": "53.6751711",
+  "lng": "-2.9504035",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

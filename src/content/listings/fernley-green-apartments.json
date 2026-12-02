@@ -1,0 +1,36 @@
+{
+  "name": "Fernley Green Apartments",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "apartment-building"
+  ],
+  "address": "35 Salthouse Dr., Southport PR8 6RF",
+  "postcode": "PR8 6RF",
+  "lat": "53.6322693",
+  "lng": "-2.9832923",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

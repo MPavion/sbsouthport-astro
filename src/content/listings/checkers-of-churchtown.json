@@ -1,0 +1,36 @@
+{
+  "name": "Checkers of Churchtown",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "kitchen-remodeller"
+  ],
+  "address": "35-39 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6588926",
+  "lng": "-2.9645535",
+  "phone": "+44 1704 224488",
+  "email": "",
+  "website": "https://checkersofchurchtown.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

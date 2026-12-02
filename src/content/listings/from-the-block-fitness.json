@@ -1,0 +1,36 @@
+{
+  "name": "From the Block Fitness",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gym"
+  ],
+  "address": "From The Block Fitness, Promenade, Southport PR9 0DX",
+  "postcode": "PR9 0DX",
+  "lat": "53.651616",
+  "lng": "-3.00698",
+  "phone": "+44 1704 790269",
+  "email": "",
+  "website": "https://fromtheblockfitness.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 09:00 PM",
+    "Tuesday": "06:00 AM - 09:00 PM",
+    "Wednesday": "06:00 AM - 09:00 PM",
+    "Thursday": "06:00 AM - 09:00 PM",
+    "Friday": "06:00 AM - 09:00 PM",
+    "Saturday": "06:00 AM - 09:00 PM",
+    "Sunday": "06:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

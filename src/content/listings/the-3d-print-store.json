@@ -1,0 +1,36 @@
+{
+  "name": "The 3D Print Store",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "3d-printing-service"
+  ],
+  "address": "Unit 9, Old Hall Farm Business Park, Crowland St, Southport PR9 7RJ",
+  "postcode": "PR9 7RJ",
+  "lat": "53.640516",
+  "lng": "-2.9684974",
+  "phone": "+44 1704 332210",
+  "email": "",
+  "website": "http://the3dprint.store/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

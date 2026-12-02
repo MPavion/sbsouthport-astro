@@ -1,0 +1,36 @@
+{
+  "name": "Charlotte Wight Nails & Beauty",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "152A Rufford Rd, Crossens, Southport PR9 8HU",
+  "postcode": "PR9 8HU",
+  "lat": "53.6713978",
+  "lng": "-2.9481197",
+  "phone": "+44 7972 186957",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "08:00 AM - 07:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "08:00 AM - 07:00 PM",
+    "Friday": "08:00 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

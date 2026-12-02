@@ -1,0 +1,36 @@
+{
+  "name": "Southport Mediation Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mediation-service"
+  ],
+  "address": "29 Merepark Dr, Southport PR9 9FB",
+  "postcode": "PR9 9FB",
+  "lat": "53.6722196",
+  "lng": "-2.957349",
+  "phone": "+44 1704 621963",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

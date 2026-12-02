@@ -1,0 +1,36 @@
+{
+  "name": "Mandala Studio",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "yoga-studio"
+  ],
+  "address": "1A Alma Rd, Southport PR8 4AN",
+  "postcode": "PR8 4AN",
+  "lat": "53.6356174",
+  "lng": "-3.0106305",
+  "phone": "+44 7801 861616",
+  "email": "",
+  "website": "http://www.mandalastudio.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "05:30 AM - 09:00 PM",
+    "Tuesday": "04:00 PM - 09:00 PM",
+    "Wednesday": "05:30 AM - 08:00 PM",
+    "Thursday": "09:30 AM - 08:00 PM",
+    "Friday": "09:00 PM - 11:00 AM",
+    "Saturday": "09:00 PM - 11:00 AM",
+    "Sunday": "09:00 PM - 11:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

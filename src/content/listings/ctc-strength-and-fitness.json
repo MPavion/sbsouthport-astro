@@ -1,0 +1,36 @@
+{
+  "name": "CTC Strength and Fitness",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gym"
+  ],
+  "address": "unit 11, Kensington Industrial Estate, Hall St, Southport PR9 0NY",
+  "postcode": "PR9 0NY",
+  "lat": "53.6445545",
+  "lng": "-2.9926131",
+  "phone": "+44 7496 844245",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 08:00 PM",
+    "Tuesday": "06:00 AM - 08:00 PM",
+    "Wednesday": "06:00 AM - 08:00 PM",
+    "Thursday": "06:00 AM - 08:00 PM",
+    "Friday": "06:00 AM - 08:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

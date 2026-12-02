@@ -1,0 +1,36 @@
+{
+  "name": "UPS Access Point",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "shipping-and-mailing-service"
+  ],
+  "address": "GO OUTDOORS, 4-8 Tulketh St, Southport PR8 1AQ",
+  "postcode": "PR8 1AQ",
+  "lat": "53.6463",
+  "lng": "-3.0036",
+  "phone": "+44 345 787 7877",
+  "email": "",
+  "website": "https://ups.com",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "10:30 AM - 04:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

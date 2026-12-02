@@ -1,0 +1,36 @@
+{
+  "name": "The Grapevine Restaurant",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "46 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6588173",
+  "lng": "-2.9641432",
+  "phone": "+44 1704 507977",
+  "email": "",
+  "website": "http://www.churchtownwinebar.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 02:00 PM",
+    "Wednesday": "12:00 PM - 02:00 PM",
+    "Thursday": "12:00 PM - 02:00 PM",
+    "Friday": "12:00 PM - 02:00 PM",
+    "Saturday": "12:00 PM - 01:00 AM",
+    "Sunday": "12:00 PM - 09:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Lucy Lous Boutique",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "womens-clothing-shop"
+  ],
+  "address": "7c Botanic Rd, Churchtown, Southport PR9 7NG",
+  "postcode": "PR9 7NG",
+  "lat": "53.657604",
+  "lng": "-2.965657",
+  "phone": "+44 1704 469600",
+  "email": "",
+  "website": "http://www.lucylousboutique.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "11:00 AM - 04:00 PM",
+    "Tuesday": "11:00 AM - 04:00 PM",
+    "Wednesday": "11:00 AM - 04:00 PM",
+    "Thursday": "11:00 AM - 04:00 PM",
+    "Friday": "11:00 AM - 04:00 PM",
+    "Saturday": "11:00 AM - 04:00 PM",
+    "Sunday": "11:00 AM - 03:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

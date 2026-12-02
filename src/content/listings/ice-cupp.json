@@ -1,0 +1,36 @@
+{
+  "name": "Ice Cupp",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bubble-tea-shop"
+  ],
+  "address": "18 Nevill St, Southport PR9 0BX",
+  "postcode": "PR9 0BX",
+  "lat": "53.6492841",
+  "lng": "-3.005106",
+  "phone": "+44 1704 807373",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "12:00 PM - 08:00 PM",
+    "Thursday": "12:00 PM - 08:00 PM",
+    "Friday": "02:00 PM - 08:00 PM",
+    "Saturday": "12:00 PM - 08:00 PM",
+    "Sunday": "12:00 PM - 08:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

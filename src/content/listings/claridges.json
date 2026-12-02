@@ -1,0 +1,36 @@
+{
+  "name": "Claridges",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "vehicle-body-shop"
+  ],
+  "address": "151 Fylde Rd, Southport PR9 9XP",
+  "postcode": "PR9 9XP",
+  "lat": "53.6725538",
+  "lng": "-2.9601918",
+  "phone": "+44 1704 222888",
+  "email": "",
+  "website": "http://www.claridgesonline.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:15 PM",
+    "Tuesday": "08:00 AM - 05:15 PM",
+    "Wednesday": "08:00 AM - 05:15 PM",
+    "Thursday": "08:00 AM - 05:15 PM",
+    "Friday": "08:00 AM - 05:15 PM",
+    "Saturday": "08:00 AM - 12:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

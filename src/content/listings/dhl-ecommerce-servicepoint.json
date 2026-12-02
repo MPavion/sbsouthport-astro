@@ -1,0 +1,36 @@
+{
+  "name": "DHL eCommerce ServicePoint",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "courier-service"
+  ],
+  "address": "Merseyside, 13 Union St, Southport PR9 0QF",
+  "postcode": "PR9 0QF",
+  "lat": "53.6502819",
+  "lng": "-2.9994569",
+  "phone": "+44 24 7693 7770",
+  "email": "",
+  "website": "https://send.dhlparcel.co.uk/parcel-delivery/about-dhl-parcel-uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 11:00 PM",
+    "Tuesday": "06:00 AM - 11:00 PM",
+    "Wednesday": "06:00 AM - 11:00 PM",
+    "Thursday": "06:00 AM - 11:00 PM",
+    "Friday": "06:00 AM - 11:00 PM",
+    "Saturday": "06:00 AM - 11:00 PM",
+    "Sunday": "06:00 AM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

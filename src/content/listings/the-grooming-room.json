@@ -1,0 +1,36 @@
+{
+  "name": "The Grooming Room",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pet-groomer"
+  ],
+  "address": "34 Botanic Rd, Churchtown, Southport PR9 7NG",
+  "postcode": "PR9 7NG",
+  "lat": "53.6583303",
+  "lng": "-2.9646499",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

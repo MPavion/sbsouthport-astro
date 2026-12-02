@@ -1,0 +1,36 @@
+{
+  "name": "Sainsburys Bank ATM",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "atm"
+  ],
+  "address": "St George's Pl, Lord St, Southport PR9 0AF",
+  "postcode": "PR9 0AF",
+  "lat": "53.6494894",
+  "lng": "-3.0024414",
+  "phone": "+44 1704 541590",
+  "email": "",
+  "website": "https://sainsburysbank.co.uk/credit-cards/atm-services/?CID=REF_NON_SER_19030124",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

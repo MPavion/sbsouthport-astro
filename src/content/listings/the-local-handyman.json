@@ -1,0 +1,36 @@
+{
+  "name": "The Local Handyman",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "handyman-services"
+  ],
+  "address": "12 Grange close, Banks, Southport PR9 8SD",
+  "postcode": "PR9 8SD",
+  "lat": "53.6733603",
+  "lng": "-2.9195202",
+  "phone": "+44 1704 506826",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { publishedPosts } from '../../lib/data';
+export async function getStaticPaths({ paginate }) {
+  return paginate(await publishedPosts(), { pageSize: 24 });
+}
+const { page } = Astro.props;
+---
+<Base title={page.currentPage > 1 ? `Southport news, page ${page.currentPage}` : 'Southport news'}>
+  <div class="wrap">
+    <h1>Southport news</h1>
+    <div class="grid" style="margin-top:20px">
+      {page.data.map((p) => (
+        <article class="card">
+          <h3><a href={`/${p.id}/`}>{p.data.title}</a></h3>
+          <div class="meta">{p.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</div>
+        </article>
+      ))}
+    </div>
+    <div class="pager">
+      {page.url.prev ? <a href={page.url.prev}>← Newer</a> : <span />}
+      {page.url.next ? <a href={page.url.next}>Older →</a> : <span />}
+    </div>
+  </div>
+</Base>

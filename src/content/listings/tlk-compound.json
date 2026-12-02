@@ -1,0 +1,36 @@
+{
+  "name": "TLK Compound",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "housing-development"
+  ],
+  "address": "J2F8+6W, Southport PR8 5FJ",
+  "postcode": "PR8 5FJ",
+  "lat": "53.6231072",
+  "lng": "-2.9827635",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Wilson Wheel Care",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "vehicle-body-shop"
+  ],
+  "address": "143 Shakespeare St, Southport PR8 5AN",
+  "postcode": "PR8 5AN",
+  "lat": "53.6381484",
+  "lng": "-3.0069663",
+  "phone": "+44 1704 330860",
+  "email": "",
+  "website": "http://wilsonautobodiesltd.co.uk/Wheels/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 06:00 PM",
+    "Tuesday": "08:30 AM - 06:00 PM",
+    "Wednesday": "08:30 AM - 06:00 PM",
+    "Thursday": "08:30 AM - 06:00 PM",
+    "Friday": "08:30 AM - 06:00 PM",
+    "Saturday": "08:30 AM - 01:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

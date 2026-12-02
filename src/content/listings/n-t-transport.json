@@ -1,0 +1,36 @@
+{
+  "name": "N & T Transport",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "trucking-company"
+  ],
+  "address": "2 Neales Fold, Southport PR9 8HW",
+  "postcode": "PR9 8HW",
+  "lat": "53.6767391",
+  "lng": "-2.9458519",
+  "phone": "+44 1704 213640",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

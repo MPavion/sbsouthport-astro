@@ -1,0 +1,36 @@
+{
+  "name": "JMC Fencing & Flagging",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "fence-contractor"
+  ],
+  "address": "32 Merepark Dr, Southport PR9 9FB",
+  "postcode": "PR9 9FB",
+  "lat": "53.6725835",
+  "lng": "-2.9563564",
+  "phone": "+44 1704 224353",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

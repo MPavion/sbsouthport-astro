@@ -1,0 +1,36 @@
+{
+  "name": "Larkfield Primary School",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "primary-school"
+  ],
+  "address": "Preston New Rd, Southport PR9 8PA",
+  "postcode": "PR9 8PA",
+  "lat": "53.6660852",
+  "lng": "-2.962628",
+  "phone": "+44 1704 224720",
+  "email": "",
+  "website": "https://larkfieldprimary.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

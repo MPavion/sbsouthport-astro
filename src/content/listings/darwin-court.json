@@ -1,0 +1,36 @@
+{
+  "name": "Darwin Court",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "apartment-building"
+  ],
+  "address": "13 Cambridge Rd, Southport PR9 9NQ",
+  "postcode": "PR9 9NQ",
+  "lat": "53.6579924",
+  "lng": "-2.9820568",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

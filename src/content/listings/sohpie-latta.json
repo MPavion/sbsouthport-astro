@@ -1,0 +1,36 @@
+{
+  "name": "Sohpie Latta",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "21 Forest Rd, Southport PR8 6ST",
+  "postcode": "PR8 6ST",
+  "lat": "53.642754",
+  "lng": "-2.9904349",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "SRS Logistics",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "trucking-company"
+  ],
+  "address": "51 Land Ln, Southport PR9 8HX",
+  "postcode": "PR9 8HX",
+  "lat": "53.6714574",
+  "lng": "-2.9465358",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

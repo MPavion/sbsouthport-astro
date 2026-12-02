@@ -1,0 +1,36 @@
+{
+  "name": "Pinkys",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "20 St James St, Southport PR8 5AE",
+  "postcode": "PR8 5AE",
+  "lat": "53.6413359",
+  "lng": "-3.0017939",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

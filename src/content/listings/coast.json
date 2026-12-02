@@ -1,0 +1,36 @@
+{
+  "name": "Coast",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "51 Weld Rd, Birkdale, Southport PR8 2DS",
+  "postcode": "PR8 2DS",
+  "lat": "53.6345352",
+  "lng": "-3.0142138",
+  "phone": "+44 1704 331333",
+  "email": "",
+  "website": "http://www.coastbirkdale.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "12:00 PM - 11:00 PM",
+    "Thursday": "12:00 PM - 11:00 PM",
+    "Friday": "12:00 PM - 12:00 AM",
+    "Saturday": "12:00 PM - 12:00 AM",
+    "Sunday": "12:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

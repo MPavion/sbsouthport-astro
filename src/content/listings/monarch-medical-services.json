@@ -1,0 +1,36 @@
+{
+  "name": "Monarch Medical Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "medical-group"
+  ],
+  "address": "Carr Ln, Southport PR8 3EF",
+  "postcode": "PR8 3EF",
+  "lat": "53.6118785",
+  "lng": "-3.0161134",
+  "phone": "+44 1704 792792",
+  "email": "",
+  "website": "https://monarchmedicalservices.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "09:00 AM - 03:00 PM",
+    "Thursday": "09:00 AM - 03:00 PM",
+    "Friday": "09:00 AM - 03:00 PM",
+    "Saturday": "12:00 PM - 10:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

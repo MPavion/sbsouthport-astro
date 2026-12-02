@@ -1,0 +1,36 @@
+{
+  "name": "The Shakespeare Centre",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "office-space-rental-agency"
+  ],
+  "address": "The Shakespeare Centre, Shakespeare St, Southport PR8 5AB",
+  "postcode": "PR8 5AB",
+  "lat": "53.6398792",
+  "lng": "-3.003135",
+  "phone": "",
+  "email": "",
+  "website": "https://facebook.com/southportofficespace/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

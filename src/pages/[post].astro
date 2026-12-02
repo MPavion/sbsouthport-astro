@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { render } from 'astro:content';
+import { publishedPosts } from '../lib/data';
+export async function getStaticPaths() {
+  return (await publishedPosts()).map((p) => ({ params: { post: p.id }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={post.data.title} description={post.data.excerpt ?? undefined}>
+  <article class="wrap prose" data-pagefind-body>
+    <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/news/">News</a></div>
+    <h1>{post.data.title}</h1>
+    <p class="muted">{post.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+    <Content />
+    {post.data.sourceUrl && <p class="muted">Source: <a href={post.data.sourceUrl} rel="nofollow">{new URL(post.data.sourceUrl).hostname}</a></p>}
+  </article>
+</Base>

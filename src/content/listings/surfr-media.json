@@ -1,0 +1,36 @@
+{
+  "name": "Surfr Media",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "video-production-service"
+  ],
+  "address": "91A King St, Southport PR8 1LQ",
+  "postcode": "PR8 1LQ",
+  "lat": "53.6433089",
+  "lng": "-3.0102207",
+  "phone": "+44 1704 790582",
+  "email": "",
+  "website": "http://www.surfr.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

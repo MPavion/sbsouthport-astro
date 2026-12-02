@@ -1,0 +1,36 @@
+{
+  "name": "APL",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "paving-contractor"
+  ],
+  "address": "97 Marshside Rd, Southport PR9 9TA",
+  "postcode": "PR9 9TA",
+  "lat": "53.6669016",
+  "lng": "-2.9703046",
+  "phone": "+44 1704 506218",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

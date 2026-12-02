@@ -1,0 +1,36 @@
+{
+  "name": "Mobile Bar Suppliers",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "manufacturer"
+  ],
+  "address": "16 Larkspur Cl, Southport PR8 6LS",
+  "postcode": "PR8 6LS",
+  "lat": "53.6429732",
+  "lng": "-2.9887365",
+  "phone": "+44 7522 403227",
+  "email": "",
+  "website": "http://mobilebarsuppliers.co.uk/?utm_source=gmb",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:30 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

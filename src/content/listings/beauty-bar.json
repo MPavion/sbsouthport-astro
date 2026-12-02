@@ -1,0 +1,36 @@
+{
+  "name": "Beauty Bar",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "Unit 3, 15A The Mews, Liverpool Rd, Birkdale, Southport PR8 4AS",
+  "postcode": "PR8 4AS",
+  "lat": "53.6346443",
+  "lng": "-3.0131001",
+  "phone": "+44 1704 627907",
+  "email": "",
+  "website": "https://instagram.com/beautybarbirkdale?igshid=MzRlODBiNWFlZA==",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 07:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Upshot Photos",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "aerial-photographer"
+  ],
+  "address": "1 Althorpe Dr, Southport PR8 6HS",
+  "postcode": "PR8 6HS",
+  "lat": "53.630508",
+  "lng": "-2.9784181",
+  "phone": "+44 151 325 0075",
+  "email": "",
+  "website": "https://upshot.photos/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "09:00 AM - 07:00 PM",
+    "Sunday": "09:00 AM - 07:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

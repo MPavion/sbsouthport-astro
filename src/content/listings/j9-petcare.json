@@ -1,0 +1,36 @@
+{
+  "name": "J9 Petcare",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "dog-walker"
+  ],
+  "address": "25 Crescent Rd, Southport PR8 4SR",
+  "postcode": "PR8 4SR",
+  "lat": "53.6290052",
+  "lng": "-3.0141992",
+  "phone": "+44 7776 050506",
+  "email": "",
+  "website": "https://facebook.com/J9PetServices/?eid=ARD4NDZ1Pnxs6Xv5FpTf-Or5Rg41m6iS1IoX9JK7hL5vBsqwoMrKscKHm8x3c1GtMY1hx2fxHJn87CJk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Southport Offshore Rescue Trust Southport Lifeboat",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "charity"
+  ],
+  "address": "Lifeboat Station, Marine Dr, Southport PR8 1SD",
+  "postcode": "PR8 1SD",
+  "lat": "53.6476891",
+  "lng": "-3.022047",
+  "phone": "+44 1704 501471",
+  "email": "",
+  "website": "http://www.southport-lifeboat.org.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

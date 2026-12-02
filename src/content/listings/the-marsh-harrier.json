@@ -1,0 +1,36 @@
+{
+  "name": "The Marsh Harrier",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "Fylde Road Industrial Estate, Fylde Rd, Marshside, Southport PR9 9XP",
+  "postcode": "PR9 9XP",
+  "lat": "53.671877",
+  "lng": "-2.963174",
+  "phone": "+44 1704 506978",
+  "email": "",
+  "website": "http://www.themarshharriersouthport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 PM - 11:00 PM",
+    "Tuesday": "12:00 PM - 11:00 PM",
+    "Wednesday": "12:00 PM - 11:00 PM",
+    "Thursday": "12:00 PM - 11:00 PM",
+    "Friday": "12:00 PM - 11:00 PM",
+    "Saturday": "12:00 PM - 11:00 PM",
+    "Sunday": "12:00 PM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

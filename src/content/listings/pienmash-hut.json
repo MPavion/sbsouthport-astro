@@ -1,0 +1,36 @@
+{
+  "name": "PienMash Hut",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pie-shop"
+  ],
+  "address": "11a West St, Southport PR8 1RE",
+  "postcode": "PR8 1RE",
+  "lat": "53.6474391",
+  "lng": "-3.0093667",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "03:30 AM - 09:30 PM",
+    "Friday": "03:30 AM - 09:30 PM",
+    "Saturday": "03:30 AM - 09:30 PM",
+    "Sunday": "03:30 AM - 09:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

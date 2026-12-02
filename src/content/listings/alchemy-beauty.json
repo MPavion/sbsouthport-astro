@@ -1,0 +1,36 @@
+{
+  "name": "Alchemy Beauty",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "19 Ansdell Grove, Southport PR9 9UQ",
+  "postcode": "PR9 9UQ",
+  "lat": "53.6701783",
+  "lng": "-2.967137",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

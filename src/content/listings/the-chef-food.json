@@ -1,0 +1,36 @@
+{
+  "name": "The Chef Food",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "indian-takeaway"
+  ],
+  "address": "3 Kew Rd, Southport PR8 4HH",
+  "postcode": "PR8 4HH",
+  "lat": "53.6307504",
+  "lng": "-3.0081444",
+  "phone": "+44 1704 568637",
+  "email": "",
+  "website": "https://thechefandindiansouth.co.uk/?utm_source=GMBwebsite",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "03:00 PM - 10:00 PM",
+    "Tuesday": "24 hours open",
+    "Wednesday": "03:00 PM - 10:00 PM",
+    "Thursday": "03:00 PM - 10:00 PM",
+    "Friday": "03:00 PM - 10:00 PM",
+    "Saturday": "03:00 PM - 10:00 PM",
+    "Sunday": "03:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "USC",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-shop"
+  ],
+  "address": "Unit 1 2, 34-36 Tulketh St, Southport PR8 1AQ",
+  "postcode": "PR8 1AQ",
+  "lat": "53.646522",
+  "lng": "-3.004084",
+  "phone": "+44 343 777 1539",
+  "email": "",
+  "website": "https://usc.co.uk/southport-tulketh-store-10947",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

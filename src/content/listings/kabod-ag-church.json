@@ -1,0 +1,36 @@
+{
+  "name": "Kabod AG Church",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "church"
+  ],
+  "address": "Shoreline church Building, 9 Mornington Rd, Southport PR9 0TS",
+  "postcode": "PR9 0TS",
+  "lat": "53.6471066",
+  "lng": "-2.9964257",
+  "phone": "+44 7741 435850",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "24 hours open",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "02:30 AM - 06:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

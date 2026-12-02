@@ -1,0 +1,36 @@
+{
+  "name": "Botanic Road Kitchen",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "98 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6595979",
+  "lng": "-2.9621052",
+  "phone": "+44 1704 214141",
+  "email": "",
+  "website": "http://www.botanicroad.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "12:00 PM - 11:00 PM",
+    "Thursday": "12:00 PM - 11:00 PM",
+    "Friday": "12:00 PM - 11:00 PM",
+    "Saturday": "12:00 PM - 11:00 PM",
+    "Sunday": "12:00 PM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

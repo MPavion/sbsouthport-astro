@@ -1,0 +1,36 @@
+{
+  "name": "SAM",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mental-health-service"
+  ],
+  "address": "Office 2, Heritage House, 9b Hoghton St, Southport PR9 0TE",
+  "postcode": "PR9 0TE",
+  "lat": "53.6484019",
+  "lng": "-3.0022215",
+  "phone": "+44 7904 958056",
+  "email": "",
+  "website": "https://samsociety.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "10:30 AM - 02:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

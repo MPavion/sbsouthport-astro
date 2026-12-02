@@ -1,0 +1,36 @@
+{
+  "name": "Find A School Trip",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "corporate-office"
+  ],
+  "address": "19 Harrogate Way, Southport PR9 8JW",
+  "postcode": "PR9 8JW",
+  "lat": "53.6774008",
+  "lng": "-2.9491247",
+  "phone": "",
+  "email": "",
+  "website": "https://findaschooltrip.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

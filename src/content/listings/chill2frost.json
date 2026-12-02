@@ -1,0 +1,36 @@
+{
+  "name": "Chill2Frost",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "air-conditioning-contractor"
+  ],
+  "address": "15 Poulton Rd, Southport PR9 7BE",
+  "postcode": "PR9 7BE",
+  "lat": "53.6478376",
+  "lng": "-2.9754589",
+  "phone": "+44 1704 206820",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

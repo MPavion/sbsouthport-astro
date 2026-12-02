@@ -1,0 +1,36 @@
+{
+  "name": "Ulok Self Storage",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "self-storage-facility"
+  ],
+  "address": "Boundary St, Southport PR8 5EJ",
+  "postcode": "PR8 5EJ",
+  "lat": "53.6352026",
+  "lng": "-3.0049773",
+  "phone": "+44 7727 297672",
+  "email": "",
+  "website": "http://www.ulok.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

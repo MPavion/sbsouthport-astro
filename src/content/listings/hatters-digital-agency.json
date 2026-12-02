@@ -1,0 +1,36 @@
+{
+  "name": "Hatters Digital Agency",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "marketing-agency"
+  ],
+  "address": "21 Hoghton St, Southport PR9 0NS",
+  "postcode": "PR9 0NS",
+  "lat": "53.6486096",
+  "lng": "-3.0015375",
+  "phone": "+44 1704 490012",
+  "email": "",
+  "website": "https://hattersdigitalagency.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 04:30 PM",
+    "Tuesday": "09:00 AM - 04:30 PM",
+    "Wednesday": "09:00 AM - 04:30 PM",
+    "Thursday": "09:00 AM - 04:30 PM",
+    "Friday": "09:00 AM - 04:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

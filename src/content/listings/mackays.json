@@ -1,0 +1,36 @@
+{
+  "name": "Mackays",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "magazine-shop"
+  ],
+  "address": "89 Church Rd, Banks, Southport PR9 8ET",
+  "postcode": "PR9 8ET",
+  "lat": "53.6819916",
+  "lng": "-2.9184482",
+  "phone": "+44 1704 225130",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "05:00 AM - 06:00 PM",
+    "Tuesday": "05:00 AM - 06:00 PM",
+    "Wednesday": "05:00 AM - 06:00 PM",
+    "Thursday": "05:00 AM - 06:00 PM",
+    "Friday": "05:00 AM - 06:00 PM",
+    "Saturday": "05:00 AM - 06:00 PM",
+    "Sunday": "05:00 AM - 12:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

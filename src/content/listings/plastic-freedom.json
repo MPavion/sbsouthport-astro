@@ -1,0 +1,36 @@
+{
+  "name": "Plastic Freedom",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "plastic-fabrication-company"
+  ],
+  "address": "18 Rufford Rd, Southport PR9 8JY",
+  "postcode": "PR9 8JY",
+  "lat": "53.6677128",
+  "lng": "-2.9500898",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

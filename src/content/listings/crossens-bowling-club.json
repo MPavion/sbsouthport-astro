@@ -1,0 +1,36 @@
+{
+  "name": "Crossens Bowling Club",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bowling-club"
+  ],
+  "address": "Recreation Ground, Rufford Rd, Crossens, Southport PR9 8JH",
+  "postcode": "PR9 8JH",
+  "lat": "53.6717643",
+  "lng": "-2.9493172",
+  "phone": "+44 7473 767558",
+  "email": "",
+  "website": "http://www.crossensbowlingclub.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

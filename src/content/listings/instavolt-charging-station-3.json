@@ -1,0 +1,36 @@
+{
+  "name": "InstaVolt Charging Station",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electric-vehicle-charging-station"
+  ],
+  "address": "Banks Filling Station, 99 Gravel Ln, Banks, Southport PR9 8BW",
+  "postcode": "PR9 8BW",
+  "lat": "53.6735552",
+  "lng": "-2.9235217",
+  "phone": "+44 808 281 4444",
+  "email": "",
+  "website": "https://instavolt.co.uk/electric-vehicle-charging-station-southport-000016/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 10:00 PM",
+    "Tuesday": "07:00 AM - 10:00 PM",
+    "Wednesday": "07:00 AM - 10:00 PM",
+    "Thursday": "07:00 AM - 10:00 PM",
+    "Friday": "07:00 AM - 10:00 PM",
+    "Saturday": "07:00 AM - 10:00 PM",
+    "Sunday": "07:00 AM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

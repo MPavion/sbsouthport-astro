@@ -1,0 +1,36 @@
+{
+  "name": "Le Moose Bar and Carose",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "5 Waverley St, Southport PR8 1PG",
+  "postcode": "PR8 1PG",
+  "lat": "53.6475712",
+  "lng": "-3.0086367",
+  "phone": "+44 7378 325331",
+  "email": "",
+  "website": "https://facebook.com/Le-Moose-Bar-and-Carouse-191481814944770/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 PM - 04:00 AM",
+    "Tuesday": "10:00 PM - 04:00 AM",
+    "Wednesday": "10:00 PM - 04:00 AM",
+    "Thursday": "10:00 PM - 04:00 AM",
+    "Friday": "09:00 PM - 04:00 AM",
+    "Saturday": "09:00 PM - 04:00 AM",
+    "Sunday": "10:00 PM - 04:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

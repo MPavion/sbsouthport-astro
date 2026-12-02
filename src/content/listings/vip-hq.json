@@ -1,0 +1,36 @@
+{
+  "name": "VIP HQ",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "51b Weld Rd, Birkdale, Southport PR8 2DS",
+  "postcode": "PR8 2DS",
+  "lat": "53.6345352",
+  "lng": "-3.0142138",
+  "phone": "+44 1704 333820",
+  "email": "",
+  "website": "https://viphqbirkdale.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "09:30 AM - 05:30 PM",
+    "Thursday": "09:30 AM - 05:30 PM",
+    "Friday": "09:30 AM - 07:00 PM",
+    "Saturday": "10:00 AM - 07:00 PM",
+    "Sunday": "10:00 AM - 05:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

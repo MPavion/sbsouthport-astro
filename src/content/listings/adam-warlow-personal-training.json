@@ -1,0 +1,36 @@
+{
+  "name": "Adam Warlow Personal Training",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "personal-trainer"
+  ],
+  "address": "Marine Dr, Southport PR8 1SQ",
+  "postcode": "PR8 1SQ",
+  "lat": "53.6519217",
+  "lng": "-3.0158643",
+  "phone": "+44 7903 755354",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "24 hours open",
+    "Saturday": "08:00 AM - 02:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

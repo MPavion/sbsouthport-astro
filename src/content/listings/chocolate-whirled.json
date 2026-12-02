@@ -1,0 +1,36 @@
+{
+  "name": "Chocolate Whirled",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "chocolate-shop"
+  ],
+  "address": "Chocolate Whirled, 135 Manchester Rd, Southport PR9 9BD",
+  "postcode": "PR9 9BD",
+  "lat": "53.6504081",
+  "lng": "-2.9871269",
+  "phone": "+44 7570 699803",
+  "email": "",
+  "website": "http://www.chocolatewhirled.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:30 AM - 04:30 PM",
+    "Thursday": "24 hours open",
+    "Friday": "10:30 AM - 04:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Maths Tuition",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "private-tutor"
+  ],
+  "address": "13 Hesketh Dr, Southport PR9 9PG",
+  "postcode": "PR9 9PG",
+  "lat": "53.6577415",
+  "lng": "-2.9767318",
+  "phone": "+44 7972 828020",
+  "email": "",
+  "website": "https://mathstuitionsouthport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 08:00 PM",
+    "Tuesday": "10:00 AM - 08:00 PM",
+    "Wednesday": "10:00 AM - 08:00 PM",
+    "Thursday": "10:00 AM - 08:00 PM",
+    "Friday": "10:00 AM - 02:00 PM",
+    "Saturday": "09:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

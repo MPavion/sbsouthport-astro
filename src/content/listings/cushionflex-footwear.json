@@ -1,0 +1,36 @@
+{
+  "name": "Cushionflex Footwear",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "shoe-shop"
+  ],
+  "address": "439-441 Lord St, Southport PR9 0AQ",
+  "postcode": "PR9 0AQ",
+  "lat": "53.6496368",
+  "lng": "-3.0035701",
+  "phone": "",
+  "email": "",
+  "website": "https://cushionflex.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "10:30 AM - 04:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

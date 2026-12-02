@@ -1,0 +1,36 @@
+{
+  "name": "Holland Decorating Contractors",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "painter"
+  ],
+  "address": "31 Promenade, Southport PR8 1QU",
+  "postcode": "PR8 1QU",
+  "lat": "53.6480283",
+  "lng": "-3.0096984",
+  "phone": "+44 7506 883919",
+  "email": "",
+  "website": "https://hollanddecorators.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 07:00 PM",
+    "Tuesday": "07:00 AM - 07:00 PM",
+    "Wednesday": "07:00 AM - 07:00 PM",
+    "Thursday": "07:00 AM - 07:00 PM",
+    "Friday": "07:00 AM - 07:00 PM",
+    "Saturday": "07:00 AM - 07:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Queenscourt Hospice Charity Shop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "thrift-shop"
+  ],
+  "address": "150 Cambridge Rd, Churchtown, Southport PR9 7LW",
+  "postcode": "PR9 7LW",
+  "lat": "53.6611468",
+  "lng": "-2.9661582",
+  "phone": "+44 1704 225466",
+  "email": "",
+  "website": "http://www.queenscourt.org.uk/shops",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 04:30 PM",
+    "Tuesday": "09:00 AM - 04:30 PM",
+    "Wednesday": "09:00 AM - 04:30 PM",
+    "Thursday": "09:00 AM - 04:30 PM",
+    "Friday": "09:00 AM - 04:30 PM",
+    "Saturday": "09:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

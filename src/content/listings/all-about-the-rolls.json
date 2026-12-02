@@ -1,0 +1,36 @@
+{
+  "name": "All about the Rolls",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bakery"
+  ],
+  "address": "44 The Pastures, Southport PR9 8RH",
+  "postcode": "PR9 8RH",
+  "lat": "53.6750076",
+  "lng": "-2.946413",
+  "phone": "",
+  "email": "",
+  "website": "https://facebook.com/about.rolls",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "04:00 PM - 07:00 PM",
+    "Friday": "04:00 PM - 07:00 PM",
+    "Saturday": "12:00 PM - 03:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

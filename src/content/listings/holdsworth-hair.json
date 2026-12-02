@@ -1,0 +1,36 @@
+{
+  "name": "Holdsworth Hair",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "Tithebarn Rd, Southport PR8 6AB",
+  "postcode": "PR8 6AB",
+  "lat": "53.6445571",
+  "lng": "-2.9850804",
+  "phone": "+44 7939 318704",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

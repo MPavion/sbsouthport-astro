@@ -1,0 +1,36 @@
+{
+  "name": "Tom Hodge Florist",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "florist"
+  ],
+  "address": "1b Marshside Rd, Southport PR9 9TL",
+  "postcode": "PR9 9TL",
+  "lat": "53.6623262",
+  "lng": "-2.9665807",
+  "phone": "+44 1704 212219",
+  "email": "",
+  "website": "http://www.tomhodgeflorist.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

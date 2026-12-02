@@ -1,0 +1,36 @@
+{
+  "name": "R Clyne Building & Plastering",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "home-builder"
+  ],
+  "address": "30 Larkfield Ln, Southport PR9 8NW",
+  "postcode": "PR9 8NW",
+  "lat": "53.6664873",
+  "lng": "-2.9654595",
+  "phone": "+44 7894 277309",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

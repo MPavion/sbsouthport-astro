@@ -1,0 +1,36 @@
+{
+  "name": "The Old Warehouse",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "apartment-complex"
+  ],
+  "address": "12F Kew Rd, Southport PR8 4HH",
+  "postcode": "PR8 4HH",
+  "lat": "53.6299835",
+  "lng": "-3.0082729",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

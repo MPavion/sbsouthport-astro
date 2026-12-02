@@ -1,0 +1,36 @@
+{
+  "name": "Mersey IT Support",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "computer-support-and-services"
+  ],
+  "address": "4 Totnes Dr, Southport PR9 9GH",
+  "postcode": "PR9 9GH",
+  "lat": "53.6740866",
+  "lng": "-2.9662229",
+  "phone": "+44 1704 354544",
+  "email": "",
+  "website": "http://www.merseyitsupport.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 09:00 PM",
+    "Tuesday": "09:00 AM - 09:00 PM",
+    "Wednesday": "09:00 AM - 09:00 PM",
+    "Thursday": "09:00 AM - 09:00 PM",
+    "Friday": "09:00 AM - 09:00 PM",
+    "Saturday": "09:00 AM - 09:00 PM",
+    "Sunday": "09:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

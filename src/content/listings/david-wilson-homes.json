@@ -1,0 +1,36 @@
+{
+  "name": "David Wilson Homes",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "housing-development"
+  ],
+  "address": "B5243, Southport PR8",
+  "postcode": "",
+  "lat": "53.6231765",
+  "lng": "-2.9827961",
+  "phone": "",
+  "email": "",
+  "website": "https://dwh.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

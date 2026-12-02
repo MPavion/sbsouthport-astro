@@ -1,0 +1,36 @@
+{
+  "name": "ATM",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "atm"
+  ],
+  "address": "99 Gravel Ln, Banks, Southport PR9 8BW",
+  "postcode": "PR9 8BW",
+  "lat": "53.6735978",
+  "lng": "-2.9230056",
+  "phone": "+44 1704 226611",
+  "email": "",
+  "website": "http://bp.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:10 AM - 09:50 PM",
+    "Tuesday": "07:10 AM - 09:50 PM",
+    "Wednesday": "07:10 AM - 09:50 PM",
+    "Thursday": "07:10 AM - 09:50 PM",
+    "Friday": "07:10 AM - 09:50 PM",
+    "Saturday": "07:10 AM - 09:50 PM",
+    "Sunday": "07:10 AM - 09:50 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

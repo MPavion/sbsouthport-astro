@@ -1,0 +1,36 @@
+{
+  "name": "The Auld Dubliner",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "225-227 Lord St, Southport PR8 1PS",
+  "postcode": "PR8 1PS",
+  "lat": "53.6472889",
+  "lng": "-3.0077352",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 01:00 AM",
+    "Tuesday": "10:00 AM - 01:00 AM",
+    "Wednesday": "10:00 AM - 01:00 AM",
+    "Thursday": "10:00 AM - 01:00 AM",
+    "Friday": "10:00 AM - 01:00 AM",
+    "Saturday": "10:00 AM - 01:00 AM",
+    "Sunday": "10:00 AM - 01:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

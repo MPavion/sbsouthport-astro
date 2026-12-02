@@ -1,0 +1,36 @@
+{
+  "name": "Cardboard King",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "recycling-centre"
+  ],
+  "address": "Unit 3, 88a Cemetery Rd, Southport PR8 5EF",
+  "postcode": "PR8 5EF",
+  "lat": "53.6364496",
+  "lng": "-2.9993396",
+  "phone": "+44 1704 512380",
+  "email": "",
+  "website": "http://www.cardboard-king.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:30 PM",
+    "Tuesday": "08:00 AM - 05:30 PM",
+    "Wednesday": "08:00 AM - 05:30 PM",
+    "Thursday": "08:00 AM - 05:30 PM",
+    "Friday": "08:00 AM - 05:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

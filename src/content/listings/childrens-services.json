@@ -1,0 +1,36 @@
+{
+  "name": "Childrens Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "doctor"
+  ],
+  "address": "Church St, Southport PR9 0QU",
+  "postcode": "PR9 0QU",
+  "lat": "53.6495323",
+  "lng": "-2.9984731",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

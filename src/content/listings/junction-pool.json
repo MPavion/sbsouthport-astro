@@ -1,0 +1,36 @@
+{
+  "name": "Junction Pool",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nature-preserve"
+  ],
+  "address": "RSPB Marshside, Marine Dr, Southport PR9 9NT",
+  "postcode": "PR9 9NT",
+  "lat": "53.6754841",
+  "lng": "-2.9818181",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

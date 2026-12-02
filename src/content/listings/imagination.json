@@ -1,0 +1,36 @@
+{
+  "name": "Imagination",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "22 Shellfield Rd, Southport PR9 9UR",
+  "postcode": "PR9 9UR",
+  "lat": "53.6676668",
+  "lng": "-2.9684279",
+  "phone": "+44 1704 212747",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 04:00 PM",
+    "Wednesday": "09:00 AM - 04:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "10:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

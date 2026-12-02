@@ -1,0 +1,36 @@
+{
+  "name": "David Booth Mrss Contemporary Gallery",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "art-gallery"
+  ],
+  "address": "DAVID BOOTH MRSS CONTEMPORARY GALLERY, Wayfarers Arcade, 74 Lord St, Southport PR8 1NT",
+  "postcode": "PR8 1NT",
+  "lat": "53.6486656",
+  "lng": "-3.00691",
+  "phone": "+44 7577 450093",
+  "email": "",
+  "website": "http://www.davidboothmrss.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "01:00 PM - 05:00 PM",
+    "Tuesday": "01:00 PM - 05:00 PM",
+    "Wednesday": "01:00 PM - 05:00 PM",
+    "Thursday": "01:00 PM - 05:00 PM",
+    "Friday": "01:00 PM - 05:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "01:00 PM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Birkdale Boutique Apartment",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "holiday-apartment"
+  ],
+  "address": "202 Liverpool Rd, Southport PR8 4PB",
+  "postcode": "PR8 4PB",
+  "lat": "53.6223567",
+  "lng": "-3.0126641",
+  "phone": "+44 7788 594417",
+  "email": "",
+  "website": "https://booking.com/hotel/gb/boutique-apartment-merseyside.en-gb.html?label=gen173rf-1BCAsoUEIdYm91dGlxdWUtYXBhcnRtZW50LW1lcnNleXNpZGVICVgDaFCIAQGYAQm4ARfIAQzYAQHoAQGIAgGiAhZhY2NvdW50LnRyYXZlbG5lc3QuY29tqAIDuALYxp-PBsACAdICJDVmMzg2NDM2LTg2ZDUtNDU3Yi05NmYyLTFhMjRiZjVjZDc5ONgCBeACAQ;sid=0447e10e11c5a68caab515f80dc41dc4;dist=0",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

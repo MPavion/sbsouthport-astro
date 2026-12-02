@@ -1,0 +1,36 @@
+{
+  "name": "Lancashire Makers",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gift-shop"
+  ],
+  "address": "88 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6595162",
+  "lng": "-2.9625903",
+  "phone": "+44 1704 000000",
+  "email": "",
+  "website": "http://www.lancashiremakers.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "10:30 AM - 04:30 PM",
+    "Wednesday": "10:30 AM - 04:30 PM",
+    "Thursday": "10:30 AM - 04:30 PM",
+    "Friday": "10:30 AM - 04:30 PM",
+    "Saturday": "10:30 AM - 04:30 PM",
+    "Sunday": "12:00 PM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

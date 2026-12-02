@@ -1,0 +1,36 @@
+{
+  "name": "Cemetery Road Post Office",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "post-office"
+  ],
+  "address": "128 Cemetery Rd, Southport PR8 5EG",
+  "postcode": "PR8 5EG",
+  "lat": "53.6342843",
+  "lng": "-3.0022941",
+  "phone": "+44 345 722 3344",
+  "email": "",
+  "website": "https://postoffice.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 07:00 PM",
+    "Tuesday": "07:00 AM - 07:00 PM",
+    "Wednesday": "07:00 AM - 07:00 PM",
+    "Thursday": "07:00 AM - 07:00 PM",
+    "Friday": "07:00 AM - 07:00 PM",
+    "Saturday": "07:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

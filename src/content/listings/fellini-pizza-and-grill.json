@@ -1,0 +1,36 @@
+{
+  "name": "Fellini Pizza And Grill",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "19 Forest Rd, Southport PR8 6ST",
+  "postcode": "PR8 6ST",
+  "lat": "53.642795",
+  "lng": "-2.9905672",
+  "phone": "+44 1704 809304",
+  "email": "",
+  "website": "https://fellinionline.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "04:00 PM - 12:00 AM",
+    "Tuesday": "04:00 PM - 12:00 AM",
+    "Wednesday": "04:00 PM - 12:00 AM",
+    "Thursday": "04:00 PM - 12:00 AM",
+    "Friday": "04:00 PM - 12:00 AM",
+    "Saturday": "04:00 PM - 12:00 AM",
+    "Sunday": "04:00 PM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

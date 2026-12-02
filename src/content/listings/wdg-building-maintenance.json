@@ -1,0 +1,36 @@
+{
+  "name": "WDG Building  Maintenance",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "building-materials-shop"
+  ],
+  "address": "172 Preston New Rd, Southport PR9 7AS",
+  "postcode": "PR9 7AS",
+  "lat": "53.6705797",
+  "lng": "-2.9564764",
+  "phone": "+44 7849 307265",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

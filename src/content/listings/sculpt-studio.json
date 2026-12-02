@@ -1,0 +1,36 @@
+{
+  "name": "Sculpt Studio",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gym"
+  ],
+  "address": "9B Aughton Rd, Southport PR8 2AF",
+  "postcode": "PR8 2AF",
+  "lat": "53.6413573",
+  "lng": "-3.0137224",
+  "phone": "+44 7543 490933",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 09:00 PM",
+    "Tuesday": "06:00 AM - 09:00 PM",
+    "Wednesday": "06:00 AM - 09:00 PM",
+    "Thursday": "06:00 AM - 09:00 PM",
+    "Friday": "06:00 AM - 06:00 PM",
+    "Saturday": "06:00 AM - 12:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

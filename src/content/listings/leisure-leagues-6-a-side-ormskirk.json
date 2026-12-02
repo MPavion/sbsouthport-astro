@@ -1,0 +1,36 @@
+{
+  "name": "Leisure Leagues 6-A-Side Ormskirk",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "sports-club"
+  ],
+  "address": "81 Hoghton St, Southport PR9 0PR",
+  "postcode": "PR9 0PR",
+  "lat": "53.6506163",
+  "lng": "-2.9975916",
+  "phone": "+44 7849 147922",
+  "email": "",
+  "website": "https://leisureleagues.net/league/ormskirk-high-school/ormskirk-monday",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

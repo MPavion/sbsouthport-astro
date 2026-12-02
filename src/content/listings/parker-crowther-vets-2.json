@@ -1,0 +1,36 @@
+{
+  "name": "Parker & Crowther Vets",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "veterinarian"
+  ],
+  "address": "5A Preston New Rd, Southport PR9 8PB",
+  "postcode": "PR9 8PB",
+  "lat": "53.6626491",
+  "lng": "-2.9655011",
+  "phone": "+44 1704 225105",
+  "email": "",
+  "website": "https://parkerandcrowther.co.uk/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 06:00 PM",
+    "Tuesday": "08:30 AM - 06:00 PM",
+    "Wednesday": "08:30 AM - 06:00 PM",
+    "Thursday": "08:30 AM - 06:00 PM",
+    "Friday": "08:30 AM - 06:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

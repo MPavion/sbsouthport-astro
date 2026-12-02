@@ -1,0 +1,36 @@
+{
+  "name": "Marshside Primary School",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "primary-school"
+  ],
+  "address": "Elswick Road, Southport PR9 9XA",
+  "postcode": "PR9 9XA",
+  "lat": "53.6736121",
+  "lng": "-2.9697908",
+  "phone": "+44 1704 211177",
+  "email": "",
+  "website": "http://www.marshsideprimary.org.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

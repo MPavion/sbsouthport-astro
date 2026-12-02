@@ -1,0 +1,36 @@
+{
+  "name": "Recovery Lab",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "physical-therapist"
+  ],
+  "address": "142c Cambridge Rd, Southport PR9 9RZ",
+  "postcode": "PR9 9RZ",
+  "lat": "53.6613433",
+  "lng": "-2.9664246",
+  "phone": "+44 1704 213660",
+  "email": "",
+  "website": "http://therecoverylab.org/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

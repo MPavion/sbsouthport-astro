@@ -1,0 +1,36 @@
+{
+  "name": "Swift Building and Roofing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "roofing-contractor"
+  ],
+  "address": "92 Lord St, Southport PR8 1JR",
+  "postcode": "PR8 1JR",
+  "lat": "53.6464602",
+  "lng": "-3.0076309",
+  "phone": "+44 1704 809250",
+  "email": "",
+  "website": "http://www.swiftbuildingandroofing.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "08:30 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

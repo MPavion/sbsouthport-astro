@@ -1,0 +1,36 @@
+{
+  "name": "Tudor Mansions",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "apartment-building"
+  ],
+  "address": "Beach Rd, Southport PR8 2BP",
+  "postcode": "PR8 2BP",
+  "lat": "53.6420794",
+  "lng": "-3.0198451",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

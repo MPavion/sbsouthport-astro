@@ -1,0 +1,36 @@
+{
+  "name": "Costa Coffee",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "coffee-shops"
+  ],
+  "address": "Unit 7, Sainsbury's, Meols Cop Centre, Southport PR9 7RG",
+  "postcode": "PR9 7RG",
+  "lat": "53.637186",
+  "lng": "-2.969002",
+  "phone": "+44 333 003 5883",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 07:00 PM",
+    "Tuesday": "07:00 AM - 07:00 PM",
+    "Wednesday": "07:00 AM - 07:00 PM",
+    "Thursday": "07:00 AM - 07:00 PM",
+    "Friday": "07:00 AM - 07:00 PM",
+    "Saturday": "07:00 AM - 07:00 PM",
+    "Sunday": "09:30 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

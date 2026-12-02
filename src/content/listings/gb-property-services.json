@@ -1,0 +1,36 @@
+{
+  "name": "GB Property Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "handyman-services"
+  ],
+  "address": "Crockleford Ave, Southport PR8 6UA",
+  "postcode": "PR8 6UA",
+  "lat": "53.6315197",
+  "lng": "-2.9815818",
+  "phone": "+44 7976 701810",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "The Court Rooms",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "attractions"
+  ],
+  "address": "23 Court Rd, Southport PR9 9ER",
+  "postcode": "PR9 9ER",
+  "lat": "53.6521971",
+  "lng": "-2.996394",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

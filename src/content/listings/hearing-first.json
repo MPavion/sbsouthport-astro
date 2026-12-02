@@ -1,0 +1,36 @@
+{
+  "name": "Hearing First",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "medical-centre"
+  ],
+  "address": "Churchtown Clinic, 137 Cambridge Rd, Churchtown, Southport PR9 7LT",
+  "postcode": "PR9 7LT",
+  "lat": "53.6617813",
+  "lng": "-2.9650505",
+  "phone": "+44 1704 468497",
+  "email": "",
+  "website": "https://hearingfirst.co.uk/book-a-microsuction-ear-wax-removal-appointment-in-southport/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

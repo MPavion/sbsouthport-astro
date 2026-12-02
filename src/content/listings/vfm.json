@@ -1,0 +1,36 @@
+{
+  "name": "VFM",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "home-goods-shop"
+  ],
+  "address": "10 Chapel St, Southport PR8 1AF",
+  "postcode": "PR8 1AF",
+  "lat": "53.6464293",
+  "lng": "-3.0052754",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

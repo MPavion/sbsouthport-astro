@@ -1,0 +1,36 @@
+{
+  "name": "Café 1821",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cafes"
+  ],
+  "address": "Lord St, Southport PR8 1AA",
+  "postcode": "PR8 1AA",
+  "lat": "53.6480025",
+  "lng": "-3.0048845",
+  "phone": "",
+  "email": "",
+  "website": "http://christchurchsouthport.org.uk/cafe-1821/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "10:30 AM - 03:30 PM",
+    "Wednesday": "10:30 AM - 03:30 PM",
+    "Thursday": "10:30 AM - 03:30 PM",
+    "Friday": "10:30 AM - 03:30 PM",
+    "Saturday": "10:30 AM - 03:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

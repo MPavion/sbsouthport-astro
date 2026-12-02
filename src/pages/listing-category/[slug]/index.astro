@@ -1,0 +1,22 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ListingCard from '../../../components/ListingCard.astro';
+import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
+export async function getStaticPaths() {
+  const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
+  return cats.map((c) => ({
+    params: { slug: c.id },
+    props: { name: c.name, intro: map.get(c.id)?.data.intro, items: listings.filter((l) => l.data.categories.includes(c.id)) },
+  }));
+}
+const { name, intro, items } = Astro.props;
+const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
+---
+<Base title={`${name} in Southport`} description={`${items.length} ${name.toLowerCase()} businesses in Southport, with phone numbers, addresses and opening hours.`}>
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
+    <h1>{name} in Southport</h1>
+    <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
+    <div class="grid" style="margin-top:20px">{items.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>
+  </div>
+</Base>

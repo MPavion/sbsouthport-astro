@@ -1,0 +1,36 @@
+{
+  "name": "Tilleys Sandwich Shop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "177 Liverpool Rd, Birkdale, Southport PR8 4NX",
+  "postcode": "PR8 4NX",
+  "lat": "53.6228825",
+  "lng": "-3.0120735",
+  "phone": "+44 1704 807140",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 02:00 PM",
+    "Tuesday": "08:00 AM - 02:00 PM",
+    "Wednesday": "08:00 AM - 02:00 PM",
+    "Thursday": "08:00 AM - 02:00 PM",
+    "Friday": "08:00 AM - 02:00 PM",
+    "Saturday": "08:30 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

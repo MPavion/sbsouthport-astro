@@ -1,0 +1,36 @@
+{
+  "name": "J A Jones & Sons",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "wholesale-plant-nursery"
+  ],
+  "address": "2D Gravel Ln, Banks, Southport PR9 8BN",
+  "postcode": "PR9 8BN",
+  "lat": "53.6737141",
+  "lng": "-2.9302771",
+  "phone": "+44 7977 252961",
+  "email": "",
+  "website": "https://jajones.co.uk/cash-and-carry/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 04:00 PM",
+    "Tuesday": "08:00 AM - 04:00 PM",
+    "Wednesday": "08:00 AM - 04:00 PM",
+    "Thursday": "08:00 AM - 04:00 PM",
+    "Friday": "08:00 AM - 04:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

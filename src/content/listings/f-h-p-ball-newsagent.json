@@ -1,0 +1,36 @@
+{
+  "name": "F H & P Ball Newsagent",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "post-office"
+  ],
+  "address": "167 Preston New Rd, Southport PR9 8PR",
+  "postcode": "PR9 8PR",
+  "lat": "53.6701145",
+  "lng": "-2.9578664",
+  "phone": "+44 1704 226416",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 05:15 PM",
+    "Tuesday": "07:30 AM - 05:15 PM",
+    "Wednesday": "07:30 AM - 05:15 PM",
+    "Thursday": "07:30 AM - 05:15 PM",
+    "Friday": "07:30 AM - 05:15 PM",
+    "Saturday": "07:30 AM - 12:30 PM",
+    "Sunday": "07:30 AM - 11:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

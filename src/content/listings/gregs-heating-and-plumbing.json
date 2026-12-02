@@ -1,0 +1,36 @@
+{
+  "name": "Gregs heating and plumbing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "plumber"
+  ],
+  "address": "148 Rufford Rd, Crossens, Southport PR9 8HU",
+  "postcode": "PR9 8HU",
+  "lat": "53.6713252",
+  "lng": "-2.9481314",
+  "phone": "+44 7897 421312",
+  "email": "",
+  "website": "https://gregsheating.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

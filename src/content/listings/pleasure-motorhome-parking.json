@@ -1,0 +1,36 @@
+{
+  "name": "Pleasure Motorhome Parking",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "rv-park"
+  ],
+  "address": "Marine Dr, Southport PR8 1RX",
+  "postcode": "PR8 1RX",
+  "lat": "53.6475178",
+  "lng": "-3.0190928",
+  "phone": "+44 871 358 0493",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

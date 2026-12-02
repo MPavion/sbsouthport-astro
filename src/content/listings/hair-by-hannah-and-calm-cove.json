@@ -1,0 +1,36 @@
+{
+  "name": "Hair by Hannah And Calm Cove",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "94 Eastbank St, Southport PR8 1EF",
+  "postcode": "PR8 1EF",
+  "lat": "53.6428654",
+  "lng": "-3.0021498",
+  "phone": "+44 7597 961761",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

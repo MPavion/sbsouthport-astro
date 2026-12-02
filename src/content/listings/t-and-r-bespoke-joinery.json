@@ -1,0 +1,36 @@
+{
+  "name": "T and R Bespoke Joinery",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "manufacturer"
+  ],
+  "address": "Cemetery Rd, Southport PR8 5EF",
+  "postcode": "PR8 5EF",
+  "lat": "53.6357381",
+  "lng": "-3.0003408",
+  "phone": "+44 7938 138363",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 AM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 03:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

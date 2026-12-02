@@ -1,0 +1,36 @@
+{
+  "name": "Sweeney Todd",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "barber-shop"
+  ],
+  "address": "135 Rufford Rd, Crossens, Southport PR9 8HT",
+  "postcode": "PR9 8HT",
+  "lat": "53.6715907",
+  "lng": "-2.9486342",
+  "phone": "+44 1704 227315",
+  "email": "",
+  "website": "https://m.facebook.com/sweeneytoddsouthport/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "08:30 AM - 03:30 PM",
+    "Wednesday": "08:30 AM - 03:30 PM",
+    "Thursday": "08:30 AM - 03:30 PM",
+    "Friday": "08:30 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

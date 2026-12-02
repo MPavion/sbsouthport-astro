@@ -1,0 +1,36 @@
+{
+  "name": "Sea Palace",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "chinese-takeaway"
+  ],
+  "address": "127 Rufford Rd, Crossens, Southport PR9 8HT",
+  "postcode": "PR9 8HT",
+  "lat": "53.6713833",
+  "lng": "-2.9485793",
+  "phone": "+44 1704 228119",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "04:30 AM - 10:30 PM",
+    "Wednesday": "04:30 AM - 10:30 PM",
+    "Thursday": "04:30 AM - 10:30 PM",
+    "Friday": "04:30 AM - 10:30 PM",
+    "Saturday": "04:30 AM - 10:30 PM",
+    "Sunday": "05:00 PM - 10:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

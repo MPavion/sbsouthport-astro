@@ -1,0 +1,36 @@
+{
+  "name": "Balance Within",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "holistic-medicine-practitioner"
+  ],
+  "address": "33 Preston Rd, Southport PR9 9EE",
+  "postcode": "PR9 9EE",
+  "lat": "53.6543514",
+  "lng": "-2.9799475",
+  "phone": "+44 7921 470864",
+  "email": "",
+  "website": "https://balancewithin.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 09:00 PM",
+    "Tuesday": "08:00 AM - 09:00 PM",
+    "Wednesday": "08:00 AM - 09:00 PM",
+    "Thursday": "08:00 AM - 09:00 PM",
+    "Friday": "08:00 AM - 09:00 PM",
+    "Saturday": "08:00 AM - 09:00 PM",
+    "Sunday": "08:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

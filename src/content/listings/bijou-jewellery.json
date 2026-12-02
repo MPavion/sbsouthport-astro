@@ -1,0 +1,36 @@
+{
+  "name": "Bijou Jewellery",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "jeweller"
+  ],
+  "address": "92 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6594911",
+  "lng": "-2.9625777",
+  "phone": "+44 1704 226920",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

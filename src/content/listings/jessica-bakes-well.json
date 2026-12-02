@@ -1,0 +1,36 @@
+{
+  "name": "Jessica Bakes-Well",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cake-shop"
+  ],
+  "address": "82A High Park Rd, Southport PR9 7QL",
+  "postcode": "PR9 7QL",
+  "lat": "53.6503984",
+  "lng": "-2.9654563",
+  "phone": "+44 7958 187781",
+  "email": "",
+  "website": "http://www.jessicabakeswell.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

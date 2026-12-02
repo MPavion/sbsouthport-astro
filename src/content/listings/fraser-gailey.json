@@ -1,0 +1,36 @@
+{
+  "name": "Fraser Gailey",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "personal-trainer"
+  ],
+  "address": "Virginia St, Southport PR8 6RZ",
+  "postcode": "PR8 6RZ",
+  "lat": "53.6431222",
+  "lng": "-2.9995779",
+  "phone": "+44 7714 243685",
+  "email": "",
+  "website": "https://frasergaileyonlinecoaching.mypthub.net/3/p/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 08:00 PM",
+    "Tuesday": "06:00 AM - 08:00 PM",
+    "Wednesday": "06:00 AM - 08:00 PM",
+    "Thursday": "06:00 AM - 08:00 PM",
+    "Friday": "06:00 AM - 08:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "OMGloss",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "26 Union St, Southport PR9 0QE",
+  "postcode": "PR9 0QE",
+  "lat": "53.6503761",
+  "lng": "-2.9991535",
+  "phone": "+44 7557 765685",
+  "email": "",
+  "website": "http://wwe.omglossbeautystudio.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "10:00 AM - 06:00 PM",
+    "Wednesday": "12:00 PM - 08:00 PM",
+    "Thursday": "10:00 AM - 06:00 PM",
+    "Friday": "10:00 AM - 06:00 PM",
+    "Saturday": "10:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

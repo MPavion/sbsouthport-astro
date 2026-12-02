@@ -1,0 +1,36 @@
+{
+  "name": "Sam Thai Restaurant",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "122 Lord St, Southport PR8 1AA",
+  "postcode": "PR8 1AA",
+  "lat": "53.6482696",
+  "lng": "-3.0044325",
+  "phone": "+44 7853 314782",
+  "email": "",
+  "website": "https://sam-thai-restaurant-southport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 02:30 PM",
+    "Wednesday": "12:00 PM - 02:30 PM",
+    "Thursday": "12:00 PM - 02:30 PM",
+    "Friday": "12:00 PM - 02:30 PM",
+    "Saturday": "12:00 PM - 02:30 PM",
+    "Sunday": "12:00 PM - 02:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

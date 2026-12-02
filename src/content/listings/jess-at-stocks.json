@@ -1,0 +1,36 @@
+{
+  "name": "Jess at stocks",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "330 Southport Rd, Scarisbrick, Southport PR8 5LF",
+  "postcode": "PR8 5LF",
+  "lat": "53.6180441",
+  "lng": "-2.9435061",
+  "phone": "+44 7999 458881",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 08:00 PM",
+    "Wednesday": "09:00 AM - 08:00 PM",
+    "Thursday": "09:00 AM - 08:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

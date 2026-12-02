@@ -1,0 +1,36 @@
+{
+  "name": "Evri ParcelShop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "courier-service"
+  ],
+  "address": "30-32 Belmont St, Southport PR8 1LY",
+  "postcode": "PR8 1LY",
+  "lat": "53.6404043",
+  "lng": "-3.0113241",
+  "phone": "+44 330 808 5456",
+  "email": "",
+  "website": "https://evri.com/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 11:00 PM",
+    "Tuesday": "07:00 AM - 11:00 PM",
+    "Wednesday": "07:00 AM - 11:00 PM",
+    "Thursday": "07:00 AM - 11:00 PM",
+    "Friday": "07:00 AM - 11:00 PM",
+    "Saturday": "07:00 AM - 11:00 PM",
+    "Sunday": "07:00 AM - 10:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

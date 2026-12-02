@@ -1,0 +1,36 @@
+{
+  "name": "Blossom Space Clinic",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "skin-care-clinic"
+  ],
+  "address": "38a Sussex Rd, Southport PR9 0SR",
+  "postcode": "PR9 0SR",
+  "lat": "53.646665",
+  "lng": "-2.9926252",
+  "phone": "+44 7832 286283",
+  "email": "",
+  "website": "http://www.aestheticssouthport.co.uk/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "10:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

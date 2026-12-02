@@ -1,0 +1,36 @@
+{
+  "name": "Simon Ford Jewellery Workshop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "jeweller"
+  ],
+  "address": "144A Cambridge Rd, Southport PR9 7LW",
+  "postcode": "PR9 7LW",
+  "lat": "53.6612607",
+  "lng": "-2.9661714",
+  "phone": "+44 1704 651037",
+  "email": "",
+  "website": "https://simonfordjewellery.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Lees Callavans",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "corporate-office"
+  ],
+  "address": "300 Southport Rd, Scarisbrick, Southport PR8 5LF",
+  "postcode": "PR8 5LF",
+  "lat": "53.6173288",
+  "lng": "-2.9461012",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

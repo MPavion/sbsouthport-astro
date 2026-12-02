@@ -1,0 +1,36 @@
+{
+  "name": "Meols Hall Events",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "attractions"
+  ],
+  "address": "Meols Hall Events Ltd, Botanic Rd, Churchtown, Southport PR9 7LZ",
+  "postcode": "PR9 7LZ",
+  "lat": "53.6573562",
+  "lng": "-2.9615948",
+  "phone": "+44 1704 228326",
+  "email": "",
+  "website": "http://meolshall.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 04:30 PM",
+    "Tuesday": "09:00 AM - 04:30 PM",
+    "Wednesday": "09:00 AM - 04:30 PM",
+    "Thursday": "09:00 AM - 04:30 PM",
+    "Friday": "09:00 AM - 04:30 PM",
+    "Saturday": "09:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

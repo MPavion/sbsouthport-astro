@@ -1,0 +1,36 @@
+{
+  "name": "Rossis Southport",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gift-shop"
+  ],
+  "address": "175 Lord St, Southport PR8 1PF",
+  "postcode": "PR8 1PF",
+  "lat": "53.6468506",
+  "lng": "-3.0087964",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 05:00 PM",
+    "Wednesday": "10:00 AM - 05:00 PM",
+    "Thursday": "10:00 AM - 05:00 PM",
+    "Friday": "10:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

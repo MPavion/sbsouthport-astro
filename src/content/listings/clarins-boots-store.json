@@ -1,0 +1,36 @@
+{
+  "name": "Clarins Boots Store",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-product-supplier"
+  ],
+  "address": "31-39 Chapel St, Southport PR8 1AH",
+  "postcode": "PR8 1AH",
+  "lat": "53.6473087",
+  "lng": "-3.0042586",
+  "phone": "+44 1704 533907",
+  "email": "",
+  "website": "https://clarins.co.uk/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "08:30 AM - 05:30 PM",
+    "Sunday": "11:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

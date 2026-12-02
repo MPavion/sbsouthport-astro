@@ -1,0 +1,36 @@
+{
+  "name": "Ak Paving",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "paving-contractor"
+  ],
+  "address": "126 Fylde Rd, Southport PR9 9XL",
+  "postcode": "PR9 9XL",
+  "lat": "53.6715621",
+  "lng": "-2.962735",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

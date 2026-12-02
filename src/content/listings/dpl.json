@@ -1,0 +1,36 @@
+{
+  "name": "DPL",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "corporate-office"
+  ],
+  "address": "20 Saunders St, Southport PR9 0HP",
+  "postcode": "PR9 0HP",
+  "lat": "53.6547142",
+  "lng": "-2.9989894",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

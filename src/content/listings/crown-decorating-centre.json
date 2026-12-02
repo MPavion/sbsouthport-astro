@@ -1,0 +1,36 @@
+{
+  "name": "Crown Decorating Centre",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "paint-shop"
+  ],
+  "address": "8 Kensington Rd, Southport PR9 0NY",
+  "postcode": "PR9 0NY",
+  "lat": "53.6447446",
+  "lng": "-2.9933982",
+  "phone": "+44 1704 548274",
+  "email": "",
+  "website": "https://crowndecoratingcentres.co.uk/stores/0853/crown-decorating-centre",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 05:00 PM",
+    "Tuesday": "07:30 AM - 05:00 PM",
+    "Wednesday": "07:30 AM - 05:00 PM",
+    "Thursday": "07:30 AM - 05:00 PM",
+    "Friday": "07:30 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

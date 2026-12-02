@@ -1,0 +1,30 @@
+name: Monthly listings refresh
+on:
+  schedule:
+    - cron: '0 6 1 * *' # 06:00 UTC on the 1st of each month
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/refresh_companies_house.mjs
+        env:
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+      - id: summary
+        run: echo "text=$(cat refresh-summary.txt)" >> "$GITHUB_OUTPUT" && rm refresh-summary.txt
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/listings-refresh
+          title: Monthly listings refresh
+          commit-message: Monthly listings refresh from Companies House
+          body: |
+            ${{ steps.summary.outputs.text }}
+
+            New companies are added as **hidden**. Open them in the admin (/keystatic), add a category, and set them to Live if they trade locally. Merge this pull request to publish.

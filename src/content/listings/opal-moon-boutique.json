@@ -1,0 +1,36 @@
+{
+  "name": "Opal Moon Boutique",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-shop"
+  ],
+  "address": "1a, Opal Moon, Roe Ln, Southport PR9 7SN",
+  "postcode": "PR9 7SN",
+  "lat": "53.650673",
+  "lng": "-2.9853902",
+  "phone": "",
+  "email": "",
+  "website": "https://etsy.com/uk/shop/OpalMoonBoutiqueUK?ref=shop_sugg_market",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 07:00 PM",
+    "Tuesday": "09:00 AM - 07:00 PM",
+    "Wednesday": "09:00 AM - 07:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

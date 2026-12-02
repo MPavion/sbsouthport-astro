@@ -1,0 +1,36 @@
+{
+  "name": "Marshside Health Club",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gym"
+  ],
+  "address": "Industrial Estate, Unit 7a Slaidburn Cres, Southport PR9 9YF",
+  "postcode": "PR9 9YF",
+  "lat": "53.673523",
+  "lng": "-2.9613215",
+  "phone": "+44 1704 212109",
+  "email": "",
+  "website": "https://marshsidehealth.club/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "05:45 AM - 09:30 PM",
+    "Tuesday": "05:45 AM - 09:30 PM",
+    "Wednesday": "05:45 AM - 09:30 PM",
+    "Thursday": "05:45 AM - 09:30 PM",
+    "Friday": "06:45 AM - 09:00 PM",
+    "Saturday": "08:00 AM - 05:00 PM",
+    "Sunday": "08:00 AM - 12:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

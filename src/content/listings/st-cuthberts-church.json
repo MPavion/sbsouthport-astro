@@ -1,0 +1,36 @@
+{
+  "name": "St Cuthberts Church",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "church"
+  ],
+  "address": "9 Sally's Ln, Southport PR9 7NN",
+  "postcode": "PR9 7NN",
+  "lat": "53.6603306",
+  "lng": "-2.9620438",
+  "phone": "+44 1704 232139",
+  "email": "",
+  "website": "http://www.stcuthbert.org.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

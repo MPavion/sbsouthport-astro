@@ -1,0 +1,36 @@
+{
+  "name": "Carpet Discount Warehouse",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "flooring-shop"
+  ],
+  "address": "81 Duke St, Southport PR8 1JA",
+  "postcode": "PR8 1JA",
+  "lat": "53.6383926",
+  "lng": "-3.0047357",
+  "phone": "+44 7720 099336",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:00 PM",
+    "Tuesday": "08:30 AM - 05:00 PM",
+    "Wednesday": "08:30 AM - 05:00 PM",
+    "Thursday": "08:30 AM - 05:00 PM",
+    "Friday": "08:30 AM - 05:00 PM",
+    "Saturday": "08:30 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

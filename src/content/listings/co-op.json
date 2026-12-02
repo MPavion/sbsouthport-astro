@@ -1,0 +1,36 @@
+{
+  "name": "Co-op",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "atm"
+  ],
+  "address": "Southport PR9 9RZ",
+  "postcode": "PR9 9RZ",
+  "lat": "53.661542",
+  "lng": "-2.96615",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Kinetics",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "personal-trainer"
+  ],
+  "address": "1A Drewitt Cres, Southport PR9 8LR",
+  "postcode": "PR9 8LR",
+  "lat": "53.6711304",
+  "lng": "-2.9477343",
+  "phone": "+44 7514 071124",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 12:00 PM",
+    "Tuesday": "06:00 AM - 12:00 PM",
+    "Wednesday": "06:00 AM - 12:00 PM",
+    "Thursday": "06:00 AM - 12:00 PM",
+    "Friday": "06:00 AM - 12:00 PM",
+    "Saturday": "08:00 PM - 10:00 AM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

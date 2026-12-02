@@ -1,0 +1,36 @@
+{
+  "name": "Fylde Fish Bar",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "117 Fylde Rd, Marshside, Southport PR9 9XP",
+  "postcode": "PR9 9XP",
+  "lat": "53.67186",
+  "lng": "-2.9640542",
+  "phone": "+44 1704 507506",
+  "email": "",
+  "website": "http://www.fyldefishandchips.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "12:00 PM - 02:00 PM",
+    "Wednesday": "12:00 PM - 02:00 PM",
+    "Thursday": "12:00 PM - 02:00 PM",
+    "Friday": "12:00 PM - 02:00 PM",
+    "Saturday": "12:00 PM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

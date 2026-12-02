@@ -1,0 +1,36 @@
+{
+  "name": "Newsagents",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "newsstand"
+  ],
+  "address": "1 Preston New Rd, Southport PR9 8PB",
+  "postcode": "PR9 8PB",
+  "lat": "53.6625401",
+  "lng": "-2.9658392",
+  "phone": "+44 1704 227910",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 05:00 PM",
+    "Sunday": "08:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

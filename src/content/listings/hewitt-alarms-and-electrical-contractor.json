@@ -1,0 +1,36 @@
+{
+  "name": "Hewitt Alarms and Electrical Contractor",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electrician"
+  ],
+  "address": "85 Preston New Rd, Southport PR9 8PA",
+  "postcode": "PR9 8PA",
+  "lat": "53.6660838",
+  "lng": "-2.9616463",
+  "phone": "+44 1704 226147",
+  "email": "",
+  "website": "http://www.hewittalarms.co.uk/repairs.php",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:45 AM - 06:00 PM",
+    "Tuesday": "08:45 AM - 06:00 PM",
+    "Wednesday": "08:45 AM - 06:00 PM",
+    "Thursday": "08:45 AM - 06:00 PM",
+    "Friday": "08:45 AM - 06:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

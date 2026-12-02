@@ -1,0 +1,36 @@
+{
+  "name": "Los Angeles Roofers",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "roofing-contractor"
+  ],
+  "address": "Southport PR8 1NF",
+  "postcode": "PR8 1NF",
+  "lat": "53.6413098",
+  "lng": "-3.0126005",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:30 PM",
+    "Tuesday": "08:30 AM - 05:30 PM",
+    "Wednesday": "08:30 AM - 05:30 PM",
+    "Thursday": "08:30 AM - 05:30 PM",
+    "Friday": "08:30 AM - 05:30 PM",
+    "Saturday": "08:30 AM - 12:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

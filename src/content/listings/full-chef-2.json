@@ -1,0 +1,36 @@
+{
+  "name": "Full Chef",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mobile-caterer"
+  ],
+  "address": "Flat 5, 15 Ash St, Southport PR8 6JH",
+  "postcode": "PR8 6JH",
+  "lat": "53.6394447",
+  "lng": "-2.9931464",
+  "phone": "+44 1782 444282",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

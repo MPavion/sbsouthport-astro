@@ -1,0 +1,36 @@
+{
+  "name": "Roy Castle Lung Cancer Foundation Southport Shop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "thrift-shop"
+  ],
+  "address": "115-123 Lord St, Southport PR8 1PU",
+  "postcode": "PR8 1PU",
+  "lat": "53.6460066",
+  "lng": "-3.0100413",
+  "phone": "+44 1704 526318",
+  "email": "",
+  "website": "https://roycastle.org/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 05:00 PM",
+    "Wednesday": "10:00 AM - 05:00 PM",
+    "Thursday": "10:00 AM - 05:00 PM",
+    "Friday": "10:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 05:00 PM",
+    "Sunday": "10:15 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

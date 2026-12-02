@@ -1,0 +1,36 @@
+{
+  "name": "247 InPost Locker",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "store"
+  ],
+  "address": "Fylde Rd, Southport PR9 9XH",
+  "postcode": "PR9 9XH",
+  "lat": "53.6699157",
+  "lng": "-2.970314",
+  "phone": "+44 330 335 0950",
+  "email": "",
+  "website": "https://inpost.co.uk/locker/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

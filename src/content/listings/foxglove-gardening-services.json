@@ -1,0 +1,36 @@
+{
+  "name": "Foxglove Gardening Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gardener"
+  ],
+  "address": "81 Marshside Rd, Southport PR9 9TA",
+  "postcode": "PR9 9TA",
+  "lat": "53.6665942",
+  "lng": "-2.9699723",
+  "phone": "+44 7531 943943",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 07:00 PM",
+    "Tuesday": "07:00 AM - 07:00 PM",
+    "Wednesday": "07:00 AM - 07:00 PM",
+    "Thursday": "07:00 AM - 07:00 PM",
+    "Friday": "07:00 AM - 07:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

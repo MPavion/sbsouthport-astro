@@ -1,0 +1,36 @@
+{
+  "name": "Down & Oot",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Market, King St, Southport PR8 1LA",
+  "postcode": "PR8 1LA",
+  "lat": "53.6460937",
+  "lng": "-3.0068727",
+  "phone": "",
+  "email": "",
+  "website": "https://facebook.com/downandoot/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "10:00 AM - 09:00 PM",
+    "Wednesday": "10:00 AM - 09:00 PM",
+    "Thursday": "10:00 AM - 09:00 PM",
+    "Friday": "10:00 AM - 10:00 PM",
+    "Saturday": "10:00 AM - 10:00 PM",
+    "Sunday": "10:00 AM - 06:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

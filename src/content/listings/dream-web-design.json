@@ -1,0 +1,36 @@
+{
+  "name": "Dream Web Design",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "website-designer"
+  ],
+  "address": "56 Carisbrooke Dr, Southport PR9 7JD",
+  "postcode": "PR9 7JD",
+  "lat": "53.6568829",
+  "lng": "-2.9711722",
+  "phone": "+44 7968 129060",
+  "email": "",
+  "website": "https://dreamwebdesign.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

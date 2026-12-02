@@ -1,0 +1,36 @@
+{
+  "name": "T.D. Nutrition",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nutritionist"
+  ],
+  "address": "44 Hartwood Rd, Southport PR9 9AW",
+  "postcode": "PR9 9AW",
+  "lat": "53.6475208",
+  "lng": "-2.9840492",
+  "phone": "+44 7712 705710",
+  "email": "",
+  "website": "http://www.tdnutrition.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

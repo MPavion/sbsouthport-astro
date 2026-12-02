@@ -1,0 +1,36 @@
+{
+  "name": "Beautiful Garden Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gardener"
+  ],
+  "address": "43 Hornby Rd, Southport PR9 9XN",
+  "postcode": "PR9 9XN",
+  "lat": "53.6727072",
+  "lng": "-2.9697471",
+  "phone": "+44 7464 753538",
+  "email": "",
+  "website": "http://beautifulgardenservices.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:00 PM",
+    "Tuesday": "08:30 AM - 05:00 PM",
+    "Wednesday": "08:30 AM - 05:00 PM",
+    "Thursday": "08:30 AM - 05:00 PM",
+    "Friday": "08:30 AM - 05:00 PM",
+    "Saturday": "12:00 PM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Tripoint Automotive",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mechanic"
+  ],
+  "address": "Unit 1, Pool Hey Farm, Pool Hey Ln, Scarisbrick, Southport PR9 8AB",
+  "postcode": "PR9 8AB",
+  "lat": "53.6336463",
+  "lng": "-2.9458026",
+  "phone": "+44 7814 774673",
+  "email": "",
+  "website": "http://www.tri-pointautomotive.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 12:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

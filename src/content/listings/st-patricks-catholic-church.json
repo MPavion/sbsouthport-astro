@@ -1,0 +1,36 @@
+{
+  "name": "St Patricks Catholic Church",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "catholic-church"
+  ],
+  "address": "35 Marshside Rd, Southport PR9 9TJ",
+  "postcode": "PR9 9TJ",
+  "lat": "53.664141",
+  "lng": "-2.9679713",
+  "phone": "+44 1704 228943",
+  "email": "",
+  "website": "http://www.stpatrickssouthport.org.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

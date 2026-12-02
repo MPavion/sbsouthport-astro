@@ -1,0 +1,36 @@
+{
+  "name": "Alpha Wood Flooring.",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "wood-floor-refinishing-service"
+  ],
+  "address": "3 Singleton Cl, Southport PR9 9DJ",
+  "postcode": "PR9 9DJ",
+  "lat": "53.6719857",
+  "lng": "-2.9653386",
+  "phone": "+44 7375 386456",
+  "email": "",
+  "website": "https://alphawoodflooring.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 07:00 PM",
+    "Tuesday": "08:00 AM - 07:00 PM",
+    "Wednesday": "08:00 AM - 07:00 PM",
+    "Thursday": "08:00 AM - 07:00 PM",
+    "Friday": "08:00 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

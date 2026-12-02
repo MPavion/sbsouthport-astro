@@ -1,0 +1,13 @@
+---
+import type { Listing } from '../lib/data';
+interface Props { listing: Listing; catNames?: Map<string, string>; }
+const { listing, catNames } = Astro.props;
+const d = listing.data;
+const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c!) ?? c);
+---
+<article class="card">
+  <h3><a href={`/listing/${listing.id}/`}>{d.name}</a></h3>
+  {cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
+  {d.address && <div class="meta">{d.address}</div>}
+  {d.phone && <div class="meta">{d.phone}</div>}
+</article>

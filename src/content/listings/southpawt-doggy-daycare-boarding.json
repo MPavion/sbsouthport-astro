@@ -1,0 +1,36 @@
+{
+  "name": "Southpawt Doggy Daycare & Boarding",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pet-sitter"
+  ],
+  "address": "86 Lexton Dr, Southport PR9 8QW",
+  "postcode": "PR9 8QW",
+  "lat": "53.6673737",
+  "lng": "-2.9548594",
+  "phone": "+44 1704 227731",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 08:00 PM",
+    "Tuesday": "06:00 AM - 08:00 PM",
+    "Wednesday": "06:00 AM - 08:00 PM",
+    "Thursday": "06:00 AM - 08:00 PM",
+    "Friday": "06:00 AM - 08:00 PM",
+    "Saturday": "06:00 AM - 08:00 PM",
+    "Sunday": "06:00 AM - 08:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

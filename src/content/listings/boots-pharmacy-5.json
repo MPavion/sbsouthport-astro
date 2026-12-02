@@ -1,0 +1,36 @@
+{
+  "name": "Boots Pharmacy",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pharmacy"
+  ],
+  "address": "Unit 3 12, C12 - Central Twelve Shopping Park, Derby Rd, Southport PR9 0TQ",
+  "postcode": "PR9 0TQ",
+  "lat": "53.6449438",
+  "lng": "-2.9960261",
+  "phone": "+44 1704 536937",
+  "email": "",
+  "website": "https://boots.com/stores/6521-southport-central-pr9-0tq?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 04:00 PM",
+    "Tuesday": "09:00 AM - 04:00 PM",
+    "Wednesday": "09:00 AM - 04:00 PM",
+    "Thursday": "09:00 AM - 04:00 PM",
+    "Friday": "09:00 AM - 04:00 PM",
+    "Saturday": "10:00 AM - 02:00 PM",
+    "Sunday": "11:00 AM - 03:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

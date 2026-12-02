@@ -1,0 +1,36 @@
+{
+  "name": "Creases 2 Go",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "laundrette"
+  ],
+  "address": "124 Bispham Rd, Southport PR9 7DF",
+  "postcode": "PR9 7DF",
+  "lat": "53.6474665",
+  "lng": "-2.9704689",
+  "phone": "+44 7758 699872",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 03:00 PM",
+    "Tuesday": "07:30 AM - 03:00 PM",
+    "Wednesday": "07:30 AM - 03:00 PM",
+    "Thursday": "08:30 AM - 03:00 PM",
+    "Friday": "08:30 AM - 03:00 PM",
+    "Saturday": "09:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

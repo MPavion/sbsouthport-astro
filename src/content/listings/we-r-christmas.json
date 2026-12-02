@@ -1,0 +1,36 @@
+{
+  "name": "We R Christmas",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electronics-shop"
+  ],
+  "address": "Slaidburn Business Centre, Railex, Crossens Way, Marine Dr, Southport PR9 9LY",
+  "postcode": "PR9 9LY",
+  "lat": "53.678269",
+  "lng": "-2.951932",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 AM",
+    "Tuesday": "09:00 AM - 06:00 AM",
+    "Wednesday": "09:00 AM - 06:00 AM",
+    "Thursday": "09:00 AM - 06:00 AM",
+    "Friday": "09:00 AM - 06:00 AM",
+    "Saturday": "09:00 AM - 06:00 AM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

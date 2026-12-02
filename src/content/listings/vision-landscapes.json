@@ -1,0 +1,36 @@
+{
+  "name": "Vision Landscapes",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "landscaper"
+  ],
+  "address": "11 Abrams Fold, Banks, Southport PR9 8AL",
+  "postcode": "PR9 8AL",
+  "lat": "53.6754992",
+  "lng": "-2.9286986",
+  "phone": "+44 7872 018741",
+  "email": "",
+  "website": "http://www.visionlandscapes.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 06:00 PM",
+    "Tuesday": "07:00 AM - 06:00 PM",
+    "Wednesday": "07:00 AM - 06:00 PM",
+    "Thursday": "07:00 AM - 06:00 PM",
+    "Friday": "07:00 AM - 06:00 PM",
+    "Saturday": "07:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

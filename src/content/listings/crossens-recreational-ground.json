@@ -1,0 +1,36 @@
+{
+  "name": "Crossens Recreational Ground",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "attractions"
+  ],
+  "address": "Rufford Rd, Southport PR9, Rufford Rd, Southport",
+  "postcode": "",
+  "lat": "53.6722521",
+  "lng": "-2.9508886",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

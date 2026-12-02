@@ -1,0 +1,36 @@
+{
+  "name": "Prestige Ironing & Laundry Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "laundrette"
+  ],
+  "address": "30 Hoole Ln, Banks, Southport PR9 8BD",
+  "postcode": "PR9 8BD",
+  "lat": "53.6792502",
+  "lng": "-2.9239582",
+  "phone": "+44 7790 206182",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 02:00 PM",
+    "Tuesday": "09:00 AM - 02:00 PM",
+    "Wednesday": "09:00 AM - 02:00 PM",
+    "Thursday": "09:00 AM - 08:30 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Sandwich Shop & Deli",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "31 Hoole Ln, Banks, Southport PR9 8BD",
+  "postcode": "PR9 8BD",
+  "lat": "53.6798693",
+  "lng": "-2.9239448",
+  "phone": "+44 1704 807084",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 02:00 PM",
+    "Tuesday": "08:00 AM - 02:00 PM",
+    "Wednesday": "08:00 AM - 02:00 PM",
+    "Thursday": "08:00 AM - 02:00 PM",
+    "Friday": "08:00 AM - 02:00 PM",
+    "Saturday": "08:00 AM - 02:00 PM",
+    "Sunday": "09:00 AM - 01:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

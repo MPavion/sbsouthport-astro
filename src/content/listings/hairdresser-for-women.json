@@ -1,0 +1,36 @@
+{
+  "name": "Hairdresser For Women",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "58 Wavell Ave, Southport PR9 7SG",
+  "postcode": "PR9 7SG",
+  "lat": "53.6478911",
+  "lng": "-2.961653",
+  "phone": "",
+  "email": "",
+  "website": "https://hairdresser-for-women-shin.business.site/?utm_source=gmb",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

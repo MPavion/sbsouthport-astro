@@ -1,0 +1,36 @@
+{
+  "name": "Evri ParcelShop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "courier-service"
+  ],
+  "address": "51 Ovington Dr, Southport PR8 6JW",
+  "postcode": "PR8 6JW",
+  "lat": "53.6293425",
+  "lng": "-2.9772094",
+  "phone": "+44 330 808 5456",
+  "email": "",
+  "website": "https://evri.com/?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 09:00 PM",
+    "Tuesday": "08:00 AM - 09:00 PM",
+    "Wednesday": "08:00 AM - 09:00 PM",
+    "Thursday": "08:00 AM - 09:00 PM",
+    "Friday": "08:00 AM - 09:00 PM",
+    "Saturday": "08:00 AM - 09:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

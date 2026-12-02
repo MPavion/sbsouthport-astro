@@ -1,0 +1,36 @@
+{
+  "name": "Calculus Legal Costs Holdings",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "legal-services"
+  ],
+  "address": "Norwood Business Centre, 34a Hart St, Southport PR8 6BX",
+  "postcode": "PR8 6BX",
+  "lat": "53.6428589",
+  "lng": "-2.9849761",
+  "phone": "+44 1704 508240",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 05:15 PM",
+    "Tuesday": "08:30 AM - 05:15 PM",
+    "Wednesday": "08:30 AM - 05:15 PM",
+    "Thursday": "08:30 AM - 05:15 PM",
+    "Friday": "08:30 AM - 05:15 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

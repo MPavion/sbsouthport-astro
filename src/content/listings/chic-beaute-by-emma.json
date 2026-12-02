@@ -1,0 +1,36 @@
+{
+  "name": "Chic Beautè by Emma",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nail-salon"
+  ],
+  "address": "9 Mill Ln, Churchtown, Southport PR9 7PL",
+  "postcode": "PR9 7PL",
+  "lat": "53.654515",
+  "lng": "-2.9656854",
+  "phone": "+44 7534 070166",
+  "email": "",
+  "website": "http://www.facebook.com/beautybyemmajanedaw",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "09:00 AM - 02:30 PM",
+    "Thursday": "09:30 AM - 07:00 PM",
+    "Friday": "09:00 AM - 03:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "InfoTour",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "commercial-photographer"
+  ],
+  "address": "66 Sidney Rd, Southport PR9 7EX",
+  "postcode": "PR9 7EX",
+  "lat": "53.6507692",
+  "lng": "-2.9694151",
+  "phone": "+44 7725 976603",
+  "email": "",
+  "website": "http://infotour.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 05:00 PM",
+    "Tuesday": "07:30 AM - 05:00 PM",
+    "Wednesday": "07:30 AM - 05:00 PM",
+    "Thursday": "07:30 AM - 05:00 PM",
+    "Friday": "07:30 AM - 03:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

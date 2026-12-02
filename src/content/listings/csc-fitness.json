@@ -1,0 +1,36 @@
+{
+  "name": "CSC Fitness",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "personal-trainer"
+  ],
+  "address": "83 Manchester Road 5 European Court, Southport PR9 9BN",
+  "postcode": "PR9 9BN",
+  "lat": "53.6498888",
+  "lng": "-2.9927262",
+  "phone": "+44 7511 559447",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

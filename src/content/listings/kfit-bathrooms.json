@@ -1,0 +1,36 @@
+{
+  "name": "Kfit Bathrooms",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bathroom-design"
+  ],
+  "address": "115 Garstang Rd, Southport PR9 9XD",
+  "postcode": "PR9 9XD",
+  "lat": "53.6719935",
+  "lng": "-2.9660014",
+  "phone": "+44 1704 233341",
+  "email": "",
+  "website": "http://www.kfitbathrooms.co.uk/whykfit.html",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

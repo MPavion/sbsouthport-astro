@@ -1,0 +1,36 @@
+{
+  "name": "Marine Lake Boat Ticket Office",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "attractions"
+  ],
+  "address": "MX2R+68, Southport PR8 1QX",
+  "postcode": "PR8 1QX",
+  "lat": "53.6505073",
+  "lng": "-3.0092189",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Lourdes Deli",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hamburger-restaurant"
+  ],
+  "address": "Blue Anchor, Tithebarn Rd, Southport PR8 6AB",
+  "postcode": "PR8 6AB",
+  "lat": "53.6436843",
+  "lng": "-2.987285",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "03:00 PM - 07:30 PM",
+    "Friday": "01:00 PM - 07:30 PM",
+    "Saturday": "01:00 PM - 07:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

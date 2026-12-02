@@ -1,0 +1,36 @@
+{
+  "name": "Community Hub by Compassion Acts",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "community-centre"
+  ],
+  "address": "17A Cambridge Walks, Southport PR8 1EN",
+  "postcode": "PR8 1EN",
+  "lat": "53.6470028",
+  "lng": "-3.0056685",
+  "phone": "+44 1704 543057",
+  "email": "",
+  "website": "http://compassionacts.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "11:00 AM - 03:00 PM",
+    "Wednesday": "11:00 AM - 03:00 PM",
+    "Thursday": "11:00 AM - 03:00 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

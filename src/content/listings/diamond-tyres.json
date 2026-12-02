@@ -1,0 +1,36 @@
+{
+  "name": "Diamond Tyres",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-repair-and-maintenance"
+  ],
+  "address": "22a Lesley Rd, Southport PR8 6AZ",
+  "postcode": "PR8 6AZ",
+  "lat": "53.6462773",
+  "lng": "-2.9795615",
+  "phone": "+44 7946 013304",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "10:00 AM - 02:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Season Coffee, Bar &  Kitchen",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "coffee-shops"
+  ],
+  "address": "14-16 King St, Southport PR8 1JZ",
+  "postcode": "PR8 1JZ",
+  "lat": "53.6462151",
+  "lng": "-3.0071424",
+  "phone": "+44 1704 535372",
+  "email": "",
+  "website": "http://www.seasonsouthport.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "10:00 AM - 04:00 PM",
+    "Wednesday": "10:00 AM - 04:00 PM",
+    "Thursday": "10:00 AM - 04:00 PM",
+    "Friday": "10:00 AM - 04:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

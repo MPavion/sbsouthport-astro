@@ -1,0 +1,36 @@
+{
+  "name": "Dr H Mulla",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "doctor"
+  ],
+  "address": "Fylde Road Industrial Estate, 117 Fylde Rd, Marshside, Southport PR9 9XP",
+  "postcode": "PR9 9XP",
+  "lat": "53.6719332",
+  "lng": "-2.9640056",
+  "phone": "+44 1704 506055",
+  "email": "",
+  "website": "http://www.nhs.uk/Services/GP/Staff/DefaultView.aspx?id=44264",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 06:30 PM",
+    "Tuesday": "08:30 AM - 06:30 PM",
+    "Wednesday": "08:30 AM - 06:30 PM",
+    "Thursday": "08:30 AM - 06:30 PM",
+    "Friday": "08:30 AM - 06:30 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

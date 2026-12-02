@@ -1,0 +1,36 @@
+{
+  "name": "George At Asda",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-shop"
+  ],
+  "address": "Derby Rd, Southport PR9 0TY",
+  "postcode": "PR9 0TY",
+  "lat": "53.6453626",
+  "lng": "-2.9978236",
+  "phone": "+44 1704 502250",
+  "email": "",
+  "website": "https://direct.asda.com/george/clothing/10,default,sc.html",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 12:00 AM",
+    "Tuesday": "06:00 AM - 12:00 AM",
+    "Wednesday": "06:00 AM - 12:00 AM",
+    "Thursday": "06:00 AM - 12:00 AM",
+    "Friday": "06:00 AM - 12:00 AM",
+    "Saturday": "06:00 AM - 10:00 PM",
+    "Sunday": "11:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

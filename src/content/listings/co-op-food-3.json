@@ -1,0 +1,36 @@
+{
+  "name": "Co-op Food",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "convenience-shop"
+  ],
+  "address": "117 Fylde Rd, Marshside, Southport PR9 9XL",
+  "postcode": "PR9 9XL",
+  "lat": "53.6718833",
+  "lng": "-2.9645836",
+  "phone": "+44 1704 509978",
+  "email": "",
+  "website": "https://coop.co.uk/store-finder/PR9-9XL/117-fylde-road?utm_source=gmb",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 11:00 PM",
+    "Tuesday": "06:00 AM - 11:00 PM",
+    "Wednesday": "06:00 AM - 11:00 PM",
+    "Thursday": "06:00 AM - 11:00 PM",
+    "Friday": "06:00 AM - 11:00 PM",
+    "Saturday": "06:00 AM - 11:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

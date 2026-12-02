@@ -1,0 +1,36 @@
+{
+  "name": "The Victoria Pub",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "44 Promenade, Southport PR9 0DS",
+  "postcode": "PR9 0DS",
+  "lat": "53.651023",
+  "lng": "-3.006156",
+  "phone": "",
+  "email": "",
+  "website": "https://victoriasouthport.co.uk/#home",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 PM - 10:00 PM",
+    "Tuesday": "12:00 PM - 10:00 PM",
+    "Wednesday": "12:00 PM - 10:00 PM",
+    "Thursday": "12:00 PM - 10:00 PM",
+    "Friday": "12:00 PM - 10:00 PM",
+    "Saturday": "12:00 PM - 10:00 PM",
+    "Sunday": "12:00 PM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

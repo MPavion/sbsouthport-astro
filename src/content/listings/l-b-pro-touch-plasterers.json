@@ -1,0 +1,36 @@
+{
+  "name": "L & B Pro Touch Plasterers",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "plasterer"
+  ],
+  "address": "14 Pool St, Crossens, Southport PR9 8HZ",
+  "postcode": "PR9 8HZ",
+  "lat": "53.6726042",
+  "lng": "-2.9474738",
+  "phone": "+44 7864 821989",
+  "email": "",
+  "website": "https://lbprotouchplasterers.co.uk/home",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 06:00 PM",
+    "Tuesday": "07:00 AM - 06:00 PM",
+    "Wednesday": "07:00 AM - 06:00 PM",
+    "Thursday": "07:00 AM - 06:00 PM",
+    "Friday": "07:00 AM - 06:00 PM",
+    "Saturday": "07:00 AM - 06:00 PM",
+    "Sunday": "07:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

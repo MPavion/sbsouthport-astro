@@ -1,0 +1,36 @@
+{
+  "name": "AJ Robertshaw",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "joiner"
+  ],
+  "address": "10 Claremont Ave, Birkdale, Southport PR8 4AW",
+  "postcode": "PR8 4AW",
+  "lat": "53.6344585",
+  "lng": "-3.0116161",
+  "phone": "+44 7779 320887",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 09:00 PM",
+    "Tuesday": "08:00 AM - 09:00 PM",
+    "Wednesday": "08:00 AM - 09:00 PM",
+    "Thursday": "08:00 AM - 09:00 PM",
+    "Friday": "08:00 AM - 09:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "09:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

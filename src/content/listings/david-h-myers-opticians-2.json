@@ -1,0 +1,36 @@
+{
+  "name": "David H Myers Opticians",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "optician"
+  ],
+  "address": "3 Preston New Rd, Southport PR9 8PB",
+  "postcode": "PR9 8PB",
+  "lat": "53.662572",
+  "lng": "-2.965536",
+  "phone": "+44 1704 227744",
+  "email": "",
+  "website": "http://www.davidhmyers.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

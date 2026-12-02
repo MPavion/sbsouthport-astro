@@ -1,0 +1,36 @@
+{
+  "name": "Fleetwood Hesketh Sports & Social Club",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "sports-club"
+  ],
+  "address": "Fylde Rd, Southport PR9 9XH",
+  "postcode": "PR9 9XH",
+  "lat": "53.6699828",
+  "lng": "-2.9702869",
+  "phone": "+44 1704 227968",
+  "email": "",
+  "website": "https://fleetwoodhesketh.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "02:00 PM - 11:00 PM",
+    "Tuesday": "02:00 PM - 11:00 PM",
+    "Wednesday": "02:00 PM - 11:00 PM",
+    "Thursday": "02:00 PM - 11:00 PM",
+    "Friday": "02:00 PM - 12:00 AM",
+    "Saturday": "12:00 PM - 12:00 AM",
+    "Sunday": "12:30 PM - 08:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

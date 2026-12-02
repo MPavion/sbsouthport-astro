@@ -1,0 +1,36 @@
+{
+  "name": "Birkdale Barber",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "barber-shop"
+  ],
+  "address": "68 Eastbourne Rd, Birkdale, Southport PR8 4DU",
+  "postcode": "PR8 4DU",
+  "lat": "53.6320104",
+  "lng": "-3.0064259",
+  "phone": "+44 7449 836002",
+  "email": "",
+  "website": "https://turkish.co.uk/services/health-beauty-fitness/hairdressing/birkdale-barber-southgate-78455.html",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 07:00 PM",
+    "Saturday": "09:00 AM - 07:00 PM",
+    "Sunday": "10:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Pawly Petz",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pet-shop"
+  ],
+  "address": "50 Leyland Rd, Southport PR9 9JQ",
+  "postcode": "PR9 9JQ",
+  "lat": "53.6532686",
+  "lng": "-2.9896935",
+  "phone": "+44 7340 014468",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

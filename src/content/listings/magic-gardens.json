@@ -1,0 +1,36 @@
+{
+  "name": "Magic Gardens",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "gardener"
+  ],
+  "address": "29 Emmanuel Rd, Southport PR9 9RP",
+  "postcode": "PR9 9RP",
+  "lat": "53.6622704",
+  "lng": "-2.9741167",
+  "phone": "+44 7801 264355",
+  "email": "",
+  "website": "https://facebook.com/Magic-Gardens-110416717223323/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

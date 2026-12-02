@@ -1,0 +1,36 @@
+{
+  "name": "Southport Air Conditioning",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "air-conditioning-contractor"
+  ],
+  "address": "14 Vulcan St, Southport PR9 0TW",
+  "postcode": "PR9 0TW",
+  "lat": "53.6471109",
+  "lng": "-2.9991962",
+  "phone": "+44 7897 421312",
+  "email": "",
+  "website": "http://www.airconinstalls.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "07:30 AM - 05:00 PM",
+    "Sunday": "08:00 AM - 02:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

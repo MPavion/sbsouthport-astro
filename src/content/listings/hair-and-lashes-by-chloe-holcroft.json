@@ -1,0 +1,36 @@
+{
+  "name": "Hair and Lashes by Chloe Holcroft",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "3 Sheepfold Cl., Southport PR8 6RL",
+  "postcode": "PR8 6RL",
+  "lat": "53.632447",
+  "lng": "-2.982398",
+  "phone": "+44 7713 687095",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Rob Jones Roofing And Building Specialist",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "roofing-contractor"
+  ],
+  "address": "3 Covert Cl, Scarisbrick, Southport PR8 5HD",
+  "postcode": "PR8 5HD",
+  "lat": "53.6254936",
+  "lng": "-2.9611684",
+  "phone": "+44 7730 751007",
+  "email": "",
+  "website": "http://www.robjonesroofingandbuilding.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

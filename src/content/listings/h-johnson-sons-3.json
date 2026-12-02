@@ -1,0 +1,36 @@
+{
+  "name": "H Johnson & Sons",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "funeral-director"
+  ],
+  "address": "1A Ralph's Wife's Ln, Banks, Southport PR9 8ER",
+  "postcode": "PR9 8ER",
+  "lat": "53.6809965",
+  "lng": "-2.9258377",
+  "phone": "+44 1704 778443",
+  "email": "",
+  "website": "https://dignityfunerals.co.uk/funeral-directors/locations/england/merseyside/southport/147-roe-lane",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

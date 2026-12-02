@@ -1,0 +1,36 @@
+{
+  "name": "Sefton Council",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "council"
+  ],
+  "address": "Botanic Gardens, Southport PR9 7NB",
+  "postcode": "PR9 7NB",
+  "lat": "53.6600178",
+  "lng": "-2.9601228",
+  "phone": "+44 1704 227547",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

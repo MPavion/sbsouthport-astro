@@ -1,0 +1,36 @@
+{
+  "name": "Ovenmaid",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "house-cleaning-service"
+  ],
+  "address": "33 Mallee Cres, Southport PR9 8NJ",
+  "postcode": "PR9 8NJ",
+  "lat": "53.6646226",
+  "lng": "-2.9664759",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

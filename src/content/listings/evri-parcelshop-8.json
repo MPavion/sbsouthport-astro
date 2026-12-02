@@ -1,0 +1,36 @@
+{
+  "name": "Evri ParcelShop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "courier-service"
+  ],
+  "address": "73-75 Manchester Rd, Southport PR9 9BN",
+  "postcode": "PR9 9BN",
+  "lat": "53.6498123",
+  "lng": "-2.9924886",
+  "phone": "+44 330 808 5456",
+  "email": "",
+  "website": "https://evri.com",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 09:00 PM",
+    "Tuesday": "06:00 AM - 09:00 PM",
+    "Wednesday": "06:00 AM - 09:00 PM",
+    "Thursday": "06:00 AM - 09:00 PM",
+    "Friday": "06:00 AM - 09:00 PM",
+    "Saturday": "06:00 AM - 09:00 PM",
+    "Sunday": "06:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

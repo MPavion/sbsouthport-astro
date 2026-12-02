@@ -1,0 +1,36 @@
+{
+  "name": "Boots Pharmacy",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pharmacy"
+  ],
+  "address": "131-135 Cambridge Rd, Southport PR9 9SD",
+  "postcode": "PR9 9SD",
+  "lat": "53.6618666",
+  "lng": "-2.965541",
+  "phone": "+44 1704 232464",
+  "email": "",
+  "website": "https://boots.com/stores/5602-southport-camb-road-pr9-9sd?utm_source=google",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 06:00 PM",
+    "Tuesday": "08:30 AM - 06:00 PM",
+    "Wednesday": "08:30 AM - 06:00 PM",
+    "Thursday": "08:30 AM - 06:00 PM",
+    "Friday": "08:30 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

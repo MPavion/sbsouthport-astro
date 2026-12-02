@@ -1,0 +1,36 @@
+{
+  "name": "Tiny Treasures of Churchtown",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "childrens-shop"
+  ],
+  "address": "76 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6592696",
+  "lng": "-2.9629724",
+  "phone": "",
+  "email": "",
+  "website": "http://tinytreasuresofchurchtown.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "10:00 AM - 04:00 PM",
+    "Thursday": "10:00 AM - 04:00 PM",
+    "Friday": "10:00 AM - 04:00 PM",
+    "Saturday": "09:30 AM - 04:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

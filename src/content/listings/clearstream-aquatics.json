@@ -1,0 +1,36 @@
+{
+  "name": "Clearstream Aquatics",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "aquarium-shop"
+  ],
+  "address": "169 Eastbank St, Southport PR8 6TH",
+  "postcode": "PR8 6TH",
+  "lat": "53.6424624",
+  "lng": "-3.0012179",
+  "phone": "",
+  "email": "",
+  "website": "http://clearstreamaquatics.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 05:30 PM",
+    "Wednesday": "09:00 AM - 05:30 PM",
+    "Thursday": "09:00 AM - 05:30 PM",
+    "Friday": "09:00 AM - 05:30 PM",
+    "Saturday": "09:00 AM - 05:30 PM",
+    "Sunday": "12:00 PM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

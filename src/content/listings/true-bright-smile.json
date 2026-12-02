@@ -1,0 +1,36 @@
+{
+  "name": "True Bright Smile",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "teeth-whitening-service"
+  ],
+  "address": "44 Drewitt Cres, Southport PR9 8LR",
+  "postcode": "PR9 8LR",
+  "lat": "53.6706498",
+  "lng": "-2.9469573",
+  "phone": "+44 7710 163127",
+  "email": "",
+  "website": "https://facebook.com/TrueBrightSmile",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 10:00 PM",
+    "Tuesday": "10:00 AM - 10:00 PM",
+    "Wednesday": "10:00 AM - 10:00 PM",
+    "Thursday": "10:00 AM - 10:00 PM",
+    "Friday": "10:00 AM - 10:00 PM",
+    "Saturday": "10:00 AM - 10:00 PM",
+    "Sunday": "10:00 AM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

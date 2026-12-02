@@ -1,0 +1,36 @@
+{
+  "name": "Unit 63 Detailing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-detailing-service"
+  ],
+  "address": "63 West St, Southport PR8 1QS",
+  "postcode": "PR8 1QS",
+  "lat": "53.6491806",
+  "lng": "-3.0070942",
+  "phone": "+44 7595 933085",
+  "email": "",
+  "website": "https://instagram.com/unit63detailing?igshid=YmMyMTA2M2Y=",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

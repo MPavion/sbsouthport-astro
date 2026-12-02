@@ -1,0 +1,36 @@
+{
+  "name": "Blind Barber",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "barber-shop"
+  ],
+  "address": "96 Bispham Rd, Southport PR9 7DF",
+  "postcode": "PR9 7DF",
+  "lat": "53.6471946",
+  "lng": "-2.9721309",
+  "phone": "+44 7933 444580",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 01:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

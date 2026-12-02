@@ -1,0 +1,36 @@
+{
+  "name": "Southport DPF and EGR Solutions",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "vehicle-repair-shop"
+  ],
+  "address": "21a Cemetery Rd, Southport PR8 6RH",
+  "postcode": "PR8 6RH",
+  "lat": "53.6379413",
+  "lng": "-2.9954507",
+  "phone": "+44 7925 293563",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

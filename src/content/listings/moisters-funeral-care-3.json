@@ -1,0 +1,36 @@
+{
+  "name": "Moisters Funeral Care",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "funeral-home"
+  ],
+  "address": "8 Marshside Rd, Churchtown, Southport PR9 8PF",
+  "postcode": "PR9 8PF",
+  "lat": "53.6626508",
+  "lng": "-2.9659025",
+  "phone": "+44 1704 227430",
+  "email": "",
+  "website": "https://coop.co.uk/funeralcare/funeral-directors/southport/PR9-8PF/moisters-funeralcare/8-marshside-road?utm_source=gmb",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Sidney Road Lights",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "lighting-manufacturer"
+  ],
+  "address": "4 Sidney Rd, Southport PR9 7EX",
+  "postcode": "PR9 7EX",
+  "lat": "53.6501196",
+  "lng": "-2.9724582",
+  "phone": "+44 7887 802237",
+  "email": "",
+  "website": "http://www.sidneyroadlights.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "04:30 AM - 09:00 PM",
+    "Tuesday": "04:30 AM - 09:00 PM",
+    "Wednesday": "04:30 AM - 09:00 PM",
+    "Thursday": "04:30 AM - 09:00 PM",
+    "Friday": "04:30 AM - 09:00 PM",
+    "Saturday": "04:30 AM - 09:00 PM",
+    "Sunday": "04:30 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "United Solutions Northwest",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pest-control-service"
+  ],
+  "address": "38 Manor Rd, Southport PR9 7LE",
+  "postcode": "PR9 7LE",
+  "lat": "53.6586728",
+  "lng": "-2.9651058",
+  "phone": "+44 1704 226626",
+  "email": "",
+  "website": "https://unitedsolutionsnw.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

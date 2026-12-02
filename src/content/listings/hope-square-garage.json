@@ -1,0 +1,36 @@
+{
+  "name": "Hope Square Garage",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-repair-and-maintenance"
+  ],
+  "address": "4 Hope Square, Southport PR9 0RN",
+  "postcode": "PR9 0RN",
+  "lat": "53.6487547",
+  "lng": "-2.9923402",
+  "phone": "+44 7561 076370",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:30 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

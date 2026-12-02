@@ -1,0 +1,36 @@
+{
+  "name": "Design Social North",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "event-management-company"
+  ],
+  "address": "9 Beech Grove, Southport PR9 7EE",
+  "postcode": "PR9 7EE",
+  "lat": "53.6481479",
+  "lng": "-2.9768887",
+  "phone": "",
+  "email": "",
+  "website": "http://www.designsocialnorth.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

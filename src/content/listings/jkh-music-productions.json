@@ -1,0 +1,36 @@
+{
+  "name": "JKH Music Productions",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "music-management-and-promotion"
+  ],
+  "address": "16 St Annes Rd, Southport PR9 9TQ",
+  "postcode": "PR9 9TQ",
+  "lat": "53.6689126",
+  "lng": "-2.9702574",
+  "phone": "+44 7773 337681",
+  "email": "",
+  "website": "http://www.jkhmusic.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

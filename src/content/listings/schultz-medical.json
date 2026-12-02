@@ -1,0 +1,36 @@
+{
+  "name": "Schultz Medical",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "medical-equipment-supplier"
+  ],
+  "address": "Unit 6 Commerce Park, Crowland St, Foul Ln, Southport PR9 7RL",
+  "postcode": "PR9 7RL",
+  "lat": "53.6399841",
+  "lng": "-2.9693324",
+  "phone": "+44 1772 250298",
+  "email": "",
+  "website": "https://schultzmedical.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

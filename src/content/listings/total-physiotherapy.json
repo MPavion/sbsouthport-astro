@@ -1,0 +1,36 @@
+{
+  "name": "Total Physiotherapy",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "physical-therapy-clinic"
+  ],
+  "address": "141 Cambridge Rd, Churchtown, Southport PR9 7LN",
+  "postcode": "PR9 7LN",
+  "lat": "53.6613977",
+  "lng": "-2.9656609",
+  "phone": "+44 7878 221459",
+  "email": "",
+  "website": "http://www.totalphysiotherapysouthport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:30 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 09:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Gilston Waste Management",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "rubbish-collection-service"
+  ],
+  "address": "Gilston House Unit 6B, The Mews, 15A Liverpool Rd, Southport PR8 4AS",
+  "postcode": "PR8 4AS",
+  "lat": "53.6346954",
+  "lng": "-3.013083",
+  "phone": "+44 1704 807717",
+  "email": "",
+  "website": "http://gilstonwastemanagement.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 06:00 PM",
+    "Tuesday": "07:30 AM - 06:00 PM",
+    "Wednesday": "07:30 AM - 06:00 PM",
+    "Thursday": "07:30 AM - 06:00 PM",
+    "Friday": "07:30 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 02:00 PM",
+    "Sunday": "08:00 AM - 02:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Kerr Motors Garage Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mechanic"
+  ],
+  "address": "Unit 1, 47-49 Stamford Rd, Southport PR8 4ET",
+  "postcode": "PR8 4ET",
+  "lat": "53.627765",
+  "lng": "-3.004283",
+  "phone": "+44 1704 620441",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 03:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

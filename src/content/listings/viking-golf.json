@@ -1,0 +1,36 @@
+{
+  "name": "Viking Golf",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mini-golf"
+  ],
+  "address": "Esplanade, Southport PR8 1RX",
+  "postcode": "PR8 1RX",
+  "lat": "53.6475476",
+  "lng": "-3.0161018",
+  "phone": "",
+  "email": "",
+  "website": "https://viking-golf.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "11:00 AM - 06:00 PM",
+    "Tuesday": "11:00 AM - 06:00 PM",
+    "Wednesday": "11:00 AM - 06:00 PM",
+    "Thursday": "11:00 AM - 08:00 PM",
+    "Friday": "11:00 AM - 08:00 PM",
+    "Saturday": "11:00 AM - 08:00 PM",
+    "Sunday": "11:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

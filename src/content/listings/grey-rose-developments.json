@@ -1,0 +1,36 @@
+{
+  "name": "Grey Rose Developments",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "building-firm"
+  ],
+  "address": "10 Chester Rd, Southport PR9 7HD",
+  "postcode": "PR9 7HD",
+  "lat": "53.6519629",
+  "lng": "-2.9730784",
+  "phone": "+44 7979 448844",
+  "email": "",
+  "website": "https://greyrosedevelopments.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:15 AM - 05:15 PM",
+    "Tuesday": "08:15 AM - 05:15 PM",
+    "Wednesday": "08:15 AM - 05:15 PM",
+    "Thursday": "08:15 AM - 05:15 PM",
+    "Friday": "08:15 AM - 05:15 PM",
+    "Saturday": "08:15 AM - 05:15 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

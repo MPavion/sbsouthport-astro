@@ -1,0 +1,36 @@
+{
+  "name": "Antonias News And Wine",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "store"
+  ],
+  "address": "1 Kew Rd, Southport PR8 4HH",
+  "postcode": "PR8 4HH",
+  "lat": "53.6308248",
+  "lng": "-3.0081656",
+  "phone": "+44 1704 631638",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 11:00 PM",
+    "Tuesday": "07:00 AM - 11:00 PM",
+    "Wednesday": "07:00 AM - 11:00 PM",
+    "Thursday": "07:00 AM - 11:00 PM",
+    "Friday": "07:00 AM - 11:00 PM",
+    "Saturday": "07:00 AM - 11:00 PM",
+    "Sunday": "08:00 AM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

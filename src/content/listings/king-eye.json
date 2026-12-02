@@ -1,0 +1,36 @@
+{
+  "name": "King & Eye",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "knitting-instructor"
+  ],
+  "address": "Melling Rd, Southport PR9 9DU",
+  "postcode": "PR9 9DU",
+  "lat": "53.649191",
+  "lng": "-2.983363",
+  "phone": "",
+  "email": "",
+  "website": "http://www.kingandeye.shop/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "IV Clinic Birkdale",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "health-consultant"
+  ],
+  "address": "Unit 3, The Mews, 15A Liverpool Rd, Southport PR8 4AS",
+  "postcode": "PR8 4AS",
+  "lat": "53.6271638",
+  "lng": "-3.0122624",
+  "phone": "+44 1704 627907",
+  "email": "",
+  "website": "https://instagram.com/beautybarbirkdale?igsh=NmdwNDZoZ2oxcHQ4",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "08:00 AM - 08:00 PM",
+    "Saturday": "08:00 AM - 08:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Phil White Images",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "photographer"
+  ],
+  "address": "Treen Cl, Southport PR9 9TR",
+  "postcode": "PR9 9TR",
+  "lat": "53.677415",
+  "lng": "-2.959238",
+  "phone": "+44 7722 155556",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

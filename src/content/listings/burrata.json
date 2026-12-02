@@ -1,0 +1,36 @@
+{
+  "name": "Burrata",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "21 Stanley St, Southport PR9 0BS",
+  "postcode": "PR9 0BS",
+  "lat": "53.650903",
+  "lng": "-3.0026448",
+  "phone": "+44 1704 651033",
+  "email": "",
+  "website": "http://eatburrata.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "05:00 PM - 11:00 PM",
+    "Tuesday": "05:00 PM - 11:00 PM",
+    "Wednesday": "05:00 PM - 11:00 PM",
+    "Thursday": "05:00 PM - 11:00 PM",
+    "Friday": "11:00 AM - 11:00 PM",
+    "Saturday": "11:00 AM - 11:00 PM",
+    "Sunday": "12:00 PM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

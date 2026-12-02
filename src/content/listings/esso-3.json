@@ -1,0 +1,36 @@
+{
+  "name": "Esso",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "petrol-station"
+  ],
+  "address": "Scarisbrick New Rd, Southport PR8 5HL",
+  "postcode": "PR8 5HL",
+  "lat": "53.6334667",
+  "lng": "-2.9712842",
+  "phone": "+44 1704 330924",
+  "email": "",
+  "website": "https://esso.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

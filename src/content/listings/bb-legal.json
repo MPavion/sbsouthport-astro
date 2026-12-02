@@ -1,0 +1,36 @@
+{
+  "name": "BB Legal",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "lawyers-solicitors"
+  ],
+  "address": "180 Cambridge Rd, Southport PR9 7LW",
+  "postcode": "PR9 7LW",
+  "lat": "53.6607196",
+  "lng": "-2.9660272",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

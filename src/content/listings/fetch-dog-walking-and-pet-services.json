@@ -1,0 +1,36 @@
+{
+  "name": "Fetch Dog Walking And Pet Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "dog-walker"
+  ],
+  "address": "2 Brighton Rd, Birkdale, Southport PR8 4DD",
+  "postcode": "PR8 4DD",
+  "lat": "53.6291962",
+  "lng": "-3.0081613",
+  "phone": "+44 7549 341604",
+  "email": "",
+  "website": "https://northwestdogwalking.co.uk/dog-walking-in-birkdale/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "08:00 AM - 08:00 PM",
+    "Saturday": "08:30 AM - 06:00 PM",
+    "Sunday": "09:30 AM - 06:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

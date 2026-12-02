@@ -1,0 +1,36 @@
+{
+  "name": "The Hidden Margin",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "marketing-agency"
+  ],
+  "address": "Jubilee Lodge, Canning Rd, Southport PR9 7SW",
+  "postcode": "PR9 7SW",
+  "lat": "53.6422702",
+  "lng": "-2.9666133",
+  "phone": "+44 20 3490 0207",
+  "email": "",
+  "website": "https://thehiddenmargin.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Cambridge Walks Gallery",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "art-gallery"
+  ],
+  "address": "Cambridge Walks, Southport PR8 1EN",
+  "postcode": "PR8 1EN",
+  "lat": "53.6470708",
+  "lng": "-3.0058639",
+  "phone": "+44 7720 819757",
+  "email": "",
+  "website": "https://linktr.ee/cambridgewalksgallery",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 05:00 PM",
+    "Wednesday": "10:00 AM - 05:00 PM",
+    "Thursday": "10:00 AM - 05:00 PM",
+    "Friday": "10:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "R Jones Tiling",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "tile-contractor"
+  ],
+  "address": "318 Guildford Rd, Birkdale, Southport PR8 3EB",
+  "postcode": "PR8 3EB",
+  "lat": "53.6166399",
+  "lng": "-3.0098489",
+  "phone": "+44 7824 392803",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 08:00 PM",
+    "Tuesday": "07:00 AM - 08:00 PM",
+    "Wednesday": "07:00 AM - 08:00 PM",
+    "Thursday": "07:00 AM - 08:00 PM",
+    "Friday": "07:00 AM - 08:00 PM",
+    "Saturday": "07:00 AM - 08:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

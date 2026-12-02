@@ -1,0 +1,36 @@
+{
+  "name": "Wedding Classics",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "limousine-service"
+  ],
+  "address": "37b Talbot St, Southport PR8 1HS",
+  "postcode": "PR8 1HS",
+  "lat": "53.6428686",
+  "lng": "-3.0076721",
+  "phone": "+44 7572 105157",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 09:00 PM",
+    "Tuesday": "09:00 AM - 09:00 PM",
+    "Wednesday": "09:00 AM - 09:00 PM",
+    "Thursday": "09:00 AM - 09:00 PM",
+    "Friday": "09:00 AM - 09:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "09:30 AM - 07:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Pharaoh Rocher Florist",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "florist"
+  ],
+  "address": "50 Fairhaven Rd, Southport PR9 9UH",
+  "postcode": "PR9 9UH",
+  "lat": "53.6718666",
+  "lng": "-2.960268",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

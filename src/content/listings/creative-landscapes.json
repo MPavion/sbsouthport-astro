@@ -1,0 +1,36 @@
+{
+  "name": "Creative Landscapes",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "landscaper"
+  ],
+  "address": "102 Sandbrook Rd, Southport PR8 3RE",
+  "postcode": "PR8 3RE",
+  "lat": "53.5966134",
+  "lng": "-3.0340106",
+  "phone": "+44 1704 607709",
+  "email": "",
+  "website": "http://www.creative-landscapes.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "The S.A.B Studio",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "beauty-salon"
+  ],
+  "address": "206 Liverpool Rd, Birkdale, Southport PR8 4PB",
+  "postcode": "PR8 4PB",
+  "lat": "53.6222326",
+  "lng": "-3.012844",
+  "phone": "+44 7974 727635",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "24 hours open",
+    "Wednesday": "09:00 AM - 09:00 PM",
+    "Thursday": "09:00 AM - 07:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

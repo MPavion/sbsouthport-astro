@@ -1,0 +1,36 @@
+{
+  "name": "Whitworth Chemists",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pharmacy"
+  ],
+  "address": "Unit 10, Old Hall Farm Business Park, Crowland St, Southport PR9 7RJ",
+  "postcode": "PR9 7RJ",
+  "lat": "53.6405847",
+  "lng": "-2.9687464",
+  "phone": "+44 1704 540900",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

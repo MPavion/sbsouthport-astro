@@ -1,0 +1,36 @@
+{
+  "name": "T & A Hall and Sons",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "contractor"
+  ],
+  "address": "The Old Church Hall, Rufford Rd, Southport PR9 8HT",
+  "postcode": "PR9 8HT",
+  "lat": "53.6724791",
+  "lng": "-2.9487787",
+  "phone": "+44 1704 227385",
+  "email": "",
+  "website": "http://www.tahall.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

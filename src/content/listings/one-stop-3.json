@@ -1,0 +1,36 @@
+{
+  "name": "One Stop",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "convenience-shop"
+  ],
+  "address": "92 Rufford Rd, Southport PR9 8LP",
+  "postcode": "PR9 8LP",
+  "lat": "53.6698409",
+  "lng": "-2.9483822",
+  "phone": "+44 1704 620568",
+  "email": "",
+  "website": "https://onestop.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 10:00 PM",
+    "Tuesday": "06:00 AM - 10:00 PM",
+    "Wednesday": "06:00 AM - 10:00 PM",
+    "Thursday": "06:00 AM - 10:00 PM",
+    "Friday": "06:00 AM - 10:00 PM",
+    "Saturday": "06:00 AM - 10:00 PM",
+    "Sunday": "06:00 AM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

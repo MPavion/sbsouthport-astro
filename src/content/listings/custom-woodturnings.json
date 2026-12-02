@@ -1,0 +1,36 @@
+{
+  "name": "Custom Woodturnings",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "stair-contractor"
+  ],
+  "address": "16 Abrams Fold, Banks, Southport PR9 8AL",
+  "postcode": "PR9 8AL",
+  "lat": "53.6755927",
+  "lng": "-2.9292526",
+  "phone": "+44 1704 220322",
+  "email": "",
+  "website": "http://customwoodturnings-southport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Curry Hut",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "indian-takeaway"
+  ],
+  "address": "72A Tulketh St, Southport PR8 1BX",
+  "postcode": "PR8 1BX",
+  "lat": "53.6447875",
+  "lng": "-3.0019935",
+  "phone": "+44 1704 514400",
+  "email": "",
+  "website": "https://curryhut-southport.co.uk/?utm_source=GMBwebsite",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "04:30 AM - 11:00 PM",
+    "Tuesday": "24 hours open",
+    "Wednesday": "04:30 AM - 11:00 PM",
+    "Thursday": "04:30 AM - 11:00 PM",
+    "Friday": "04:30 AM - 11:00 PM",
+    "Saturday": "04:30 AM - 11:00 PM",
+    "Sunday": "04:30 AM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

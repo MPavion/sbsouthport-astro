@@ -1,0 +1,24 @@
+---
+interface Props { kind: 'add' | 'claim' | 'contact'; listing?: string; }
+const { kind, listing = '' } = Astro.props;
+---
+<form class="lead" method="post" action="/api/lead/">
+  <input type="hidden" name="kind" value={kind} />
+  <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+  {kind !== 'contact' && (
+    <label>Business name<input name="business" required value={listing} /></label>
+  )}
+  <label>Your name<input name="name" required autocomplete="name" /></label>
+  <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+  <label>Phone<input type="tel" name="phone" autocomplete="tel" /></label>
+  {kind === 'add' && (<>
+    <label>Address<input name="address" /></label>
+    <label>Website<input type="url" name="website" placeholder="https://" /></label>
+    <label>What does the business do?<input name="category" /></label>
+  </>)}
+  <label>{kind === 'contact' ? 'Message' : 'Anything to add or correct?'}<textarea name="message" rows="4"></textarea></label>
+  <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
+    <span>Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.</span></label>
+  <button class="btn" type="submit">Send</button>
+  <p class="muted" style="font-size:.85rem">We use these details to update the directory and reply to you. See our <a href="/privacy/">privacy policy</a>.</p>
+</form>

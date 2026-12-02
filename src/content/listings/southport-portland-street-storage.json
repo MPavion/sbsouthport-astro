@@ -1,0 +1,36 @@
+{
+  "name": "Southport Portland Street Storage",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "storage-facility"
+  ],
+  "address": "14 Portland St, Southport PR8 1LJ",
+  "postcode": "PR8 1LJ",
+  "lat": "53.6441073",
+  "lng": "-3.0087904",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

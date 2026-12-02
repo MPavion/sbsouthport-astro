@@ -1,0 +1,36 @@
+{
+  "name": "Vehicle Climate Solutions",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-repair-and-maintenance"
+  ],
+  "address": "1 Thornton Rd, Southport PR9 7BN",
+  "postcode": "PR9 7BN",
+  "lat": "53.6495547",
+  "lng": "-2.9704224",
+  "phone": "+44 7727 264739",
+  "email": "",
+  "website": "http://www.vehicleclimatesolutions.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

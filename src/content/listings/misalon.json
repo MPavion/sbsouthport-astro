@@ -1,0 +1,36 @@
+{
+  "name": "MiSalon",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "hairdresser"
+  ],
+  "address": "80 Compton Rd, Southport PR8 4HA",
+  "postcode": "PR8 4HA",
+  "lat": "53.6300031",
+  "lng": "-3.0058907",
+  "phone": "+44 7735 099968",
+  "email": "",
+  "website": "https://mi-salon.wixsite.com/welcome",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

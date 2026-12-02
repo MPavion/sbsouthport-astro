@@ -1,0 +1,36 @@
+{
+  "name": "Millercare Mobility Specialists",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "mobility-equipment-supplier"
+  ],
+  "address": "99 Gravel Ln, Banks, Southport PR9 8BW",
+  "postcode": "PR9 8BW",
+  "lat": "53.6735978",
+  "lng": "-2.9230056",
+  "phone": "+44 1704 506313",
+  "email": "",
+  "website": "https://millercare.co.uk/milllercare-southport/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

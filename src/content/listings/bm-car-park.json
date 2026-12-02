@@ -1,0 +1,36 @@
+{
+  "name": "BM Car Park",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-park"
+  ],
+  "address": "Southport PR8 1RD",
+  "postcode": "PR8 1RD",
+  "lat": "53.6461242",
+  "lng": "-3.0117742",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "11:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

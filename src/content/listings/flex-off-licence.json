@@ -1,0 +1,36 @@
+{
+  "name": "Flex Off Licence",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "variety-shop"
+  ],
+  "address": "25 Nevill St, Southport PR9 0DE",
+  "postcode": "PR9 0DE",
+  "lat": "53.6493832",
+  "lng": "-3.0057455",
+  "phone": "+44 7588 000023",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 01:00 AM",
+    "Tuesday": "08:00 AM - 01:00 AM",
+    "Wednesday": "08:00 AM - 01:00 AM",
+    "Thursday": "08:00 AM - 01:00 AM",
+    "Friday": "08:00 AM - 01:00 AM",
+    "Saturday": "08:00 AM - 01:00 AM",
+    "Sunday": "08:00 AM - 01:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

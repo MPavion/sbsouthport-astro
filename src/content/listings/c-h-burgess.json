@@ -1,0 +1,36 @@
+{
+  "name": "C H Burgess",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "plumber"
+  ],
+  "address": "42 Cheltenham Way, Southport PR8 5NP",
+  "postcode": "PR8 5NP",
+  "lat": "53.6315186",
+  "lng": "-2.9756651",
+  "phone": "+44 1704 627292",
+  "email": "",
+  "website": "https://only-gas.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 03:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

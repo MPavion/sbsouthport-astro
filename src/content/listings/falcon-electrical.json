@@ -1,0 +1,36 @@
+{
+  "name": "Falcon Electrical",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electrician"
+  ],
+  "address": "72 Ralphs Wifes La, Southport PR9 8ER",
+  "postcode": "PR9 8ER",
+  "lat": "53.6811334",
+  "lng": "-2.928401",
+  "phone": "+44 1704 505999",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

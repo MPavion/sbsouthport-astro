@@ -1,0 +1,36 @@
+{
+  "name": "Southport Seafoods",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "seafood-wholesaler"
+  ],
+  "address": "11 Shellfield Rd, Southport PR9 9US",
+  "postcode": "PR9 9US",
+  "lat": "53.6679839",
+  "lng": "-2.9686624",
+  "phone": "+44 1704 505822",
+  "email": "",
+  "website": "http://www.pottedshrimps.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 06:00 PM",
+    "Tuesday": "06:00 AM - 06:00 PM",
+    "Wednesday": "06:00 AM - 06:00 PM",
+    "Thursday": "06:00 AM - 06:00 PM",
+    "Friday": "06:00 AM - 06:00 PM",
+    "Saturday": "06:00 AM - 06:00 PM",
+    "Sunday": "06:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

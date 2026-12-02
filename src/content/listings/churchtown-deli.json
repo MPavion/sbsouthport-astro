@@ -1,0 +1,36 @@
+{
+  "name": "Churchtown Deli",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "deli"
+  ],
+  "address": "82 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.659448",
+  "lng": "-2.962814",
+  "phone": "+44 1704 224078",
+  "email": "",
+  "website": "http://www.churchtowndeli.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

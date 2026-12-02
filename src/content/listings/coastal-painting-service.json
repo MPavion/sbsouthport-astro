@@ -1,0 +1,36 @@
+{
+  "name": "Coastal Painting Service",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "painter"
+  ],
+  "address": "40 Hoghton St, Southport PR9 0PQ",
+  "postcode": "PR9 0PQ",
+  "lat": "53.6491779",
+  "lng": "-2.9991394",
+  "phone": "+44 7850 471464",
+  "email": "",
+  "website": "http://coastalpaintingservice.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 05:00 PM",
+    "Tuesday": "08:00 AM - 05:00 PM",
+    "Wednesday": "08:00 AM - 05:00 PM",
+    "Thursday": "08:00 AM - 05:00 PM",
+    "Friday": "08:00 AM - 05:00 PM",
+    "Saturday": "08:00 AM - 05:00 PM",
+    "Sunday": "08:00 AM - 05:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

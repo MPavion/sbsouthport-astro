@@ -1,0 +1,36 @@
+{
+  "name": "Rick Rimmer Electrical Contracting",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "electrician"
+  ],
+  "address": "41 Melling Rd, Southport PR9 9DU",
+  "postcode": "PR9 9DU",
+  "lat": "53.6488263",
+  "lng": "-2.9826654",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

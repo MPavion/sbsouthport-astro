@@ -1,0 +1,36 @@
+{
+  "name": "Black Stamp Tattoo",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "tattoo-shop"
+  ],
+  "address": "45 Tulketh St, Southport PR8 1AN",
+  "postcode": "PR8 1AN",
+  "lat": "53.6455515",
+  "lng": "-3.0034405",
+  "phone": "",
+  "email": "",
+  "website": "https://blackstamptattooco.bigcartel.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "09:30 AM - 06:30 PM",
+    "Wednesday": "09:30 AM - 06:30 PM",
+    "Thursday": "24 hours open",
+    "Friday": "09:30 AM - 06:30 PM",
+    "Saturday": "09:30 AM - 06:30 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

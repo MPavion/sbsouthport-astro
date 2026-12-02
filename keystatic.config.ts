@@ -1,0 +1,116 @@
+import { config, collection, fields } from '@keystatic/core';
+
+const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
+const day = (label: string) =>
+  fields.text({ label, description: 'e.g. 09:00 AM - 05:00 PM, Closed, or 24 hours open' });
+
+export default config({
+  // Locally the admin edits files on disk; on the live site it saves to GitHub.
+  storage: import.meta.env.PROD
+    ? { kind: 'github', repo: 'MPavion/sbsouthport-astro' }
+    : { kind: 'local' },
+  ui: {
+    brand: { name: 'SB Southport' },
+    navigation: {
+      Directory: ['listings', 'categories'],
+      News: ['posts'],
+    },
+  },
+  collections: {
+    listings: collection({
+      label: 'Businesses',
+      path: 'src/content/listings/*',
+      format: { data: 'json' },
+      slugField: 'name',
+      columns: ['name', 'status'],
+      schema: {
+        name: fields.slug({ name: { label: 'Business name' } }),
+        status: fields.select({
+          label: 'Status',
+          options: [
+            { label: 'Live', value: 'live' },
+            { label: 'Hidden', value: 'hidden' },
+            { label: 'Closed', value: 'closed' },
+          ],
+          defaultValue: 'live',
+        }),
+        tagline: fields.text({ label: 'Tagline' }),
+        description: fields.text({ label: 'Description', multiline: true }),
+        categories: fields.array(
+          fields.relationship({ label: 'Category', collection: 'categories' }),
+          { label: 'Categories', itemLabel: (p) => p.value ?? 'Pick a category' }
+        ),
+        address: fields.text({ label: 'Address' }),
+        postcode: fields.text({ label: 'Postcode' }),
+        lat: fields.text({ label: 'Latitude' }),
+        lng: fields.text({ label: 'Longitude' }),
+        phone: fields.text({ label: 'Phone' }),
+        email: fields.text({ label: 'Email' }),
+        website: url('Website'),
+        facebook: url('Facebook'),
+        instagram: url('Instagram'),
+        twitter: url('X / Twitter'),
+        linkedin: url('LinkedIn'),
+        youtube: url('YouTube'),
+        hours: fields.object(
+          {
+            Monday: day('Monday'),
+            Tuesday: day('Tuesday'),
+            Wednesday: day('Wednesday'),
+            Thursday: day('Thursday'),
+            Friday: day('Friday'),
+            Saturday: day('Saturday'),
+            Sunday: day('Sunday'),
+          },
+          { label: 'Opening hours' }
+        ),
+        image: fields.image({
+          label: 'Photo',
+          description: 'Use a photo the business supplied or you own. Do not use Google Maps photos.',
+          directory: 'public/images/listings',
+          publicPath: '/images/listings/',
+        }),
+        companyNumber: fields.text({ label: 'Companies House number' }),
+        claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
+        featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
+        source: fields.select({
+          label: 'Data source',
+          options: [
+            { label: 'Original 2024 import', value: 'import-2024' },
+            { label: 'Companies House', value: 'companies-house' },
+            { label: 'Submitted by owner', value: 'owner' },
+            { label: 'Added by admin', value: 'admin' },
+          ],
+          defaultValue: 'admin',
+        }),
+        lastChecked: fields.date({ label: 'Last checked' }),
+      },
+    }),
+    categories: collection({
+      label: 'Categories',
+      path: 'src/content/categories/*',
+      format: { data: 'json' },
+      slugField: 'name',
+      schema: {
+        name: fields.slug({ name: { label: 'Category name' } }),
+        intro: fields.text({ label: 'Intro text for the category page', multiline: true }),
+      },
+    }),
+    posts: collection({
+      label: 'News posts',
+      path: 'src/content/posts/*',
+      format: { contentField: 'content' },
+      slugField: 'title',
+      entryLayout: 'content',
+      columns: ['title', 'date'],
+      schema: {
+        title: fields.slug({ name: { label: 'Title' } }),
+        date: fields.date({ label: 'Date', defaultValue: { kind: 'today' } }),
+        excerpt: fields.text({ label: 'Excerpt', multiline: true }),
+        sourceUrl: url('Original source (if republished)'),
+        draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
+        content: fields.markdoc({ label: 'Content' }),
+      },
+    }),
+  },
+});

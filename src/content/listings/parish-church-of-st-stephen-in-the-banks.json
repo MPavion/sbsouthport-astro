@@ -1,0 +1,36 @@
+{
+  "name": "Parish Church Of St. Stephen In The Banks",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "church"
+  ],
+  "address": "42 Church Rd, Banks, Southport PR9 8ET",
+  "postcode": "PR9 8ET",
+  "lat": "53.6813334",
+  "lng": "-2.9210992",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

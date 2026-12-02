@@ -1,0 +1,36 @@
+{
+  "name": "David Beckham-Doyle Weddings and Events",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "florist"
+  ],
+  "address": "Wedding Centre, The Mews, 15A Liverpool Rd, Birkdale, Southport PR8 4AS",
+  "postcode": "PR8 4AS",
+  "lat": "53.6346969",
+  "lng": "-3.0130854",
+  "phone": "+44 7732 480778",
+  "email": "",
+  "website": "http://www.davidbeckhamdoyle.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:30 AM - 07:00 PM",
+    "Tuesday": "09:30 AM - 07:00 PM",
+    "Wednesday": "09:30 AM - 07:00 PM",
+    "Thursday": "09:30 AM - 07:00 PM",
+    "Friday": "09:30 AM - 07:00 PM",
+    "Saturday": "09:30 AM - 07:00 PM",
+    "Sunday": "09:30 AM - 07:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

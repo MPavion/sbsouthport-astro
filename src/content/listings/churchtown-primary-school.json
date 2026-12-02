@@ -1,0 +1,36 @@
+{
+  "name": "Churchtown Primary School",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "primary-school"
+  ],
+  "address": "St Cuthberts Rd, Southport PR9 7NN",
+  "postcode": "PR9 7NN",
+  "lat": "53.6617019",
+  "lng": "-2.9623021",
+  "phone": "+44 1704 508500",
+  "email": "",
+  "website": "http://www.churchtown.org.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

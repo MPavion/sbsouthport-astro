@@ -1,0 +1,36 @@
+{
+  "name": "M To Go",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "convenience-shop"
+  ],
+  "address": "Southport Railway Station, Southport PR8 1BE",
+  "postcode": "PR8 1BE",
+  "lat": "53.6467504",
+  "lng": "-3.0032417",
+  "phone": "",
+  "email": "",
+  "website": "https://merseyrail.org/plan-your-journey/at-the-station/mtogo.aspx",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Mavericks Bar Southport",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "671 Lord St, Southport PR9 0AW",
+  "postcode": "PR9 0AW",
+  "lat": "53.6521663",
+  "lng": "-2.9990241",
+  "phone": "+44 1704 334380",
+  "email": "",
+  "website": "http://www.mavericksbar.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 PM - 11:00 PM",
+    "Tuesday": "12:00 PM - 11:00 PM",
+    "Wednesday": "12:00 PM - 11:00 PM",
+    "Thursday": "12:00 PM - 11:00 PM",
+    "Friday": "12:00 PM - 12:00 AM",
+    "Saturday": "12:00 PM - 12:00 AM",
+    "Sunday": "12:00 PM - 11:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

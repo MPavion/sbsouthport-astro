@@ -1,0 +1,36 @@
+{
+  "name": "Moss Lane Entrance",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "wedding-venue"
+  ],
+  "address": "Moss Lane coach entrance to, Moss Ln, Southport PR9 7QS",
+  "postcode": "PR9 7QS",
+  "lat": "53.6543343",
+  "lng": "-2.9615554",
+  "phone": "",
+  "email": "",
+  "website": "http://meolshall.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

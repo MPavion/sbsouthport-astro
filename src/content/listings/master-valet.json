@@ -1,0 +1,36 @@
+{
+  "name": "Master Valet",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-detailing-service"
+  ],
+  "address": "Brickfield, Southport New Rd, Southport PR9 8DQ",
+  "postcode": "PR9 8DQ",
+  "lat": "53.6635",
+  "lng": "-2.882809",
+  "phone": "+44 1704 226122",
+  "email": "",
+  "website": "http://www.mastervaletltd.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

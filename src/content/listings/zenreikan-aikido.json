@@ -1,0 +1,36 @@
+{
+  "name": "Zenreikan Aikido",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "martial-arts-club"
+  ],
+  "address": "Beat Box Studio, Sussex Rd, Southport PR8 6DG",
+  "postcode": "PR8 6DG",
+  "lat": "53.6422726",
+  "lng": "-2.976422",
+  "phone": "+44 7980 745715",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "07:30 AM - 09:30 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "07:00 PM - 09:00 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

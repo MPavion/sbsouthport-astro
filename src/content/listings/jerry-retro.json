@@ -1,0 +1,36 @@
+{
+  "name": "Jerry Retro",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "vintage-clothing-shop"
+  ],
+  "address": "8 Liverpool Rd, Birkdale, Southport PR8 4AR",
+  "postcode": "PR8 4AR",
+  "lat": "53.6339144",
+  "lng": "-3.0138691",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 AM - 12:00 AM",
+    "Tuesday": "12:00 AM - 12:00 AM",
+    "Wednesday": "12:00 AM - 12:00 AM",
+    "Thursday": "12:00 AM - 12:00 AM",
+    "Friday": "12:00 AM - 12:00 AM",
+    "Saturday": "12:00 AM - 12:00 AM",
+    "Sunday": "12:00 AM - 12:00 AM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

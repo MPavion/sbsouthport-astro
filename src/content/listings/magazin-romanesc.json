@@ -1,0 +1,36 @@
+{
+  "name": "Magazin Romanesc",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "grocery-shop"
+  ],
+  "address": "Bold St, Southport PR9 0DD",
+  "postcode": "PR9 0DD",
+  "lat": "53.6510138",
+  "lng": "-3.003235",
+  "phone": "+44 7880 369530",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 09:00 PM",
+    "Tuesday": "09:00 AM - 09:00 PM",
+    "Wednesday": "09:00 AM - 09:00 PM",
+    "Thursday": "09:00 AM - 09:00 PM",
+    "Friday": "09:00 AM - 09:00 PM",
+    "Saturday": "09:00 AM - 09:00 PM",
+    "Sunday": "09:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

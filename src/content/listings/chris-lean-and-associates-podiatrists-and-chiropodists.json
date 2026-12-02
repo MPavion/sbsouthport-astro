@@ -1,0 +1,36 @@
+{
+  "name": "Chris Lean and Associates Podiatrists and Chiropodists",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "podiatrist"
+  ],
+  "address": "36a, 38 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6585682",
+  "lng": "-2.9643796",
+  "phone": "+44 1704 233358",
+  "email": "",
+  "website": "http://chrisleanandassociates.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

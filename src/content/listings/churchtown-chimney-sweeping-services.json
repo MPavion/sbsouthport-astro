@@ -1,0 +1,36 @@
+{
+  "name": "Churchtown Chimney Sweeping Services",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "chimney-sweep"
+  ],
+  "address": "14 Fisher Dr, Southport PR9 7DS",
+  "postcode": "PR9 7DS",
+  "lat": "53.6495259",
+  "lng": "-2.97544",
+  "phone": "+44 7745 067149",
+  "email": "",
+  "website": "https://churchtownchimneysweep.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 06:00 PM",
+    "Tuesday": "07:30 AM - 06:00 PM",
+    "Wednesday": "07:30 AM - 06:00 PM",
+    "Thursday": "07:30 AM - 06:00 PM",
+    "Friday": "07:30 AM - 06:00 PM",
+    "Saturday": "07:30 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

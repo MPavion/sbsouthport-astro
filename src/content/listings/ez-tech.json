@@ -1,0 +1,36 @@
+{
+  "name": "EZ Tech",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "computer-shop"
+  ],
+  "address": "93 Eastbank St, Southport PR8 1DG",
+  "postcode": "PR8 1DG",
+  "lat": "53.6445658",
+  "lng": "-3.003593",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "12:00 PM - 06:00 PM",
+    "Tuesday": "12:00 PM - 06:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "12:00 PM - 06:00 PM",
+    "Friday": "12:00 PM - 06:00 PM",
+    "Saturday": "12:00 PM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Kellens Kitchen",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "14 Upper Aughton Rd, Southport PR8 5NA",
+  "postcode": "PR8 5NA",
+  "lat": "53.6366299",
+  "lng": "-3.0093736",
+  "phone": "+44 1704 808200",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 02:00 PM",
+    "Tuesday": "08:00 AM - 02:00 PM",
+    "Wednesday": "08:00 AM - 02:00 PM",
+    "Thursday": "08:00 AM - 02:00 PM",
+    "Friday": "08:00 AM - 02:00 PM",
+    "Saturday": "08:00 AM - 01:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

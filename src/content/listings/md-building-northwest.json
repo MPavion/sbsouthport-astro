@@ -1,0 +1,36 @@
+{
+  "name": "MD Building Northwest",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "construction-company"
+  ],
+  "address": "18 Wright St, Southport PR9 0TL",
+  "postcode": "PR9 0TL",
+  "lat": "53.6479572",
+  "lng": "-3.0003114",
+  "phone": "+44 1772 970168",
+  "email": "",
+  "website": "https://mdbuild.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:30 AM - 08:00 PM",
+    "Tuesday": "07:30 AM - 08:00 PM",
+    "Wednesday": "07:30 AM - 08:00 PM",
+    "Thursday": "07:30 AM - 08:00 PM",
+    "Friday": "07:30 AM - 08:00 PM",
+    "Saturday": "07:30 AM - 12:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

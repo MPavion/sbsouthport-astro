@@ -1,0 +1,36 @@
+{
+  "name": "Mel Chandler PT",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "personal-trainer"
+  ],
+  "address": "Unit 1, Rosehill Business Park, Southport PR9 0SH",
+  "postcode": "PR9 0SH",
+  "lat": "53.6438259",
+  "lng": "-2.988947",
+  "phone": "+44 7388 330382",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

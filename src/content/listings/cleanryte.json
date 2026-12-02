@@ -1,0 +1,36 @@
+{
+  "name": "CleanRyte",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cleaning-service"
+  ],
+  "address": "80 Lexton Dr, Southport PR9 8QW",
+  "postcode": "PR9 8QW",
+  "lat": "53.6671854",
+  "lng": "-2.9550966",
+  "phone": "+44 7547 273461",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "07:00 AM - 10:00 PM",
+    "Tuesday": "07:00 AM - 10:00 PM",
+    "Wednesday": "07:00 AM - 10:00 PM",
+    "Thursday": "07:00 AM - 10:00 PM",
+    "Friday": "07:00 AM - 10:00 PM",
+    "Saturday": "07:00 AM - 10:00 PM",
+    "Sunday": "07:00 AM - 10:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

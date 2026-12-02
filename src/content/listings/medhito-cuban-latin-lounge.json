@@ -1,0 +1,36 @@
+{
+  "name": "Medhito Cuban Latin Lounge",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "11-15 Coronation Walk, Southport PR8 1RD",
+  "postcode": "PR8 1RD",
+  "lat": "53.6462523",
+  "lng": "-3.0110616",
+  "phone": "+44 7429 137107",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "24 hours open",
+    "Thursday": "08:00 PM - 12:30 AM",
+    "Friday": "08:00 PM - 12:30 AM",
+    "Saturday": "08:00 PM - 12:00 AM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

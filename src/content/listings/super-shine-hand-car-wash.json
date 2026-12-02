@@ -1,0 +1,36 @@
+{
+  "name": "Super shine hand car wash",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "car-wash"
+  ],
+  "address": "Southport New Rd, Banks, Southport PR9 8DQ",
+  "postcode": "PR9 8DQ",
+  "lat": "53.6757172",
+  "lng": "-2.935543",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 06:00 PM",
+    "Tuesday": "08:00 AM - 06:00 PM",
+    "Wednesday": "08:00 AM - 06:00 PM",
+    "Thursday": "08:00 AM - 06:00 PM",
+    "Friday": "08:00 AM - 06:00 PM",
+    "Saturday": "08:00 AM - 06:00 PM",
+    "Sunday": "08:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

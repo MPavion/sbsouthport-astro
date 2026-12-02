@@ -1,0 +1,36 @@
+{
+  "name": "Pro Fashion Boutique",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-shop"
+  ],
+  "address": "22Union Street, Southport PR9 0QE",
+  "postcode": "PR9 0QE",
+  "lat": "53.6504535",
+  "lng": "-2.9992214",
+  "phone": "+44 1704 607604",
+  "email": "",
+  "website": "https://profashionboutique.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 05:00 PM",
+    "Wednesday": "24 hours open",
+    "Thursday": "10:00 AM - 07:00 PM",
+    "Friday": "10:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

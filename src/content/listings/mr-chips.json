@@ -1,0 +1,36 @@
+{
+  "name": "Mr Chips",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "fish-and-chips-takeaway"
+  ],
+  "address": "5 Preston New Rd, Southport PR9 8PB",
+  "postcode": "PR9 8PB",
+  "lat": "53.6626297",
+  "lng": "-2.9654449",
+  "phone": "+44 1704 224532",
+  "email": "",
+  "website": "https://facebook.com/mrchipSport/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "11:30 AM - 02:00 PM",
+    "Tuesday": "11:30 AM - 02:00 PM",
+    "Wednesday": "11:30 AM - 02:00 PM",
+    "Thursday": "11:30 AM - 02:00 PM",
+    "Friday": "11:30 AM - 02:00 PM",
+    "Saturday": "11:30 AM - 02:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

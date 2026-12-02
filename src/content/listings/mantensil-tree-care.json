@@ -1,0 +1,36 @@
+{
+  "name": "Mantensil Tree Care",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "arborist-service"
+  ],
+  "address": "Park Cres, Southport PR9 9JN",
+  "postcode": "PR9 9JN",
+  "lat": "53.6553248",
+  "lng": "-2.985587",
+  "phone": "+44 7546 491260",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 09:00 PM",
+    "Tuesday": "08:00 AM - 09:00 PM",
+    "Wednesday": "08:00 AM - 09:00 PM",
+    "Thursday": "08:00 AM - 09:00 PM",
+    "Friday": "08:00 AM - 09:00 PM",
+    "Saturday": "08:00 AM - 09:00 PM",
+    "Sunday": "08:00 AM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

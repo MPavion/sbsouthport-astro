@@ -1,0 +1,36 @@
+{
+  "name": "Cake Corner",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bakery"
+  ],
+  "address": "5, Crown Buildings, Liverpool Rd, Southport PR8 3BY",
+  "postcode": "PR8 3BY",
+  "lat": "53.6172722",
+  "lng": "-3.0160002",
+  "phone": "+44 7715 385975",
+  "email": "",
+  "website": "https://facebook.com/cakecorner.southport",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "24 hours open",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 05:00 PM",
+    "Friday": "09:00 AM - 05:00 PM",
+    "Saturday": "09:00 AM - 05:00 PM",
+    "Sunday": "11:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

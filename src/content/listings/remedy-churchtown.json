@@ -1,0 +1,36 @@
+{
+  "name": "Remedy Churchtown",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "coffee-shops"
+  ],
+  "address": "33 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6587446",
+  "lng": "-2.9646778",
+  "phone": "+44 1704 213573",
+  "email": "",
+  "website": "http://www.remedysouthport.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 05:00 PM",
+    "Tuesday": "09:00 AM - 05:00 PM",
+    "Wednesday": "09:00 AM - 05:00 PM",
+    "Thursday": "09:00 AM - 11:00 PM",
+    "Friday": "09:00 AM - 11:30 PM",
+    "Saturday": "09:00 AM - 11:30 PM",
+    "Sunday": "09:00 AM - 07:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

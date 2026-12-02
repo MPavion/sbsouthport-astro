@@ -1,0 +1,36 @@
+{
+  "name": "Ian Thompson Removals & Storage",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "moving-and-storage-service"
+  ],
+  "address": "6 Uldale Cl, Southport PR8 3TF",
+  "postcode": "PR8 3TF",
+  "lat": "53.59516",
+  "lng": "-3.0447392",
+  "phone": "+44 1704 572729",
+  "email": "",
+  "website": "http://www.ianthompsonremovals.com/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 AM - 06:00 PM",
+    "Thursday": "09:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "09:00 AM - 06:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

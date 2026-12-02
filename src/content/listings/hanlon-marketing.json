@@ -1,0 +1,36 @@
+{
+  "name": "Hanlon Marketing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "marketing-consultant"
+  ],
+  "address": "Pilkington Rd, Southport PR8 6PD",
+  "postcode": "PR8 6PD",
+  "lat": "53.6416837",
+  "lng": "-2.9847749",
+  "phone": "+44 7897 144593",
+  "email": "",
+  "website": "http://hanlon-marketing.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:30 AM - 04:30 PM",
+    "Tuesday": "08:30 AM - 04:30 PM",
+    "Wednesday": "08:30 AM - 04:30 PM",
+    "Thursday": "08:30 AM - 04:30 PM",
+    "Friday": "24 hours open",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

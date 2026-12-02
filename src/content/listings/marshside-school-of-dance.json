@@ -1,0 +1,36 @@
+{
+  "name": "Marshside School of Dance",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "dance-school"
+  ],
+  "address": "63a Shellfield Rd, Southport PR9 9UL",
+  "postcode": "PR9 9UL",
+  "lat": "53.6691675",
+  "lng": "-2.9655227",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

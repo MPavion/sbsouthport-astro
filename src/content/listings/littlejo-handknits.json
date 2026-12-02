@@ -1,0 +1,36 @@
+{
+  "name": "Littlejo handknits",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-manufacturer"
+  ],
+  "address": "53 Leyland Rd, Southport PR9 9JG",
+  "postcode": "PR9 9JG",
+  "lat": "53.6531109",
+  "lng": "-2.990179",
+  "phone": "+44 7981 475199",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

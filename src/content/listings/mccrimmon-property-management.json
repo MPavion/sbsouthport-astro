@@ -1,0 +1,36 @@
+{
+  "name": "McCrimmon Property Management.",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "property-management-company"
+  ],
+  "address": "Banastre Rd, Southport PR8 5BG",
+  "postcode": "PR8 5BG",
+  "lat": "53.6372608",
+  "lng": "-3.0064494",
+  "phone": "+44 7713 930786",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "09:00 AM - 06:00 PM",
+    "Tuesday": "09:00 AM - 06:00 PM",
+    "Wednesday": "09:00 PM - 12:00 AM",
+    "Thursday": "12:00 AM - 06:00 PM",
+    "Friday": "09:00 AM - 06:00 PM",
+    "Saturday": "24 hours open",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

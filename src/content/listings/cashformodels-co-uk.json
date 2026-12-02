@@ -1,0 +1,36 @@
+{
+  "name": "Cashformodels.co.uk",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "model-shop"
+  ],
+  "address": "182 Gravel Ln, Southport PR9 8BX",
+  "postcode": "PR9 8BX",
+  "lat": "53.6684584",
+  "lng": "-2.919908",
+  "phone": "+44 1704 822993",
+  "email": "",
+  "website": "https://webuymodels.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 07:00 PM",
+    "Tuesday": "08:00 AM - 07:00 PM",
+    "Wednesday": "08:00 AM - 07:00 PM",
+    "Thursday": "08:00 AM - 07:00 PM",
+    "Friday": "08:00 AM - 07:00 PM",
+    "Saturday": "08:00 AM - 07:00 PM",
+    "Sunday": "08:00 AM - 07:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

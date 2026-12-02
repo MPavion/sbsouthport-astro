@@ -1,0 +1,36 @@
+{
+  "name": "Love Photography",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "photographer"
+  ],
+  "address": "84-86 Botanic Rd, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6594458",
+  "lng": "-2.9626696",
+  "phone": "+44 7880 745593",
+  "email": "",
+  "website": "http://www.lovephotographybylana.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

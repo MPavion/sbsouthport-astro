@@ -1,0 +1,36 @@
+{
+  "name": "Ripleys Café",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cafes"
+  ],
+  "address": "14 Post Office Ave, Southport PR9 0US",
+  "postcode": "PR9 0US",
+  "lat": "53.6486592",
+  "lng": "-3.0027956",
+  "phone": "+44 1704 543007",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

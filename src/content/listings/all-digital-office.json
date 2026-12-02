@@ -1,0 +1,36 @@
+{
+  "name": "All Digital Office",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "business-centre"
+  ],
+  "address": "6 St Lukes Buildings, Hart St, Southport PR8 6BP",
+  "postcode": "PR8 6BP",
+  "lat": "53.6435764",
+  "lng": "-2.9879532",
+  "phone": "+44 7471 069635",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

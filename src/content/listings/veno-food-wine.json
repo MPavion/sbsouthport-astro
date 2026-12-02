@@ -1,0 +1,36 @@
+{
+  "name": "Veno Food & Wine",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "store"
+  ],
+  "address": "Crossens Off Licence, 64 Rufford Rd, Southport PR9 8LD",
+  "postcode": "PR9 8LD",
+  "lat": "53.6683588",
+  "lng": "-2.9487148",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

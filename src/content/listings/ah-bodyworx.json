@@ -1,0 +1,36 @@
+{
+  "name": "AH Bodyworx",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "vehicle-body-shop"
+  ],
+  "address": "Unit 4, George Business Park, Cemetery Rd, Southport PR8 5EF",
+  "postcode": "PR8 5EF",
+  "lat": "53.6362108",
+  "lng": "-2.9989595",
+  "phone": "+44 7715 028167",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "08:00 AM - 08:00 PM",
+    "Tuesday": "08:00 AM - 08:00 PM",
+    "Wednesday": "08:00 AM - 08:00 PM",
+    "Thursday": "08:00 AM - 08:00 PM",
+    "Friday": "08:00 AM - 08:00 PM",
+    "Saturday": "08:00 AM - 05:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

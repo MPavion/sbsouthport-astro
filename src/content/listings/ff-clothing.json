@@ -1,0 +1,36 @@
+{
+  "name": "FF Clothing",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "clothing-shop"
+  ],
+  "address": "Town Lane Kew, Southport PR8 5JH",
+  "postcode": "PR8 5JH",
+  "lat": "53.6315414",
+  "lng": "-2.9716727",
+  "phone": "+44 345 677 9628",
+  "email": "",
+  "website": "https://tesco.com/store-locator/southport/town-lane/f-f-clothing?sc_cmp=ref*yg*stc*3193",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "06:00 AM - 12:00 AM",
+    "Tuesday": "06:00 AM - 12:00 AM",
+    "Wednesday": "06:00 AM - 12:00 AM",
+    "Thursday": "06:00 AM - 12:00 AM",
+    "Friday": "06:00 AM - 12:00 AM",
+    "Saturday": "06:00 AM - 12:00 AM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

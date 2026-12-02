@@ -1,0 +1,36 @@
+{
+  "name": "Ollys Pizza",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "pizza-delivery"
+  ],
+  "address": "29 Linaker St, PR86RP PR8 6RP",
+  "postcode": "PR8 6RP",
+  "lat": "53.6403246",
+  "lng": "-2.9999598",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Bains Mini Mart",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "indian-grocery-shop"
+  ],
+  "address": "73 London St, Southport PR9 0TX",
+  "postcode": "PR9 0TX",
+  "lat": "53.6463437",
+  "lng": "-3.0002548",
+  "phone": "+44 7804 586296",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "11:00 AM - 06:00 PM",
+    "Wednesday": "11:00 AM - 06:00 PM",
+    "Thursday": "11:00 AM - 06:00 PM",
+    "Friday": "11:00 AM - 06:00 PM",
+    "Saturday": "11:00 AM - 07:00 PM",
+    "Sunday": "11:00 AM - 06:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

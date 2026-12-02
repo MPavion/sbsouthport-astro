@@ -1,0 +1,84 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { liveListings, categoryMap, DAYS, telHref, hostOf } from '../../../lib/data';
+export async function getStaticPaths() {
+  const listings = await liveListings();
+  return listings.map((l) => ({ params: { slug: l.id }, props: { listing: l } }));
+}
+const { listing } = Astro.props;
+const d = listing.data;
+const cats = await categoryMap();
+const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map((c) => ({ id: c, name: cats.get(c)!.data.name }));
+const hours = d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
+const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
+const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
+const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in Southport.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: d.name,
+  ...(d.address && { address: { '@type': 'PostalAddress', streetAddress: d.address, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
+  ...(d.phone && { telephone: d.phone }),
+  ...(d.website && !isCompaniesHouse && { url: d.website }),
+  ...(d.lat && d.lng && { geo: { '@type': 'GeoCoordinates', latitude: Number(d.lat), longitude: Number(d.lng) } }),
+};
+---
+<Base title={`${d.name}, Southport`} description={desc.slice(0, 160)} jsonld={jsonld}>
+  <div class="wrap" data-pagefind-body>
+    <div class="breadcrumb" data-pagefind-ignore>
+      <a href="/">Home</a> ›
+      {catList[0] ? <a href={`/listing-category/${catList[0].id}/`}>{catList[0].name}</a> : <a href="/categories/">Categories</a>}
+    </div>
+    <h1 data-pagefind-meta="title">{d.name}</h1>
+    {d.tagline && <p class="muted">{d.tagline}</p>}
+    <div class="chips" style="margin:12px 0 20px">
+      {catList.map((c) => <a class="chip" href={`/listing-category/${c.id}/`} data-pagefind-filter="category">{c.name}</a>)}
+    </div>
+    <div class="detail">
+      <div>
+        {d.image && <img src={d.image} alt={d.name} style="border-radius:10px;margin-bottom:16px" loading="lazy" />}
+        {d.description && <p>{d.description}</p>}
+        {d.lat && d.lng && (
+          <>
+            <div id="map" class="map" data-lat={d.lat} data-lng={d.lng} data-name={d.name}></div>
+            <p class="muted" style="font-size:.85rem"><a href={`https://www.google.com/maps/dir/?api=1&destination=${d.lat},${d.lng}`} rel="nofollow">Get directions</a></p>
+          </>
+        )}
+        <div class="notice" style="margin-top:20px" data-pagefind-ignore>
+          <strong>Is this your business?</strong> <a href={`/claim/?listing=${encodeURIComponent(d.name)}`}>Claim this free listing</a> to update your details, add a photo and opening hours.
+        </div>
+      </div>
+      <aside class="card">
+        <dl class="info">
+          {d.address && <><dt>Address</dt><dd>{d.address}</dd></>}
+          {d.phone && <><dt>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
+          {d.website && !isCompaniesHouse && <><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
+          {d.companyNumber && <><dt>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}
+          {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
+          {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
+        </dl>
+        {hours && (
+          <>
+            <h3 style="margin:18px 0 6px;font-size:1rem">Opening hours</h3>
+            <table class="hours">{DAYS.map((day) => hours[day] && <tr><td>{day}</td><td>{hours[day]}</td></tr>)}</table>
+          </>
+        )}
+      </aside>
+    </div>
+  </div>
+  {d.lat && d.lng && (
+    <Fragment slot="head">
+      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+      <script is:inline>
+        addEventListener('load', () => {
+          const el = document.getElementById('map'); if (!el || !window.L) return;
+          const ll = [Number(el.dataset.lat), Number(el.dataset.lng)];
+          const m = L.map(el, { scrollWheelZoom: false }).setView(ll, 16);
+          L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(m);
+          L.marker(ll).addTo(m).bindPopup(el.dataset.name);
+        });
+      </script>
+    </Fragment>
+  )}
+</Base>

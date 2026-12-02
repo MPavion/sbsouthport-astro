@@ -1,0 +1,36 @@
+{
+  "name": "Kalash Divine Indian",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "1 - 5 Lord St, Southport PR8 1RP",
+  "postcode": "PR8 1RP",
+  "lat": "53.6445759",
+  "lng": "-3.0128994",
+  "phone": "+44 1704 548777",
+  "email": "",
+  "website": "https://kalash.co.uk/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "05:00 PM - 10:00 PM",
+    "Wednesday": "05:00 PM - 10:00 PM",
+    "Thursday": "05:00 PM - 10:00 PM",
+    "Friday": "05:00 PM - 10:00 PM",
+    "Saturday": "05:00 PM - 10:00 PM",
+    "Sunday": "05:00 PM - 09:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}

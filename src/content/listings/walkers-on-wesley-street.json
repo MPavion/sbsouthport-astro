@@ -1,0 +1,36 @@
+{
+  "name": "Walkers on Wesley Street",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "cafes"
+  ],
+  "address": "1 Wesley St, Southport PR8 1BN",
+  "postcode": "PR8 1BN",
+  "lat": "53.6452612",
+  "lng": "-3.004543",
+  "phone": "+44 1704 461959",
+  "email": "",
+  "website": "https://facebook.com/walkersonwesleystreet1/",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "24 hours open",
+    "Tuesday": "09:00 AM - 04:00 PM",
+    "Wednesday": "09:00 AM - 04:00 PM",
+    "Thursday": "09:00 AM - 04:00 PM",
+    "Friday": "09:00 AM - 04:00 PM",
+    "Saturday": "09:00 AM - 04:00 PM",
+    "Sunday": "24 hours open"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "import-2024",
+  "lastChecked": "2024-08-30"
+}
