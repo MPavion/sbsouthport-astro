@@ -14,6 +14,12 @@ Every save goes live automatically in about 3 minutes.
 
 **Monthly refresh.** On the 1st of each month an automatic job checks Companies House. It marks dissolved companies as Closed and adds new Southport companies as Hidden listings. It then opens a pull request on GitHub. Review the new listings in the admin, then merge the pull request to publish.
 
+**Monthly enrichment.** On the 8th of each month a second job checks up to 800 listings, the ones checked longest ago first. For each it checks the website still works, finds a contact email and social profiles on the business's own website, matches it to Companies House to record its organisation type, and checks the email's domain accepts mail. It opens a pull request listing anything that needs a look (dead websites, dissolved companies). It also produces `outreach.csv` (under the job's Artifacts) for import into Martin's Leads:
+- `full-campaign`: incorporated businesses (company, LLP, CIC, co-op, charitable company). These can receive the full email campaign.
+- `listing-check`: sole traders, partnerships and businesses not found at Companies House. These get one email asking them to check their free listing: no offers, with an opt-out.
+
+To run it now: GitHub → Actions → Enrich listings → Run workflow.
+
 **Forms.** The Add your business, Claim and Contact forms send each submission to the webhook in `LEAD_WEBHOOK_URL`, for example an n8n or Zapier webhook that emails you and adds a row to a sheet.
 
 ## How it's built
@@ -27,6 +33,7 @@ Every save goes live automatically in about 3 minutes.
 | Styles | `src/styles/global.css` |
 | Admin panel setup | `keystatic.config.ts` |
 | Old WordPress URL redirects | `public/_redirects` |
+| Monthly enrichment and outreach export | `scripts/enrich_listings.mjs`, `scripts/export_outreach.mjs`, `.github/workflows/enrich-listings.yml` |
 | Monthly Companies House refresh | `scripts/refresh_companies_house.mjs`, `.github/workflows/refresh-listings.yml` |
 
 Search uses [Pagefind](https://pagefind.app) (built at deploy time). Maps use Leaflet and OpenStreetMap tiles.
@@ -48,7 +55,7 @@ npm run build      # static site + search index in dist/
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.
 
-For the monthly refresh, add a free Companies House API key as the repository secret `COMPANIES_HOUSE_API_KEY`. Then, under Settings → Actions → General, tick "Allow GitHub Actions to create and approve pull requests".
+For the monthly refresh and enrichment, add a free Companies House API key as the repository secret `COMPANIES_HOUSE_API_KEY`. Optionally add `REOON_API_KEY` or `ZEROBOUNCE_API_KEY` to check each email mailbox, not just its domain. Then, under Settings → Actions → General, tick "Allow GitHub Actions to create and approve pull requests".
 
 ## Data notes
 

@@ -1,0 +1,107 @@
+// Pure helpers for listing enrichment (no network), so they can be tested.
+
+/** Sites that list businesses but are not the business's own website. */
+export const NOT_OWN_SITE = [
+  'company-information.service.gov.uk', 'companieshouse.gov.uk', 'gov.uk', 'linkedin.com', 'facebook.com',
+  'instagram.com', 'twitter.com', 'x.com', 'yell.com', 'endole.co.uk', 'opencorporates.com', 'yelp.co.uk',
+  'tripadvisor.co.uk', 'tripadvisor.com', 'youtube.com', 'wikipedia.org', 'trustpilot.com', 'google.com',
+  'business.site', 'checkatrade.com', 'mybuilder.com', 'ratedpeople.com', 'bark.com', 'freeindex.co.uk',
+];
+
+/** Companies House company types that may be cold emailed (PECR: incorporated bodies). */
+export const CH_TYPES = {
+  company: ['ltd', 'llp', 'plc', 'private-limited-guarant-nsc', 'private-limited-guarant-nsc-limited-exemption',
+    'private-limited-shares-section-30-exemption'],
+  charity: ['charitable-incorporated-organisation', 'scottish-charitable-incorporated-organisation'],
+  coop: ['registered-society-non-jurisdictional', 'industrial-and-provident-society'],
+};
+
+export function organisationTypeFor(chType, name = '', subtype = null) {
+  if (subtype === 'community-interest-company' || /\b(CIC|community interest company)\b/i.test(name)) return 'cic';
+  for (const [org, types] of Object.entries(CH_TYPES)) if (types.includes(chType)) return org;
+  return null;
+}
+
+export function hostOf(url) {
+  try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return null; }
+}
+
+export function isOwnSite(url) {
+  const h = hostOf(url);
+  return !!h && !NOT_OWN_SITE.some((d) => h === d || h.endsWith('.' + d));
+}
+
+/** "TRUE POT LIMITED" and "True Pot Ltd" compare equal. */
+export function normaliseName(name) {
+  return String(name).toLowerCase().replace(/&/g, 'and')
+    .replace(/\b(limited|ltd|llp|plc|cic|the|uk)\b/g, '').replace(/[^a-z0-9]/g, '');
+}
+
+const JUNK_EMAIL = /(example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|@sentry|\.(png|jpe?g|gif|webp|svg|css|js)$|^(noreply|no-reply|donotreply)@)/i;
+const EMAIL_RE = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}/gi;
+
+/** Emails on a page: mailto links first, then any visible addresses (incl. simple "[at]" obfuscation). */
+export function emailsFromHtml(html) {
+  const out = new Set();
+  for (const m of html.matchAll(/href=["']mailto:([^"'?#]+)/gi)) out.add(decodeURIComponent(m[1]).trim().toLowerCase());
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/\s*(\[at\]|\(at\)|\sat\s)\s*/gi, (m) => (/at/i.test(m) && /[\[(]/.test(m) ? '@' : m))
+    .replace(/\s*(\[dot\]|\(dot\))\s*/gi, '.');
+  for (const m of text.matchAll(EMAIL_RE)) out.add(m[0].toLowerCase().replace(/\.$/, ''));
+  return [...out].filter((e) => !JUNK_EMAIL.test(e) && e.length < 80);
+}
+
+/** Pick the best address: same domain as the website first, then a role address (info@, hello@...), then any. */
+export function bestEmail(emails, website) {
+  if (!emails.length) return null;
+  const host = hostOf(website ?? '') ?? '';
+  const domain = host.split('.').slice(-3).join('.');
+  const sameDomain = emails.filter((e) => host && (e.endsWith('@' + host) || e.split('@')[1].endsWith(domain)));
+  const pool = sameDomain.length ? sameDomain : emails;
+  const role = pool.find((e) => /^(info|hello|enquiries|enquiry|contact|office|admin|sales|bookings?|reception)@/.test(e));
+  return role ?? pool[0];
+}
+
+const SOCIAL = {
+  facebook: /^https?:\/\/(www\.|m\.)?facebook\.com\/(?!sharer|share|dialog|plugins|tr\b)[^"'\s<>]+/i,
+  instagram: /^https?:\/\/(www\.)?instagram\.com\/(?!p\/|explore)[^"'\s<>]+/i,
+  twitter: /^https?:\/\/(www\.)?(twitter|x)\.com\/(?!intent|share|home)[^"'\s<>]+/i,
+  linkedin: /^https?:\/\/(\w+\.)?linkedin\.com\/(company|in)\/[^"'\s<>]+/i,
+  youtube: /^https?:\/\/(www\.)?youtube\.com\/(channel|c|user|@)[^"'\s<>]*/i,
+};
+
+export function socialsFromHtml(html) {
+  const found = {};
+  for (const m of html.matchAll(/href=["'](https?:\/\/[^"']+)["']/gi)) {
+    for (const [k, re] of Object.entries(SOCIAL)) if (!found[k] && re.test(m[1])) found[k] = m[1].replace(/[?#].*$/, '');
+  }
+  return found;
+}
+
+/** Same-site links that probably hold contact details. */
+export function contactLinks(html, base) {
+  const out = new Set();
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    const label = (m[1] + ' ' + m[2].replace(/<[^>]+>/g, '')).toLowerCase();
+    if (!/contact|get in touch|about|find us|enquir/.test(label)) continue;
+    try {
+      const u = new URL(m[1], base);
+      if (hostOf(u.href) === hostOf(base) && /^https?:$/.test(u.protocol)) out.add(u.href.split('#')[0]);
+    } catch {}
+  }
+  return [...out].slice(0, 3);
+}
+
+/** Blocks private and local addresses, so a listing's website can't point the job at internal hosts. */
+export function isPublicHttpUrl(url) {
+  try {
+    const u = new URL(url);
+    if (!/^https?:$/.test(u.protocol)) return false;
+    const h = u.hostname;
+    if (h === 'localhost' || h.endsWith('.local') || h.endsWith('.internal')) return false;
+    if (/^(127\.|10\.|192\.168\.|169\.254\.|0\.|172\.(1[6-9]|2\d|3[01])\.)/.test(h) || h.includes(':')) return false;
+    return h.includes('.');
+  } catch { return false; }
+}
+
+export const PARKED = /domain (is )?for sale|buy this domain|this domain (may be|is) for sale|parked free|godaddy\.com\/domainsearch|sedoparking|hugedomains/i;

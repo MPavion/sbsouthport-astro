@@ -7,7 +7,9 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
-    "import:wp": "node scripts/import-wp.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "enrich": "node scripts/enrich_listings.mjs",
+    "export:outreach": "node scripts/export_outreach.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^12.6.13",

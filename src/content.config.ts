@@ -30,6 +30,11 @@ const listings = defineCollection({
     featured: z.boolean().default(false),
     source: opt,
     lastChecked: opt,
+    organisationType: opt,
+    emailSource: opt,
+    emailStatus: opt,
+    websiteStatus: opt,
+    enrichedAt: opt,
   }),
 });
 

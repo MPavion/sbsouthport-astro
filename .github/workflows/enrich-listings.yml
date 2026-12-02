@@ -1,0 +1,41 @@
+name: Enrich listings
+on:
+  schedule:
+    - cron: '0 6 8 * *' # 06:00 UTC on the 8th of each month (a week after the Companies House refresh)
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: How many listings to check this run
+        default: '800'
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: node scripts/enrich_listings.mjs
+        env:
+          ENRICH_LIMIT: ${{ inputs.limit || '800' }}
+          COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY }}
+          REOON_API_KEY: ${{ secrets.REOON_API_KEY }}
+          ZEROBOUNCE_API_KEY: ${{ secrets.ZEROBOUNCE_API_KEY }}
+      - run: node scripts/export_outreach.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: outreach-csv
+          path: outreach.csv
+          retention-days: 30
+      - run: rm outreach.csv
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/enrich-listings
+          title: Listing enrichment
+          commit-message: Enrich listings (emails, websites, Companies House)
+          body-path: enrich-summary.md
+          add-paths: src/content/listings

@@ -84,6 +84,14 @@ export default config({
           defaultValue: 'admin',
         }),
         lastChecked: fields.date({ label: 'Last checked' }),
+        organisationType: fields.text({
+          label: 'Organisation type (filled in automatically)',
+          description: 'company, cic, coop or charity = incorporated (full email campaign allowed). not-found = probably a sole trader or partnership (listing check email only).',
+        }),
+        emailSource: fields.text({ label: 'Where the email came from' }),
+        emailStatus: fields.text({ label: 'Email check', description: 'valid, risky, domain-ok, invalid or unknown' }),
+        websiteStatus: fields.text({ label: 'Website check', description: 'ok, dead or parked' }),
+        enrichedAt: fields.date({ label: 'Last enriched' }),
       },
     }),
     categories: collection({
