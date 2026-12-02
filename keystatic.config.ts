@@ -1,4 +1,4 @@
-import { config, collection, fields } from '@keystatic/core';
+import { config, collection, singleton, fields } from '@keystatic/core';
 import site from './site.config.json';
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
@@ -13,9 +13,50 @@ export default config({
   ui: {
     brand: { name: site.siteName },
     navigation: {
+      Settings: ['settings'],
       Directory: ['listings', 'categories'],
       News: ['posts'],
     },
+  },
+  singletons: {
+    // The town settings: everything that makes this copy of the directory about one place.
+    // Saved to site.config.json. Changing them rebuilds the site.
+    settings: singleton({
+      label: 'Site settings',
+      path: 'site.config',
+      format: { data: 'json' },
+      schema: {
+        siteName: fields.text({ label: 'Site name', description: 'e.g. SB Southport', validation: { isRequired: true } }),
+        logoFirst: fields.text({ label: 'Logo, first part', description: 'e.g. SB' }),
+        logoSecond: fields.text({ label: 'Logo, second part (shown in the highlight colour)', description: 'e.g. Southport' }),
+        town: fields.text({ label: 'Town', description: 'Used in page titles, e.g. "Plumbers in Southport"', validation: { isRequired: true } }),
+        siteUrl: fields.url({ label: 'Website address', description: 'With https:// and no slash at the end', validation: { isRequired: true } }),
+        githubRepo: fields.text({ label: 'GitHub repository (owner/name)', description: 'Where this site lives, e.g. MPavion/sbsouthport-astro. Only change this if the repository moves.' }),
+        postcodeDistricts: fields.array(fields.text({ label: 'Postcode district' }), {
+          label: 'Local postcode districts', description: 'e.g. PR8 and PR9. New companies are only added if their address is in one of these.', itemLabel: (p) => p.value,
+        }),
+        companiesHouseLocations: fields.array(fields.text({ label: 'Place name' }), {
+          label: 'Companies House search places', description: 'Town names to search for new companies, e.g. southport', itemLabel: (p) => p.value,
+        }),
+        map: fields.object({
+          lat: fields.number({ label: 'Map centre latitude', step: 0.0001 }),
+          lng: fields.number({ label: 'Map centre longitude', step: 0.0001 }),
+          zoom: fields.integer({ label: 'Map zoom (12 = whole town, 15 = streets)', defaultValue: 13 }),
+        }, { label: 'Map' }),
+        colours: fields.object({
+          primary: fields.text({ label: 'Main colour (header)', description: 'Hex code, e.g. #1a748e' }),
+          primaryDark: fields.text({ label: 'Dark version of the main colour' }),
+          highlight: fields.text({ label: 'Highlight colour (second part of logo)' }),
+          button: fields.text({ label: 'Button colour' }),
+        }, { label: 'Colours' }),
+        operator: fields.object({
+          name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy' }),
+          address: fields.text({ label: 'Its address' }),
+          email: fields.text({ label: 'Contact email' }),
+        }, { label: 'Owner details' }),
+        marketingOptInText: fields.text({ label: 'Marketing tick-box wording on forms', multiline: true }),
+      },
+    }),
   },
   collections: {
     listings: collection({

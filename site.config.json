@@ -1,15 +1,32 @@
 {
-  "_help": "Everything that makes this directory about one town. To launch another town, copy the repo and change this file (see LAUNCH-A-NEW-TOWN.md).",
   "siteName": "SB Southport",
   "logoFirst": "SB",
   "logoSecond": "Southport",
   "town": "Southport",
   "siteUrl": "https://sbsouthport.com",
   "githubRepo": "MPavion/sbsouthport-astro",
-  "postcodeDistricts": ["PR8", "PR9"],
-  "companiesHouseLocations": ["southport"],
-  "map": { "lat": 53.6452, "lng": -3.0055, "zoom": 13 },
-  "colours": { "primary": "#1a748e", "primaryDark": "#135a6e", "highlight": "#55c4d7", "button": "#d38e31" },
-  "operator": { "name": "[OPERATOR NAME]", "address": "[ADDRESS]", "email": "[EMAIL]" },
+  "postcodeDistricts": [
+    "PR8",
+    "PR9"
+  ],
+  "companiesHouseLocations": [
+    "southport"
+  ],
+  "map": {
+    "lat": 53.6452,
+    "lng": -3.0055,
+    "zoom": 13
+  },
+  "colours": {
+    "primary": "#1a748e",
+    "primaryDark": "#135a6e",
+    "highlight": "#55c4d7",
+    "button": "#d38e31"
+  },
+  "operator": {
+    "name": "[OPERATOR NAME]",
+    "address": "[ADDRESS]",
+    "email": "[EMAIL]"
+  },
   "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time."
 }

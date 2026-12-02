@@ -1,0 +1,85 @@
+---
+// Setup wizard: a checklist a new owner works through once. Server-rendered so it can see which
+// Cloudflare settings exist (only yes/no, never the values). GitHub secrets can't be read from here,
+// so those steps link to the right GitHub pages instead.
+import Base from '../../layouts/Base.astro';
+import { site } from '../../lib/site';
+export const prerender = false;
+
+const env = { ...(import.meta.env ?? {}), ...((Astro.locals as any).runtime?.env ?? {}) } as Record<string, string | undefined>;
+const has = (k: string) => !!env[k];
+const repo = `https://github.com/${site.githubRepo}`;
+const placeholders = [site.operator.name, site.operator.address, site.operator.email].some((v) => !v || v.startsWith('['));
+
+type Step = { title: string; done: boolean | null; body: string; links: [string, string][] };
+const steps: Step[] = [
+  {
+    title: 'Town and owner details',
+    done: !placeholders,
+    body: `Site name, town, web address, postcodes, colours and your business details for the privacy policy. Currently: <b>${site.siteName}</b> (${site.town}).`,
+    links: [['Open Site settings', '/keystatic/singleton/settings']],
+  },
+  {
+    title: 'Admin sign-in (Keystatic with GitHub)',
+    done: has('KEYSTATIC_GITHUB_CLIENT_ID') && has('KEYSTATIC_GITHUB_CLIENT_SECRET') && has('KEYSTATIC_SECRET'),
+    body: 'Lets you edit the site at /keystatic. Run the site once on a computer (npm run dev), open /keystatic and follow "Connect GitHub". It creates a GitHub App and gives you four values. Add them in Cloudflare under Settings → Variables and secrets: KEYSTATIC_GITHUB_CLIENT_ID, KEYSTATIC_GITHUB_CLIENT_SECRET, KEYSTATIC_SECRET and PUBLIC_KEYSTATIC_GITHUB_APP_SLUG.',
+    links: [['Keystatic GitHub guide', 'https://keystatic.com/docs/github-mode'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: 'Where form submissions go',
+    done: has('LEAD_WEBHOOK_URL'),
+    body: 'The Add your business, Claim and Contact forms are sent to a webhook address, for example an n8n, Make or Zapier webhook that emails you and adds a row to a sheet. Add it in Cloudflare as LEAD_WEBHOOK_URL.',
+    links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: 'Companies House API key (free)',
+    done: null,
+    body: 'Used to add new local companies each month, mark closed ones and confirm which businesses are limited companies. Register an application at Companies House and create a REST key, then add it to GitHub as a secret named COMPANIES_HOUSE_API_KEY.',
+    links: [['Get a key', 'https://developer.company-information.service.gov.uk/manage-applications'], ['Add the GitHub secret', `${repo}/settings/secrets/actions/new`]],
+  },
+  {
+    title: 'Let the monthly jobs open pull requests',
+    done: null,
+    body: 'In GitHub: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests" → Save.',
+    links: [['Open Actions settings', `${repo}/settings/actions`]],
+  },
+  {
+    title: 'Email checking (optional)',
+    done: null,
+    body: 'Without this, emails are checked only to see whether their domain accepts mail. For a full mailbox check, add a Reoon or ZeroBounce key as the GitHub secret REOON_API_KEY or ZEROBOUNCE_API_KEY.',
+    links: [['Add the GitHub secret', `${repo}/settings/secrets/actions/new`]],
+  },
+  {
+    title: 'Run the first enrichment',
+    done: null,
+    body: 'In GitHub Actions, open "Enrich listings" and press Run workflow. When it finishes, merge the pull request it opens. Its "outreach-csv" file is the list for Martin\'s Leads or your email tool.',
+    links: [['Open Enrich listings', `${repo}/actions/workflows/enrich-listings.yml`]],
+  },
+  {
+    title: 'Your domain',
+    done: Astro.url.host === new URL(site.siteUrl).host,
+    body: `In Cloudflare Pages → your project → Custom domains, add ${new URL(site.siteUrl).host}.`,
+    links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+];
+const doneCount = steps.filter((s) => s.done === true).length;
+const checkable = steps.filter((s) => s.done !== null).length;
+---
+<Base title="Setup" noindex>
+  <div class="wrap prose">
+    <h1>Set up your directory</h1>
+    <p class="muted">Work through these once when you take over the site. {doneCount} of {checkable} checkable steps done. Steps marked "check in GitHub" can't be seen from here.</p>
+    <ol style="padding-left:20px">
+      {steps.map((s) => (
+        <li style="margin:18px 0">
+          <strong>{s.title}</strong>{' '}
+          <span style={`font-size:.85rem;padding:2px 8px;border-radius:999px;background:${s.done === true ? '#e5f4e4' : s.done === false ? '#fbebeb' : '#f0efec'}`}>
+            {s.done === true ? 'Done' : s.done === false ? 'To do' : 'Check in GitHub'}
+          </span>
+          <p set:html={s.body} style="margin:6px 0" />
+          <p style="margin:0">{s.links.map(([label, href]) => <a href={href} target="_blank" rel="noopener" style="margin-right:14px">{label} →</a>)}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</Base>
