@@ -90,6 +90,7 @@ async function ch(url) {
     await chTurn();
     const r = await fetch('https://api.company-information.service.gov.uk' + url, {
       headers: { Authorization: 'Basic ' + Buffer.from(CH_KEY + ':').toString('base64') },
+      signal: AbortSignal.timeout(20000),
     }).catch(() => null);
     if (!r) continue;
     if (r.status === 429) { chNext = Date.now() + 60000; continue; } // over the limit: everyone waits a minute
@@ -213,6 +214,7 @@ async function worker() {
     const hadEmail = !!item.d.email;
     const notes = await enrich(item.d).catch((e) => [`error ${e.message}`]);
     stats.checked++;
+    if (stats.checked % 50 === 0) console.log(`${new Date().toISOString().slice(11, 19)} checked ${stats.checked} of ${queue.length + stats.checked}`);
     if (!hadEmail && item.d.email) stats.emails++;
     if (item.d.websiteStatus === 'dead' || item.d.websiteStatus === 'parked') stats.deadSites++;
     if (item.d.websiteStatus === 'unreachable') stats.unreachable++;
