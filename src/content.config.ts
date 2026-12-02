@@ -34,6 +34,9 @@ const listings = defineCollection({
     emailSource: opt,
     emailStatus: opt,
     websiteStatus: opt,
+    contactFormUrl: opt,
+    mobile: opt,
+    extraPhones: opt,
     enrichedAt: opt,
   }),
 });

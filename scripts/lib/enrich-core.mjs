@@ -92,6 +92,56 @@ export function contactLinks(html, base) {
   return [...out].slice(0, 3);
 }
 
+/** Same-site privacy, terms and legal pages: a fallback place to find an email address. */
+export function legalLinks(html, base) {
+  const out = new Set();
+  for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    const label = (m[1] + ' ' + m[2].replace(/<[^>]+>/g, '')).toLowerCase();
+    if (!/privacy|gdpr|terms|legal|imprint|data protection/.test(label)) continue;
+    try {
+      const u = new URL(m[1], base);
+      if (hostOf(u.href) === hostOf(base) && /^https?:$/.test(u.protocol)) out.add(u.href.split('#')[0]);
+    } catch {}
+  }
+  return [...out].slice(0, 2);
+}
+
+const FORM_EMBED = /wpcf7|gform_wrapper|wpforms|ninja-forms|elementor-form|formspree\.io|hsforms|js\.hsforms|typeform\.com|jotform|forms\.zohopublic|fluentform|forminator|cognitoforms|tally\.so|google\.com\/forms|forms\.gle|wufoo|123formbuilder/i;
+
+/** True when the page has a contact form: a form with a message box, or a known form builder's embed. Search and newsletter-only forms don't count. */
+export function hasContactForm(html) {
+  if (FORM_EMBED.test(html)) return true;
+  for (const m of html.matchAll(/<form\b[\s\S]*?<\/form>/gi)) {
+    if (/<textarea\b/i.test(m[0])) return true;
+  }
+  return false;
+}
+
+/** Writes a UK number as 01704 123456 / 07700 900123, or returns null if it isn't one. */
+export function normaliseUkPhone(raw) {
+  let n = String(raw).replace(/[^\d+]/g, '');
+  if (n.startsWith('+44')) n = '0' + n.slice(3).replace(/^0/, '');
+  else if (n.startsWith('0044')) n = '0' + n.slice(4).replace(/^0/, '');
+  if (!/^0(1|2|3|7|8)\d{9}$/.test(n)) return null;
+  if (/^07/.test(n) && !/^07[1-9]/.test(n)) return null; // 070 is personal numbering, not mobile
+  return n.startsWith('02') ? `${n.slice(0, 3)} ${n.slice(3, 7)} ${n.slice(7)}` : `${n.slice(0, 5)} ${n.slice(5)}`;
+}
+
+export const isMobile = (n) => /^07[1-9]/.test(String(n).replace(/\s/g, ''));
+
+/** UK phone numbers from tel: links and visible text, normalised, de-duplicated. */
+export function phonesFromHtml(html) {
+  const out = new Set();
+  for (const m of html.matchAll(/href=["']tel:([^"']+)["']/gi)) {
+    const n = normaliseUkPhone(decodeURIComponent(m[1])); if (n) out.add(n);
+  }
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ');
+  for (const m of text.matchAll(/(?:\+44\s?\(0\)\s?|\+44\s?|0044\s?|\b0)\d[\d\s-]{8,12}\d/g)) {
+    const n = normaliseUkPhone(m[0]); if (n) out.add(n);
+  }
+  return [...out];
+}
+
 /** Blocks private and local addresses, so a listing's website can't point the job at internal hosts. */
 export function isPublicHttpUrl(url) {
   try {

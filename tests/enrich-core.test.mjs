@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
+import { emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, isMobile, normaliseName, organisationTypeFor, isOwnSite, isPublicHttpUrl } from '../scripts/lib/enrich-core.mjs';
 
 test('finds mailto and visible emails, drops junk', () => {
   const html = `<a href="mailto:Info@JoesPlumbing.co.uk?subject=hi">Email</a> or sales [at] joesplumbing.co.uk
@@ -45,4 +45,23 @@ test('own-site and public-URL checks', () => {
   assert.equal(isPublicHttpUrl('http://192.168.1.4'), false);
   assert.equal(isPublicHttpUrl('ftp://acme.co.uk'), false);
   assert.equal(isPublicHttpUrl('https://acme.co.uk'), true);
+});
+
+test('finds same-site privacy and terms pages', () => {
+  const l = legalLinks(`<a href="/privacy-policy/">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a><a href="https://cookieyes.com/privacy">Privacy</a><a href="/shop">Shop</a>`, 'https://acme.co.uk/');
+  assert.deepEqual(l, ['https://acme.co.uk/privacy-policy/', 'https://acme.co.uk/terms']);
+});
+
+test('spots contact forms but not search or newsletter forms', () => {
+  assert.ok(hasContactForm('<form action="/send"><input name="email"><textarea name="message"></textarea></form>'));
+  assert.ok(hasContactForm('<div class="wpcf7"><form></form></div>'));
+  assert.ok(!hasContactForm('<form role="search"><input name="s"></form><form><input type="email" name="newsletter"></form>'));
+});
+
+test('finds UK phone numbers and tells mobiles apart', () => {
+  const p = phonesFromHtml(`<a href="tel:+447700900123">Call</a> Office: 01704 123 456 or +44 (0)151 496 0000.
+    Company no. 01234567 <script>var t="07999999999"</script>`);
+  assert.deepEqual(p, ['07700 900123', '01704 123456', '01514 960000']);
+  assert.ok(isMobile('07700 900123'));
+  assert.ok(!isMobile('01704 123456'));
 });

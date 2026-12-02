@@ -14,7 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
 import {
-  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, normaliseName, organisationTypeFor,
+  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, normaliseName, organisationTypeFor,
   isOwnSite, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
 import { site, localPostcode } from './lib/site.mjs';
@@ -108,11 +108,31 @@ async function enrich(d) {
     } else {
       d.websiteStatus = 'ok';
       let html = home.html;
+      const pages = [];
       for (const link of contactLinks(home.html, home.finalUrl)) {
         const p = await fetchPage(link);
-        if (p.ok) html += p.html;
+        if (p.ok) { html += p.html; pages.push({ url: p.finalUrl, html: p.html }); }
       }
-      const email = bestEmail(emailsFromHtml(html), home.finalUrl);
+      pages.push({ url: home.finalUrl, html: home.html });
+      // A contact form, for possible later use: contact pages first, then the homepage.
+      const form = pages.find((p) => hasContactForm(p.html));
+      if (form) d.contactFormUrl = form.url;
+      // Extra phone numbers, mobiles kept apart from landlines.
+      const known = new Set([d.phone, d.mobile].map((x) => x && normaliseUkPhone(x)).filter(Boolean));
+      const extra = phonesFromHtml(html).filter((n) => !known.has(n));
+      if (!d.mobile) { const mob = extra.find(isMobile); if (mob) { d.mobile = mob; known.add(mob); } }
+      const others = extra.filter((n) => !known.has(n)).slice(0, 3);
+      if (others.length) d.extraPhones = [...new Set([...(d.extraPhones ? d.extraPhones.split(/,\s*/) : []), ...others])].slice(0, 4).join(', ');
+      let found = emailsFromHtml(html);
+      // No email yet: privacy and terms pages often name one.
+      if (!found.length) {
+        for (const link of legalLinks(home.html, home.finalUrl)) {
+          const p = await fetchPage(link);
+          if (p.ok) found = found.concat(emailsFromHtml(p.html));
+          if (found.length) { notes.push('email from privacy/terms page'); break; }
+        }
+      }
+      const email = bestEmail(found, home.finalUrl);
       if (email && email !== d.email) { d.email = email; d.emailSource = 'website'; d.emailStatus = ''; }
       for (const [k, v] of Object.entries(socialsFromHtml(html))) if (!d[k]) d[k] = v;
     }
