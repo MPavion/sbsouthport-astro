@@ -9,7 +9,8 @@
 //  4. Email check: the email domain must accept mail (MX record); Reoon or ZeroBounce are used if a key is set.
 //
 // Env: COMPANIES_HOUSE_API_KEY (optional but recommended), REOON_API_KEY or ZEROBOUNCE_API_KEY (optional),
-//      ENRICH_LIMIT (default 800 listings per run), ENRICH_MAX_AGE_DAYS (default 90).
+//      ENRICH_LIMIT (default 800 listings per run), ENRICH_MAX_AGE_DAYS (default 90),
+//      ENRICH_LISTING_TIMEOUT_SECONDS (default 120), ENRICH_DEADLINE_MINUTES (default 35).
 import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
@@ -22,6 +23,11 @@ import { site, localPostcode } from './lib/site.mjs';
 const DIR = 'src/content/listings';
 const LIMIT = Number(process.env.ENRICH_LIMIT ?? 800);
 const MAX_AGE = Number(process.env.ENRICH_MAX_AGE_DAYS ?? 90) * 864e5;
+// Safety limits, so one bad website can't stall the job and burn Actions minutes:
+// a listing that takes longer than this is skipped (left unchanged, retried next run),
+const LISTING_TIMEOUT_MS = Number(process.env.ENRICH_LISTING_TIMEOUT_SECONDS ?? 120) * 1000;
+// and after this long no new listings are started; the run finishes with what it has.
+const DEADLINE = Date.now() + Number(process.env.ENRICH_DEADLINE_MINUTES ?? 35) * 60_000;
 const CH_KEY = process.env.COMPANIES_HOUSE_API_KEY;
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -205,14 +211,26 @@ const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json'))
   .sort((a, b) => (a.d.enrichedAt ?? '').localeCompare(b.d.enrichedAt ?? ''))
   .slice(0, LIMIT);
 
-const stats = { checked: 0, emails: 0, deadSites: 0, unreachable: 0, closed: 0, incorporated: 0 };
+const stats = { skipped: 0, notStarted: 0, checked: 0, emails: 0, deadSites: 0, unreachable: 0, closed: 0, incorporated: 0 };
 const review = [];
 const queue = [...files];
 async function worker() {
   for (let item; (item = queue.shift()); ) {
+    if (Date.now() > DEADLINE) { stats.notStarted += 1 + queue.length; queue.length = 0; break; }
     const before = JSON.stringify(item.d);
     const hadEmail = !!item.d.email;
-    const notes = await enrich(item.d).catch((e) => [`error ${e.message}`]);
+    // Enrich a copy, so a listing that runs out of time is left exactly as it was.
+    const copy = structuredClone(item.d);
+    let timer;
+    const timeout = new Promise((resolve) => { timer = setTimeout(() => resolve('timeout'), LISTING_TIMEOUT_MS); });
+    const notes = await Promise.race([enrich(copy).catch((e) => [`error ${e.message}`]), timeout]);
+    clearTimeout(timer);
+    if (notes === 'timeout') {
+      stats.skipped++;
+      review.push(`- ${item.d.name} (${item.f.replace('.json', '')}): skipped, took over ${LISTING_TIMEOUT_MS / 1000} s`);
+      continue;
+    }
+    item.d = copy;
     stats.checked++;
     if (stats.checked % 50 === 0) console.log(`${new Date().toISOString().slice(11, 19)} checked ${stats.checked} of ${queue.length + stats.checked}`);
     if (!hadEmail && item.d.email) stats.emails++;
@@ -231,6 +249,8 @@ const summary = [
   ...(CH_KEY ? [] : ['**No Companies House key was found, so company types and directors were not checked.**', '']),
   `Enrichment ${today}: ${stats.checked} listings checked, ${stats.emails} new emails found, ` +
     `${stats.incorporated} confirmed incorporated, ${stats.deadSites} dead or parked websites, ${stats.unreachable} websites that block automated checks (left as they are), ${stats.closed} marked closed.`,
+  ...(stats.skipped ? ['', `${stats.skipped} listings took too long and were skipped; they'll be tried again next run.`] : []),
+  ...(stats.notStarted ? ['', `Time limit reached: ${stats.notStarted} listings were not started; they'll be first in line next run.`] : []),
   ...(review.length ? ['', 'Needs a look:', ...review.slice(0, 200)] : []),
 ].join('\n');
 console.log(summary);
