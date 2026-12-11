@@ -13,7 +13,7 @@
   "phone": "+44 1704 548521",
   "email": "",
   "website": "http://www.artizanhairbar.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/ArtizanHairBar",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,9 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.artizanhairbar.com/contact",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

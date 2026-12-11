@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15602539",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Nicholas Peter Mcentee",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Nicholas Peter Mcentee, Royston Alan Smith-Straney",
+  "organisationType": "cic",
+  "enrichedAt": "2026-12-11"
 }

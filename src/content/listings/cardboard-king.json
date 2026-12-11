@@ -32,5 +32,17 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://cardboard-king.com/services/",
+  "newsFeedUrl": "https://cardboard-king.com/feed/",
+  "latestNews": [
+    {
+      "title": "Reduce Waste Costs: Save with Cardboard Recycling",
+      "url": "https://cardboard-king.com/2026/01/27/reduce-waste-costs-save-with-cardboard-recycling/",
+      "date": "2026-01-27"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

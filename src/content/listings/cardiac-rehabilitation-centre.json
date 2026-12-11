@@ -11,13 +11,13 @@
   "lat": "53.6346124",
   "lng": "-2.977683",
   "phone": "",
-  "email": "",
+  "email": "accessanddisclosure@merseywestlancs.nhs.uk",
   "website": "http://merseywestlancs.nhs.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/MWLNHS",
+  "instagram": "https://www.instagram.com/merseywestlancsnhs/",
+  "twitter": "https://twitter.com/MWLNHS",
+  "linkedin": "https://www.linkedin.com/company/mersey-and-west-lancashire-teaching-hospitals-nhs-trust/",
+  "youtube": "https://www.youtube.com/channel/UC9SxkXcQhxMJFRifC02ZYWQ",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "extraPhones": "01514 261600, 01704 547471, 01695 577111",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

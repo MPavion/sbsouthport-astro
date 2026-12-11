@@ -14,8 +14,8 @@
   "email": "",
   "website": "https://cars4quickcash.com/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "instagram": "https://www.instagram.com/creativetimofficial",
+  "twitter": "https://twitter.com/creativetim",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "John Doe",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

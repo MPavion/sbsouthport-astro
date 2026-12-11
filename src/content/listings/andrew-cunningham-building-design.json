@@ -28,9 +28,16 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08386760",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "unreachable",
+  "contactName": "Andrew Mark Cunningham",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew Mark Cunningham, David Pastor Head",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

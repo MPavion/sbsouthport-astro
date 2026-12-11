@@ -32,5 +32,22 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.andrewjohnphoto.com/about-us/",
+  "newsFeedUrl": "https://www.andrewjohnphoto.com/feed/",
+  "latestNews": [
+    {
+      "title": "Become a DIY Master and Make Things Easier",
+      "url": "https://www.andrewjohnphoto.com/become-a-diy-master-and-make-things-easier/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Comparing Garage Floor Coating Options",
+      "url": "https://www.andrewjohnphoto.com/comparing-garage-floor-coating-options/",
+      "date": "2026-05-31"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

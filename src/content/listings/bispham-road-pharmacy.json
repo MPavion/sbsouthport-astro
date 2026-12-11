@@ -11,7 +11,7 @@
   "lat": "53.6472112",
   "lng": "-2.9722817",
   "phone": "+44 1704 506006",
-  "email": "",
+  "email": "info@thepharmacycentre.com",
   "website": "http://www.bisphamroadpharmacy.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "extraPhones": "03003 033380, 01494 618570",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

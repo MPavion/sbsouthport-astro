@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04983562",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Keith William Hirons",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Keith William Hirons, Maria Louise Hirons",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6745926",
   "lng": "-2.917246",
   "phone": "+44 7967 813074",
-  "email": "",
+  "email": "eleanor@bloombabyclasses.com",
   "website": "https://bookwhen.com/bloomsefton",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "http://www.facebook.com/bloomsefton",
+  "instagram": "http://www.instagram.com/bloomsefton",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,10 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

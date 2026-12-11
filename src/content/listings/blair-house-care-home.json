@@ -11,12 +11,12 @@
   "lat": "53.6505246",
   "lng": "-2.9850386",
   "phone": "+44 1704 500123",
-  "email": "",
+  "email": "info@venturihealthcare.co.uk",
   "website": "https://venturihealthcare.co.uk/care-homes/blair-house/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/venturihealthcare",
+  "instagram": "https://www.instagram.com/venturihealthcare/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/venturihealthcare/",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 07:00 PM",
@@ -32,5 +32,33 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://venturihealthcare.co.uk/contact/",
+  "newsFeedUrl": "https://venturihealthcare.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Making The Most of Summer: Fantastic Activities Across Our Homes!",
+      "url": "https://venturihealthcare.co.uk/the-wheels-on-the-bus-duplicate-6713/",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "The Wheels on the Bus&#8230;",
+      "url": "https://venturihealthcare.co.uk/the-wheels-on-the-bus/",
+      "date": "2026-06-19"
+    },
+    {
+      "title": "Celebrating Excellence: Burgess Manor Achieves an Excellent Rating in Quality Audit",
+      "url": "https://venturihealthcare.co.uk/celebrating-excellence-burgess-manor-achieves-an-excellent-rating-in-quality-audit/",
+      "date": "2026-05-28"
+    }
+  ],
+  "contactName": "Venturi Healthcare",
+  "contactRole": "managing director",
+  "contactSource": "website",
+  "extraPhones": "01772 321480, 01772 494000, 01704 544242",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

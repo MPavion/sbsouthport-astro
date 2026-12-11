@@ -11,13 +11,13 @@
   "lat": "53.6468977",
   "lng": "-3.004283",
   "phone": "",
-  "email": "",
+  "email": "customerservice@bodycare.com",
   "website": "https://bodycareonline.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/bodycare.stores",
+  "instagram": "https://www.instagram.com/bodycare.stores",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@bodycare.stores",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -32,5 +32,10 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08252396",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "Stephen David Bender",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stephen David Bender, Alison Brogan, David Edward Cleasby, Andrew James Farnworth",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

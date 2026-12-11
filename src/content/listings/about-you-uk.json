@@ -11,9 +11,9 @@
   "lat": "53.6494185",
   "lng": "-3.0040727",
   "phone": "+44 1704 807660",
-  "email": "",
+  "email": "contact@aboutyouuk.com",
   "website": "https://aboutyouuk.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Aboutyouuk/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.aboutyouuk.com/contact-us-st-helens",
+  "extraPhones": "03333 580343, 01744 679001",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

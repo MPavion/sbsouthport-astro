@@ -11,12 +11,12 @@
   "lat": "53.6505977",
   "lng": "-3.0003816",
   "phone": "+44 1704 232323",
-  "email": "",
+  "email": "enquiries@birchallblackburn.co.uk",
   "website": "http://www.birchallblackburn.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/birchallblackburnlaw",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/birchall-blackburn-law/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.birchallblackburn.co.uk/about-us/",
+  "extraPhones": "01612 385634",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

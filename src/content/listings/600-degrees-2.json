@@ -1,6 +1,6 @@
 {
   "name": "600 Degrees",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -13,8 +13,8 @@
   "phone": "",
   "email": "",
   "website": "https://600-degrees.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/600degrees/",
+  "instagram": "https://www.instagram.com/600degrees.uk/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,9 +28,17 @@
     "Sunday": "12:00 PM - 06:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13222688",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://600-degrees.co.uk/",
+  "newsFeedUrl": "https://600-degrees.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07784 314635",
+  "extraPhones": "01704 331340",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

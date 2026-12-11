@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10124243",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "unreachable",
+  "contactName": "Janice Hurst",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Janice Hurst, Robert William Thompson, Jennifer Tobin",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

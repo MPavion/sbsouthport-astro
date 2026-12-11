@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04249019",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "unreachable",
+  "contactName": "Stewart Stephen Bartle",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stewart Stephen Bartle, Rebecca Adele Carroll",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

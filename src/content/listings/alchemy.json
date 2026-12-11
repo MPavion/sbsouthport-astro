@@ -11,11 +11,11 @@
   "lat": "53.6475678",
   "lng": "-2.9972095",
   "phone": "+44 1704 380047",
-  "email": "",
+  "email": "info@parenting2000.org.uk",
   "website": "http://www.parenting2000.org.uk/alchemy",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/AlchemyYouth",
+  "instagram": "http://instagram.com/AlchemYYouth",
+  "twitter": "http://www.twitter.com/AlchemyYouth",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,25 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://parenting2000.org.uk/about-us/our-team/",
+  "newsFeedUrl": "https://parenting2000.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Our Positive Mental Health &#038; Wellbeing programme for adults &#8216;Connected by Place'",
+      "url": "https://parenting2000.org.uk/2026/05/15/our-positive-mental-health-wellbeing-programme-for-adults-connected-by-place/",
+      "date": "2026-05-15"
+    },
+    {
+      "title": "Christmas 2025",
+      "url": "https://parenting2000.org.uk/2025/12/18/youth-workers-wanted-in-southport-and-or-crosby/",
+      "date": "2025-12-18"
+    }
+  ],
+  "extraPhones": "01519 321163, 01519 207137",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

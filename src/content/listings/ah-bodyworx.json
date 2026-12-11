@@ -28,9 +28,15 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15512978",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Anthony Dale Doyle",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Anthony Dale Doyle, Harry Powell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

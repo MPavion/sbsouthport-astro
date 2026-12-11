@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11754879",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "unreachable",
+  "contactName": "Patrick Bernard Deasy",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Patrick Bernard Deasy, Katy Elizabeth Howard, Heidi Ann Mcateer, Jane Louise Ratcliffe",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

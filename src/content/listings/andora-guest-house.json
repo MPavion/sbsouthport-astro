@@ -11,9 +11,9 @@
   "lat": "53.6504453",
   "lng": "-3.0051505",
   "phone": "+44 1704 530214",
-  "email": "",
+  "email": "info@andoraguesthouse.co.uk",
   "website": "http://andoraguesthouse.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/andoraguesthouse",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,9 +28,27 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15757039",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://andoraguesthouse.co.uk/",
+  "newsFeedUrl": "https://andoraguesthouse.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Latest Photoshoot",
+      "url": "https://andoraguesthouse.co.uk/latest-photoshoot/",
+      "date": "2026-11-08"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Barbara Dickinson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Barbara Dickinson, Rory Mullins",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

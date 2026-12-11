@@ -11,12 +11,12 @@
   "lat": "53.6531423",
   "lng": "-2.9982776",
   "phone": "+44 1704 333350",
-  "email": "",
+  "email": "info@angliaresearch.co.uk",
   "website": "http://www.angliaresearch.co.uk/?utm_source=googlemybusiness",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/angliaresearch",
+  "linkedin": "https://www.linkedin.com/company/anglia-research-services-limited",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.angliaresearch.co.uk/contact-us/",
+  "extraPhones": "08000 334034, 01473 350350, 01704 518969",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -28,9 +28,15 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04586978",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Amanda Jayne Mercer",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Amanda Jayne Mercer, Paul Robert Mercer",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

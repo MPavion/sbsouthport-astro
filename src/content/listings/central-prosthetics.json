@@ -28,9 +28,15 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12147400",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Gail Fletcher",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Gail Fletcher, Mark Alexander Fletcher",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

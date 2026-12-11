@@ -11,12 +11,12 @@
   "lat": "53.6479538",
   "lng": "-3.002018",
   "phone": "+44 1704 336900",
-  "email": "",
+  "email": "enquiries@birkdaleinsurancegroup.co.uk",
   "website": "http://www.birkdaleinsurancegroup.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/BirkdaleInsuranceGroup/",
+  "instagram": "https://www.instagram.com/birkdaleinsurance",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/birkdale-insurance",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.birkdaleinsurancegroup.co.uk/about/",
+  "extraPhones": "03330 383858, 01704 795758, 01270 421200",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

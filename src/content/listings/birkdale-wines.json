@@ -28,9 +28,15 @@
     "Sunday": "09:00 AM - 11:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11810203",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Kinothini Visvanathan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Kinothini Visvanathan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

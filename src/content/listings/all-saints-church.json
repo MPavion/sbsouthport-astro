@@ -11,7 +11,7 @@
   "lat": "53.6535497",
   "lng": "-2.9864396",
   "phone": "+44 1704 531414",
-  "email": "",
+  "email": "allsaintsspt@gmail.com",
   "website": "http://www.allsaintschurchsouthport.org.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.allsaintschurchsouthport.org.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 533530, 01704 211625, 01704 530178",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

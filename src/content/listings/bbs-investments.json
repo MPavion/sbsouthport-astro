@@ -28,9 +28,15 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05722364",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Bhautik Shukla",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Bhautik Shukla",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

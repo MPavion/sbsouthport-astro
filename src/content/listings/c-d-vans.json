@@ -13,7 +13,7 @@
   "phone": "+44 7831 629495",
   "email": "",
   "website": "http://www.cdvans.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/cdvansltd/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,9 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06160238",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "mobile": "07850 357699",
+  "extraPhones": "01704 233085",
+  "contactName": "Charles Albert Cousins",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Charles Albert Cousins, David Joseph Wiggins",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

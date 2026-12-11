@@ -28,9 +28,16 @@
     "Sunday": "10:00 AM - 04:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04892274",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Paul David Halsall",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul David Halsall",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

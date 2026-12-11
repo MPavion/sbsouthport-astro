@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09826184",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Daniel James Bamber",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Daniel James Bamber, Lorraine Hilda Harber",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

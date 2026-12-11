@@ -1,6 +1,6 @@
 {
   "name": "Carpet Maze",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -13,7 +13,7 @@
   "phone": "+44 7720 099336",
   "email": "",
   "website": "https://m.facebook.com/Carpet-Maze-Southport-631789056961260/about",
-  "facebook": "",
+  "facebook": "https://m.facebook.com/Carpet-Maze-Southport-631789056961260/about",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,9 +28,11 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09807915",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

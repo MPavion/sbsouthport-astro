@@ -11,9 +11,9 @@
   "lat": "53.6463253",
   "lng": "-3.007333",
   "phone": "+44 1332 677470",
-  "email": "",
+  "email": "gary@bamw.co.uk",
   "website": "http://bamw.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Gary.Burton1456/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "mobile": "07725 116486",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -28,9 +28,15 @@
     "Sunday": "08:00 AM - 12:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14489594",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Shane Edward Neblett",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Shane Edward Neblett",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

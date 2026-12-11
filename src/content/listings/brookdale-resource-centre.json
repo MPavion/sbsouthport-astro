@@ -11,10 +11,10 @@
   "lat": "53.5930193",
   "lng": "-3.0369152",
   "phone": "+44 1704 571026",
-  "email": "",
+  "email": "info-nd@ndirections.co.uk",
   "website": "https://ndirections.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ndirections.org/",
+  "instagram": "https://www.instagram.com/newdirectionssefton/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,30 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://ndirections.co.uk/contact-us/",
+  "newsFeedUrl": "https://ndirections.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Christmas parties and celebrations are in full flow!!!",
+      "url": "https://ndirections.co.uk/christmas-parties-and-celebrations-are-in-full-flow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=christmas-parties-and-celebrations-are-in-full-flow",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "CHRISTMAS CELEBRATIONS ARE WELL UNDERWAY!!",
+      "url": "https://ndirections.co.uk/christmas-celebrations-are-well-underway/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=christmas-celebrations-are-well-underway",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Our wonderful North Hub, Day Opportunities Centre is holding its Christmas Fayre on Friday 4 December 2026 from 4.00pm – 7.00pm and its free entry!",
+      "url": "https://ndirections.co.uk/our-wonderful-north-hub-day-opportunities-centre-is-holding-its-christmas-fayre-on-friday-4-december-2026-from-4-00pm-7-00pm-and-its-free-entry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=our-wonderful-north-hub-day-opportunities-centre-is-holding-its-christmas-fayre-on-friday-4-december-2026-from-4-00pm-7-00pm-and-its-free-entry",
+      "date": "2026-11-18"
+    }
+  ],
+  "extraPhones": "01517 050300, 01513 477834, 01704 829480",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

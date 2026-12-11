@@ -11,7 +11,7 @@
   "lat": "53.6197568",
   "lng": "-3.0150688",
   "phone": "",
-  "email": "",
+  "email": "hq@action-inter.com",
   "website": "http://www.action-inter.com/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,16 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.action-inter.com/feed/",
+  "latestNews": [],
+  "contactName": "Jeremy Piercy",
+  "contactRole": "managing director",
+  "contactSource": "website",
+  "extraPhones": "01704 551234, 01704 563222",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

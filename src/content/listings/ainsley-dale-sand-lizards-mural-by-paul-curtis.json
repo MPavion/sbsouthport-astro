@@ -32,5 +32,26 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.paulcurtisartwork.com/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "Ryan Reynolds has bought a piece of Paul's",
+      "url": "https://www.paulcurtisartwork.com/post/ryan-reynolds-has-bought-a-piece-of-paul-s",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "The Bootle Meadows - the longest mural in the UK!",
+      "url": "https://www.paulcurtisartwork.com/post/the-bootle-meadows-the-longest-mural-in-the-uk",
+      "date": "2026-10-31"
+    },
+    {
+      "title": "Please donate to my London Marathon 2026 challenge - supporting The Whitechapel Centre for the homeless in Liverpool",
+      "url": "https://www.paulcurtisartwork.com/post/please-donate-to-my-london-marathon-2026-challenge-supporting-the-whitechapel-centre-for-the-homel",
+      "date": "2026-02-22"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

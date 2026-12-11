@@ -11,9 +11,9 @@
   "lat": "53.6026604",
   "lng": "-3.0357229",
   "phone": "+44 1704 574141",
-  "email": "",
+  "email": "broadbenttravel@btconnect.com",
   "website": "http://www.broadbenttravel.com/",
-  "facebook": "",
+  "facebook": "https://facebook.com/broadbenttravelworldchoice",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "mobile": "07484 916406",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

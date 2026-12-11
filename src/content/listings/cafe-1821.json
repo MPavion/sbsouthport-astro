@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04095364",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Susan Barker",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Susan Barker, Ben Dyer, Mark Richard Priestley Hague, Keran Lewis",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

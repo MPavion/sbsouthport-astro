@@ -13,9 +13,9 @@
   "phone": "+44 151 520 3322",
   "email": "",
   "website": "http://a1feet.com/",
-  "facebook": "",
+  "facebook": "http://facebook.com/andrewboylepodiatry",
   "instagram": "",
-  "twitter": "",
+  "twitter": "http://twitter.com/ABHealthpoint",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://a1feet.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 578040, 01704 833301",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }
