@@ -49,6 +49,8 @@ export default config({
           highlight: fields.text({ label: 'Highlight colour (second part of logo)' }),
           button: fields.text({ label: 'Button colour' }),
         }, { label: 'Colours' }),
+        heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
+        heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
         operator: fields.object({
           name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy' }),
           address: fields.text({ label: 'Its address' }),

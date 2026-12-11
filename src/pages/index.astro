@@ -8,9 +8,12 @@ const cats = (await categoriesWithCounts()).slice(0, 24);
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
 const posts = (await publishedPosts()).slice(0, 4);
+const heroImage = (site as { heroImage?: string }).heroImage;
+const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
+const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`}>
-  <section class="hero">
+  <section class={heroImage ? "hero hero--photo" : "hero"} style={heroStyle}>
     <div class="wrap">
       <h1>Find local businesses in {town}</h1>
       <p>{listings.length.toLocaleString('en-GB')} {town} shops, trades, restaurants and services, with phone numbers, opening hours and maps.</p>

@@ -23,6 +23,8 @@
     "highlight": "#55c4d7",
     "button": "#d38e31"
   },
+  "heroImage": "/images/hero-southport.webp",
+  "heroImageSmall": "/images/hero-southport-960.webp",
   "operator": {
     "name": "[OPERATOR NAME]",
     "address": "[ADDRESS]",
