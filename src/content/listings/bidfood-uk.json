@@ -11,13 +11,13 @@
   "lat": "53.6293958",
   "lng": "-2.9889107",
   "phone": "",
-  "email": "",
+  "email": "advice_centre@bidfood.co.uk",
   "website": "https://bidfood.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/BidfoodUK/",
+  "instagram": "https://www.instagram.com/bidfooduk/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/bidfooduk/",
+  "youtube": "https://www.youtube.com/channel/UC1esepmKtRxwG6tLk-jMYAw",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -32,5 +32,30 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.bidfood.co.uk/get-in-touch/",
+  "newsFeedUrl": "https://www.bidfood.co.uk/feed/podcast",
+  "latestNews": [
+    {
+      "title": "The future of school menus",
+      "url": "https://www.bidfood.co.uk/podcast/industry/the-future-of-school-menus/",
+      "date": "2026-09-01"
+    },
+    {
+      "title": "What does Better Business really mean?",
+      "url": "https://www.bidfood.co.uk/podcast/industry/what-does-better-business-act-really-mean/",
+      "date": "2026-06-08"
+    },
+    {
+      "title": "Unlock Your Menu: support that flexes with your business",
+      "url": "https://www.bidfood.co.uk/podcast/industry/unlock-your-menu-support-that-flexes-with-your-business/",
+      "date": "2026-06-04"
+    }
+  ],
+  "extraPhones": "01494 555900, 03703 663000",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

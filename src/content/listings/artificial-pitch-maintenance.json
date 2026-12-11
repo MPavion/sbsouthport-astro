@@ -1,6 +1,6 @@
 {
   "name": "Artificial Pitch Maintenance",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,9 +28,12 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12233234",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

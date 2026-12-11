@@ -11,13 +11,13 @@
   "lat": "53.645982",
   "lng": "-3.0039457",
   "phone": "+44 845 610 7568",
-  "email": "",
+  "email": "info@heronfoods.com",
   "website": "https://heronfoods.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/heronfoodslimited",
+  "instagram": "https://www.instagram.com/heronfoods/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC5V7A1B7CgTusqmiiqQBnRQ",
   "hours": {
     "Monday": "08:00 AM - 06:00 PM",
     "Tuesday": "08:00 AM - 06:00 PM",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://heronfoods.com/contact-us/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

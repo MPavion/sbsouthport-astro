@@ -13,7 +13,7 @@
   "phone": "+44 7522 617538",
   "email": "",
   "website": "https://breakingdownthewalls.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/people/Breaking-Down-the-Walls/100077923084655/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,9 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13797543",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://breakingdownthewalls.co.uk/",
+  "newsFeedUrl": "https://breakingdownthewalls.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Laura Wall",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Laura Wall",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

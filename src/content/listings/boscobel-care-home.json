@@ -11,7 +11,7 @@
   "lat": "53.6524013",
   "lng": "-2.9851073",
   "phone": "+44 1704 537611",
-  "email": "",
+  "email": "ksharma@arcarehomes.co.uk",
   "website": "http://www.arcarehomes.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,20 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.arcarehomes.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.arcarehomes.co.uk/updates.atom",
+  "latestNews": [
+    {
+      "title": "PRIVACY POLICY",
+      "url": "https://www.arcarehomes.co.uk/privacy/",
+      "date": "2026-10-05"
+    }
+  ],
+  "extraPhones": "01902 620622, 01902 340100",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

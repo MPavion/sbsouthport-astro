@@ -28,9 +28,15 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05548098",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "David Elliot Weavers",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Elliot Weavers, Frederick Weavers",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

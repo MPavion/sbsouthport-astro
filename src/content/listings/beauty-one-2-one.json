@@ -13,7 +13,7 @@
   "phone": "+44 7548 523343",
   "email": "",
   "website": "https://beautyone2one.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/BeautyOne2One",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09163075",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "Gail Rodgers",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Gail Rodgers",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

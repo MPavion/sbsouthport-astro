@@ -11,9 +11,9 @@
   "lat": "53.6055392",
   "lng": "-3.054567",
   "phone": "+44 1704 573226",
-  "email": "",
+  "email": "slade.oliver@gmail.com",
   "website": "https://ada-architectural.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/adaarchitecturalsouthport/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,15 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://ada-architectural.co.uk/contact/",
+  "contactName": "Mechanical Electrical Engineers",
+  "contactRole": "principal",
+  "contactSource": "website",
+  "mobile": "07718 476930",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

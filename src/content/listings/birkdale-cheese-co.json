@@ -11,10 +11,10 @@
   "lat": "53.6332742",
   "lng": "-3.012866",
   "phone": "+44 1704 568822",
-  "email": "",
+  "email": "info@birkdalecheese.com",
   "website": "https://birkdalecheese.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/birkdalecheeseco/",
+  "instagram": "https://www.instagram.com/birkdalecheeseco/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.birkdalecheese.com/about-us/",
+  "newsFeedUrl": "https://www.birkdalecheese.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

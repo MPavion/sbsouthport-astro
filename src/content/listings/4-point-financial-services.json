@@ -28,9 +28,15 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04558515",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "contactName": "Charles Curtis Greasley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Charles Curtis Greasley",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6396943",
   "lng": "-2.9917395",
   "phone": "+44 1704 538663",
-  "email": "",
+  "email": "val.atherton@abbendonhealthcare.co.uk",
   "website": "https://abbendonhealthcare.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://abbendonhealthcare.co.uk/about-us/",
+  "extraPhones": "01704 884110",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6362442",
   "lng": "-2.9690016",
   "phone": "+44 1704 513560",
-  "email": "",
+  "email": "enquiries@bensonsforbeds.co.uk",
   "website": "https://stores.bensonsforbeds.co.uk/southport/unit-1a-meols-cop-retail-park?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/bensonsforbeds",
+  "instagram": "https://www.instagram.com/bensonsforbedshq/",
+  "twitter": "https://twitter.com/BensonsForBeds",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/BensonsforBeds",
   "hours": {
     "Monday": "10:00 AM - 08:00 PM",
     "Tuesday": "10:00 AM - 08:00 PM",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "extraPhones": "03332 226800, 08081 446160",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

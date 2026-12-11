@@ -32,5 +32,26 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://m.medforestweek.org/feed/",
+  "latestNews": [
+    {
+      "title": "Limbo GOAL123: Hệ số mục tiêu, kết quả và chế độ tự động",
+      "url": "https://m.medforestweek.org/limbo-goal123/",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "Xổ số Thái Lan GOAL123: hiểu kỳ quay và bảng kết quả GLO",
+      "url": "https://m.medforestweek.org/xo-so-thai-lan-goal123/",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "Cricket GOAL123: đọc runs, wickets và overs dễ hiểu",
+      "url": "https://m.medforestweek.org/cricket-goal123/",
+      "date": "2026-11-02"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6420016",
   "lng": "-2.9804066",
   "phone": "+44 7980 521267",
-  "email": "",
+  "email": "info@babyballet.co.uk",
   "website": "https://babyballet.co.uk/babyballet-school/southport-formby-crosby/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/babyballetUK",
+  "instagram": "https://www.instagram.com/babyballetworld/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@babyballetWorld",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -32,5 +32,30 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://babyballet.co.uk/party-enquiry-form/",
+  "newsFeedUrl": "https://babyballet.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Meet Miss Megan: Building a babyballet® business around family life",
+      "url": "https://babyballet.co.uk/meet-miss-megan-babyballet-franchisee/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "What Actually Is a Franchise? And How Does a babyballet® Franchise Work?",
+      "url": "https://babyballet.co.uk/what-actually-is-a-franchise-and-how-does-a-babyballet-franchise-work/",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Celebrating 10 Years of Babyballet® Magic with Miss Heather",
+      "url": "https://babyballet.co.uk/10-years-miss-heather-babyballet-bradford/",
+      "date": "2026-09-04"
+    }
+  ],
+  "mobile": "07376 744224",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

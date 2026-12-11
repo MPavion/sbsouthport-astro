@@ -11,13 +11,13 @@
   "lat": "53.6740413",
   "lng": "-2.9627177",
   "phone": "",
-  "email": "",
+  "email": "care@alcedocare.co.uk",
   "website": "https://alcedocare.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/alcedocare",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://uk.linkedin.com/company/alcedo-care",
+  "youtube": "https://www.youtube.com/@alcedocare",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -28,9 +28,38 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12079438",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://alcedocare.co.uk/about/",
+  "newsFeedUrl": "https://alcedocare.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Festive Fun on Christmas Jumper Day",
+      "url": "https://alcedocare.co.uk/blog/festive-fun-on-christmas-jumper-day/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Alcedo Care Celebrates Home Care Team of the Year Win at Andor Awards!",
+      "url": "https://alcedocare.co.uk/blog/alcedo-care-celebrates-home-care-team-of-the-year-win-at-andor-awards/",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "Alcedo Care Expands Southport Head Office with New Events and Conference Space",
+      "url": "https://alcedocare.co.uk/blog/alcedo-care-expands-southport-head-office-with-new-events-and-conference-space/",
+      "date": "2026-10-21"
+    }
+  ],
+  "extraPhones": "03003 735871",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Andrew Thomas Boardman",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew Thomas Boardman, Joanne Boardman",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

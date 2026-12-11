@@ -11,7 +11,7 @@
   "lat": "53.6524392",
   "lng": "-2.9973126",
   "phone": "+44 1704 544999",
-  "email": "",
+  "email": "hello@apuk.net",
   "website": "http://www.apuk.net/",
   "facebook": "",
   "instagram": "",
@@ -28,9 +28,37 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03310479",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://apuk.net/booking-form/",
+  "newsFeedUrl": "https://apuk.net/feed/",
+  "latestNews": [
+    {
+      "title": "Good old-fashioned customer service",
+      "url": "https://apuk.net/good-old-fashioned-customer-service/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "A little something for our local schools&#8230;",
+      "url": "https://apuk.net/southport-school-donations/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "Planters Garden Centres Promotional Space Now Available Through Access Point",
+      "url": "https://apuk.net/planters-garden-centres-promotional-space/",
+      "date": "2026-10-07"
+    }
+  ],
+  "contactName": "Caroline Louise Chong",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Caroline Louise Chong, Amanda Robertshaw, David James Robertshaw, Amanda Jane Shaw",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

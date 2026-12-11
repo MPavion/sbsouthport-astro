@@ -13,10 +13,10 @@
   "phone": "",
   "email": "",
   "website": "https://m.parkonomy.com/book/1344/southport/8a-west-street#?range_type=hourly",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/parkonomyweb",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/parkonomyweb",
+  "linkedin": "https://www.linkedin.com/company/parkonomy",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -32,5 +32,8 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

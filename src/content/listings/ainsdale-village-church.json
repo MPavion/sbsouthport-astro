@@ -11,11 +11,11 @@
   "lat": "53.602479",
   "lng": "-3.0406158",
   "phone": "+44 1704 211919",
-  "email": "",
+  "email": "ainsdalevillagechurch@live.co.uk",
   "website": "http://www.ainsdalevillagechurch.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/447677505259775",
+  "instagram": "https://www.instagram.com/ainsdalevc/",
+  "twitter": "http://www.twitter.com/wix",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ainsdalevillagechurch.com/get-in-touch",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

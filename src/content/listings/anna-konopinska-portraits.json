@@ -11,13 +11,13 @@
   "lat": "53.6575167",
   "lng": "-3.0005143",
   "phone": "",
-  "email": "",
+  "email": "akphotography.southport@gmail.com",
   "website": "https://annakonopinskaportraits.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/annakonopinskaportraits",
+  "instagram": "https://www.instagram.com/annakonopinskaportraits/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCcMHj3V6Nbxxs6qRk2mUx4w",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -32,5 +32,14 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://annakonopinskaportraits.com/contact-2/",
+  "newsFeedUrl": "https://annakonopinskaportraits.com/feed/",
+  "latestNews": [],
+  "mobile": "07729 495088",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

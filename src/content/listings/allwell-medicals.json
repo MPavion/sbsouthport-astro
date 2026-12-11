@@ -28,9 +28,16 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07872890",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "dead",
+  "contactName": "Victor Ebenuwa",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Victor Ebenuwa",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

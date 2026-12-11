@@ -11,11 +11,11 @@
   "lat": "53.6493651",
   "lng": "-3.0001224",
   "phone": "+44 1704 778668",
-  "email": "",
+  "email": "david@arnoldandphillips.com",
   "website": "https://arnoldandphillips.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/pages/Arnold-Phillips-Estate-Agents/430481386987292",
+  "instagram": "https://www.instagram.com/arnoldandphillips/",
+  "twitter": "https://twitter.com/_ArnoldPhillips",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "extraPhones": "01695 570102, 01257 241173, 01257 442789",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

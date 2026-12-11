@@ -11,7 +11,7 @@
   "lat": "53.6722514",
   "lng": "-2.9731699",
   "phone": "+44 7715 553797",
-  "email": "",
+  "email": "enquiries@bpgroundworks.com",
   "website": "http://www.bpgroundworks.com/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "extraPhones": "01704 639161",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

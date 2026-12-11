@@ -11,11 +11,11 @@
   "lat": "53.628416",
   "lng": "-3.005361",
   "phone": "+44 1704 567595",
-  "email": "",
+  "email": "beqref@ongrfqnvel.pb.hx",
   "website": "http://www.batesdairy.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/batesfarmsdairy/",
+  "instagram": "https://www.instagram.com/batesfarmsdairy/",
+  "twitter": "https://twitter.com/batesmilk",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "http://batesdairy.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

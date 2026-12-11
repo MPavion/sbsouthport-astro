@@ -11,10 +11,10 @@
   "lat": "53.6470708",
   "lng": "-3.0058639",
   "phone": "+44 7720 819757",
-  "email": "",
+  "email": "privacy@linktr.ee",
   "website": "https://linktr.ee/cambridgewalksgallery",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/CambridgeWalksGallery",
+  "instagram": "https://www.instagram.com/cambridgewalksgallery/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "New Features Product",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

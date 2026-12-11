@@ -11,7 +11,7 @@
   "lat": "53.6037286",
   "lng": "-3.0331231",
   "phone": "+44 7880 721269",
-  "email": "",
+  "email": "info@ainsdaleelectrical.co.uk",
   "website": "https://ainsdaleelectrical.co.uk/contact/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,14 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ainsdaleelectrical.co.uk/contact/",
+  "newsFeedUrl": "https://www.ainsdaleelectrical.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07714 245458",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

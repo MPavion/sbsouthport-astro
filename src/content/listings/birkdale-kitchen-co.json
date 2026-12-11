@@ -11,12 +11,12 @@
   "lat": "53.6340565",
   "lng": "-3.014922",
   "phone": "+44 1704 651488",
-  "email": "",
+  "email": "enquiries@birkdalekitchenco.com",
   "website": "http://www.birkdalekitchenco.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Birkdalekitchenco/",
+  "instagram": "https://www.instagram.com/birkdalekitchenco/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/birkdale-kitchen-co/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.birkdalekitchenco.com/our-showroom",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

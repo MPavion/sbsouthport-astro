@@ -11,7 +11,7 @@
   "lat": "53.6042786",
   "lng": "-3.0425713",
   "phone": "+44 1704 575515",
-  "email": "",
+  "email": "info@byrom-thomas.co.uk",
   "website": "http://www.byrom-thomas.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.byrom-thomas.co.uk/contact-us",
+  "mobile": "07836 621059",
+  "extraPhones": "01516 473775, 01704 572100",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -28,9 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12130493",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "James Brayshaw",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "James Brayshaw",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

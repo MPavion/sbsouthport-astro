@@ -1,6 +1,6 @@
 {
   "name": "Birkdale Barber",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,9 +28,12 @@
     "Sunday": "10:00 AM - 05:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13976449",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "unreachable",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

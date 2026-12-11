@@ -11,7 +11,7 @@
   "lat": "53.6003743",
   "lng": "-3.0338129",
   "phone": "+44 7813 211501",
-  "email": "",
+  "email": "amc-bookings@southportmethodist.org.uk",
   "website": "http://ainsdalemethodistchurch.org.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,29 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://ainsdalemethodistchurch.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Notices 13th December",
+      "url": "https://ainsdalemethodistchurch.org.uk/notices-13th-december/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Notices 6th December",
+      "url": "https://ainsdalemethodistchurch.org.uk/notices-6th-december/",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "December Circuit News",
+      "url": "https://ainsdalemethodistchurch.org.uk/december-circuit-news-2/",
+      "date": "2026-12-01"
+    }
+  ],
+  "extraPhones": "01704 513128, 01704 264201",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Birkdale High School",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.6124602",
   "lng": "-3.0241709",
   "phone": "+44 1704 577253",
-  "email": "",
+  "email": "mail@birkdalehigh.co.uk",
   "website": "https://birkdalehigh.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/birkdalehighschoolsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,9 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07695504",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://birkdalehigh.co.uk/contact-us/",
+  "newsFeedUrl": "https://birkdalehigh.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Mrs Jade Hooper",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

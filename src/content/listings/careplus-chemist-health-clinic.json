@@ -11,9 +11,9 @@
   "lat": "53.6407414",
   "lng": "-3.0028193",
   "phone": "+44 1234 982626",
-  "email": "",
+  "email": "info@carepluschemist.com",
   "website": "https://carepluschemist.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/carepluschemist/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,14 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.carepluschemist.com/feed/rss2",
+  "latestNews": [],
+  "mobile": "07352 326747",
+  "extraPhones": "01704 339220, 01513 323300",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

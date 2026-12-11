@@ -13,9 +13,9 @@
   "phone": "",
   "email": "",
   "website": "https://asda.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Asda",
+  "instagram": "https://www.instagram.com/asda/",
+  "twitter": "https://x.com/asda",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,8 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

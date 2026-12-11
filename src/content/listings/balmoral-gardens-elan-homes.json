@@ -13,10 +13,10 @@
   "phone": "+44 1704 620073",
   "email": "",
   "website": "https://elan-homes.co.uk/developments/balmoral-gardens?utm_source=gmb",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/elannewhomes",
+  "instagram": "https://www.instagram.com/elan.homes/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/elanhomes/",
   "youtube": "",
   "hours": {
     "Monday": "10:00 AM - 05:00 PM",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.elan-homes.co.uk/about-elan/land-enquiries/",
+  "contactName": "Carl Davis",
+  "contactRole": "managing director",
+  "contactSource": "website",
+  "extraPhones": "08454 818801",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

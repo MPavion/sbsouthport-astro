@@ -13,9 +13,9 @@
   "phone": "+44 1704 540056",
   "email": "",
   "website": "http://calderbanksmetals-southport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/calderbanksmetalsltd",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/cmljjwn67t",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,28 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.calderbanksmetals.co.uk/",
+  "newsFeedUrl": "https://www.calderbanksmetals.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Cash for Scrap Metal in Rainford: Your Efficient Solution with Calderbanks Metals",
+      "url": "https://www.calderbanksmetals.co.uk/cash-for-scrap-metal-in-rainford-your-efficient-solution-with-calderbanks-metals/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Sell Old Metal Items in Skelmersdale with Calderbank Metals",
+      "url": "https://www.calderbanksmetals.co.uk/sell-old-metal-items-in-skelmersdale-with-calderbank-metals/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Cash for Scrap Metal in Culcheth: The Best Deals with Calderbank Metals",
+      "url": "https://www.calderbanksmetals.co.uk/cash-for-scrap-metal-in-culcheth-the-best-deals-with-calderbank-metals/",
+      "date": "2026-12-06"
+    }
+  ],
+  "extraPhones": "01257 424694, 01942 494738, 01942 829730",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

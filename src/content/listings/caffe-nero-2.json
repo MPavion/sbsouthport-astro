@@ -11,13 +11,13 @@
   "lat": "53.6467463",
   "lng": "-3.0044602",
   "phone": "+44 1704 541920",
-  "email": "",
+  "email": "enquiries@caffenero.com",
   "website": "https://caffenero.com/uk/store/southport-chapel-st-99/?utm_source=organic",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/caffenero",
+  "instagram": "https://www.instagram.com/caffenero",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC_1ySh0J92HZqeCS0aQli9g",
   "hours": {
     "Monday": "07:30 AM - 06:30 PM",
     "Tuesday": "07:30 AM - 06:30 PM",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactName": "Gerry Ford",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

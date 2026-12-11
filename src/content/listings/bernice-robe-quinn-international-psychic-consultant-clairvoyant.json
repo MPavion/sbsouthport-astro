@@ -11,7 +11,7 @@
   "lat": "53.6347159",
   "lng": "-3.0003406",
   "phone": "+44 1704 548915",
-  "email": "",
+  "email": "robequinn@aol.com",
   "website": "http://www.robequinn.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.robequinn.co.uk/contact",
+  "mobile": "07934 043319",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

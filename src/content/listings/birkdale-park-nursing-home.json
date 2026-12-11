@@ -11,7 +11,7 @@
   "lat": "53.6408766",
   "lng": "-3.0169377",
   "phone": "+44 1704 566055",
-  "email": "",
+  "email": "info@birkdalepark.co.uk",
   "website": "http://www.birkdalepark.com/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,30 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.birkdalepark.com/contact-7",
+  "newsFeedUrl": "https://www.birkdalepark.com/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "We're Back..",
+      "url": "https://www.birkdalepark.com/post/we-re-back",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Keeping minds busy at Birkdale Park.",
+      "url": "https://www.birkdalepark.com/post/keeping-minds-busy-at-birkdale-park",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "A Crafty little Day at Birkdale Park.",
+      "url": "https://www.birkdalepark.com/post/a-crafty-little-day-at-birkdale-park",
+      "date": "2026-08-25"
+    }
+  ],
+  "extraPhones": "03000 616161",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

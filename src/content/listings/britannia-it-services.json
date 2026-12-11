@@ -11,13 +11,13 @@
   "lat": "53.6357131",
   "lng": "-3.0000079",
   "phone": "+44 1704 320640",
-  "email": "",
+  "email": "hello@britanniait.co.uk",
   "website": "https://britanniait.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/britanniait",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://x.com/britanniait",
+  "linkedin": "https://www.linkedin.com/company/britanniaitservices",
+  "youtube": "https://www.youtube.com/@britanniaitservices",
   "hours": {
     "Monday": "08:00 AM - 06:00 PM",
     "Tuesday": "08:00 AM - 06:00 PM",
@@ -28,9 +28,37 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09424485",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://britanniait.uk/contact-us/",
+  "newsFeedUrl": "https://britanniait.uk/blog/feed.xml",
+  "latestNews": [
+    {
+      "title": "NemesIIS: what the critical Microsoft .NET flaw means for your business",
+      "url": "https://britanniait.uk/nemesiis-microsoft-net-vulnerability/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "SpaceX caught a Starship rocket with giant 'chopstick' arms. Here's what happened",
+      "url": "https://britanniait.uk/spacex-starship-rocket-catch/",
+      "date": "2026-11-15"
+    },
+    {
+      "title": "Microsoft 365 and Outlook outage, 13 November 2026: live updates",
+      "url": "https://britanniait.uk/microsoft-365-outlook-outage-13-november-2026/",
+      "date": "2026-11-13"
+    }
+  ],
+  "contactName": "Justin James Kenneth Sharrock",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Justin James Kenneth Sharrock",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

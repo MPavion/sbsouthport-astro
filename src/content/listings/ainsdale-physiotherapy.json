@@ -11,7 +11,7 @@
   "lat": "53.6040606",
   "lng": "-3.0326153",
   "phone": "+44 1704 576316",
-  "email": "",
+  "email": "enquiries@ainsdalephysiotherapy.co.uk",
   "website": "http://ainsdalephysio.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://ainsdalephysio.co.uk/id5.html",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

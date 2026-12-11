@@ -11,11 +11,11 @@
   "lat": "53.603073",
   "lng": "-3.034441",
   "phone": "+44 1704 573040",
-  "email": "",
+  "email": "info@658fitness.co.uk",
   "website": "http://www.658fitness.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/658fitness",
+  "instagram": "https://www.instagram.com/658fitness",
+  "twitter": "https://x.com/sitemap.xml",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,12 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://658fitness.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

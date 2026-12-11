@@ -11,11 +11,11 @@
   "lat": "53.6388938",
   "lng": "-2.9997149",
   "phone": "+44 1704 320150",
-  "email": "",
+  "email": "studio@3dgdesign.co.uk",
   "website": "http://www.3dgdesign.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/3dgdesignltd/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/3dgdesign",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -32,5 +32,14 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.3dgdesign.co.uk/about-3dg-design-architects-2/",
+  "newsFeedUrl": "https://www.3dgdesign.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01772 367150",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }
