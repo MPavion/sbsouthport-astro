@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "dev": "node scripts/publish_photos.mjs && astro dev",
+    "build": "node scripts/publish_photos.mjs && astro build && pagefind --site dist",
     "preview": "astro preview",
     "test": "node --test tests/*.test.mjs",
     "enrich": "node scripts/enrich_listings.mjs",

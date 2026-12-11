@@ -6,7 +6,8 @@ const { kind, listing = '' } = Astro.props;
 const TERMS_TEXT = `I agree to the ${site.siteName} terms of use, including emails about my listing (for example to check my details are correct).`;
 const MARKETING_TEXT = site.marketingOptInText;
 const PUBLISH_TEXT = 'I am allowed to share these details, and I agree to them being shown on the listing. Anyone I have named in the team has agreed to be shown.';
-const CONSENT_VERSION = '2026-12-02b';
+const PHOTO_TEXT = 'You may show the photo you already have of my business on my listing.';
+const CONSENT_VERSION = '2026-12-11';
 ---
 <form class="lead" method="post" action="/api/lead/">
   <input type="hidden" name="kind" value={kind} />
@@ -31,6 +32,11 @@ const CONSENT_VERSION = '2026-12-02b';
       <input type="hidden" name="publish_text" value={PUBLISH_TEXT} />
       <label class="check"><input type="checkbox" name="publish_consent" value="yes" />
         <span>{PUBLISH_TEXT} (needed if you fill in news or team)</span></label>
+      {kind === 'claim' && (<>
+        <input type="hidden" name="photo_text" value={PHOTO_TEXT} />
+        <label class="check"><input type="checkbox" name="photo_consent" value="yes" />
+          <span>{PHOTO_TEXT} (optional; if you'd rather use your own photo, tell us below and we'll send a link to upload it)</span></label>
+      </>)}
     </fieldset>
   </>)}
   <label>{kind === 'contact' ? 'Message' : 'Anything to add or correct?'}<textarea name="message" rows="4"></textarea></label>

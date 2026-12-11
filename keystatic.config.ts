@@ -112,6 +112,15 @@ export default config({
           directory: 'public/images/listings',
           publicPath: '/images/listings/',
         }),
+        importedPhoto: fields.text({
+          label: 'Photo from the old site (file name)',
+          description: 'A Google Maps photo kept from the old site, in photos/imported/. It is hidden until the listing is claimed and the box below is ticked. Leave this as it is.',
+        }),
+        importedPhotoApproved: fields.checkbox({
+          label: 'Owner OK\'d the old photo',
+          description: 'Tick only when the owner has claimed the listing and said this photo may be shown. A photo uploaded above always takes its place.',
+          defaultValue: false,
+        }),
         companyNumber: fields.text({ label: 'Companies House number' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
         featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
