@@ -9,7 +9,7 @@ This repo is a template: everything specific to one town lives in **`site.config
    ```sh
    git clone https://github.com/MPavion/sbsouthport-astro sbliverpool-astro
    cd sbliverpool-astro
-   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/*
+   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/* photos/imported/*
    touch src/content/listings/.gitkeep src/content/categories/.gitkeep src/content/posts/.gitkeep
    echo "" > public/_redirects
    git init && git add -A && git commit -m "New town from SB template"

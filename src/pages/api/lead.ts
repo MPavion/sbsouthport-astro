@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 
 export const prerender = false;
 
-const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'publish_consent', 'publish_text'];
+const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'publish_consent', 'publish_text', 'photo_consent', 'photo_text'];
 
 // Receives the Add / Claim / Contact forms and forwards them as JSON to
 // LEAD_WEBHOOK_URL (for example an n8n webhook that emails you and logs to a sheet).
@@ -18,6 +18,9 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   lead.publish_consent = lead.publish_consent === 'yes' ? 'yes' : 'no';
   lead.publish_consent_at = lead.publish_consent === 'yes' ? lead.received : '';
   if (lead.publish_consent !== 'yes') lead.publish_text = '';
+  lead.photo_consent = lead.photo_consent === 'yes' ? 'yes' : 'no';
+  lead.photo_consent_at = lead.photo_consent === 'yes' ? lead.received : '';
+  if (lead.photo_consent !== 'yes') lead.photo_text = '';
   lead.terms_consent = lead.terms_consent === 'yes' ? 'yes' : 'no';
   lead.terms_consent_at = lead.terms_consent === 'yes' ? lead.received : '';
   lead.marketing_consent = lead.marketing_consent === 'yes' ? 'yes' : 'no';
