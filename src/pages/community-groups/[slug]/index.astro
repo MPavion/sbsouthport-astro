@@ -5,6 +5,7 @@ import '../../../styles/whats-on.css';
 import { liveGroups, liveEvents, paragraphs } from '../../../lib/whatson';
 import { occurrences, todayLocal, addDays, shortDate, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
 import { telHref, hostOf } from '../../../lib/data';
+import OfficialRegisters from '../../../components/OfficialRegisters.astro';
 export async function getStaticPaths() {
   return (await liveGroups()).map((g) => ({ params: { slug: g.id }, props: { group: g } }));
 }
@@ -35,6 +36,7 @@ const jsonld = {
       <div>
         {d.summary && <p style="font-size:1.1rem">{d.summary}</p>}
         {paragraphs(d.description).map((p) => <p>{p}</p>)}
+        <OfficialRegisters kind="groups" slug={group.id} name={d.name} />
         {events.length > 0 && (<>
           <h2>Coming up</h2>
           {events.map(({ e, next }) => (

@@ -87,6 +87,11 @@ export default config({
           { label: 'Categories', itemLabel: (p) => p.value ?? 'Pick a category' }
         ),
         address: fields.text({ label: 'Address' }),
+        registeredOfficeOnly: fields.checkbox({
+          label: 'Address is only the registered office',
+          description: 'Ticked for new companies from Companies House. The site then shows just the town and postcode district, because a registered office can be someone\'s home. Untick once you have the trading address.',
+          defaultValue: false,
+        }),
         postcode: fields.text({ label: 'Postcode' }),
         lat: fields.text({ label: 'Latitude' }),
         lng: fields.text({ label: 'Longitude' }),
@@ -126,6 +131,8 @@ export default config({
             { label: 'Companies House', value: 'companies-house' },
             { label: 'Submitted by owner', value: 'owner' },
             { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
           ],
           defaultValue: 'admin',
         }),
@@ -233,6 +240,8 @@ export default config({
           options: [
             { label: 'Sent in through the website', value: 'submitted' },
             { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
           ],
           defaultValue: 'admin',
         }),
@@ -274,6 +283,8 @@ export default config({
           options: [
             { label: 'Sent in through the website', value: 'submitted' },
             { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
           ],
           defaultValue: 'admin',
         }),

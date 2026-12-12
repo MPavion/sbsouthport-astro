@@ -42,6 +42,7 @@ Also change `name` in `wrangler.toml` to the new site name.
 2. Settings → Actions → General → tick "Allow GitHub Actions to create and approve pull requests".
 3. Actions → **Seed a new town** → Run workflow. It adds every active local company as a hidden listing and opens a pull request. Merge it.
 4. Actions → **Enrich listings** → Run workflow. This finds websites' emails and confirms which are incorporated (run it a few times for a big town; it does 800 per run).
+5. Optional: add the free register keys (`CQC_API_KEY`, `CHARITY_COMMISSION_API_KEY`, `FCA_API_EMAIL`, `FCA_API_KEY`), then Actions → **Check official registers** → Run workflow. It adds care ratings, Ofsted grades, FCA, waste carrier and charity details to listings, and proposes care services and nurseries as hidden listings. Merge its pull request.
 
 Companies House only lists registered companies. Shops, trades and sole traders also come from the "Add your business" form, the claim campaign in Martin's Leads, and adding them by hand in the admin.
 

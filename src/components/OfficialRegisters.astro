@@ -1,0 +1,71 @@
+---
+// "On official registers" box for a listing or community group, from src/data/registers.json
+// (filled in monthly by scripts/check_registers.mjs). Shows nothing when there is nothing to show.
+import data from '../data/registers.json';
+
+interface Props { kind: 'listings' | 'groups'; slug: string; name: string }
+const { kind, slug, name } = Astro.props;
+type Entry = { register: string; ref: string; name?: string; rating?: string | null; ratingDate?: string | null; tier?: string | null; about?: string | null; url: string; checkedAt?: string };
+const rec = ((data as any)[kind]?.[slug] ?? {}) as { registers?: Entry[] };
+const entries = rec.registers ?? [];
+const fmt = (s?: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+const checked = entries.map((e) => e.checkedAt).filter(Boolean).sort().pop();
+const ratingClass = (r?: string | null) => (r === 'Outstanding' || r === 'Good' ? 'good' : r ? 'warn' : '');
+
+function line(e: Entry) {
+  switch (e.register) {
+    case 'cqc': return {
+      title: e.rating ? `Care Quality Commission rating: ${e.rating}` : 'Registered with the Care Quality Commission',
+      detail: e.rating ? `Overall rating${e.ratingDate ? `, report published ${fmt(e.ratingDate)}` : ''}.` : 'Not rated yet.',
+      link: 'Read the CQC report',
+    };
+    case 'ofsted': return {
+      title: e.rating ? `Ofsted: ${e.rating}` : 'Registered with Ofsted',
+      detail: e.rating ? `Most recent full inspection${e.ratingDate ? ` on ${fmt(e.ratingDate)}` : ''}.` : 'See Ofsted for its inspection reports.',
+      link: 'Read the Ofsted reports',
+    };
+    case 'fca': return {
+      title: 'Authorised or registered by the Financial Conduct Authority',
+      detail: `Firm reference number ${e.ref}. Check the register before you sign up to any financial product.`,
+      link: 'Check the FCA register',
+    };
+    case 'waste-carrier': return {
+      title: 'Registered waste carrier',
+      detail: `Environment Agency registration ${e.ref}${e.tier ? ` (${e.tier.toLowerCase()} tier)` : ''}. Anyone who takes your waste away must be registered, or you could be fined if it is fly-tipped.`,
+      link: 'Check the registration',
+    };
+    case 'charity': return {
+      title: `Registered charity number ${e.ref}`,
+      detail: e.about ?? '',
+      link: 'See it on the charity register',
+    };
+    default: return null;
+  }
+}
+const lines = entries.map((e) => ({ e, l: line(e) })).filter((x) => x.l);
+---
+{lines.length > 0 && (
+  <section class="registers" aria-labelledby={`reg-${slug}`}>
+    <h2 id={`reg-${slug}`}>On official registers</h2>
+    <ul>
+      {lines.map(({ e, l }) => (
+        <li class={ratingClass(e.rating)}>
+          <strong>{l!.title}</strong>
+          {l!.detail && <span class="muted">{l!.detail}</span>}
+          <a href={e.url} rel="nofollow noopener" target="_blank">{l!.link}</a>
+        </li>
+      ))}
+    </ul>
+    <p class="muted small" data-pagefind-ignore>We matched {name} to these public registers by name and address{checked && ` on ${fmt(checked)}`}. If something here is wrong, <a href="/contact/">tell us</a>.</p>
+  </section>
+)}
+<style>
+  .registers { margin-top: 24px; }
+  .registers ul { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 10px; }
+  .registers li { border: 1px solid var(--line); border-left: 4px solid var(--teal, #1a748e); border-radius: var(--radius); padding: 10px 14px; background: #fff; display: grid; gap: 3px; }
+  .registers li.good { border-left-color: #2e7d32; }
+  .registers li.warn { border-left-color: #c77700; }
+  .registers li span { font-size: 0.92rem; }
+  .registers li a { font-size: 0.9rem; }
+  .registers .small { font-size: 0.82rem; }
+</style>

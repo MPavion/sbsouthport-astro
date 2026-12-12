@@ -50,6 +50,12 @@ const steps: Step[] = [
     links: [['Get a key', 'https://developer.company-information.service.gov.uk/manage-applications'], ['Add the GitHub secret', `${repo}/settings/secrets/actions/new`]],
   },
   {
+    title: 'Official registers (free keys, optional)',
+    done: null,
+    body: 'The monthly "Check official registers" job shows care ratings (CQC), Ofsted grades for nurseries, FCA authorisation for financial firms, registered waste carriers and charity numbers on listings, and finds new care services and nurseries to add. Ofsted, waste carriers and wards need no key. For the rest, get free keys and add them as GitHub secrets: CQC_API_KEY, CHARITY_COMMISSION_API_KEY, and FCA_API_EMAIL with FCA_API_KEY. Any you skip are simply left out.',
+    links: [['CQC key', 'https://api-portal.service.cqc.org.uk/signup'], ['Charity Commission key', 'https://api-portal.charitycommission.gov.uk/'], ['FCA key', 'https://register.fca.org.uk/Developer/s/'], ['Add the GitHub secret', `${repo}/settings/secrets/actions/new`], ['Run the check', `${repo}/actions/workflows/check-registers.yml`]],
+  },
+  {
     title: 'Let the monthly jobs open pull requests',
     done: null,
     body: 'In GitHub: Settings → Actions → General → Workflow permissions → tick "Allow GitHub Actions to create and approve pull requests" → Save.',
