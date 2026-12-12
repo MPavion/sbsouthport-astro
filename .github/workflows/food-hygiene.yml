@@ -2,15 +2,18 @@ name: Food hygiene ratings
 # Weekly refresh of Food Standards Agency hygiene ratings shown on listing pages.
 # The FSA terms ask for current ratings, so this commits the updated data file straight to the
 # branch it runs on (no pull request to wait for). Cloudflare Pages then rebuilds the site.
+# FSA-registered food businesses with no listing are added as hidden listings in a pull request
+# (branch auto/food-hygiene-new-listings) for a person to check.
 on:
   schedule:
     - cron: '30 5 * * 1' # 05:30 UTC every Monday
   workflow_dispatch:
   push:
-    branches: [claude/project-thread-vs38i1] # TEMPORARY: first run on the feature branch, removed before merge
-    paths: [scripts/refresh_food_hygiene.mjs, scripts/lib/hygiene-match.mjs, .github/workflows/food-hygiene.yml]
+    branches: [claude/project-thread-vs38i1] # TEMPORARY test trigger, removed before merge
+    paths: [scripts/refresh_food_hygiene.mjs]
 permissions:
   contents: write
+  pull-requests: write
 concurrency:
   group: food-hygiene-${{ github.ref }}
 jobs:
@@ -23,6 +26,8 @@ jobs:
         with: { node-version: 22 }
       - run: node --test tests/hygiene-match.test.mjs
       - run: node scripts/refresh_food_hygiene.mjs
+        env:
+          ADD_NEW_LISTINGS: '1'
       - run: cat food-hygiene-review.md | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
@@ -45,3 +50,11 @@ jobs:
           git commit -m "Update food hygiene ratings from the Food Standards Agency"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: peter-evans/create-pull-request@v7
+        if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        with:
+          branch: auto/food-hygiene-new-listings
+          title: New food businesses from the Food Standards Agency
+          commit-message: Add FSA-registered food businesses as hidden listings
+          body-path: food-hygiene-new-listings.md
+          add-paths: src/content/listings

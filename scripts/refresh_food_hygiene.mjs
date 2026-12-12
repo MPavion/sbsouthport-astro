@@ -13,10 +13,14 @@
 // (force that match) or to null (never show a rating for that listing).
 //
 // Output: src/data/food-hygiene.json, plus food-hygiene-review.md for a person to check.
+//
+// With ADD_NEW_LISTINGS=1 it also writes FSA-registered restaurants, cafés, takeaways, pubs and
+// hotels that match no listing (live, hidden or closed) as new *hidden* listings, for a person
+// to check and set live. The workflow puts those in a pull request.
 import fs from 'node:fs';
 import path from 'node:path';
 import { site } from './lib/site.mjs';
-import { indexEstablishments, matchListing, postcodeDistrict, ratingRecord, ratingLabel } from './lib/hygiene-match.mjs';
+import { indexEstablishments, matchListing, postcodeDistrict, normalisePostcode, ratingRecord, ratingLabel } from './lib/hygiene-match.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const LISTINGS = path.join(ROOT, 'src/content/listings');
@@ -86,13 +90,13 @@ const ambiguous = [];
 const nearby = [];
 const forced = [];
 let checked = 0;
-for (const file of fs.readdirSync(LISTINGS).filter((f) => f.endsWith('.json')).sort()) {
-  const slug = file.replace(/\.json$/, '');
-  const l = JSON.parse(fs.readFileSync(path.join(LISTINGS, file), 'utf8'));
+const allListings = fs.readdirSync(LISTINGS).filter((f) => f.endsWith('.json')).sort()
+  .map((file) => ({ slug: file.replace(/\.json$/, ''), l: JSON.parse(fs.readFileSync(path.join(LISTINGS, file), 'utf8')) }));
+for (const { slug, l } of allListings) {
   if (l.status !== 'live') continue;
   checked++;
-  if (slug in overrides) {
-    const id = overrides[slug];
+  if (slug in overrides || l.fhrsId) {
+    const id = slug in overrides ? overrides[slug] : l.fhrsId;
     if (id === null) continue;
     const e = byId.get(Number(id));
     if (e) ratings[slug] = { ...ratingRecord(e), how: 'manual' };
@@ -124,8 +128,50 @@ const out = {
 };
 fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n');
 
+// FSA food businesses that no listing of any status matches: candidates for new listings.
+const NEW_TYPES = { 'Restaurant/Cafe/Canteen': 'restaurants', 'Takeaway/sandwich shop': 'restaurants', 'Pub/bar/nightclub': 'bars', 'Hotel/bed & breakfast/guest house': 'hotels' };
+const knownIds = new Set(Object.values(ratings).map((r) => r.fhrsId));
+for (const { l } of allListings) if (l.fhrsId) knownIds.add(Number(l.fhrsId));
+for (const id of Object.values(overrides)) if (id) knownIds.add(Number(id));
+for (const { l } of allListings) {
+  if (l.status === 'live') continue; // live ones were matched above
+  const m = matchListing({ ...l, categories: undefined }, index, extraFiller);
+  if (m?.establishment) knownIds.add(m.establishment.FHRSID);
+  for (const e of m?.ambiguous ?? []) knownIds.add(e.FHRSID);
+}
+for (const { cands } of ambiguous) for (const e of cands) knownIds.add(e.FHRSID);
+const unmatched = establishments.filter((e) => !knownIds.has(e.FHRSID) && NEW_TYPES[e.BusinessType] && normalisePostcode(e.PostCode))
+  .sort((a, b) => a.BusinessName.localeCompare(b.BusinessName));
+const today = new Date().toISOString().slice(0, 10);
+const slugify = (x) => x.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/['’]/g, '').replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const newListings = [];
+if (process.env.ADD_NEW_LISTINGS === '1') {
+  for (const e of unmatched) {
+    const base = slugify(e.BusinessName) || `fsa-${e.FHRSID}`;
+    let slug = base;
+    for (let n = 2; fs.existsSync(path.join(LISTINGS, slug + '.json')); n++) slug = `${base}-${n}`;
+    const rec = {
+      name: e.BusinessName.replace(/\s+/g, ' ').trim(), status: 'hidden', tagline: '', description: '', categories: [NEW_TYPES[e.BusinessType]],
+      address: [e.AddressLine1, e.AddressLine2, e.AddressLine3, e.AddressLine4].filter(Boolean).join(', '), postcode: normalisePostcode(e.PostCode),
+      lat: e.geocode?.latitude ?? '', lng: e.geocode?.longitude ?? '', phone: '', email: '', website: '',
+      facebook: '', instagram: '', twitter: '', linkedin: '', youtube: '',
+      hours: { Monday: '', Tuesday: '', Wednesday: '', Thursday: '', Friday: '', Saturday: '', Sunday: '' },
+      image: null, companyNumber: '', claimed: false, featured: false,
+      source: 'food-standards-agency', lastChecked: today, fhrsId: e.FHRSID, fsaBusinessType: e.BusinessType,
+    };
+    fs.writeFileSync(path.join(LISTINGS, slug + '.json'), JSON.stringify(rec, null, 2) + '\n');
+    newListings.push({ slug, e });
+  }
+  fs.writeFileSync(path.join(ROOT, 'food-hygiene-new-listings.md'), [
+    `${newListings.length} restaurants, cafés, takeaways, pubs and hotels are registered with the Food Standards Agency in ${site.town} but had no listing. They are added here as **hidden** listings.`,
+    '',
+    'Open each in the admin (/keystatic): fix the category, add the phone number or website if you know it, and set it to Live if it is still trading. Delete any that are staff canteens, school kitchens or not open to the public. Merge this pull request to keep them.',
+    '',
+    ...newListings.map(({ slug, e }) => `- ${e.BusinessName}, ${e.PostCode} (${e.BusinessType}, \`${slug}\`) [FSA record](https://ratings.food.gov.uk/business/${e.FHRSID})`),
+  ].join('\n') + '\n');
+}
+
 const fhrsLink = (e) => `[${e.BusinessName}, ${e.PostCode}, ${ratingLabel(e.RatingValue)}](https://ratings.food.gov.uk/business/${e.FHRSID})`;
-const matchedIds = new Set(Object.values(ratings).map((r) => r.fhrsId));
 const lines = [
   `# Food hygiene ratings refresh`,
   '',
@@ -140,10 +186,8 @@ if (removed.length) lines.push('## No longer matched', ...removed.map((s) => `- 
 if (ambiguous.length) lines.push('## Not shown: more than one possible match', ...ambiguous.map(({ l, slug, cands }) => `- ${l.name}, ${l.postcode} (\`${slug}\`): ${cands.map(fhrsLink).join('; ')}`), '');
 if (nearby.length) lines.push('## Matched by location or by name only (postcodes differ), worth a glance', ...nearby.map(({ l, slug, e }) => `- ${l.name}, ${l.postcode} (\`${slug}\`) → ${fhrsLink(e)}`), '');
 if (forced.length) lines.push('## Overrides that need attention', ...forced, '');
-// Food businesses the FSA lists that no listing matched: candidates for new listings.
-const unmatched = establishments.filter((e) => !matchedIds.has(e.FHRSID) && /Restaurant|Takeaway|Pub|Hotel/.test(e.BusinessType ?? ''));
-lines.push(`## FSA-listed restaurants, cafés, takeaways, pubs and hotels with no listing (${unmatched.length})`, '', 'Possible new listings, or listings whose name or postcode differs from the FSA record.', '');
-lines.push(...unmatched.sort((a, b) => a.BusinessName.localeCompare(b.BusinessName)).map((e) => `- ${fhrsLink(e)} (${e.BusinessType})`));
+lines.push(`## FSA-listed restaurants, cafés, takeaways, pubs and hotels with no listing (${unmatched.length})`, '', process.env.ADD_NEW_LISTINGS === '1' ? 'Added as hidden listings in a separate pull request.' : 'Run with ADD_NEW_LISTINGS=1 to add them as hidden listings.', '');
+lines.push(...unmatched.map((e) => `- ${fhrsLink(e)} (${e.BusinessType})`));
 fs.writeFileSync(REVIEW, lines.join('\n') + '\n');
 
-console.log(`${Object.keys(ratings).length} listings matched (${nearby.length} by location), ${ambiguous.length} ambiguous; ${added.length} new, ${changed.length} changed, ${removed.length} removed.`);
+console.log(`${newListings.length} new hidden listings. ${Object.keys(ratings).length} listings matched (${nearby.length} by location), ${ambiguous.length} ambiguous; ${added.length} new, ${changed.length} changed, ${removed.length} removed.`);
