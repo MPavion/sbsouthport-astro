@@ -17,6 +17,7 @@ const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
 const team = (d.team ?? []).filter((t) => t.name);
 const fmtDate = (s?: string | null) => s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
+import FoodHygiene from '../../../components/FoodHygiene.astro';
 const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
 const jsonld = {
   '@context': 'https://schema.org',
@@ -91,6 +92,7 @@ const jsonld = {
             <table class="hours">{DAYS.map((day) => hours[day] && <tr><td>{day}</td><td>{hours[day]}</td></tr>)}</table>
           </>
         )}
+        <FoodHygiene slug={listing.id} />
       </aside>
     </div>
   </div>

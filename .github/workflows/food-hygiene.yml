@@ -1,0 +1,47 @@
+name: Food hygiene ratings
+# Weekly refresh of Food Standards Agency hygiene ratings shown on listing pages.
+# The FSA terms ask for current ratings, so this commits the updated data file straight to the
+# branch it runs on (no pull request to wait for). Cloudflare Pages then rebuilds the site.
+on:
+  schedule:
+    - cron: '30 5 * * 1' # 05:30 UTC every Monday
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-vs38i1] # TEMPORARY: first run on the feature branch, removed before merge
+    paths: [scripts/refresh_food_hygiene.mjs, scripts/lib/hygiene-match.mjs, .github/workflows/food-hygiene.yml]
+permissions:
+  contents: write
+concurrency:
+  group: food-hygiene-${{ github.ref }}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/hygiene-match.test.mjs
+      - run: node scripts/refresh_food_hygiene.mjs
+      - run: cat food-hygiene-review.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: food-hygiene-review
+          path: food-hygiene-review.md
+          retention-days: 30
+      - name: Commit if the ratings changed
+        run: |
+          rm food-hygiene-review.md
+          # The "fetched" date changes every run; only commit when a rating, or the freshness
+          # date the site shows, would be out of date. Refresh the date at least every 2 weeks.
+          if git diff --quiet -- src/data/food-hygiene.json; then echo "No change"; exit 0; fi
+          changed_lines=$(git diff -U0 -- src/data/food-hygiene.json | grep -E '^[+-] ' | grep -vE '"(fetched|fsaExtractDate)"' | wc -l)
+          last=$(git show HEAD:src/data/food-hygiene.json | jq -r '.fetched // "1970-01-01"')
+          age_days=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 86400 ))
+          if [ "$changed_lines" -eq 0 ] && [ "$age_days" -lt 13 ]; then echo "Only the date changed and the last commit is ${age_days} days old; skipping"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/food-hygiene.json
+          git commit -m "Update food hygiene ratings from the Food Standards Agency"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

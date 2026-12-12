@@ -1,0 +1,29 @@
+---
+// Food hygiene rating box for a listing page. Plain text only: the FSA's rating badges and logo
+// are registered trademarks, so they are not used here.
+import { hygieneFor } from '../lib/hygiene';
+const { slug } = Astro.props as { slug: string };
+const h = hygieneFor(slug);
+const fmt = (s: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
+---
+{h && (
+  <section class="fhrs" data-pagefind-ignore>
+    <h3>Food hygiene rating</h3>
+    <p class="fhrs-rating">
+      {h.numeric ? <><span class="fhrs-score">{h.rating}</span><span><strong>{h.label}</strong><br /><span class="fhrs-out">{h.rating} out of 5</span></span></> : <strong>{h.label}</strong>}
+    </p>
+    {h.ratingDate && h.numeric && <p class="fhrs-meta">Inspected {fmt(h.ratingDate)}</p>}
+    {h.newRatingPending && <p class="fhrs-meta">A new rating is waiting to be published.</p>}
+    <p class="fhrs-meta"><a href={h.url} rel="nofollow noopener" target="_blank">See the full record on the Food Standards Agency website</a></p>
+    <p class="fhrs-source">Rating from Food Standards Agency data, checked {fmt(h.checked)}. Shown for information; not an endorsement by the FSA.</p>
+  </section>
+)}
+<style>
+  .fhrs { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line, #e3e3e3); }
+  .fhrs h3 { margin: 0 0 8px; font-size: 1rem; }
+  .fhrs-rating { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; line-height: 1.25; }
+  .fhrs-score { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 8px; background: var(--teal, #1a748e); color: #fff; font-size: 1.5rem; font-weight: 700; flex: none; }
+  .fhrs-out { font-size: 0.85rem; color: var(--muted, #666); }
+  .fhrs-meta { margin: 4px 0; font-size: 0.9rem; }
+  .fhrs-source { margin: 8px 0 0; font-size: 0.78rem; color: var(--muted, #666); }
+</style>
