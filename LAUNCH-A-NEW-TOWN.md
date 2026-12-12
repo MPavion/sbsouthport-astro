@@ -9,7 +9,7 @@ This repo is a template: everything specific to one town lives in **`site.config
    ```sh
    git clone https://github.com/MPavion/sbsouthport-astro sbliverpool-astro
    cd sbliverpool-astro
-   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/*
+   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/* photos/imported/*
    touch src/content/listings/.gitkeep src/content/categories/.gitkeep src/content/posts/.gitkeep
    echo "" > public/_redirects
    git init && git add -A && git commit -m "New town from SB template"
@@ -29,6 +29,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `githubRepo` | The new repo, owner/name | `MPavion/sbliverpool-astro` |
 | `postcodeDistricts` | Postcode districts that count as local | `["L1","L2","L3",...]` |
 | `companiesHouseLocations` | Town words Companies House search should use | `["liverpool"]` |
+| `foodHygiene.localAuthorities` | Council(s) whose Food Standards Agency hygiene ratings are matched to listings. Find the id in https://api.ratings.food.gov.uk/Authorities/basic (send header `x-api-version: 2`) | `[{"id":179,"name":"Liverpool"}]` |
 | `map` | Centre of the town and the zoom level | `{"lat":53.4084,"lng":-2.9916,"zoom":12}` |
 | `colours` | Brand colours | any hex colours |
 | `operator` | Who runs the site, for the privacy policy | the company that owns it |
@@ -42,6 +43,7 @@ Also change `name` in `wrangler.toml` to the new site name.
 2. Settings → Actions → General → tick "Allow GitHub Actions to create and approve pull requests".
 3. Actions → **Seed a new town** → Run workflow. It adds every active local company as a hidden listing and opens a pull request. Merge it.
 4. Actions → **Enrich listings** → Run workflow. This finds websites' emails and confirms which are incorporated (run it a few times for a big town; it does 800 per run).
+5. Optional: add the free register keys (`CQC_API_KEY`, `CHARITY_COMMISSION_API_KEY`, `FCA_API_EMAIL`, `FCA_API_KEY`), then Actions → **Check official registers** → Run workflow. It adds care ratings, Ofsted grades, FCA and charity details to listings, and proposes care services and nurseries as hidden listings. Merge its pull request.
 
 Companies House only lists registered companies. Shops, trades and sole traders also come from the "Add your business" form, the claim campaign in Martin's Leads, and adding them by hand in the admin.
 
@@ -51,4 +53,4 @@ Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new
 
 ## Keeping towns in step
 
-Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects` and `src/content/`), or ask Claude to do it.
+Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects`, `src/content/` and `src/data/food-hygiene*.json`), or ask Claude to do it.

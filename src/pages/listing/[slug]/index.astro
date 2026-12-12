@@ -1,7 +1,11 @@
 ---
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
-import { liveListings, categoryMap, DAYS, telHref, hostOf } from '../../../lib/data';
+import FoodHygiene from '../../../components/FoodHygiene.astro';
+import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
+import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress } from '../../../lib/data';
+import OfficialRegisters from '../../../components/OfficialRegisters.astro';
+import registers from '../../../data/registers.json';
 export async function getStaticPaths() {
   const listings = await liveListings();
   return listings.map((l) => ({ params: { slug: l.id }, props: { listing: l } }));
@@ -10,19 +14,30 @@ const { listing } = Astro.props;
 const d = listing.data;
 const cats = await categoryMap();
 const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map((c) => ({ id: c, name: cats.get(c)!.data.name }));
+const photo = listingPhoto(d);
 const hours = d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
 const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
 const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
 const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
 const team = (d.team ?? []).filter((t) => t.name);
 const fmtDate = (s?: string | null) => s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const ward = ((registers as any).listings?.[listing.id]?.ward ?? null) as string | null;
+const address = displayAddress(d);
+// Review links: the owner's own review pages (sent via the claim form), plus a plain
+// Tripadvisor search link for hospitality listings. No review data is copied or stored.
+const safeUrl = (u?: string | null) => { try { const x = new URL(u ?? ''); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
+const reviewLinks = (d.reviewLinks ?? []).map((r) => ({ site: r.site || 'Reviews', url: safeUrl(r.url) })).filter((r): r is { site: string; url: string } => !!r.url);
+const ta = site.tripadvisorSearch;
+const taCats = new Set(ta?.categories ?? []);
+const showTaSearch = !!ta?.domain && (d.name.match(/[a-z]/gi)?.length ?? 0) >= 3 && d.categories.some((c) => c && taCats.has(c)) && !reviewLinks.some((r) => /tripadvisor\./i.test(r.url));
+const taSearchUrl = showTaSearch ? `https://${ta.domain}/Search?q=${encodeURIComponent(`${d.name} ${town}`)}` : null;
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
-const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
+const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${address ? ` ${address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
   name: d.name,
-  ...(d.address && { address: { '@type': 'PostalAddress', streetAddress: d.address, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
+  ...(d.address && !d.registeredOfficeOnly && { address: { '@type': 'PostalAddress', streetAddress: d.address, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
   ...(d.phone && { telephone: d.phone }),
   ...(d.website && !isCompaniesHouse && { url: d.website }),
   ...(d.lat && d.lng && { geo: { '@type': 'GeoCoordinates', latitude: Number(d.lat), longitude: Number(d.lng) } }),
@@ -41,7 +56,7 @@ const jsonld = {
     </div>
     <div class="detail">
       <div>
-        {d.image && <img src={d.image} alt={d.name} style="border-radius:10px;margin-bottom:16px" loading="lazy" />}
+        {photo && <img src={photo} alt={d.name} style="border-radius:10px;margin-bottom:16px;max-width:100%;height:auto" loading="lazy" />}
         {d.description && <p>{d.description}</p>}
         {d.lat && d.lng && (
           <>
@@ -49,6 +64,7 @@ const jsonld = {
             <p class="muted" style="font-size:.85rem"><a href={`https://www.google.com/maps/dir/?api=1&destination=${d.lat},${d.lng}`} rel="nofollow">Get directions</a></p>
           </>
         )}
+        <OfficialRegisters kind="listings" slug={listing.id} name={d.name} />
         {(ownerNews.length > 0 || latestNews.length > 0) && (
           <section style="margin-top:24px">
             <h2>News from {d.name}</h2>
@@ -78,19 +94,30 @@ const jsonld = {
       </div>
       <aside class="card">
         <dl class="info">
-          {d.address && <><dt>Address</dt><dd>{d.address}</dd></>}
+          {address && <><dt>Address</dt><dd>{address}</dd></>}
+          {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
           {d.phone && <><dt>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
           {d.website && !isCompaniesHouse && <><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
           {d.companyNumber && <><dt>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}
           {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
           {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
+        {(reviewLinks.length > 0 || taSearchUrl) && (
+          <div class="reviews" data-pagefind-ignore>
+            <h3 style="margin:18px 0 6px;font-size:1rem">Reviews</h3>
+            <ul style="list-style:none;padding:0;margin:0">
+              {reviewLinks.map((r) => <li><a href={r.url} rel="nofollow noopener" target="_blank">Read reviews on {r.site}</a></li>)}
+              {taSearchUrl && <li><a href={taSearchUrl} rel="nofollow noopener" target="_blank">Find {d.name} on Tripadvisor</a></li>}
+            </ul>
+          </div>
+        )}
         {hours && (
           <>
             <h3 style="margin:18px 0 6px;font-size:1rem">Opening hours</h3>
             <table class="hours">{DAYS.map((day) => hours[day] && <tr><td>{day}</td><td>{hours[day]}</td></tr>)}</table>
           </>
         )}
+        <FoodHygiene slug={listing.id} name={d.name} />
       </aside>
     </div>
   </div>

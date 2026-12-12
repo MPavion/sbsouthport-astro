@@ -28,14 +28,32 @@ const steps: Step[] = [
   {
     title: 'Where form submissions go',
     done: has('LEAD_WEBHOOK_URL'),
-    body: 'The Add your business, Claim and Contact forms are sent to a webhook address, for example an n8n, Make or Zapier webhook that emails you and adds a row to a sheet. Add it in Cloudflare as LEAD_WEBHOOK_URL.',
+    body: 'The Add your business, Claim, Contact, What\'s On and Community group forms are sent to a webhook address, for example an n8n, Make or Zapier webhook that emails you and adds a row to a sheet. Add it in Cloudflare as LEAD_WEBHOOK_URL.',
     links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: "What's On submissions straight into the admin (optional)",
+    done: has('GITHUB_CONTENT_TOKEN'),
+    body: "Events and community groups sent in through the site always go to your webhook. With this token they also appear in the admin as \"Waiting for approval\", so you only need to check them and set them to Live. Create a fine-grained GitHub token for this repository only, with Contents: Read and write, and add it in Cloudflare as GITHUB_CONTENT_TOKEN. Note: if the repository is public, waiting entries can be read on GitHub (never on the site). The submitter's own name and email are never saved there.",
+    links: [['Create the token', 'https://github.com/settings/personal-access-tokens/new'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: "Nightly rebuild for What's On (optional)",
+    done: null,
+    body: "Keeps the calendar's three-month window moving on quiet days. In Cloudflare, open the Pages project → Settings → Builds → Deploy hooks, create one, and save its URL as the GitHub secret CF_PAGES_DEPLOY_HOOK.",
+    links: [['Add the GitHub secret', `${repo}/settings/secrets/actions/new`]],
   },
   {
     title: 'Companies House API key (free)',
     done: null,
     body: 'Used to add new local companies each month, mark closed ones and confirm which businesses are limited companies. Register an application at Companies House and create a REST key, then add it to GitHub as a secret named COMPANIES_HOUSE_API_KEY.',
     links: [['Get a key', 'https://developer.company-information.service.gov.uk/manage-applications'], ['Add the GitHub secret', `${repo}/settings/secrets/actions/new`]],
+  },
+  {
+    title: 'Official registers (free keys, optional)',
+    done: null,
+    body: 'The monthly "Check official registers" job shows care ratings (CQC), Ofsted grades for nurseries, FCA authorisation for financial firms and charity numbers on listings, and finds new care services and nurseries to add. Ofsted and wards need no key. For the rest, get free keys and add them as GitHub secrets: CQC_API_KEY, CHARITY_COMMISSION_API_KEY, and FCA_API_EMAIL with FCA_API_KEY. Any you skip are simply left out.',
+    links: [['CQC key', 'https://api-portal.service.cqc.org.uk/signup'], ['Charity Commission key', 'https://api-portal.charitycommission.gov.uk/'], ['FCA key', 'https://register.fca.org.uk/Developer/s/'], ['Add the GitHub secret', `${repo}/settings/secrets/actions/new`], ['Run the check', `${repo}/actions/workflows/check-registers.yml`]],
   },
   {
     title: 'Let the monthly jobs open pull requests',

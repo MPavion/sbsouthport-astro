@@ -1,5 +1,6 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
 import site from './site.config.json';
+import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from './src/lib/recurrence.mjs';
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
 const day = (label: string) =>
@@ -16,6 +17,7 @@ export default config({
       Settings: ['settings'],
       Directory: ['listings', 'categories'],
       News: ['posts'],
+      "What's On": ['events', 'groups'],
     },
   },
   singletons: {
@@ -38,6 +40,12 @@ export default config({
         companiesHouseLocations: fields.array(fields.text({ label: 'Place name' }), {
           label: 'Companies House search places', description: 'Town names to search for new companies, e.g. southport', itemLabel: (p) => p.value,
         }),
+        foodHygiene: fields.object({
+          localAuthorities: fields.array(fields.object({
+            id: fields.integer({ label: 'FSA authority id', description: 'From api.ratings.food.gov.uk/Authorities/basic, e.g. 185 for Sefton' }),
+            name: fields.text({ label: 'Council name', description: 'For your reference, e.g. Sefton' }),
+          }), { label: 'Councils', itemLabel: (p) => `${p.fields.name.value} (${p.fields.id.value})` }),
+        }, { label: 'Food hygiene ratings', description: 'Councils whose Food Standards Agency hygiene ratings are matched to listings each week. Leave empty to turn ratings off.' }),
         map: fields.object({
           lat: fields.number({ label: 'Map centre latitude', step: 0.0001 }),
           lng: fields.number({ label: 'Map centre longitude', step: 0.0001 }),
@@ -49,12 +57,34 @@ export default config({
           highlight: fields.text({ label: 'Highlight colour (second part of logo)' }),
           button: fields.text({ label: 'Button colour' }),
         }, { label: 'Colours' }),
+        heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
+        heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
         operator: fields.object({
           name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy' }),
           address: fields.text({ label: 'Its address' }),
           email: fields.text({ label: 'Contact email' }),
         }, { label: 'Owner details' }),
         marketingOptInText: fields.text({ label: 'Marketing tick-box wording on forms', multiline: true }),
+        areas: fields.array(
+          fields.object({
+            name: fields.text({ label: 'Area name', description: 'As it appears in addresses, e.g. Birkdale' }),
+            lat: fields.number({ label: 'Centre latitude', step: 0.0001 }),
+            lng: fields.number({ label: 'Centre longitude', step: 0.0001 }),
+          }),
+          {
+            label: 'Areas (for the "Area" filter on category pages)',
+            description: 'A listing goes in the area named in its address, otherwise the nearest centre within 3 km. Leave empty to filter by postcode district instead.',
+            itemLabel: (p) => p.fields.name.value || 'Area',
+          }
+        ),
+        tripadvisorSearch: fields.object({
+          domain: fields.text({ label: 'Tripadvisor website', description: 'e.g. www.tripadvisor.co.uk' }),
+          categories: fields.array(fields.text({ label: 'Category id' }), {
+            label: 'Categories that get a "Find on Tripadvisor" link',
+            description: 'Category ids (as in the web address, e.g. restaurants, hotels). Only a plain search link is shown: no Tripadvisor data is copied.',
+            itemLabel: (p) => p.value || 'Category',
+          }),
+        }, { label: 'Tripadvisor link' }),
       },
     }),
   },
@@ -83,6 +113,11 @@ export default config({
           { label: 'Categories', itemLabel: (p) => p.value ?? 'Pick a category' }
         ),
         address: fields.text({ label: 'Address' }),
+        registeredOfficeOnly: fields.checkbox({
+          label: 'Address is only the registered office',
+          description: 'Ticked for new companies from Companies House. The site then shows just the town and postcode district, because a registered office can be someone\'s home. Untick once you have the trading address.',
+          defaultValue: false,
+        }),
         postcode: fields.text({ label: 'Postcode' }),
         lat: fields.text({ label: 'Latitude' }),
         lng: fields.text({ label: 'Longitude' }),
@@ -112,6 +147,15 @@ export default config({
           directory: 'public/images/listings',
           publicPath: '/images/listings/',
         }),
+        importedPhoto: fields.text({
+          label: 'Photo from the old site (file name)',
+          description: 'A Google Maps photo kept from the old site, in photos/imported/. It is hidden until the listing is claimed and the box below is ticked. Leave this as it is.',
+        }),
+        importedPhotoApproved: fields.checkbox({
+          label: 'Owner OK\'d the old photo',
+          description: 'Tick only when the owner has claimed the listing and said this photo may be shown. A photo uploaded above always takes its place.',
+          defaultValue: false,
+        }),
         companyNumber: fields.text({ label: 'Companies House number' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
         featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
@@ -122,6 +166,8 @@ export default config({
             { label: 'Companies House', value: 'companies-house' },
             { label: 'Submitted by owner', value: 'owner' },
             { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
           ],
           defaultValue: 'admin',
         }),
@@ -159,6 +205,17 @@ export default config({
         extraPhones: fields.text({ label: 'Other phone numbers', description: 'Other numbers found on their website, comma separated' }),
         contactFormUrl: fields.url({ label: 'Contact form page', description: 'Page on their website with a contact form, found by the monthly check' }),
         enrichedAt: fields.date({ label: 'Last enriched' }),
+        reviewLinks: fields.array(
+          fields.object({
+            site: fields.select({
+              label: 'Review site',
+              options: ['Tripadvisor', 'Google', 'Facebook', 'Trustpilot', 'Yell', 'Checkatrade', 'Other'].map((v) => ({ label: v, value: v })),
+              defaultValue: 'Tripadvisor',
+            }),
+            url: fields.url({ label: 'Link to their reviews page', validation: { isRequired: true } }),
+          }),
+          { label: 'Review links', description: 'Links to the business\'s own review pages, sent by the owner. Only the link is shown, never copied reviews or ratings.', itemLabel: (p) => p.fields.site.value },
+        ),
       },
     }),
     categories: collection({
@@ -185,6 +242,99 @@ export default config({
         sourceUrl: url('Original source (if republished)'),
         draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
         content: fields.markdoc({ label: 'Content' }),
+      },
+    }),
+    events: collection({
+      label: "What's On events",
+      path: 'src/content/events/*',
+      format: { data: 'json' },
+      slugField: 'title',
+      columns: ['title', 'status', 'date'],
+      schema: {
+        title: fields.slug({ name: { label: 'Event name' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Events sent in through the website arrive as "Waiting for approval". Check them, then set to Live to publish.',
+          options: [
+            { label: 'Waiting for approval', value: 'pending' },
+            { label: 'Live', value: 'live' },
+            { label: 'Hidden', value: 'hidden' },
+          ],
+          defaultValue: 'live',
+        }),
+        group: fields.relationship({ label: 'Community group (optional)', collection: 'groups' }),
+        organiser: fields.text({ label: 'Organiser name', description: 'Shown if no community group is picked' }),
+        category: fields.select({ label: 'Type of event', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        audience: fields.multiselect({ label: "Who it's for", description: 'Tick all that apply', options: AUDIENCES }),
+        summary: fields.text({ label: 'One-line summary', description: 'Shown in the calendar list' }),
+        description: fields.text({ label: 'Description', multiline: true }),
+        date: fields.date({ label: 'Date (or first date if it repeats)', validation: { isRequired: true } }),
+        startTime: fields.text({ label: 'Start time', description: '24 hour, e.g. 19:30. Leave empty for all day.', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 19:30' } } }),
+        endTime: fields.text({ label: 'End time', description: '24 hour, e.g. 21:00', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 21:00' } } }),
+        repeat: fields.select({ label: 'Repeats', description: 'Monthly patterns are worked out from the first date', options: REPEAT_OPTIONS, defaultValue: 'none' }),
+        repeatUntil: fields.date({ label: 'Repeat until (optional)' }),
+        skipDates: fields.array(fields.date({ label: 'Date' }), { label: 'Cancelled dates', description: 'Dates when a repeating event is not on, e.g. over Christmas', itemLabel: (p) => p.value ?? 'Date' }),
+        venue: fields.text({ label: 'Venue' }),
+        address: fields.text({ label: 'Address' }),
+        postcode: fields.text({ label: 'Postcode' }),
+        cost: fields.text({ label: 'Cost', description: 'e.g. Free, £3, £5 on the door' }),
+        website: url('Website or booking link'),
+        contactEmail: fields.text({ label: 'Public contact email', description: 'Shown on the site. Only add if the organiser agreed.' }),
+        contactPhone: fields.text({ label: 'Public contact phone', description: 'Shown on the site. Only add if the organiser agreed.' }),
+        source: fields.select({
+          label: 'Where it came from',
+          options: [
+            { label: 'Sent in through the website', value: 'submitted' },
+            { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
+          ],
+          defaultValue: 'admin',
+        }),
+        submittedAt: fields.text({ label: 'Sent in at' }),
+      },
+    }),
+    groups: collection({
+      label: 'Community groups',
+      path: 'src/content/groups/*',
+      format: { data: 'json' },
+      slugField: 'name',
+      columns: ['name', 'status'],
+      schema: {
+        name: fields.slug({ name: { label: 'Group name' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Groups sent in through the website arrive as "Waiting for approval". Set to Live to publish.',
+          options: [
+            { label: 'Waiting for approval', value: 'pending' },
+            { label: 'Live', value: 'live' },
+            { label: 'Hidden', value: 'hidden' },
+          ],
+          defaultValue: 'live',
+        }),
+        category: fields.select({ label: 'Type of group', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        audience: fields.multiselect({ label: "Who it's for", description: 'Tick all that apply', options: AUDIENCES }),
+        summary: fields.text({ label: 'One-line summary' }),
+        description: fields.text({ label: 'About the group', multiline: true }),
+        meets: fields.text({ label: 'When it meets', description: 'e.g. Tuesdays 7pm, or 1st Saturday of the month' }),
+        venue: fields.text({ label: 'Usual venue' }),
+        address: fields.text({ label: 'Address' }),
+        postcode: fields.text({ label: 'Postcode' }),
+        website: url('Website'),
+        facebook: url('Facebook page or group'),
+        contactEmail: fields.text({ label: 'Public contact email', description: 'Shown on the site. Only add if the group agreed.' }),
+        contactPhone: fields.text({ label: 'Public contact phone', description: 'Shown on the site. Only add if the group agreed.' }),
+        source: fields.select({
+          label: 'Where it came from',
+          options: [
+            { label: 'Sent in through the website', value: 'submitted' },
+            { label: 'Added by admin', value: 'admin' },
+            { label: 'Care Quality Commission register', value: 'cqc' },
+            { label: 'Ofsted register', value: 'ofsted' },
+          ],
+          defaultValue: 'admin',
+        }),
+        submittedAt: fields.text({ label: 'Sent in at' }),
       },
     }),
   },

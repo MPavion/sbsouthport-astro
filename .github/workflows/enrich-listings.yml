@@ -13,13 +13,17 @@ permissions:
 jobs:
   enrich:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    # A normal run of 800 listings takes about 10 minutes. These limits stop a stuck run early
+    # instead of burning Actions minutes: the script stops starting new listings at 35 minutes,
+    # the step is killed at 45, and the whole job at 60.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm test
       - run: node scripts/enrich_listings.mjs
+        timeout-minutes: 45
         env:
           ENRICH_LIMIT: ${{ inputs.limit || '800' }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY || secrets.COMPANIES_HOUSE_API }}

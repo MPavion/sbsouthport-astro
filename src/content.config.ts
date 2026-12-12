@@ -25,6 +25,8 @@ const listings = defineCollection({
     youtube: opt,
     hours: z.record(z.string().nullable()).optional().nullable(),
     image: opt,
+    importedPhoto: opt,
+    importedPhotoApproved: z.boolean().default(false),
     companyNumber: opt,
     claimed: z.boolean().default(false),
     featured: z.boolean().default(false),
@@ -46,6 +48,8 @@ const listings = defineCollection({
     officers: opt,
     extraPhones: opt,
     enrichedAt: opt,
+    registeredOfficeOnly: z.boolean().optional().nullable(),
+    reviewLinks: z.array(z.object({ site: z.string(), url: z.string() })).optional().nullable(),
   }),
 });
 
@@ -65,4 +69,58 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { listings, categories, posts };
+// What's On: events and community groups. Submissions arrive as 'pending' and only show once set to 'live' in the admin.
+const status = z.enum(['pending', 'live', 'hidden']).default('live');
+
+const events = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/events' }),
+  schema: z.object({
+    title: z.string(),
+    status,
+    group: opt,
+    organiser: opt,
+    category: z.string().default('other'),
+    audience: z.array(z.string()).default([]),
+    summary: opt,
+    description: opt,
+    date: opt,
+    startTime: opt,
+    endTime: opt,
+    repeat: z.string().default('none'),
+    repeatUntil: opt,
+    skipDates: z.array(z.string().nullable()).optional().nullable(),
+    venue: opt,
+    address: opt,
+    postcode: opt,
+    cost: opt,
+    website: opt,
+    contactEmail: opt,
+    contactPhone: opt,
+    source: opt,
+    submittedAt: opt,
+  }),
+});
+
+const groups = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/groups' }),
+  schema: z.object({
+    name: z.string(),
+    status,
+    category: z.string().default('other'),
+    audience: z.array(z.string()).default([]),
+    summary: opt,
+    description: opt,
+    meets: opt,
+    venue: opt,
+    address: opt,
+    postcode: opt,
+    website: opt,
+    facebook: opt,
+    contactEmail: opt,
+    contactPhone: opt,
+    source: opt,
+    submittedAt: opt,
+  }),
+});
+
+export const collections = { listings, categories, posts, events, groups };

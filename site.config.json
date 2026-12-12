@@ -12,21 +12,155 @@
   "companiesHouseLocations": [
     "southport"
   ],
+  "foodHygiene": {
+    "localAuthorities": [
+      {
+        "id": 185,
+        "name": "Sefton"
+      }
+    ]
+  },
   "map": {
     "lat": 53.6452,
     "lng": -3.0055,
     "zoom": 13
   },
   "colours": {
-    "primary": "#1a748e",
-    "primaryDark": "#135a6e",
-    "highlight": "#55c4d7",
-    "button": "#d38e31"
+    "primary": "#1572a1",
+    "primaryDark": "#0d4f72",
+    "highlight": "#a8d8ea",
+    "button": "#b03a2e",
+    "background": "#f6f0e4",
+    "sky": "#b8e2f5",
+    "sun": "#ffd24a"
   },
+  "heroImage": "/images/hero-southport.webp",
+  "heroImageSmall": "/images/hero-southport-960.webp",
   "operator": {
     "name": "[OPERATOR NAME]",
     "address": "[ADDRESS]",
     "email": "[EMAIL]"
   },
-  "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time."
+  "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.",
+  "areas": [
+    {
+      "name": "Town centre",
+      "lat": 53.647,
+      "lng": -3.007
+    },
+    {
+      "name": "Hesketh Park",
+      "lat": 53.659,
+      "lng": -2.992
+    },
+    {
+      "name": "Birkdale",
+      "lat": 53.631,
+      "lng": -3.0132
+    },
+    {
+      "name": "Hillside",
+      "lat": 53.6205,
+      "lng": -3.024
+    },
+    {
+      "name": "Ainsdale",
+      "lat": 53.6027,
+      "lng": -3.0368
+    },
+    {
+      "name": "Churchtown",
+      "lat": 53.6576,
+      "lng": -2.9653
+    },
+    {
+      "name": "Crossens",
+      "lat": 53.6719,
+      "lng": -2.9486
+    },
+    {
+      "name": "Marshside",
+      "lat": 53.6728,
+      "lng": -2.9631
+    },
+    {
+      "name": "Banks",
+      "lat": 53.679,
+      "lng": -2.9194
+    },
+    {
+      "name": "Blowick",
+      "lat": 53.6419,
+      "lng": -2.9657
+    },
+    {
+      "name": "Kew",
+      "lat": 53.632,
+      "lng": -2.9725
+    },
+    {
+      "name": "Scarisbrick",
+      "lat": 53.6256,
+      "lng": -2.9545
+    },
+    {
+      "name": "Halsall",
+      "lat": 53.586,
+      "lng": -2.951
+    }
+  ],
+  "tripadvisorSearch": {
+    "domain": "www.tripadvisor.co.uk",
+    "categories": [
+      "restaurants",
+      "bars",
+      "attractions",
+      "cafes",
+      "coffee-shops",
+      "hotels",
+      "hotel",
+      "guest-house",
+      "bed-and-breakfast",
+      "chinese-takeaway",
+      "fish-and-chips-takeaway",
+      "indian-takeaway",
+      "pizza-delivery",
+      "hamburger-restaurant",
+      "vegan-restaurant",
+      "asian-fusion-restaurant",
+      "cantonese-restaurant",
+      "modern-british-restaurant",
+      "sushi-restaurant",
+      "snack-bar",
+      "hookah-bar",
+      "dog-cafe",
+      "ice-cream-shop",
+      "bakery",
+      "brewery",
+      "night-club",
+      "dinner-theatre",
+      "art-gallery",
+      "museum",
+      "historical-landmark",
+      "botanical-garden",
+      "nature-preserve",
+      "water-park",
+      "escape-room",
+      "mini-golf",
+      "golf-club",
+      "tour-operator",
+      "tour-agency",
+      "tourist-information-centre",
+      "self-catering-accommodation",
+      "holiday-apartment-rental",
+      "holiday-apartment",
+      "holiday-home",
+      "holiday-park",
+      "indoor-lodging",
+      "lodging",
+      "campground",
+      "camping-farm",
+      "rv-park"
+    ]
+  }
 }

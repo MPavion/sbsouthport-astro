@@ -7,7 +7,7 @@ permissions:
 jobs:
   seed:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120 # a stuck run is stopped here instead of burning Actions minutes
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

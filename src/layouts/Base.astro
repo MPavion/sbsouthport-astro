@@ -1,12 +1,13 @@
 ---
 import { site, town } from '../lib/site';
+import '@fontsource-variable/bricolage-grotesque';
 import '../styles/global.css';
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
 const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const fullTitle = title.includes(site.siteName) ? title : `${title} | ${site.siteName}`;
-const c = site.colours;
-const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}}`;
+const c = site.colours as typeof site.colours & { background?: string; sky?: string; sun?: string };
+const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -31,9 +32,10 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     <header class="site">
       <div class="wrap">
         <a href="/" class="logo">{site.logoFirst} <span>{site.logoSecond}</span></a>
-        <nav class="main">
+        <nav class="main" aria-label="Main">
           <a href="/categories/">Categories</a>
           <a href="/map/">Map</a>
+          <a href="/whats-on/">What's On</a>
           <a href="/news/">News</a>
           <a href="/search/">Search</a>
           <a href="/add-business/" class="cta">Add your business</a>
@@ -47,18 +49,20 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           <strong>{site.siteName}</strong>
           <p>The free directory of {town}'s small businesses.</p>
         </div>
-        <div>
-          <a href="/about/">About</a><br />
-          <a href="/contact/">Contact</a><br />
-          <a href="/claim/">Claim your listing</a><br />
-          <a href="/add-business/">Add your business</a>
-        </div>
-        <div>
-          <a href="/privacy/">Privacy policy</a><br />
-          <a href="/terms/">Terms of use</a><br />
-          <a href="/rss.xml">News RSS feed</a>
-        </div>
-        <div class="muted">Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Company data from Companies House under the Open Government Licence.</div>
+        <ul class="foot-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/claim/">Claim your listing</a></li>
+          <li><a href="/add-business/">Add your business</a></li>
+          <li><a href="/whats-on/submit/">Add an event</a></li>
+          <li><a href="/community-groups/">Community groups</a></li>
+        </ul>
+        <ul class="foot-links">
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+          <li><a href="/rss.xml">News RSS feed</a></li>
+        </ul>
+        <div class="foot-note">Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (Companies House, Care Quality Commission, Ofsted, Charity Commission).</div>
       </div>
     </footer>
   </body>

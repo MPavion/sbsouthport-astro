@@ -1,0 +1,44 @@
+---
+import { town } from '../../lib/site';
+import Base from '../../layouts/Base.astro';
+import '../../styles/whats-on.css';
+import { liveGroups } from '../../lib/whatson';
+import { EVENT_CATEGORIES, categoryLabel, audienceLabels } from '../../lib/recurrence.mjs';
+const groups = await liveGroups();
+const usedCats = EVENT_CATEGORIES.filter((c) => groups.some((g) => g.data.category === c.value));
+---
+<Base title={`Community groups in ${town}`} description={`Clubs, societies, support groups and volunteers in ${town}: what they do, when they meet and how to get in touch.`}>
+  <div class="wrap">
+    <div class="wo-head">
+      <div>
+        <h1>Community groups in {town}</h1>
+        <p class="muted" style="margin:0">Clubs, societies, support groups and volunteers. Many aren't businesses, so you won't find them anywhere else in the directory.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="/community-groups/add/">List your group</a>
+        <a class="btn secondary" href="/whats-on/">What's On</a>
+      </div>
+    </div>
+    {groups.length === 0 ? (
+      <div class="wo-empty">
+        <p><strong>No groups listed yet.</strong></p>
+        <p class="muted">Run a club or group in {town}? Listing it is free.</p>
+        <a class="btn" href="/community-groups/add/">List your group</a>
+      </div>
+    ) : usedCats.map((c) => (
+      <section>
+        <h2>{c.label}</h2>
+        <div class="grid">
+          {groups.filter((g) => g.data.category === c.value).map((g) => (
+            <article class="card">
+              <h3><a href={`/community-groups/${g.id}/`}>{g.data.name}</a></h3>
+              {g.data.summary && <p style="margin:4px 0">{g.data.summary}</p>}
+              <div class="meta">{[g.data.meets, g.data.venue].filter(Boolean).join(' · ')}</div>
+              {audienceLabels(g.data.audience).length > 0 && <div class="meta">For: {audienceLabels(g.data.audience).join(', ')}</div>}
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

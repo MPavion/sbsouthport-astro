@@ -17,7 +17,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function ch(url) {
   for (let i = 0; i < 4; i++) {
-    const r = await fetch(API + url, { headers: { Authorization: auth } });
+    const r = await fetch(API + url, { headers: { Authorization: auth }, signal: AbortSignal.timeout(30_000) }).catch(() => null);
+    if (!r) { await sleep(5_000); continue; } // timed out or network error: try again
     if (r.status === 429) { await sleep(60_000); continue; }
     if (r.status === 404) return null;
     if (!r.ok) throw new Error(`${r.status} ${url}`);
@@ -69,6 +70,8 @@ for (const loc of site.companiesHouseLocations) {
         hours: { Monday: '', Tuesday: '', Wednesday: '', Thursday: '', Friday: '', Saturday: '', Sunday: '' },
         image: null, companyNumber: co.company_number, claimed: false, featured: false,
         source: 'companies-house', lastChecked: today, sicCodes: co.sic_codes ?? [],
+        // The registered office can be a director's home: the listing shows only town + district until changed.
+        registeredOfficeOnly: true,
       };
       fs.writeFileSync(path.join(DIR, slug + '.json'), JSON.stringify(rec, null, 2) + '\n');
       known.add(co.company_number); added++;

@@ -1,0 +1,66 @@
+---
+import { site, town } from '../../../lib/site';
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/whats-on.css';
+import { liveGroups, liveEvents, paragraphs } from '../../../lib/whatson';
+import { occurrences, todayLocal, addDays, shortDate, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
+import { telHref, hostOf } from '../../../lib/data';
+import OfficialRegisters from '../../../components/OfficialRegisters.astro';
+export async function getStaticPaths() {
+  return (await liveGroups()).map((g) => ({ params: { slug: g.id }, props: { group: g } }));
+}
+const { group } = Astro.props;
+const d = group.data;
+const today = todayLocal();
+const events = (await liveEvents())
+  .filter((e) => e.data.group === group.id)
+  .map((e) => ({ e, next: occurrences(e.data, today, addDays(today, 366))[0] }))
+  .filter((x) => x.next)
+  .sort((a, b) => a.next!.localeCompare(b.next!));
+const where = [d.venue, d.address, d.postcode].filter(Boolean).join(', ');
+const desc = d.summary || `${d.name}, a ${categoryLabel(d.category).toLowerCase()} group in ${town}.${d.meets ? ` Meets ${d.meets}.` : ''}`;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: d.name,
+  ...(d.website && { url: d.website }),
+  ...(where && { address: { '@type': 'PostalAddress', streetAddress: d.address || undefined, postalCode: d.postcode || undefined, addressLocality: town, addressCountry: 'GB' } }),
+};
+---
+<Base title={`${d.name}, ${town}`} description={desc.slice(0, 160)} jsonld={jsonld}>
+  <div class="wrap" data-pagefind-body>
+    <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/community-groups/">Community groups</a></div>
+    <h1 data-pagefind-meta="title">{d.name}</h1>
+    <div class="chips" style="margin:10px 0 20px"><span class="chip" data-pagefind-filter="category">{categoryLabel(d.category)}</span>{audienceLabels(d.audience).map((a) => <span class="chip">For {a.toLowerCase()}</span>)}</div>
+    <div class="detail">
+      <div>
+        {d.summary && <p style="font-size:1.1rem">{d.summary}</p>}
+        {paragraphs(d.description).map((p) => <p>{p}</p>)}
+        <OfficialRegisters kind="groups" slug={group.id} name={d.name} />
+        {events.length > 0 && (<>
+          <h2>Coming up</h2>
+          {events.map(({ e, next }) => (
+            <article class="wo-item">
+              <div class="when">{shortDate(next!)}</div>
+              <div>
+                <h3><a href={`/whats-on/${e.id}/`}>{e.data.title}</a></h3>
+                <p class="muted">{[repeatLabel(e.data), timeRange(e.data.startTime, e.data.endTime), e.data.venue].filter(Boolean).join(' · ')}</p>
+              </div>
+            </article>
+          ))}
+        </>)}
+      </div>
+      <aside class="card info">
+        <dl style="margin:0">
+          {d.meets && (<><dt>Meets</dt><dd>{d.meets}</dd></>)}
+          {where && (<><dt>Where</dt><dd>{where}</dd></>)}
+          {d.website && (<><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>)}
+          {d.facebook && (<><dt>Facebook</dt><dd><a href={d.facebook} rel="nofollow noopener" target="_blank">Facebook page</a></dd></>)}
+          {d.contactPhone && (<><dt>Phone</dt><dd><a href={telHref(d.contactPhone)}>{d.contactPhone}</a></dd></>)}
+          {d.contactEmail && (<><dt>Email</dt><dd><a href={`mailto:${d.contactEmail}`}>{d.contactEmail}</a></dd></>)}
+        </dl>
+      </aside>
+    </div>
+    <p class="muted" style="margin-top:28px" data-pagefind-ignore>Is this your group? <a href="/whats-on/submit/">Add an event</a> or <a href="/contact/">tell us what needs changing</a>.</p>
+  </div>
+</Base>
