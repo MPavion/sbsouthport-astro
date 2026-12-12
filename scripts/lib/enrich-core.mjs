@@ -171,7 +171,7 @@ export function ownerFromHtml(html) {
   // Separator runs are matched without nested quantifiers: the old (\s*(sep)\s*)+ form backtracked
   // exponentially on pages with many empty tags and froze the whole enrichment job.
   // Tag boundaries become "|" so a name in one heading and a role in the next still pair up.
-  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<\/?(?:b|strong|em|i|span|a)\b[^>]*>/gi, '').replace(/<[^>]+>/g, ' | ').replace(/&nbsp;|&amp;/g, ' ').replace(/\s+/g, ' ');
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<\/?(?:b|strong|em|i|span|a)\b[^>]*>/gi, '').replace(/<[^>]+>/g, ' | ').replace(/&nbsp;|&amp;/g, ' ').replace(/\s+/g, ' ').slice(0, 300_000);
   const a = text.match(new RegExp(`\\b(${ROLE})\\s*(?:[:\\-–|,]|\\bis\\b)(?:[\\s:\\-–|,]|\\bis\\b){0,40}${NAME}`));
   if (a && !/^(The|Our|Your|And|Of)\b/.test(a[2])) return { name: a[2], role: a[1].toLowerCase() };
   const b = text.match(new RegExp(`${NAME}\\s*(?:[,\\-–|(]|is (?:the |our )?)(?:[\\s,\\-–|(]|is (?:the |our )?){0,40}(${ROLE})\\b`));
