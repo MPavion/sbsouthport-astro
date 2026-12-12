@@ -14,7 +14,9 @@ Go to **sbsouthport.com/keystatic** and sign in with GitHub.
 
 - **Businesses**: add, edit or hide a listing. Set *Status* to Hidden or Closed instead of deleting.
 - **Categories**: rename a category or add intro text for its page.
-- **News posts**: write a post. Tick *Draft* to keep it off the site.
+- **News posts**: write your own post. Tick *Draft* to keep it off the site. Your posts appear in the news alongside the town headlines.
+- **Pages → About page**: the words on /about/.
+- **Site settings → Owner details**: the company name, number, address and email shown in the footer, contact page, privacy policy and terms.
 
 Every save goes live automatically in about 3 minutes.
 
@@ -27,6 +29,8 @@ Every save goes live automatically in about 3 minutes.
 To run it now: GitHub → Actions → Enrich listings → Run workflow.
 
 **What's On.** `/whats-on/` lists events from `src/content/events` (one-off or repeating weekly, fortnightly or monthly) and `/community-groups/` lists groups from `src/content/groups`. Only entries with status Live are shown. Anyone can send one in at `/whats-on/submit/` or `/community-groups/add/`; it arrives as "Waiting for approval". Each event page has an "Add to my calendar" (.ics) file. The optional `Nightly rebuild` workflow keeps the three-month window current.
+
+**Town news.** The home page and `/news/` show the latest headlines from the RSS feed in `NEWS_FEED_URL` (Martin's FreshRSS "SB Southport site feed" user query, which gathers the Southport news sites). Each headline shows its source and date and links to the story on the source's own site; no article text is copied. A picture is shown only when the source's own feed supplies one for that story, loaded from the source's address (not copied here) and credited. Otherwise a plain placeholder with the source's name is shown. Headlines refresh on every build, so the nightly rebuild keeps them current. Source names and sources to leave out are under **Site settings → Town news headlines**. Without `NEWS_FEED_URL` the build uses the saved copy in `src/data/news-snapshot.json`.
 
 **Forms.** The Add your business, Claim and Contact forms send each submission to the webhook in `LEAD_WEBHOOK_URL`, for example an n8n or Zapier webhook that emails you and adds a row to a sheet.
 
@@ -61,6 +65,7 @@ npm run build      # static site + search index in dist/
 2. Build command `npm run build`, output directory `dist`.
 3. Environment variables:
    - `LEAD_WEBHOOK_URL`: where form submissions go.
+   - `NEWS_FEED_URL`: an RSS feed of the town's news headlines (for Southport, the FreshRSS user query URL ending `&f=rss`). Read at build time only.
    - `GITHUB_CONTENT_TOKEN` (optional): fine-grained token with Contents read/write on this repo. What's On events and community groups sent in through the site are then saved as "Waiting for approval" in Keystatic. Without it they only go to the webhook.
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.
@@ -71,5 +76,5 @@ For the monthly refresh and enrichment, add a free Companies House API key as th
 
 - Listings were imported from the old WordPress site in December 2026. That data came from a 2024 Google Maps scrape, so the import did **not** carry over the Google photos or reviews. Only photos supplied by business owners should be added.
 - The old site's listing photos (4,238, also from that scrape) are kept as 800px WebP in `photos/imported/`, outside `public/`, so none of them is published by default. Each listing records its file as `importedPhoto`. A photo goes live only when the listing is **claimed** and **Owner OK'd the old photo** is ticked in the admin (the claim form has an optional box for that consent, sent with the lead as `photo_consent`). `scripts/publish_photos.mjs` copies just those photos into the site before each build. A photo uploaded in the Photo field always replaces the old one. `scripts/import_wp_photos.py` was the one-off import (the old site was only read).
-- News posts were imported from WordPress, where they had been pulled automatically from other local news sites' RSS feeds. Check that you have permission to republish them in full before launch, or replace them with short summaries that link to the source.
+- News posts were imported from WordPress, where they had been pulled automatically from other local news sites' RSS feeds (copied in full, a copyright risk). In December 2026 all 369 were set to *Draft* so they are no longer published, and their old addresses redirect to `/news/`. Town news now comes from headlines that link to the source (see **Town news** above).
 - Food hygiene ratings come from the Food Standards Agency's FHRS API under the Open Government Licence v3.0. The **Food hygiene ratings** workflow runs every Monday: it matches live listings to FSA records (same postcode and a matching name, or a near-identical name close by), commits `src/data/food-hygiene.json` straight to `main`, and opens a pull request adding any FSA-registered restaurants, cafés, takeaways, pubs and hotels that have no listing as **hidden** listings. The FSA terms require the current rating or the date the data was checked, so listing pages show "checked <date>" and hide ratings if the data is over 45 days old. The FSA's rating badges and logo are trademarks and are not used. To fix a wrong match, add `"listing-slug": <FSA id>` (or `null` to hide it) to `src/data/food-hygiene-overrides.json`. The council is set in `site.config.json` under `foodHygiene`.

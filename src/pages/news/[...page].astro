@@ -1,26 +1,25 @@
 ---
 import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
-import { publishedPosts } from '../../lib/data';
+import NewsCard from '../../components/NewsCard.astro';
+import { allNews } from '../../lib/news';
 export async function getStaticPaths({ paginate }) {
-  return paginate(await publishedPosts(), { pageSize: 24 });
+  return paginate(await allNews(), { pageSize: 24 });
 }
 const { page } = Astro.props;
+const sources = [...new Set((await allNews()).filter((i) => !i.internal).map((i) => i.source))].sort();
 ---
-<Base title={page.currentPage > 1 ? `${town} news, page ${page.currentPage}` : `${town} news`}>
+<Base title={page.currentPage > 1 ? `${town} news, page ${page.currentPage}` : `${town} news`} description={`The latest ${town} news headlines from local news sites, with links to read each story at the source.`}>
   <div class="wrap">
     <h1>{town} news</h1>
-    <div class="grid" style="margin-top:20px">
-      {page.data.map((p) => (
-        <article class="card">
-          <h3><a href={`/${p.id}/`}>{p.data.title}</a></h3>
-          <div class="meta">{p.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</div>
-        </article>
-      ))}
+    <p class="muted news-intro">The latest headlines from {town}'s local news sites. Each one opens the full story on the site that published it.</p>
+    <div class="news-grid news-grid--page">
+      {page.data.map((item) => <NewsCard item={item} size="small" />)}
     </div>
     <div class="pager">
       {page.url.prev ? <a href={page.url.prev}>← Newer</a> : <span />}
       {page.url.next ? <a href={page.url.next}>Older →</a> : <span />}
     </div>
+    {sources.length > 0 && <p class="muted news-sources">Headlines from {sources.join(', ')}. Headlines, pictures and stories belong to their publishers. If you publish one of these and would like it removed, <a href="/contact/">contact us</a>.</p>}
   </div>
 </Base>

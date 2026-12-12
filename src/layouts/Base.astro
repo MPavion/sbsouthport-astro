@@ -1,5 +1,5 @@
 ---
-import { site, town } from '../lib/site';
+import { site, town, operatorLine } from '../lib/site';
 import '@fontsource-variable/bricolage-grotesque';
 import '../styles/global.css';
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
@@ -58,11 +58,15 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           <li><a href="/community-groups/">Community groups</a></li>
         </ul>
         <ul class="foot-links">
-          <li><a href="/privacy/">Privacy policy</a></li>
-          <li><a href="/terms/">Terms of use</a></li>
-          <li><a href="/rss.xml">News RSS feed</a></li>
+          <li><a href="/news/">{town} news</a></li>
+          <li><a href="/whats-on/">What's On</a></li>
+          <li><a href="/map/">Map</a></li>
         </ul>
         <div class="foot-note">Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (Companies House, Care Quality Commission, Ofsted, Charity Commission).</div>
+      </div>
+      <div class="wrap foot-legal">
+        <span>&copy; {new Date().getFullYear()} {site.siteName}, run by {operatorLine}</span>
+        <nav aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact us</a></nav>
       </div>
     </footer>
   </body>

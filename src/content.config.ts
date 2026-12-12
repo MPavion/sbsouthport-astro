@@ -123,4 +123,10 @@ const groups = defineCollection({
   }),
 });
 
-export const collections = { listings, categories, posts, events, groups };
+// Editable pages (About), one .mdoc file each, edited in the admin under Pages.
+const pages = defineCollection({
+  loader: glob({ pattern: '*.mdoc', base: './src/content/pages' }),
+  schema: z.object({ title: z.string(), description: opt }),
+});
+
+export const collections = { listings, categories, posts, events, groups, pages };

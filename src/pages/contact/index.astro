@@ -1,11 +1,28 @@
 ---
-import { site, town } from '../../lib/site';
+import { site, operator, operatorLine } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
 ---
-<Base title="Contact us">
-  <div class="wrap">
+<Base title="Contact us" description={`Get in touch with ${site.siteName}: listing corrections, questions and data requests.`}>
+  <div class="wrap contact-page">
     <h1>Contact {site.siteName}</h1>
-    <LeadForm kind="contact" />
+    <div class="contact-cols">
+      <div class="prose">
+        <p>Send us a message and we'll reply by email, usually within two working days.</p>
+        <ul>
+          <li>Is your business listed? <a href="/claim/">Claim your listing</a> to correct it or add a photo.</li>
+          <li>Not listed yet? <a href="/add-business/">Add your business</a>, free.</li>
+          <li>Want a listing, event or news headline changed or removed, or a copy of the data we hold about you? Use this form and tell us which page.</li>
+        </ul>
+        {(operator.email || operator.address) && (
+          <p class="muted">
+            {operatorLine}<br />
+            {operator.address && <>{operator.address}<br /></>}
+            {operator.email && <a href={`mailto:${operator.email}`}>{operator.email}</a>}
+          </p>
+        )}
+      </div>
+      <LeadForm kind="contact" />
+    </div>
   </div>
 </Base>
