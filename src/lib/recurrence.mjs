@@ -8,8 +8,6 @@ export const EVENT_CATEGORIES = [
   { value: 'sport', label: 'Sport and fitness' },
   { value: 'arts', label: 'Arts, crafts and music' },
   { value: 'learning', label: 'Talks and learning' },
-  { value: 'family', label: 'Children and families' },
-  { value: 'older', label: 'Older people' },
   { value: 'support', label: 'Support and wellbeing' },
   { value: 'faith', label: 'Faith' },
   { value: 'volunteering', label: 'Volunteering and community' },
@@ -17,6 +15,23 @@ export const EVENT_CATEGORIES = [
   { value: 'markets', label: 'Markets, fairs and festivals' },
   { value: 'other', label: 'Other' },
 ];
+
+// Who an event or group is for. More than one can be picked.
+export const AUDIENCES = [
+  { value: 'everyone', label: 'Everyone' },
+  { value: 'children', label: 'Children' },
+  { value: 'teens', label: 'Teenagers' },
+  { value: 'families', label: 'Families' },
+  { value: 'adults', label: 'Adults' },
+  { value: 'men', label: 'Men' },
+  { value: 'women', label: 'Women' },
+  { value: 'older', label: 'Older people (50+)' },
+  { value: 'disabled', label: 'Disabled people and carers' },
+];
+
+export function audienceLabels(values) {
+  return (values ?? []).map((v) => AUDIENCES.find((a) => a.value === v)?.label).filter(Boolean);
+}
 
 export const REPEAT_OPTIONS = [
   { value: 'none', label: 'One-off (does not repeat)' },

@@ -1,6 +1,6 @@
 ---
 import { site } from '../lib/site';
-import { EVENT_CATEGORIES, REPEAT_OPTIONS } from '../lib/recurrence.mjs';
+import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../lib/recurrence.mjs';
 interface Props { kind: 'event' | 'group'; }
 const { kind } = Astro.props;
 // Exact wording is sent with each submission so the consent record shows what the person agreed to.
@@ -25,6 +25,12 @@ const CONSENT_VERSION = '2026-12-12-community';
       {EVENT_CATEGORIES.map((c) => <option value={c.value}>{c.label}</option>)}
     </select>
   </label>
+  <fieldset class="extras">
+    <legend>Who is it for? <span class="hint">(tick all that apply)</span></legend>
+    <div class="aud">
+      {AUDIENCES.map((a) => <label class="check"><input type="checkbox" name="audience" value={a.value} /><span>{a.label}</span></label>)}
+    </div>
+  </fieldset>
   <label>One-line summary<input name="summary" maxlength="160" placeholder={kind === 'event' ? 'e.g. Gentle netball for all ages, no experience needed' : 'e.g. Friendly knitting and natter group'} /></label>
   <label>{kind === 'event' ? 'Description' : 'About the group'}<textarea name="description" rows="5" maxlength="2000" placeholder="Who it's for, what to expect, what to bring"></textarea></label>
 

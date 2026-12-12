@@ -3,13 +3,14 @@ import { town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import '../../styles/whats-on.css';
 import { upcoming, groupMap, organiserOf } from '../../lib/whatson';
-import { EVENT_CATEGORIES, categoryLabel, longDate, timeRange, repeatLabel, todayLocal, toMs, fromMs } from '../../lib/recurrence.mjs';
+import { EVENT_CATEGORIES, AUDIENCES, audienceLabels, categoryLabel, longDate, timeRange, repeatLabel, todayLocal, toMs, fromMs } from '../../lib/recurrence.mjs';
 
 const items = await upcoming(90);
 const groups = await groupMap();
 const byDate = new Map<string, typeof items>();
 for (const it of items) byDate.set(it.date, [...(byDate.get(it.date) ?? []), it]);
 const usedCats = EVENT_CATEGORIES.filter((c) => items.some((i) => i.event.data.category === c.value));
+const usedAud = AUDIENCES.filter((a) => a.value !== 'everyone' && items.some((i) => i.event.data.audience.includes(a.value)));
 
 // Three month grids from this month, Monday first.
 const today = todayLocal();
@@ -39,10 +40,22 @@ const months = [0, 1, 2].map((i) => {
       </div>
     </div>
 
-    {usedCats.length > 1 && (
-      <div class="wo-filter" role="group" aria-label="Show only">
-        <button type="button" data-cat="" aria-pressed="true">Everything</button>
-        {usedCats.map((c) => <button type="button" data-cat={c.value} aria-pressed="false">{c.label}</button>)}
+    {(usedCats.length > 1 || usedAud.length > 0) && (
+      <div class="wo-filters">
+        {usedCats.length > 1 && (
+          <div class="wo-filter" role="group" aria-label="Type of event" data-kind="cat">
+            <span class="lbl">What</span>
+            <button type="button" data-val="" aria-pressed="true">Everything</button>
+            {usedCats.map((c) => <button type="button" data-val={c.value} aria-pressed="false">{c.label}</button>)}
+          </div>
+        )}
+        {usedAud.length > 0 && (
+          <div class="wo-filter" role="group" aria-label="Who it's for" data-kind="aud">
+            <span class="lbl">Who for</span>
+            <button type="button" data-val="" aria-pressed="true">Anyone</button>
+            {usedAud.map((a) => <button type="button" data-val={a.value} aria-pressed="false">{a.label}</button>)}
+          </div>
+        )}
       </div>
     )}
 
@@ -84,11 +97,12 @@ const months = [0, 1, 2].map((i) => {
               const org = organiserOf(e, groups);
               const rep = repeatLabel(e.data);
               return (
-                <article class="wo-item" data-cat={e.data.category}>
+                <article class="wo-item" data-cat={e.data.category} data-aud={e.data.audience.join(" ")}>
                   <div class="when">{timeRange(e.data.startTime, e.data.endTime) || 'All day'}</div>
                   <div>
                     <h3><a href={`/whats-on/${e.id}/`}>{e.data.title}</a>{rep && <span class="wo-tag">{rep}</span>}</h3>
                     {e.data.summary && <p>{e.data.summary}</p>}
+                    {audienceLabels(e.data.audience).length > 0 && <p class="muted">For: {audienceLabels(e.data.audience).join(', ')}</p>}
                     <p class="muted">
                       {[e.data.venue, org.name && `by ${org.name}`, e.data.cost].filter(Boolean).join(' · ')}
                     </p>
@@ -113,13 +127,21 @@ const months = [0, 1, 2].map((i) => {
         td.classList.toggle('past', td.dataset.date < today);
         td.classList.toggle('today', td.dataset.date === today);
       });
-      var buttons = document.querySelectorAll('.wo-filter button');
-      buttons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          var cat = b.dataset.cat;
-          buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-          document.querySelectorAll('.wo-item').forEach(function (it) { it.hidden = !!cat && it.dataset.cat !== cat; });
-          document.querySelectorAll('.wo-day').forEach(function (d) { d.hidden = !d.querySelector('.wo-item:not([hidden])'); });
+      // Filters: type of event and who it's for. Events for everyone (or with nobody ticked) show under any audience.
+      var sel = { cat: '', aud: '' };
+      document.querySelectorAll('.wo-filter').forEach(function (row) {
+        var kind = row.dataset.kind;
+        row.querySelectorAll('button').forEach(function (b) {
+          b.addEventListener('click', function () {
+            sel[kind] = b.dataset.val;
+            row.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+            document.querySelectorAll('.wo-item').forEach(function (it) {
+              var aud = (it.dataset.aud || '').split(' ').filter(Boolean);
+              var audOk = !sel.aud || !aud.length || aud.indexOf('everyone') > -1 || aud.indexOf(sel.aud) > -1;
+              it.hidden = !((!sel.cat || it.dataset.cat === sel.cat) && audOk);
+            });
+            document.querySelectorAll('.wo-day').forEach(function (d) { d.hidden = !d.querySelector('.wo-item:not([hidden])'); });
+          });
         });
       });
     })();

@@ -51,3 +51,9 @@ test('times and today', () => {
   assert.equal(niceTime('12:00'), '12pm');
   assert.equal(todayLocal(new Date('2026-06-30T23:30:00Z')), '2026-07-01'); // BST
 });
+
+test('audience labels skip unknown values', async () => {
+  const { audienceLabels } = await import('../src/lib/recurrence.mjs');
+  assert.deepEqual(audienceLabels(['men', 'older', 'nonsense']), ['Men', 'Older people (50+)']);
+  assert.deepEqual(audienceLabels(undefined), []);
+});

@@ -3,7 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import '../../../styles/whats-on.css';
 import { liveGroups, liveEvents, paragraphs } from '../../../lib/whatson';
-import { occurrences, todayLocal, addDays, shortDate, timeRange, repeatLabel, categoryLabel } from '../../../lib/recurrence.mjs';
+import { occurrences, todayLocal, addDays, shortDate, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
 import { telHref, hostOf } from '../../../lib/data';
 export async function getStaticPaths() {
   return (await liveGroups()).map((g) => ({ params: { slug: g.id }, props: { group: g } }));
@@ -30,7 +30,7 @@ const jsonld = {
   <div class="wrap" data-pagefind-body>
     <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/community-groups/">Community groups</a></div>
     <h1 data-pagefind-meta="title">{d.name}</h1>
-    <div class="chips" style="margin:10px 0 20px"><span class="chip" data-pagefind-filter="category">{categoryLabel(d.category)}</span></div>
+    <div class="chips" style="margin:10px 0 20px"><span class="chip" data-pagefind-filter="category">{categoryLabel(d.category)}</span>{audienceLabels(d.audience).map((a) => <span class="chip">For {a.toLowerCase()}</span>)}</div>
     <div class="detail">
       <div>
         {d.summary && <p style="font-size:1.1rem">{d.summary}</p>}

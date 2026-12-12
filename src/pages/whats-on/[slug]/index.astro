@@ -3,7 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import '../../../styles/whats-on.css';
 import { liveEvents, groupMap, organiserOf, paragraphs } from '../../../lib/whatson';
-import { occurrences, todayLocal, addDays, longDate, timeRange, repeatLabel, categoryLabel } from '../../../lib/recurrence.mjs';
+import { occurrences, todayLocal, addDays, longDate, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
 import { telHref, hostOf } from '../../../lib/data';
 export async function getStaticPaths() {
   return (await liveEvents()).map((e) => ({ params: { slug: e.id }, props: { event: e } }));
@@ -40,6 +40,7 @@ const jsonld = dates.slice(0, 6).map((date) => ({
     <div class="chips" style="margin:10px 0 20px;align-items:center">
       {rep && <span class="wo-repeat">{rep}{time && `, ${time}`}</span>}
       <span class="chip">{categoryLabel(d.category)}</span>
+      {audienceLabels(d.audience).map((a) => <span class="chip">For {a.toLowerCase()}</span>)}
     </div>
     <div class="detail">
       <div>

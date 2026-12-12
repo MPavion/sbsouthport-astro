@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
-import { slugify, EVENT_CATEGORIES, REPEAT_OPTIONS } from '../../lib/recurrence.mjs';
+import { slugify, EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../../lib/recurrence.mjs';
 
 export const prerender = false;
 
@@ -35,6 +35,8 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
     if (f.start_time && !isTime(f.start_time)) return bad('Please give the start time as HH:MM.');
     if (f.end_time && !isTime(f.end_time)) return bad('Please give the end time as HH:MM.');
   }
+  const audience = [...new Set(form.getAll('audience').map(String))].filter((v) => AUDIENCES.some((a) => a.value === v));
+  f.audience = audience.join(', ');
   for (const k of ['website', 'facebook']) if (f[k] && !isUrl(f[k])) f[k] = '';
   if (!EVENT_CATEGORIES.some((c) => c.value === f.category)) f.category = 'other';
   if (!REPEAT_OPTIONS.some((o) => o.value === f.repeat)) f.repeat = 'none';
@@ -50,13 +52,13 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   // Entries in the same shape as the admin saves them. No submitter name or email.
   const groupSlug = slugify(f.group_name);
   const group = f.kind === 'group' || f.also_group === 'yes' ? {
-    name: f.group_name, status: 'pending', category: f.category, summary: f.kind === 'group' ? f.summary : '',
+    name: f.group_name, status: 'pending', category: f.category, audience, summary: f.kind === 'group' ? f.summary : '',
     description: f.kind === 'group' ? f.description : '', meets: f.meets, venue: f.venue, address: f.address, postcode: f.postcode,
     website: f.kind === 'group' ? f.website : '', facebook: f.facebook, contactEmail: f.public_email, contactPhone: f.public_phone,
     source: 'submitted', submittedAt: received,
   } : null;
   const event = f.kind === 'event' ? {
-    title: f.title, status: 'pending', group: group ? groupSlug : null, organiser: f.group_name, category: f.category,
+    title: f.title, status: 'pending', group: group ? groupSlug : null, organiser: f.group_name, category: f.category, audience,
     summary: f.summary, description: f.description, date: f.date, startTime: f.start_time, endTime: f.end_time,
     repeat: f.repeat, repeatUntil: f.repeat === 'none' ? null : f.repeat_until || null, skipDates: [],
     venue: f.venue, address: f.address, postcode: f.postcode, cost: f.cost, website: f.website,

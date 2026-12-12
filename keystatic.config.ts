@@ -1,6 +1,6 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
 import site from './site.config.json';
-import { EVENT_CATEGORIES, REPEAT_OPTIONS } from './src/lib/recurrence.mjs';
+import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from './src/lib/recurrence.mjs';
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
 const day = (label: string) =>
@@ -212,6 +212,7 @@ export default config({
         group: fields.relationship({ label: 'Community group (optional)', collection: 'groups' }),
         organiser: fields.text({ label: 'Organiser name', description: 'Shown if no community group is picked' }),
         category: fields.select({ label: 'Type of event', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        audience: fields.multiselect({ label: "Who it's for", description: 'Tick all that apply', options: AUDIENCES }),
         summary: fields.text({ label: 'One-line summary', description: 'Shown in the calendar list' }),
         description: fields.text({ label: 'Description', multiline: true }),
         date: fields.date({ label: 'Date (or first date if it repeats)', validation: { isRequired: true } }),
@@ -257,6 +258,7 @@ export default config({
           defaultValue: 'live',
         }),
         category: fields.select({ label: 'Type of group', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        audience: fields.multiselect({ label: "Who it's for", description: 'Tick all that apply', options: AUDIENCES }),
         summary: fields.text({ label: 'One-line summary' }),
         description: fields.text({ label: 'About the group', multiline: true }),
         meets: fields.text({ label: 'When it meets', description: 'e.g. Tuesdays 7pm, or 1st Saturday of the month' }),

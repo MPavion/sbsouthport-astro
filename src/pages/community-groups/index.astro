@@ -3,7 +3,7 @@ import { town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import '../../styles/whats-on.css';
 import { liveGroups } from '../../lib/whatson';
-import { EVENT_CATEGORIES, categoryLabel } from '../../lib/recurrence.mjs';
+import { EVENT_CATEGORIES, categoryLabel, audienceLabels } from '../../lib/recurrence.mjs';
 const groups = await liveGroups();
 const usedCats = EVENT_CATEGORIES.filter((c) => groups.some((g) => g.data.category === c.value));
 ---
@@ -34,6 +34,7 @@ const usedCats = EVENT_CATEGORIES.filter((c) => groups.some((g) => g.data.catego
               <h3><a href={`/community-groups/${g.id}/`}>{g.data.name}</a></h3>
               {g.data.summary && <p style="margin:4px 0">{g.data.summary}</p>}
               <div class="meta">{[g.data.meets, g.data.venue].filter(Boolean).join(' · ')}</div>
+              {audienceLabels(g.data.audience).length > 0 && <div class="meta">For: {audienceLabels(g.data.audience).join(', ')}</div>}
             </article>
           ))}
         </div>
