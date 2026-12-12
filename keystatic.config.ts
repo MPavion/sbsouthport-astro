@@ -71,6 +71,14 @@ export default config({
             itemLabel: (p) => p.fields.name.value || 'Area',
           }
         ),
+        tripadvisorSearch: fields.object({
+          domain: fields.text({ label: 'Tripadvisor website', description: 'e.g. www.tripadvisor.co.uk' }),
+          categories: fields.array(fields.text({ label: 'Category id' }), {
+            label: 'Categories that get a "Find on Tripadvisor" link',
+            description: 'Category ids (as in the web address, e.g. restaurants, hotels). Only a plain search link is shown: no Tripadvisor data is copied.',
+            itemLabel: (p) => p.value || 'Category',
+          }),
+        }, { label: 'Tripadvisor link' }),
       },
     }),
   },
@@ -191,6 +199,17 @@ export default config({
         extraPhones: fields.text({ label: 'Other phone numbers', description: 'Other numbers found on their website, comma separated' }),
         contactFormUrl: fields.url({ label: 'Contact form page', description: 'Page on their website with a contact form, found by the monthly check' }),
         enrichedAt: fields.date({ label: 'Last enriched' }),
+        reviewLinks: fields.array(
+          fields.object({
+            site: fields.select({
+              label: 'Review site',
+              options: ['Tripadvisor', 'Google', 'Facebook', 'Trustpilot', 'Yell', 'Checkatrade', 'Other'].map((v) => ({ label: v, value: v })),
+              defaultValue: 'Tripadvisor',
+            }),
+            url: fields.url({ label: 'Link to their reviews page', validation: { isRequired: true } }),
+          }),
+          { label: 'Review links', description: 'Links to the business\'s own review pages, sent by the owner. Only the link is shown, never copied reviews or ratings.', itemLabel: (p) => p.fields.site.value },
+        ),
       },
     }),
     categories: collection({

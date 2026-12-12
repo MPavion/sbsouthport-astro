@@ -49,6 +49,7 @@ const listings = defineCollection({
     extraPhones: opt,
     enrichedAt: opt,
     registeredOfficeOnly: z.boolean().optional().nullable(),
+    reviewLinks: z.array(z.object({ site: z.string(), url: z.string() })).optional().nullable(),
   }),
 });
 
