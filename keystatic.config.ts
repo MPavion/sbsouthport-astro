@@ -40,6 +40,12 @@ export default config({
         companiesHouseLocations: fields.array(fields.text({ label: 'Place name' }), {
           label: 'Companies House search places', description: 'Town names to search for new companies, e.g. southport', itemLabel: (p) => p.value,
         }),
+        foodHygiene: fields.object({
+          localAuthorities: fields.array(fields.object({
+            id: fields.integer({ label: 'FSA authority id', description: 'From api.ratings.food.gov.uk/Authorities/basic, e.g. 185 for Sefton' }),
+            name: fields.text({ label: 'Council name', description: 'For your reference, e.g. Sefton' }),
+          }), { label: 'Councils', itemLabel: (p) => `${p.fields.name.value} (${p.fields.id.value})` }),
+        }, { label: 'Food hygiene ratings', description: 'Councils whose Food Standards Agency hygiene ratings are matched to listings each week. Leave empty to turn ratings off.' }),
         map: fields.object({
           lat: fields.number({ label: 'Map centre latitude', step: 0.0001 }),
           lng: fields.number({ label: 'Map centre longitude', step: 0.0001 }),

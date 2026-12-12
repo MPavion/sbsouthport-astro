@@ -29,6 +29,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `githubRepo` | The new repo, owner/name | `MPavion/sbliverpool-astro` |
 | `postcodeDistricts` | Postcode districts that count as local | `["L1","L2","L3",...]` |
 | `companiesHouseLocations` | Town words Companies House search should use | `["liverpool"]` |
+| `foodHygiene.localAuthorities` | Council(s) whose Food Standards Agency hygiene ratings are matched to listings. Find the id in https://api.ratings.food.gov.uk/Authorities/basic (send header `x-api-version: 2`) | `[{"id":179,"name":"Liverpool"}]` |
 | `map` | Centre of the town and the zoom level | `{"lat":53.4084,"lng":-2.9916,"zoom":12}` |
 | `colours` | Brand colours | any hex colours |
 | `operator` | Who runs the site, for the privacy policy | the company that owns it |
@@ -52,4 +53,4 @@ Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new
 
 ## Keeping towns in step
 
-Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects` and `src/content/`), or ask Claude to do it.
+Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects`, `src/content/` and `src/data/food-hygiene*.json`), or ask Claude to do it.

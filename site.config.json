@@ -12,6 +12,14 @@
   "companiesHouseLocations": [
     "southport"
   ],
+  "foodHygiene": {
+    "localAuthorities": [
+      {
+        "id": 185,
+        "name": "Sefton"
+      }
+    ]
+  },
   "map": {
     "lat": 53.6452,
     "lng": -3.0055,
