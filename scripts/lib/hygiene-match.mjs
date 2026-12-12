@@ -23,6 +23,10 @@ const FILLER = new Set([
   'southport', 'birkdale', 'ainsdale', 'churchtown', 'formby', 'crossens', 'hillside', 'merseyside',
 ]);
 
+// Words too common to identify a business on their own.
+const GENERIC = new Set(['bar', 'pub', 'inn', 'cafe', 'deli', 'shop', 'club', 'hotel', 'grill', 'kitchen', 'pizza', 'fish', 'chip',
+  'food', 'tea', 'coffee', 'bistro', 'lounge', 'diner', 'kebab', 'burger', 'store', 'mart', 'news', 'bakery', 'house', 'garden', 'golden', 'new', 'old', 'royal', 'star']);
+
 /** Lower-case words of a business name with punctuation and filler words removed. */
 export function nameTokens(name, extraFiller = []) {
   const extra = new Set(extraFiller.map((w) => String(w).toLowerCase()));
@@ -33,7 +37,9 @@ export function nameTokens(name, extraFiller = []) {
     .replace(/['’`]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .split(' ')
-    .filter((w) => w && !FILLER.has(w) && !extra.has(w));
+    .filter((w) => w && !FILLER.has(w) && !extra.has(w))
+    // "Wetherspoons" / "Wetherspoon", "Tea Rooms" / "Tea Room"
+    .map((w) => (w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w));
 }
 
 /**
@@ -54,6 +60,9 @@ export function nameScore(a, b, extraFiller = []) {
   // Every word of the shorter name is in the longer one. Single short words ("bar", "cafe")
   // are too common to trust on their own.
   if (shared === short.length && (short.length >= 2 || short[0].length >= 5)) return 0.95;
+  // A short brand name that starts the longer one: "KFC" vs "KFC Ocean Plaza". Enough on the
+  // same postcode, not enough for a match by location alone.
+  if (short.length === 1 && short[0].length >= 3 && long[0] === short[0] && !GENERIC.has(short[0])) return 0.85;
   // "Mc Donalds" vs "McDonalds": compare with the spaces taken out.
   if (joinedA.length >= 6 && joinedB.length >= 6 && (joinedA.includes(joinedB) || joinedB.includes(joinedA))) return 0.9;
   const union = new Set([...ta, ...tb]).size;
@@ -98,6 +107,7 @@ export const FOOD_CATEGORIES = new Set([
 export const MATCH_SCORE = 0.8; // same postcode
 export const NEARBY_SCORE = 0.95; // no postcode match, but within NEARBY_METRES
 export const NEARBY_METRES = 75;
+export const NEARBY_EXACT_METRES = 150; // exact same name, postcode differs
 
 /**
  * Finds the FHRS establishment for one listing, or null.
@@ -136,12 +146,12 @@ export function matchListing(listing, index, extraFiller = []) {
   const lat = Number(listing.lat);
   const lng = Number(listing.lng);
   if (Number.isFinite(lat) && Number.isFinite(lng) && lat && lng) {
-    const near = index.all.filter((e) => {
+    const within = (metres) => index.all.filter((e) => {
       const elat = Number(e.geocode?.latitude);
       const elng = Number(e.geocode?.longitude);
-      return Number.isFinite(elat) && elat && metresBetween(lat, lng, elat, elng) <= NEARBY_METRES;
+      return Number.isFinite(elat) && elat && metresBetween(lat, lng, elat, elng) <= metres;
     });
-    const r = pick(near, minFor(NEARBY_SCORE), 'nearby');
+    const r = pick(within(NEARBY_METRES), minFor(NEARBY_SCORE), 'nearby') ?? pick(within(NEARBY_EXACT_METRES), 1, 'nearby');
     if (r) return r;
   }
   // Mobile caterers, childminders and home bakers often have their address withheld (postcode

@@ -84,3 +84,11 @@ test('withheld addresses match on an exact name in the same district', () => {
   assert.equal(matchListing({ name: 'Jos Cake Kitchen', postcode: 'PR9 4AB', categories: ['cake-shop'] }, idx), null);
   assert.equal(matchListing({ name: 'Cakes', postcode: 'PR8 4AB', categories: ['cake-shop'] }, idx), null, 'one word is too vague');
 });
+
+test('plurals, short brand names and exact names a little further away', () => {
+  assert.equal(nameScore('Wetherspoons', 'The Sir Henry Segrave JD Wetherspoon'), 0.95);
+  const idx = indexEstablishments([est(1, 'KFC', 'PR8 1DT'), est(2, 'Starbucks', 'PR8 1SQ', { geocode: { latitude: '53.653332', longitude: '-3.0143675' } })]);
+  assert.equal(matchListing({ name: 'KFC Ocean Plaza', postcode: 'PR8 1DT', categories: ['restaurants'] }, idx).establishment.FHRSID, 1);
+  assert.equal(matchListing({ name: 'Starbucks', postcode: 'PR8 1RY', lat: '53.6529215', lng: '-3.0133975', categories: ['coffee-shops'] }, idx).establishment.FHRSID, 2);
+  assert.equal(matchListing({ name: 'Starbucks Coffee Lounge', postcode: 'PR8 1RY', lat: '53.6529215', lng: '-3.0133975', categories: ['coffee-shops'] }, idx), null, 'not exact, too far');
+});
