@@ -30,6 +30,7 @@ const listings = defineCollection({
     companyNumber: opt,
     claimed: z.boolean().default(false),
     messagesOptOut: z.boolean().optional().nullable(),
+    paidUntil: opt,
     featured: z.boolean().default(false),
     source: opt,
     lastChecked: opt,

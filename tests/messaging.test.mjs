@@ -55,3 +55,12 @@ test('emails say who it is from, how many others got it, and how to stop', () =>
   assert.match(v.text, /Not sent/);
   assert.match(v.text, /do not add you to any mailing list/);
 });
+
+import { isPaid } from '../src/lib/paid.mjs';
+test('paid listings count until the end of their paid-until date', () => {
+  const now = new Date('2027-03-01T12:00:00Z');
+  assert.equal(isPaid({ paidUntil: '2027-03-01' }, now), true);
+  assert.equal(isPaid({ paidUntil: '2027-02-28' }, now), false);
+  assert.equal(isPaid({ paidUntil: '' }, now), false);
+  assert.equal(isPaid({}, now), false);
+});

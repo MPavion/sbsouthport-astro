@@ -4,6 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import MessageBusinesses from '../../../components/MessageBusinesses.astro';
 import { canMessage, MAX_RECIPIENTS } from '../../../lib/messaging.mjs';
+import { isPaid } from '../../../lib/paid.mjs';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 export async function getStaticPaths() {
@@ -17,11 +18,14 @@ const { name, intro, items } = Astro.props;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
 
-const rows = items.map((l) => {
+// Paid listings first (keeping A to Z within each group), then everyone else.
+const sorted = [...items].sort((a, b) => Number(isPaid(b.data)) - Number(isPaid(a.data)));
+const rows = sorted.map((l) => {
   const d = l.data;
   const hasPin = !!(Number(d.lat) && Number(d.lng));
   return {
     listing: l,
+    paid: isPaid(d),
     area: areaFor(d, areas),
     hours: compactHours(d.hours),
     attrs: {
@@ -68,6 +72,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
         <b>Ask {messageable === 1 ? 'this business' : `up to ${Math.min(MAX_RECIPIENTS, messageable)} businesses`} at once.</b>{' '}
         Tick “Add to my message” on {messageable === 1 ? 'the business' : 'the ones'} you like, write one message, and each gets its own copy.
         {messageable < rows.length && <> {messageable} of the {rows.length} here can take messages so far.</>}
+        {' '}<a href="/how-it-works/">How it works</a>
       </p>
     )}
 
@@ -105,7 +110,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
       </form>
     )}
 
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
   </div>
   {messageable > 0 && <MessageBusinesses />}
