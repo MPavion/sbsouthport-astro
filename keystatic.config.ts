@@ -63,18 +63,7 @@ export default config({
           fields.object({
             id: fields.text({ label: 'Category id', description: 'As in the web address, e.g. restaurants' }),
             label: fields.text({ label: 'Name on the tile', description: 'e.g. Cafés' }),
-            art: fields.select({
-              label: 'Drawing',
-              options: [
-                { label: 'Pier and big wheel', value: 'pier' },
-                { label: 'Plate of fish and chips', value: 'plate' },
-                { label: 'Pint of ale', value: 'pint' },
-                { label: 'Museum portico', value: 'portico' },
-                { label: 'Teacup', value: 'teacup' },
-                { label: 'None (use the category icon)', value: '' },
-              ],
-              defaultValue: '',
-            }),
+            art: fields.text({ label: 'Drawing (optional)', description: 'Leave empty to use the category\'s own drawing. Or name one, e.g. pier, plate, pint, teacup, hotel, portico, beachhut, icecream, fish, bunting.' }),
           }),
           {
             label: 'Featured tiles on the home page banner',

@@ -32,7 +32,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `foodHygiene.localAuthorities` | Council(s) whose Food Standards Agency hygiene ratings are matched to listings. Find the id in https://api.ratings.food.gov.uk/Authorities/basic (send header `x-api-version: 2`) | `[{"id":179,"name":"Liverpool"}]` |
 | `map` | Centre of the town and the zoom level | `{"lat":53.4084,"lng":-2.9916,"zoom":12}` |
 | `colours` | Brand colours | any hex colours |
-| `featuredCategories` | Up to 5 visitor favourites shown as big tiles over the bottom of the home page banner. `art` picks a drawing: `pier`, `plate`, `pint`, `portico`, `teacup`, or empty for the category icon | `[{"id":"museums","label":"Museums","art":"portico"}, ...]` |
+| `featuredCategories` | Up to 5 visitor favourites shown as big tiles over the bottom of the home page banner. `art` picks a drawing by name (see `src/lib/categoryArt.ts`), or leave it out to use the category's own drawing | `[{"id":"hotels","label":"Hotels","art":"hotel"}, ...]` |
 | `operator` | Who runs the site, for the privacy policy | the company that owns it |
 | `marketingOptInText` | Wording of the optional marketing box on forms | as is, or your own |
 

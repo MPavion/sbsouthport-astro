@@ -3,8 +3,7 @@ import { site, town } from '../lib/site';
 import Base from '../layouts/Base.astro';
 import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, publishedPosts, categoryMap } from '../lib/data';
-import { categoryIcon } from '../lib/categoryIcons';
-import { featureIllustration } from '../lib/featureIllustrations';
+import { art, categoryArt } from '../lib/categoryArt';
 const listings = await liveListings();
 const allCats = await categoriesWithCounts();
 // Visitor favourites from site.config.json, shown over the bottom of the banner. A tile
@@ -14,7 +13,7 @@ const countOf = new Map(allCats.map((c) => [c.id, c.count]));
 const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCategories) ?? [])
   .filter((f) => countOf.get(f.id))
   .slice(0, 5)
-  .map((f) => ({ ...f, count: countOf.get(f.id)!, art: (f.art && featureIllustration(f.art)) || categoryIcon(f.id) }));
+  .map((f) => ({ ...f, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const featureIds = new Set(features.map((f) => f.id));
 // 23 tiles plus the "all categories" tile fills rows of 2, 3, 4 and 6 evenly.
 const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23);
@@ -65,7 +64,7 @@ const fmtDate = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', mon
       {cats.map((c) => (
         <li>
           <a href={`/listing-category/${c.id}/`}>
-            <span class="cat-icon" set:html={categoryIcon(c.id)} />
+            <span class="cat-icon" set:html={categoryArt(c.id)} />
             <span class="cat-name">{sentence(c.name)}</span>
             <span class="cat-count">{n(c.count)} {c.count === 1 ? 'listing' : 'listings'}</span>
           </a>
