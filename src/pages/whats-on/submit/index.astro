@@ -1,0 +1,13 @@
+---
+import { town } from '../../../lib/site';
+import Base from '../../../layouts/Base.astro';
+import CommunityForm from '../../../components/CommunityForm.astro';
+import '../../../styles/whats-on.css';
+---
+<Base title="Add your event to What's On">
+  <div class="wrap">
+    <h1>Add your event to What's On</h1>
+    <p class="muted" style="max-width:640px">Free for clubs, groups, classes and community events in {town}. If it happens every week or every month, just give the first date and how often it repeats. We check every entry before it goes live, usually within a couple of days.</p>
+    <CommunityForm kind="event" />
+  </div>
+</Base>

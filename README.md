@@ -26,6 +26,8 @@ Every save goes live automatically in about 3 minutes.
 
 To run it now: GitHub → Actions → Enrich listings → Run workflow.
 
+**What's On.** `/whats-on/` lists events from `src/content/events` (one-off or repeating weekly, fortnightly or monthly) and `/community-groups/` lists groups from `src/content/groups`. Only entries with status Live are shown. Anyone can send one in at `/whats-on/submit/` or `/community-groups/add/`; it arrives as "Waiting for approval". Each event page has an "Add to my calendar" (.ics) file. The optional `Nightly rebuild` workflow keeps the three-month window current.
+
 **Forms.** The Add your business, Claim and Contact forms send each submission to the webhook in `LEAD_WEBHOOK_URL`, for example an n8n or Zapier webhook that emails you and adds a row to a sheet.
 
 ## How it's built
@@ -59,6 +61,7 @@ npm run build      # static site + search index in dist/
 2. Build command `npm run build`, output directory `dist`.
 3. Environment variables:
    - `LEAD_WEBHOOK_URL`: where form submissions go.
+   - `GITHUB_CONTENT_TOKEN` (optional): fine-grained token with Contents read/write on this repo. What's On events and community groups sent in through the site are then saved as "Waiting for approval" in Keystatic. Without it they only go to the webhook.
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.
 

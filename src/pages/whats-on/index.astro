@@ -1,0 +1,127 @@
+---
+import { town } from '../../lib/site';
+import Base from '../../layouts/Base.astro';
+import '../../styles/whats-on.css';
+import { upcoming, groupMap, organiserOf } from '../../lib/whatson';
+import { EVENT_CATEGORIES, categoryLabel, longDate, timeRange, repeatLabel, todayLocal, toMs, fromMs } from '../../lib/recurrence.mjs';
+
+const items = await upcoming(90);
+const groups = await groupMap();
+const byDate = new Map<string, typeof items>();
+for (const it of items) byDate.set(it.date, [...(byDate.get(it.date) ?? []), it]);
+const usedCats = EVENT_CATEGORIES.filter((c) => items.some((i) => i.event.data.category === c.value));
+
+// Three month grids from this month, Monday first.
+const today = todayLocal();
+const t = new Date(toMs(today));
+const months = [0, 1, 2].map((i) => {
+  const y = t.getUTCFullYear(), m = t.getUTCMonth() + i;
+  const first = new Date(Date.UTC(y, m, 1));
+  const dim = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+  const lead = (first.getUTCDay() + 6) % 7;
+  const cells: (string | null)[] = [...Array(lead).fill(null)];
+  for (let d = 1; d <= dim; d++) cells.push(fromMs(Date.UTC(first.getUTCFullYear(), first.getUTCMonth(), d)));
+  while (cells.length % 7) cells.push(null);
+  const weeks = Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7));
+  return { label: first.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }), weeks };
+});
+---
+<Base title={`What's On in ${town}`} description={`Events, clubs and community groups in ${town}: what's on this week and coming up, with times, venues and how to join in.`}>
+  <div class="wrap">
+    <div class="wo-head">
+      <div>
+        <h1>What's On in {town}</h1>
+        <p class="muted" style="margin:0">Clubs, classes, meet-ups and events run by local groups, for the next three months.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="/whats-on/submit/">Add your event</a>
+        <a class="btn secondary" href="/community-groups/">Community groups</a>
+      </div>
+    </div>
+
+    {usedCats.length > 1 && (
+      <div class="wo-filter" role="group" aria-label="Show only">
+        <button type="button" data-cat="" aria-pressed="true">Everything</button>
+        {usedCats.map((c) => <button type="button" data-cat={c.value} aria-pressed="false">{c.label}</button>)}
+      </div>
+    )}
+
+    <div class="wo-layout">
+      <aside class="wo-months" aria-label="Calendar">
+        {months.map((mo) => (
+          <div class="wo-month">
+            <h3>{mo.label}</h3>
+            <table>
+              <thead><tr>{['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((d) => <th scope="col">{d}</th>)}</tr></thead>
+              <tbody>
+                {mo.weeks.map((w) => (
+                  <tr>{w.map((d) => d ? (
+                    <td class:list={{ past: d < today, today: d === today }} data-date={d}>
+                      {byDate.has(d)
+                        ? <a href={`#d-${d}`} title={`${byDate.get(d)!.length} on ${longDate(d)}`}>{Number(d.slice(8))}</a>
+                        : <span>{Number(d.slice(8))}</span>}
+                    </td>
+                  ) : <td />)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ))}
+      </aside>
+
+      <div>
+        {byDate.size === 0 && (
+          <div class="wo-empty">
+            <p><strong>Nothing listed yet.</strong></p>
+            <p class="muted">Run a club, class or group in {town}? Add it free and it will show here.</p>
+            <a class="btn" href="/whats-on/submit/">Add your event</a>
+          </div>
+        )}
+        {[...byDate].map(([date, list]) => (
+          <section class="wo-day" id={`d-${date}`} data-date={date}>
+            <h2>{longDate(date)}</h2>
+            {list.map(({ event: e }) => {
+              const org = organiserOf(e, groups);
+              const rep = repeatLabel(e.data);
+              return (
+                <article class="wo-item" data-cat={e.data.category}>
+                  <div class="when">{timeRange(e.data.startTime, e.data.endTime) || 'All day'}</div>
+                  <div>
+                    <h3><a href={`/whats-on/${e.id}/`}>{e.data.title}</a>{rep && <span class="wo-tag">{rep}</span>}</h3>
+                    {e.data.summary && <p>{e.data.summary}</p>}
+                    <p class="muted">
+                      {[e.data.venue, org.name && `by ${org.name}`, e.data.cost].filter(Boolean).join(' · ')}
+                    </p>
+                  </div>
+                </article>
+              );
+            })}
+          </section>
+        ))}
+        <p class="muted" style="margin-top:24px">Something wrong or cancelled? <a href="/contact/">Tell us</a> and we'll update it.</p>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    // The page is built ahead of time, so hide days that have passed since it was built.
+    (function () {
+      var now = new Date();
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+      document.querySelectorAll('.wo-day').forEach(function (s) { if (s.dataset.date < today) s.remove(); });
+      document.querySelectorAll('.wo-month td[data-date]').forEach(function (td) {
+        td.classList.toggle('past', td.dataset.date < today);
+        td.classList.toggle('today', td.dataset.date === today);
+      });
+      var buttons = document.querySelectorAll('.wo-filter button');
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var cat = b.dataset.cat;
+          buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          document.querySelectorAll('.wo-item').forEach(function (it) { it.hidden = !!cat && it.dataset.cat !== cat; });
+          document.querySelectorAll('.wo-day').forEach(function (d) { d.hidden = !d.querySelector('.wo-item:not([hidden])'); });
+        });
+      });
+    })();
+  </script>
+</Base>

@@ -1,0 +1,76 @@
+---
+import { site, town } from '../../../lib/site';
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/whats-on.css';
+import { liveEvents, groupMap, organiserOf, paragraphs } from '../../../lib/whatson';
+import { occurrences, todayLocal, addDays, longDate, timeRange, repeatLabel, categoryLabel } from '../../../lib/recurrence.mjs';
+import { telHref, hostOf } from '../../../lib/data';
+export async function getStaticPaths() {
+  return (await liveEvents()).map((e) => ({ params: { slug: e.id }, props: { event: e } }));
+}
+const { event } = Astro.props;
+const d = event.data;
+const groups = await groupMap();
+const org = organiserOf(event, groups);
+const today = todayLocal();
+const dates = occurrences(d, today, addDays(today, 366)).slice(0, 8);
+const rep = repeatLabel(d);
+const time = timeRange(d.startTime, d.endTime);
+const where = [d.venue, d.address, d.postcode].filter(Boolean).join(', ');
+const desc = (d.summary || `${d.title}${where ? ` at ${d.venue || d.address}` : ''}, ${town}.`) + (rep ? ` ${rep}${time ? `, ${time}` : ''}.` : '');
+const iso = (date: string, t?: string | null) => (t && /^\d{1,2}:\d{2}$/.test(t) ? `${date}T${t.padStart(5, '0')}` : date);
+const jsonld = dates.slice(0, 6).map((date) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: d.title,
+  startDate: iso(date, d.startTime),
+  ...(d.endTime && d.startTime && { endDate: iso(date, d.endTime) }),
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  ...(d.description || d.summary ? { description: (d.summary || d.description || '').slice(0, 300) } : {}),
+  location: { '@type': 'Place', name: d.venue || town, address: { '@type': 'PostalAddress', streetAddress: d.address || undefined, postalCode: d.postcode || undefined, addressLocality: town, addressCountry: 'GB' } },
+  ...(org.name && { organizer: { '@type': 'Organization', name: org.name, ...(org.href && { url: new URL(org.href, site.siteUrl).href }) } }),
+  ...(d.website && { url: d.website }),
+}));
+---
+<Base title={`${d.title}, ${town}`} description={desc.slice(0, 160)} noindex={dates.length === 0} jsonld={jsonld.length ? jsonld : undefined}>
+  <div class="wrap" data-pagefind-body>
+    <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/whats-on/">What's On</a></div>
+    <h1 data-pagefind-meta="title">{d.title}</h1>
+    <div class="chips" style="margin:10px 0 20px;align-items:center">
+      {rep && <span class="wo-repeat">{rep}{time && `, ${time}`}</span>}
+      <span class="chip">{categoryLabel(d.category)}</span>
+    </div>
+    <div class="detail">
+      <div>
+        {d.summary && <p style="font-size:1.1rem">{d.summary}</p>}
+        {paragraphs(d.description).map((p) => <p>{p}</p>)}
+        <h2>{dates.length ? (rep ? 'Next dates' : 'Date') : 'Dates'}</h2>
+        {dates.length ? (
+          <ul class="wo-dates">
+            {dates.map((date) => <li data-date={date}><strong>{longDate(date)}</strong>{time && <span class="muted">, {time}</span>}</li>)}
+          </ul>
+        ) : <p class="notice">There are no more dates for this event. Check with the organiser for future ones.</p>}
+        {dates.length > 0 && <p style="margin-top:14px"><a class="btn secondary" href={`/whats-on/${event.id}.ics`} download>Add to my calendar</a></p>}
+      </div>
+      <aside class="card info">
+        <dl style="margin:0">
+          {where && (<><dt>Where</dt><dd>{where}{(d.postcode || d.address) && <><br /><a href={`https://www.openstreetmap.org/search?query=${encodeURIComponent(where)}`} rel="nofollow">Map</a></>}</dd></>)}
+          {time && (<><dt>Time</dt><dd>{time}</dd></>)}
+          {d.cost && (<><dt>Cost</dt><dd>{d.cost}</dd></>)}
+          {org.name && (<><dt>Run by</dt><dd>{org.href ? <a href={org.href}>{org.name}</a> : org.name}</dd></>)}
+          {d.website && (<><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>)}
+          {d.contactPhone && (<><dt>Phone</dt><dd><a href={telHref(d.contactPhone)}>{d.contactPhone}</a></dd></>)}
+          {d.contactEmail && (<><dt>Email</dt><dd><a href={`mailto:${d.contactEmail}`}>{d.contactEmail}</a></dd></>)}
+        </dl>
+      </aside>
+    </div>
+    <p class="muted" style="margin-top:28px" data-pagefind-ignore>Details are sent in by the organiser. Please check before you travel. Is this your event and something needs changing? <a href="/contact/">Let us know</a>.</p>
+  </div>
+  <script is:inline>
+    (function () {
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      document.querySelectorAll('.wo-dates li').forEach(function (li) { if (li.dataset.date < today) li.remove(); });
+    })();
+  </script>
+</Base>

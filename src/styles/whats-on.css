@@ -1,0 +1,36 @@
+/* What's On calendar. Kept apart from global.css so home page design changes don't clash. */
+.wo-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.wo-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 22px; }
+.wo-filter button { font: inherit; font-size: .9rem; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; color: var(--ink); }
+.wo-filter button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.wo-layout { display: grid; grid-template-columns: 300px 1fr; gap: 28px; align-items: start; }
+@media (max-width: 860px) { .wo-layout { grid-template-columns: 1fr; } .wo-months { order: 2; } }
+.wo-months { display: grid; gap: 18px; position: sticky; top: 12px; }
+@media (max-width: 860px) { .wo-months { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } }
+.wo-month { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.wo-month h3 { margin: 0 0 8px; font-size: 1rem; }
+.wo-month table { width: 100%; border-collapse: collapse; text-align: center; font-size: .85rem; }
+.wo-month th { color: var(--muted); font-weight: 600; padding: 2px 0; }
+.wo-month td { padding: 1px; }
+.wo-month td span, .wo-month td a { display: block; padding: 5px 0; border-radius: 6px; }
+.wo-month td a { background: color-mix(in srgb, var(--teal) 14%, #fff); color: var(--teal-dark); font-weight: 700; text-decoration: none; }
+.wo-month td a:hover { background: var(--teal); color: #fff; }
+.wo-month td.past span, .wo-month td.past a { opacity: .35; }
+.wo-month td.today span, .wo-month td.today a { outline: 2px solid var(--amber); }
+.wo-day { margin: 0 0 22px; scroll-margin-top: 12px; }
+.wo-day h2 { font-size: 1.05rem; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+.wo-item { display: grid; grid-template-columns: 92px 1fr; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 8px; }
+.wo-item .when { font-weight: 700; color: var(--teal-dark); font-size: .95rem; }
+.wo-item h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.wo-item h3 a { color: var(--ink); text-decoration: none; }
+.wo-item h3 a:hover { text-decoration: underline; }
+.wo-item p { margin: 2px 0 0; font-size: .92rem; }
+.wo-tag { display: inline-block; font-size: .78rem; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 4px; color: var(--muted); vertical-align: 1px; }
+.wo-empty { background: #fff; border: 1px dashed var(--line); border-radius: var(--radius); padding: 24px; text-align: center; }
+.wo-dates { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.wo-dates li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.wo-repeat { display: inline-block; background: #fff8ec; border: 1px solid #f0d9b5; border-radius: 999px; padding: 3px 12px; font-size: .9rem; font-weight: 600; }
+form.lead .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { form.lead .row2 { grid-template-columns: 1fr; } }
+form.lead .hint { font-weight: 400; font-size: .85rem; color: var(--muted); }
+.detail > aside.card { align-self: start; }

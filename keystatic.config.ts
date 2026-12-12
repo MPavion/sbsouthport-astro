@@ -1,5 +1,6 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
 import site from './site.config.json';
+import { EVENT_CATEGORIES, REPEAT_OPTIONS } from './src/lib/recurrence.mjs';
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
 const day = (label: string) =>
@@ -16,6 +17,7 @@ export default config({
       Settings: ['settings'],
       Directory: ['listings', 'categories'],
       News: ['posts'],
+      "What's On": ['events', 'groups'],
     },
   },
   singletons: {
@@ -187,6 +189,93 @@ export default config({
         sourceUrl: url('Original source (if republished)'),
         draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
         content: fields.markdoc({ label: 'Content' }),
+      },
+    }),
+    events: collection({
+      label: "What's On events",
+      path: 'src/content/events/*',
+      format: { data: 'json' },
+      slugField: 'title',
+      columns: ['title', 'status', 'date'],
+      schema: {
+        title: fields.slug({ name: { label: 'Event name' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Events sent in through the website arrive as "Waiting for approval". Check them, then set to Live to publish.',
+          options: [
+            { label: 'Waiting for approval', value: 'pending' },
+            { label: 'Live', value: 'live' },
+            { label: 'Hidden', value: 'hidden' },
+          ],
+          defaultValue: 'live',
+        }),
+        group: fields.relationship({ label: 'Community group (optional)', collection: 'groups' }),
+        organiser: fields.text({ label: 'Organiser name', description: 'Shown if no community group is picked' }),
+        category: fields.select({ label: 'Type of event', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        summary: fields.text({ label: 'One-line summary', description: 'Shown in the calendar list' }),
+        description: fields.text({ label: 'Description', multiline: true }),
+        date: fields.date({ label: 'Date (or first date if it repeats)', validation: { isRequired: true } }),
+        startTime: fields.text({ label: 'Start time', description: '24 hour, e.g. 19:30. Leave empty for all day.', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 19:30' } } }),
+        endTime: fields.text({ label: 'End time', description: '24 hour, e.g. 21:00', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 21:00' } } }),
+        repeat: fields.select({ label: 'Repeats', description: 'Monthly patterns are worked out from the first date', options: REPEAT_OPTIONS, defaultValue: 'none' }),
+        repeatUntil: fields.date({ label: 'Repeat until (optional)' }),
+        skipDates: fields.array(fields.date({ label: 'Date' }), { label: 'Cancelled dates', description: 'Dates when a repeating event is not on, e.g. over Christmas', itemLabel: (p) => p.value ?? 'Date' }),
+        venue: fields.text({ label: 'Venue' }),
+        address: fields.text({ label: 'Address' }),
+        postcode: fields.text({ label: 'Postcode' }),
+        cost: fields.text({ label: 'Cost', description: 'e.g. Free, £3, £5 on the door' }),
+        website: url('Website or booking link'),
+        contactEmail: fields.text({ label: 'Public contact email', description: 'Shown on the site. Only add if the organiser agreed.' }),
+        contactPhone: fields.text({ label: 'Public contact phone', description: 'Shown on the site. Only add if the organiser agreed.' }),
+        source: fields.select({
+          label: 'Where it came from',
+          options: [
+            { label: 'Sent in through the website', value: 'submitted' },
+            { label: 'Added by admin', value: 'admin' },
+          ],
+          defaultValue: 'admin',
+        }),
+        submittedAt: fields.text({ label: 'Sent in at' }),
+      },
+    }),
+    groups: collection({
+      label: 'Community groups',
+      path: 'src/content/groups/*',
+      format: { data: 'json' },
+      slugField: 'name',
+      columns: ['name', 'status'],
+      schema: {
+        name: fields.slug({ name: { label: 'Group name' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Groups sent in through the website arrive as "Waiting for approval". Set to Live to publish.',
+          options: [
+            { label: 'Waiting for approval', value: 'pending' },
+            { label: 'Live', value: 'live' },
+            { label: 'Hidden', value: 'hidden' },
+          ],
+          defaultValue: 'live',
+        }),
+        category: fields.select({ label: 'Type of group', options: EVENT_CATEGORIES, defaultValue: 'social' }),
+        summary: fields.text({ label: 'One-line summary' }),
+        description: fields.text({ label: 'About the group', multiline: true }),
+        meets: fields.text({ label: 'When it meets', description: 'e.g. Tuesdays 7pm, or 1st Saturday of the month' }),
+        venue: fields.text({ label: 'Usual venue' }),
+        address: fields.text({ label: 'Address' }),
+        postcode: fields.text({ label: 'Postcode' }),
+        website: url('Website'),
+        facebook: url('Facebook page or group'),
+        contactEmail: fields.text({ label: 'Public contact email', description: 'Shown on the site. Only add if the group agreed.' }),
+        contactPhone: fields.text({ label: 'Public contact phone', description: 'Shown on the site. Only add if the group agreed.' }),
+        source: fields.select({
+          label: 'Where it came from',
+          options: [
+            { label: 'Sent in through the website', value: 'submitted' },
+            { label: 'Added by admin', value: 'admin' },
+          ],
+          defaultValue: 'admin',
+        }),
+        submittedAt: fields.text({ label: 'Sent in at' }),
       },
     }),
   },
