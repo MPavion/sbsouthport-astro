@@ -6,8 +6,8 @@ interface Props { title: string; description?: string; noindex?: boolean; jsonld
 const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const fullTitle = title.includes(site.siteName) ? title : `${title} | ${site.siteName}`;
-const c = site.colours as typeof site.colours & { background?: string; sky?: string };
-const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}}`;
+const c = site.colours as typeof site.colours & { background?: string; sky?: string; sun?: string };
+const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
 <html lang="en-GB">

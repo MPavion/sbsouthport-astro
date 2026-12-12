@@ -18,12 +18,13 @@
     "zoom": 13
   },
   "colours": {
-    "primary": "#17607a",
-    "primaryDark": "#0f4457",
+    "primary": "#1572a1",
+    "primaryDark": "#0d4f72",
     "highlight": "#a8d8ea",
     "button": "#b03a2e",
     "background": "#f6f0e4",
-    "sky": "#e4f2f8"
+    "sky": "#b8e2f5",
+    "sun": "#ffd24a"
   },
   "heroImage": "/images/hero-southport.webp",
   "heroImageSmall": "/images/hero-southport-960.webp",
