@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "blutos.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

@@ -11,9 +11,9 @@
   "lat": "53.6411086",
   "lng": "-2.991336",
   "phone": "+44 7734 154268",
-  "email": "",
+  "email": "info@carbonfibresolutions.co.uk",
   "website": "http://www.carbonfibresolutions.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Carbonfibresolutions/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "carbon-fibre-solutions.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.carbonfibresolutions.co.uk/enquiry/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

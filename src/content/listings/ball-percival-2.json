@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ball-percival-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Bradshaw Farnham",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

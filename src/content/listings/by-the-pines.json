@@ -28,11 +28,17 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "OC435914",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "by-the-pines.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Simona Juodeikaite",
+  "contactRole": "llp designated member",
+  "contactSource": "companies-house",
+  "officers": "Simona Juodeikaite, Sean Phillips",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

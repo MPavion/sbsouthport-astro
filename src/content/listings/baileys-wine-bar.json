@@ -1,6 +1,6 @@
 {
   "name": "Baileys Wine Bar",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,14 @@
     "Sunday": "10:00 AM - 11:30 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14573402",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "baileys-wine-bar.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-11"
 }

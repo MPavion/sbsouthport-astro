@@ -14,8 +14,8 @@
   "email": "",
   "website": "https://amordesigns.co.uk/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "instagram": "https://www.instagram.com/amordesigns/",
+  "twitter": "https://www.twitter.com/amordesigns",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "amor-designs.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.amordesigns.co.uk/contact-us.html",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

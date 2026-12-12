@@ -11,7 +11,7 @@
   "lat": "53.6412506",
   "lng": "-2.9695413",
   "phone": "+44 1704 513121",
-  "email": "",
+  "email": "webmaster@netvisions.co.uk",
   "website": "http://www.ashtonengineering.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ashton-engineering.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

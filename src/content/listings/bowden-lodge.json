@@ -11,10 +11,10 @@
   "lat": "53.6536569",
   "lng": "-2.995322",
   "phone": "+44 1704 543531",
-  "email": "",
+  "email": "enquires@bowdenlodge.co.uk",
   "website": "http://www.bowdenlodge.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheBowdenLodge",
+  "instagram": "https://www.instagram.com/the_bowden_lodge_southport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,5 +32,30 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.bowdenlodge.co.uk/contact/",
+  "newsFeedUrl": "https://www.bowdenlodge.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Tour de France Angleterre : votre base à Southport pour le départ 2027",
+      "url": "https://www.bowdenlodge.co.uk/tour-de-france-angleterre-votre-base-a-southport/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Grand Départ 2027: Stay in Southport for the Tour de France",
+      "url": "https://www.bowdenlodge.co.uk/grand-depart-2027-stay-in-southport/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "What to Do in Southport: A Guide for Your Stay &#124; Bowden Lodge",
+      "url": "https://www.bowdenlodge.co.uk/what-to-do-in-southport/",
+      "date": "2026-10-19"
+    }
+  ],
+  "mobile": "07484 547340",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }

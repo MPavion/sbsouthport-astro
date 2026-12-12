@@ -13,8 +13,8 @@
   "phone": "+44 1704 540024",
   "email": "",
   "website": "http://andersonswatchrepairs.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/andersonswatchrepairs/",
+  "instagram": "https://www.instagram.com/andersonswatchrepairs/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "andersons-watch-repairs.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-11"
 }
