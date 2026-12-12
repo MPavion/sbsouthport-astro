@@ -1,0 +1,100 @@
+---
+import { site } from '../lib/site';
+import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../lib/recurrence.mjs';
+interface Props { kind: 'event' | 'group'; }
+const { kind } = Astro.props;
+// Exact wording is sent with each submission so the consent record shows what the person agreed to.
+const TERMS_TEXT = `I agree to the ${site.siteName} terms of use, including emails about this listing (for example to check the details are still right).`;
+const PUBLISH_TEXT = `I'm allowed to share these details, and I agree to them being shown on ${site.siteName}. Anyone whose contact details I've given has agreed to them being shown.`;
+const MARKETING_TEXT = site.marketingOptInText;
+const CONSENT_VERSION = '2026-12-12-community';
+---
+<form class="lead" method="post" action="/api/community/">
+  <input type="hidden" name="kind" value={kind} />
+  <input type="hidden" name="started" value="" />
+  <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+
+  {kind === 'event' ? (<>
+    <label>Event name<input name="title" required maxlength="120" placeholder="e.g. Tuesday Walking Netball" /></label>
+    <label>Group or organiser<input name="group_name" required maxlength="120" /></label>
+  </>) : (
+    <label>Group name<input name="group_name" required maxlength="120" /></label>
+  )}
+  <label>Type of {kind === 'event' ? 'event' : 'group'}
+    <select name="category" required>
+      {EVENT_CATEGORIES.map((c) => <option value={c.value}>{c.label}</option>)}
+    </select>
+  </label>
+  <fieldset class="extras">
+    <legend>Who is it for? <span class="hint">(tick all that apply)</span></legend>
+    <div class="aud">
+      {AUDIENCES.map((a) => <label class="check"><input type="checkbox" name="audience" value={a.value} /><span>{a.label}</span></label>)}
+    </div>
+  </fieldset>
+  <label>One-line summary<input name="summary" maxlength="160" placeholder={kind === 'event' ? 'e.g. Gentle netball for all ages, no experience needed' : 'e.g. Friendly knitting and natter group'} /></label>
+  <label>{kind === 'event' ? 'Description' : 'About the group'}<textarea name="description" rows="5" maxlength="2000" placeholder="Who it's for, what to expect, what to bring"></textarea></label>
+
+  {kind === 'event' ? (<>
+    <div class="row2">
+      <label>Date (first date if it repeats)<input type="date" name="date" required /></label>
+      <label>How often?
+        <select name="repeat">
+          {REPEAT_OPTIONS.map((o) => <option value={o.value}>{o.label}</option>)}
+        </select>
+      </label>
+    </div>
+    <div class="row2">
+      <label>Start time<input type="time" name="start_time" /></label>
+      <label>End time<input type="time" name="end_time" /></label>
+    </div>
+    <label>Repeats until <span class="hint">(optional, leave empty if it carries on)</span><input type="date" name="repeat_until" /></label>
+    <label>Cost<input name="cost" maxlength="80" placeholder="e.g. Free, £3, £5 on the door" /></label>
+  </>) : (
+    <label>When do you meet?<input name="meets" maxlength="120" placeholder="e.g. Tuesdays 7pm, or 1st Saturday of the month" /></label>
+  )}
+  <label>Venue<input name="venue" maxlength="120" placeholder="e.g. Christ Church Hall" /></label>
+  <div class="row2">
+    <label>Address<input name="address" maxlength="160" /></label>
+    <label>Postcode<input name="postcode" maxlength="10" /></label>
+  </div>
+  <label>{kind === 'event' ? 'Website or booking link' : 'Website'}<input type="url" name="website" placeholder="https://" /></label>
+  {kind === 'group' && <label>Facebook page or group<input type="url" name="facebook" placeholder="https://facebook.com/..." /></label>}
+
+  <fieldset class="extras">
+    <legend>Contact details to show publicly (optional)</legend>
+    <p class="hint" style="margin:0">So people can ask about joining. Leave empty if you'd rather not show any.</p>
+    <div class="row2">
+      <label>Public email<input type="email" name="public_email" /></label>
+      <label>Public phone<input type="tel" name="public_phone" /></label>
+    </div>
+  </fieldset>
+
+  {kind === 'event' && (
+    <label class="check"><input type="checkbox" name="also_group" value="yes" />
+      <span>Also list our group in Community groups</span></label>
+  )}
+
+  <fieldset class="extras">
+    <legend>About you (not shown on the site)</legend>
+    <label>Your name<input name="name" required autocomplete="name" /></label>
+    <label>Your email<input type="email" name="email" required autocomplete="email" /></label>
+    <label>Anything else we should know?<textarea name="message" rows="2"></textarea></label>
+  </fieldset>
+
+  <input type="hidden" name="consent_version" value={CONSENT_VERSION} />
+  <input type="hidden" name="publish_text" value={PUBLISH_TEXT} />
+  <label class="check"><input type="checkbox" name="publish_consent" value="yes" required />
+    <span>{PUBLISH_TEXT}</span></label>
+  <input type="hidden" name="terms_text" value={TERMS_TEXT} />
+  <label class="check"><input type="checkbox" name="terms_consent" value="yes" required />
+    <span>I agree to the {site.siteName} <a href="/terms/" target="_blank">terms of use</a>, including emails about this listing (for example to check the details are still right).</span></label>
+  <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
+  <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
+    <span>{MARKETING_TEXT} (optional)</span></label>
+  <button class="btn" type="submit">Send for checking</button>
+  <p class="muted" style="font-size:.85rem">We check every entry before it goes live. See our <a href="/privacy/">privacy policy</a>.</p>
+</form>
+<script is:inline>
+  // Simple bot check: real people take more than a few seconds to fill the form in.
+  document.querySelectorAll('form.lead input[name=started]').forEach(function (i) { i.value = String(Date.now()); });
+</script>
