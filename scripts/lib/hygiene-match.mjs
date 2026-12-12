@@ -28,7 +28,7 @@ const GENERIC = new Set(['bar', 'pub', 'inn', 'cafe', 'deli', 'shop', 'club', 'h
   'food', 'tea', 'coffee', 'bistro', 'lounge', 'diner', 'kebab', 'burger', 'store', 'mart', 'news', 'bakery', 'house', 'garden', 'golden', 'new', 'old', 'royal', 'star']);
 
 /** Lower-case words of a business name with punctuation and filler words removed. */
-export function nameTokens(name, extraFiller = []) {
+export function nameTokens(name, extraFiller = [], stem = true) {
   const extra = new Set(extraFiller.map((w) => String(w).toLowerCase()));
   return String(name ?? '')
     .toLowerCase()
@@ -39,7 +39,7 @@ export function nameTokens(name, extraFiller = []) {
     .split(' ')
     .filter((w) => w && !FILLER.has(w) && !extra.has(w))
     // "Wetherspoons" / "Wetherspoon", "Tea Rooms" / "Tea Room"
-    .map((w) => (w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w));
+    .map((w) => (stem && w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w));
 }
 
 /**
@@ -54,6 +54,7 @@ export function nameScore(a, b, extraFiller = []) {
   const joinedA = ta.join('');
   const joinedB = tb.join('');
   if (joinedA === joinedB) return 1;
+  if (nameTokens(a, extraFiller, false).join('') === nameTokens(b, extraFiller, false).join('')) return 1;
   const [short, long] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
   const longSet = new Set(long);
   const shared = short.filter((w) => longSet.has(w)).length;

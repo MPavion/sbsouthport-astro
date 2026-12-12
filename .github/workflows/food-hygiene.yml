@@ -8,9 +8,6 @@ on:
   schedule:
     - cron: '30 5 * * 1' # 05:30 UTC every Monday
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-vs38i1] # TEMPORARY test trigger, removed before merge
-    paths: [scripts/refresh_food_hygiene.mjs]
 permissions:
   contents: write
   pull-requests: write

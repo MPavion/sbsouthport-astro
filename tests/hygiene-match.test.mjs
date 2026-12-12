@@ -92,3 +92,7 @@ test('plurals, short brand names and exact names a little further away', () => {
   assert.equal(matchListing({ name: 'Starbucks', postcode: 'PR8 1RY', lat: '53.6529215', lng: '-3.0133975', categories: ['coffee-shops'] }, idx).establishment.FHRSID, 2);
   assert.equal(matchListing({ name: 'Starbucks Coffee Lounge', postcode: 'PR8 1RY', lat: '53.6529215', lng: '-3.0133975', categories: ['coffee-shops'] }, idx), null, 'not exact, too far');
 });
+
+test('apostrophes and run-together words still count as the same name', () => {
+  assert.equal(nameScore('Swimscool', "Swim's Cool"), 1);
+});
