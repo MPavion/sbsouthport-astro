@@ -5,6 +5,8 @@ import FoodHygiene from '../../../components/FoodHygiene.astro';
 import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
 import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress } from '../../../lib/data';
 import OfficialRegisters from '../../../components/OfficialRegisters.astro';
+import MessageBusinesses from '../../../components/MessageBusinesses.astro';
+import { canMessage } from '../../../lib/messaging.mjs';
 import registers from '../../../data/registers.json';
 export async function getStaticPaths() {
   const listings = await liveListings();
@@ -102,6 +104,9 @@ const jsonld = {
           {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
           {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
+        {canMessage(d) && (
+          <button type="button" class="btn" style="width:100%;margin-top:12px" data-message-one={listing.id} data-name={d.name} hidden data-pagefind-ignore>Send a message</button>
+        )}
         {(reviewLinks.length > 0 || taSearchUrl) && (
           <div class="reviews" data-pagefind-ignore>
             <h3 style="margin:18px 0 6px;font-size:1rem">Reviews</h3>
@@ -121,6 +126,7 @@ const jsonld = {
       </aside>
     </div>
   </div>
+  {canMessage(d) && <MessageBusinesses />}
   {d.lat && d.lng && (
     <Fragment slot="head">
       <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />

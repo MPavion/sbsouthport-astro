@@ -1,0 +1,224 @@
+---
+// "Message several businesses": visitors tick businesses (checkboxes with data-pick on the page),
+// write one message, and it is emailed to each business separately through /api/message/.
+// On a listing page, a button with data-message-one does the same for one business.
+import { site } from '../lib/site';
+import { MAX_RECIPIENTS, EMAIL_DAILY_LIMIT, MAX_MESSAGE, consentText, CONSENT_VERSION } from '../lib/messaging.mjs';
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+const CONSENT = consentText(site.siteName);
+---
+<div id="msg-tray" class="msg-tray" hidden role="region" aria-label="Businesses you have chosen to message">
+  <div class="wrap msg-tray-in">
+    <p><b id="msg-count">0</b> chosen <span class="muted">(up to {MAX_RECIPIENTS})</span></p>
+    <button type="button" class="linkbtn" id="msg-clear">Clear</button>
+    <button type="button" class="btn" id="msg-open">Write one message</button>
+  </div>
+</div>
+
+<dialog id="msg-dialog" class="msg-dialog" aria-labelledby="msg-title"
+  data-max={MAX_RECIPIENTS} data-sitekey={siteKey}>
+  <form id="msg-form" method="dialog" novalidate>
+    <div class="msg-head">
+      <h2 id="msg-title">Send one message</h2>
+      <button type="button" class="msg-x" id="msg-close" aria-label="Close">×</button>
+    </div>
+    <p class="muted msg-note">Each business gets its own copy and replies to you directly. You can contact up to {EMAIL_DAILY_LIMIT} businesses a day.</p>
+    <p class="msg-to-label">To:</p>
+    <ul id="msg-to" class="msg-to"></ul>
+
+    <input type="text" name="company_website" tabindex="-1" autocomplete="off" class="msg-hp" aria-hidden="true" />
+    <label>What do you need?
+      <textarea name="message" rows="6" required maxlength={MAX_MESSAGE}
+        placeholder="For example: I need a quote to repair a leaking bay window in Birkdale. Free most weekdays after 3pm."></textarea>
+    </label>
+    <div class="msg-row">
+      <label>Your name<input name="name" required autocomplete="name" /></label>
+      <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+    </div>
+    <div class="msg-row">
+      <label><span>Phone <span class="muted">(optional)</span></span><input type="tel" name="phone" autocomplete="tel" /></label>
+      <label><span>Postcode <span class="muted">(optional)</span></span><input name="postcode" autocomplete="postal-code" maxlength="10" /></label>
+    </div>
+    <label class="check"><input type="checkbox" name="consent" value="yes" required />
+      <span>{CONSENT} See our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+    <input type="hidden" name="consent_version" value={CONSENT_VERSION} />
+    {siteKey && <div id="msg-turnstile" class="msg-turnstile"></div>}
+    <p id="msg-error" class="msg-error" role="alert" hidden></p>
+    <button type="submit" class="btn" id="msg-send">Send message</button>
+  </form>
+  <div id="msg-done" hidden tabindex="-1"></div>
+</dialog>
+
+<script>
+  const dialog = document.getElementById('msg-dialog') as HTMLDialogElement;
+  const form = document.getElementById('msg-form') as HTMLFormElement;
+  const tray = document.getElementById('msg-tray')!;
+  const done = document.getElementById('msg-done')!;
+  const errorEl = document.getElementById('msg-error')!;
+  const sendBtn = document.getElementById('msg-send') as HTMLButtonElement;
+  const max = Number(dialog.dataset.max);
+  const siteKey = dialog.dataset.sitekey ?? '';
+  const picks = [...document.querySelectorAll<HTMLInputElement>('input[data-pick]')];
+  const KEY = 'msg-picks:' + location.pathname;
+  let chosen: { slug: string; name: string }[] = [];
+  let single: { slug: string; name: string } | null = null;
+  let opened = 0;
+  let turnstileId: string | undefined;
+
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
+  function syncFromBoxes() {
+    chosen = picks.filter((p) => p.checked).map((p) => ({ slug: p.value, name: p.dataset.pickName ?? '' }));
+    const full = chosen.length >= max;
+    for (const p of picks) {
+      p.disabled = !p.checked && full;
+      p.closest('.pick')?.classList.toggle('pick--full', p.disabled);
+    }
+    document.getElementById('msg-count')!.textContent = String(chosen.length);
+    tray.hidden = chosen.length === 0;
+    document.body.classList.toggle('has-msg-tray', chosen.length > 0);
+    sessionStorage.setItem(KEY, JSON.stringify(chosen.map((c) => c.slug)));
+  }
+
+  function renderTo() {
+    const list = single ? [single] : chosen;
+    document.getElementById('msg-to')!.innerHTML = list
+      .map((c) => `<li>${esc(c.name)}${single ? '' : ` <button type="button" class="linkbtn" data-unpick="${esc(c.slug)}" aria-label="Remove ${esc(c.name)}">remove</button>`}</li>`)
+      .join('');
+  }
+
+  function loadTurnstile() {
+    if (!siteKey || turnstileId !== undefined) return;
+    const render = () => { turnstileId = (window as any).turnstile.render('#msg-turnstile', { sitekey: siteKey, size: 'flexible' }); };
+    if ((window as any).turnstile) return render();
+    (window as any).onMsgTurnstile = render;
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onMsgTurnstile';
+    s.async = true;
+    document.head.append(s);
+  }
+
+  function open(one: { slug: string; name: string } | null) {
+    single = one;
+    if (!single && !chosen.length) return;
+    renderTo();
+    form.hidden = false;
+    done.hidden = true;
+    errorEl.hidden = true;
+    opened = Date.now();
+    dialog.showModal();
+    loadTurnstile();
+    (form.elements.namedItem('message') as HTMLTextAreaElement).focus();
+  }
+
+  function showResult(r: { sent: any[]; notSent: any[]; copy?: boolean }) {
+    const other = (b: any) => {
+      const how = [b.phone && `<a href="tel:${esc(b.phone.replace(/[^\d+]/g, ''))}">${esc(b.phone)}</a>`, b.contactFormUrl && `<a href="${esc(b.contactFormUrl)}" target="_blank" rel="noopener">contact form</a>`].filter(Boolean).join(' or ');
+      return `<li>${b.name ? `<a href="/listing/${esc(b.slug)}/">${esc(b.name)}</a>` : 'A business that has left the directory'}${how ? `: ${how}` : ''}</li>`;
+    };
+    let html = '';
+    if (r.sent.length) {
+      html += `<h2>Message sent</h2><p>Your message went to ${r.sent.length} ${r.sent.length === 1 ? 'business' : 'businesses'}: ${r.sent.map((b) => esc(b.name)).join(', ')}. They will reply to you by email${r.copy ? ', and we have emailed you a copy' : ''}.</p>`;
+    }
+    if (r.notSent.length) {
+      html += `<h2>${r.sent.length ? 'Please contact these directly' : 'We could not send your message just now'}</h2><ul class="msg-to">${r.notSent.map(other).join('')}</ul>`;
+    }
+    html += '<button type="button" class="btn secondary" id="msg-finish">Done</button>';
+    done.innerHTML = html;
+    form.hidden = true;
+    done.hidden = false;
+    done.focus();
+    document.getElementById('msg-finish')!.addEventListener('click', () => dialog.close());
+    if (r.sent.length && !single) {
+      for (const p of picks) p.checked = false;
+      syncFromBoxes();
+    }
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorEl.hidden = true;
+    if (!form.reportValidity()) return;
+    const f = new FormData(form);
+    const body = {
+      ...Object.fromEntries(f),
+      businesses: (single ? [single] : chosen).map((c) => c.slug),
+      started: opened,
+      turnstile: siteKey ? String(f.get('cf-turnstile-response') ?? '') : '',
+    };
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch('/api/message/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const r = await res.json();
+      if (!r.ok) throw new Error(r.error || 'Something went wrong. Please try again.');
+      form.reset();
+      showResult(r);
+    } catch (err) {
+      errorEl.textContent = err instanceof Error && err.message !== 'Failed to fetch' ? err.message : 'We could not reach the server. Please check your connection and try again.';
+      errorEl.hidden = false;
+    } finally {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send message';
+      if (turnstileId !== undefined) (window as any).turnstile?.reset(turnstileId);
+    }
+  });
+
+  document.getElementById('msg-to')!.addEventListener('click', (e) => {
+    const slug = (e.target as HTMLElement).closest<HTMLElement>('[data-unpick]')?.dataset.unpick;
+    if (!slug) return;
+    const box = picks.find((p) => p.value === slug);
+    if (box) box.checked = false;
+    syncFromBoxes();
+    if (!chosen.length) dialog.close(); else renderTo();
+  });
+  document.getElementById('msg-close')!.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  document.getElementById('msg-open')!.addEventListener('click', () => open(null));
+  document.getElementById('msg-clear')!.addEventListener('click', () => { for (const p of picks) p.checked = false; syncFromBoxes(); });
+  for (const b of document.querySelectorAll<HTMLButtonElement>('[data-message-one]')) {
+    b.hidden = false;
+    b.addEventListener('click', () => open({ slug: b.dataset.messageOne!, name: b.dataset.name ?? '' }));
+  }
+
+  // Ticks survive going to a listing and coming back.
+  const saved: string[] = JSON.parse(sessionStorage.getItem(KEY) ?? '[]');
+  for (const p of picks) {
+    p.closest('.pick')!.removeAttribute('hidden');
+    if (saved.includes(p.value)) p.checked = true;
+    p.addEventListener('change', syncFromBoxes);
+  }
+  if (picks.length) syncFromBoxes();
+</script>
+
+<style>
+  .msg-tray { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; background: var(--card); border-top: 2px solid var(--teal); box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.12); }
+  .msg-tray-in { display: flex; align-items: center; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
+  .msg-tray-in p { margin: 0; margin-right: auto; }
+  :global(body.has-msg-tray) { padding-bottom: 72px; }
+  .msg-dialog { width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); border: 0; border-radius: var(--radius); padding: 20px 24px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3); }
+  .msg-dialog::backdrop { background: rgba(13, 40, 60, 0.55); }
+  .msg-head { display: flex; justify-content: space-between; align-items: center; }
+  .msg-head h2, #msg-done h2 { margin: 0; font-size: 1.3rem; }
+  #msg-done h2 { margin-top: 8px; }
+  .msg-x { background: none; border: 0; font-size: 1.8rem; line-height: 1; min-width: 44px; min-height: 44px; cursor: pointer; color: var(--muted); }
+  .msg-note { margin: 4px 0 12px; font-size: 0.92rem; }
+  .msg-to-label { margin: 0; font-weight: 600; }
+  .msg-to { margin: 4px 0 16px; padding-left: 20px; }
+  .msg-to li { margin: 2px 0; }
+  #msg-form label { display: grid; gap: 4px; font-weight: 600; margin-bottom: 12px; }
+  #msg-form input:not([type='checkbox']), #msg-form textarea { font: inherit; font-weight: 400; padding: 10px 12px; min-height: 44px; border: 1px solid #c9d2d8; border-radius: 8px; width: 100%; box-sizing: border-box; }
+  #msg-form label.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 0.92rem; }
+  #msg-form label.check input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--teal); }
+  .msg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  @media (max-width: 560px) { .msg-row { grid-template-columns: 1fr; } .msg-dialog { padding: 16px; } }
+  .msg-hp { position: absolute; left: -9999px; }
+  .msg-turnstile { margin-bottom: 12px; }
+  .msg-error { color: #9b1c1c; background: #fdecec; border-radius: 8px; padding: 10px 12px; }
+  #msg-send[disabled] { opacity: 0.7; cursor: wait; }
+  :global(.pick) { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.92rem; cursor: pointer; min-height: 32px; }
+  :global(.pick input) { width: 20px; height: 20px; accent-color: var(--teal); }
+  :global(.pick[hidden]) { display: none; }
+  :global(.pick--full) { color: var(--muted); cursor: not-allowed; }
+  :global(.card:has(.pick input:checked)) { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal); }
+</style>

@@ -158,6 +158,11 @@ export default config({
         }),
         companyNumber: fields.text({ label: 'Companies House number' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
+        messagesOptOut: fields.checkbox({
+          label: 'No messages from visitors',
+          description: 'Tick if the business asked us to stop passing on visitor messages. Their "Add to my message" box and "Send a message" button disappear at the next build.',
+          defaultValue: false,
+        }),
         featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
         source: fields.select({
           label: 'Data source',

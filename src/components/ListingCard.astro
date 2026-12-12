@@ -1,7 +1,7 @@
 ---
 import { displayAddress, type Listing } from '../lib/data';
-interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; }
-const { listing, catNames, attrs = {}, mapButton = false } = Astro.props;
+interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; pickable?: boolean; }
+const { listing, catNames, attrs = {}, mapButton = false, pickable = false } = Astro.props;
 const d = listing.data;
 const address = displayAddress(d);
 const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c!) ?? c);
@@ -11,5 +11,8 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
   {cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
   {address && <div class="meta">{address}</div>}
   {d.phone && <div class="meta">{d.phone}</div>}
+  {pickable && (
+    <label class="pick" hidden><input type="checkbox" data-pick value={listing.id} data-pick-name={d.name} /> Add to my message</label>
+  )}
   {mapButton && d.lat && d.lng && <button type="button" class="linkbtn" data-show-on-map={listing.id} hidden>Show on map</button>}
 </article>
