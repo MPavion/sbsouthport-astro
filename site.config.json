@@ -36,6 +36,13 @@
   },
   "heroImage": "/images/hero-southport.webp",
   "heroImageSmall": "/images/hero-southport-960.webp",
+  "featuredCategories": [
+    { "id": "attractions", "label": "Attractions", "art": "pier" },
+    { "id": "restaurants", "label": "Restaurants", "art": "plate" },
+    { "id": "bars", "label": "Bars", "art": "pint" },
+    { "id": "museums", "label": "Museums", "art": "portico" },
+    { "id": "cafes", "label": "Cafés", "art": "teacup" }
+  ],
   "operator": {
     "name": "[OPERATOR NAME]",
     "address": "[ADDRESS]",

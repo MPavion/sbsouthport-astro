@@ -96,9 +96,40 @@ h1, h2, h3, .logo { font-family: 'Bricolage Grotesque Variable', system-ui, sans
 .cat-tiles li { border-bottom: 1px solid var(--line); }
 .cat-tiles a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 16px 12px 16px 0; text-decoration: none; color: var(--ink); }
 .cat-icon { display: block; width: 28px; height: 28px; margin-bottom: 8px; color: var(--teal); }
-.cat-icon svg { width: 28px; height: 28px; stroke-width: 1.5; }
+.cat-icon svg { width: 28px; height: 28px; }
+/* Phosphor duotone: the light layer gets a solid sky tint instead of 20% of the line colour */
+.cat-icon .tone, .feature-art .tone { fill: var(--sky); opacity: 1; }
 .cat-tiles a:hover .cat-name { text-decoration: underline; text-underline-offset: 4px; }
 .cat-tiles a:hover .cat-icon { color: var(--amber); }
+
+/* Home page visitor favourites: tiles that sit over the bottom edge of the banner photo */
+.hero--tiles { padding-bottom: 120px; }
+@media (max-width: 700px) { .hero--tiles.hero--photo { padding-bottom: 104px; } }
+.feature-row { position: relative; z-index: 1; margin: -88px 0 40px; }
+.feature-tiles { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 720px) { .feature-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } }
+.feature-tiles a { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; padding: 16px 8px; text-align: center; text-decoration: none; color: var(--ink); background: #fffdf8; border: 1px solid var(--line); border-bottom: 4px solid var(--teal); border-radius: var(--radius); box-shadow: 0 8px 20px rgba(13, 79, 114, 0.16); transition: border-color 150ms ease-out; }
+.feature-tiles a:hover { border-bottom-color: var(--amber); }
+.feature-tiles a:hover .feature-name { text-decoration: underline; text-underline-offset: 4px; }
+.feature-art { display: block; width: 64px; height: 64px; margin-bottom: 4px; color: var(--teal); }
+.feature-art svg { width: 100%; height: 100%; }
+@media (max-width: 480px) { .feature-art { width: 48px; height: 48px; } .feature-tiles a { padding: 12px 2px; } }
+.feature-name { font-weight: 700; font-size: 1.0625rem; line-height: 1.2; }
+.feature-count { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .feature-name { font-size: 0.875rem; } .feature-count { font-size: 0.8125rem; } }
+/* Hand-drawn tiles: flat colour layer offset under an ink outline */
+.ill .fl * { fill: none; stroke: none; }
+.ill .fl .sea { fill: var(--teal); }
+.ill .fl .sky { fill: var(--sky); }
+.ill .fl .sand { fill: #e6c98f; }
+.ill .fl .cream { fill: #fff6e2; }
+.ill .fl .red { fill: var(--amber); }
+.ill .fl .sun { fill: var(--sun); }
+.ill .fl .ale { fill: #c98a2e; }
+.ill .ln * { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ill .ln .nl { stroke: none; }
+/* Bubbles sit in the colour pass only, with no offset */
+.ill .fl .nl { transform: translate(-1.6px, -1.6px); }
 .cat-name { font-weight: 600; line-height: 1.25; }
 .cat-count { font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .cat-tiles a.cat-all { justify-content: flex-end; color: var(--teal); }
