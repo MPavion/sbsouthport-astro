@@ -65,7 +65,7 @@ npm run build      # static site + search index in dist/
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.
 
-For the monthly refresh and enrichment, add a free Companies House API key as the repository secret `COMPANIES_HOUSE_API_KEY`. Optionally add `REOON_API_KEY` or `ZEROBOUNCE_API_KEY` to check each email mailbox, not just its domain. For the monthly official register check (`scripts/check_registers.mjs`, results in `src/data/registers.json`), optionally add free keys `CQC_API_KEY`, `CHARITY_COMMISSION_API_KEY`, `FCA_API_EMAIL` and `FCA_API_KEY`; Ofsted, waste carriers and wards need none. Then, under Settings → Actions → General, tick "Allow GitHub Actions to create and approve pull requests".
+For the monthly refresh and enrichment, add a free Companies House API key as the repository secret `COMPANIES_HOUSE_API_KEY`. Optionally add `REOON_API_KEY` or `ZEROBOUNCE_API_KEY` to check each email mailbox, not just its domain. For the monthly official register check (`scripts/check_registers.mjs`, results in `src/data/registers.json`), optionally add free keys `CQC_API_KEY`, `CHARITY_COMMISSION_API_KEY`, `FCA_API_EMAIL` and `FCA_API_KEY`; Ofsted and wards need none. Then, under Settings → Actions → General, tick "Allow GitHub Actions to create and approve pull requests".
 
 ## Data notes
 

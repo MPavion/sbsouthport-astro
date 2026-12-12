@@ -1,5 +1,5 @@
-// Monthly check of listings against official public registers (all free, Open Government Licence
-// or the Environment Agency's conditional licence). Results go to src/data/registers.json, keyed
+// Monthly check of listings against official public registers (all free, Open Government Licence).
+// Results go to src/data/registers.json, keyed
 // by listing slug, so the listing files and the admin stay as they are. Shown on listing pages as
 // "On official registers".
 //
@@ -7,7 +7,6 @@
 //   Care Quality Commission rating            CQC public API               CQC_API_KEY (free)
 //   Ofsted (nurseries, pre-schools, clubs)    Ofsted's monthly data file   no key
 //   FCA authorised (advisers, brokers)        FCA register API             FCA_API_EMAIL + FCA_API_KEY (free)
-//   Registered waste carrier                  Environment Agency register  no key
 //   Registered charity (listings and groups)  Charity Commission API       CHARITY_COMMISSION_API_KEY (free)
 //
 // Care services and childcare settings in town that match no listing are added as HIDDEN listings
@@ -17,9 +16,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { site, localPostcode } from './lib/site.mjs';
 import {
-  normalisePostcode, indexByPostcode, matchByPostcode, sameBusiness, wantsFca, wantsWaste, wantsCharity,
+  normalisePostcode, indexByPostcode, matchByPostcode, sameBusiness, wantsFca, wantsCharity,
   ofstedRecords, localOfstedSettings, ofstedEntry, ofstedCategory, latestOfstedCsv,
-  cqcEntry, cqcCategory, fcaEntry, wasteItem, matchWaste, charityEntry, setRegister,
+  cqcEntry, cqcCategory, fcaEntry, charityEntry, setRegister,
 } from './lib/registers.mjs';
 import { hostOf, normaliseName } from './lib/enrich-core.mjs';
 
@@ -185,23 +184,6 @@ async function fca() {
   summary.push(`- Financial Conduct Authority: ${counts.fca ?? 0} of ${todo.length} financial listings confirmed as authorised or registered.`);
 }
 
-// ---------- Environment Agency waste carriers ----------
-async function waste() {
-  const todo = live.filter((l) => wantsWaste(l.d));
-  const endpoint = 'https://environment.data.gov.uk/public-register/waste-carriers-brokers/registration.json';
-  const stop = /^(ltd|limited|the|and|services?|uk|of|co)$/i;
-  for (const l of todo) {
-    const words = l.d.name.replace(/[^A-Za-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 1 && !stop.test(w)).slice(0, 3).join(' ');
-    if (!words) continue;
-    const res = await getJson(`${endpoint}?name-search=${encodeURIComponent(words)}&_limit=200`);
-    await sleep(250);
-    const entry = matchWaste(l.d, (res?.items ?? []).map(wasteItem), isLocal, today);
-    setReg('listings', l.slug, 'waste-carrier', entry);
-    if (entry) count('waste');
-  }
-  summary.push(`- Waste carriers: ${counts.waste ?? 0} of ${todo.length} trades and waste businesses found on the Environment Agency register.`);
-}
-
 // ---------- Charity Commission ----------
 async function charities() {
   const key = process.env.CHARITY_COMMISSION_API_KEY;
@@ -257,7 +239,7 @@ async function wards() {
 }
 
 for (const [name, label, fn] of [['cqc', 'Care Quality Commission', cqc], ['ofsted', 'Ofsted', ofsted], ['fca', 'Financial Conduct Authority', fca],
-  ['waste', 'Waste carriers', waste], ['charity', 'Charity Commission', charities], ['wards', 'Wards', wards]]) {
+  ['charity', 'Charity Commission', charities], ['wards', 'Wards', wards]]) {
   if (!runs(name)) continue;
   console.log(`${new Date().toISOString().slice(11, 19)} ${label}…`);
   try { await fn(); } catch (e) { summary.push(`- **${label}: failed (${e.message}); earlier results kept.**`); console.error(label, e); }

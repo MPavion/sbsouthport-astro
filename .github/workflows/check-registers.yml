@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: 'Only these checks (comma separated: cqc, ofsted, fca, waste, charity, wards). Leave empty for all.'
+        description: 'Only these checks (comma separated: cqc, ofsted, fca, charity, wards). Leave empty for all.'
         default: ''
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
         with:
           branch: auto/check-registers
           title: Official register check
-          commit-message: Check listings against official registers (CQC, Ofsted, FCA, waste carriers, charities)
+          commit-message: Check listings against official registers (CQC, Ofsted, FCA, charities)
           body-path: registers-summary.md
           add-paths: |
             src/data/registers.json

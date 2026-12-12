@@ -29,11 +29,6 @@ function line(e: Entry) {
       detail: `Firm reference number ${e.ref}. Check the register before you sign up to any financial product.`,
       link: 'Check the FCA register',
     };
-    case 'waste-carrier': return {
-      title: 'Registered waste carrier',
-      detail: `Environment Agency registration ${e.ref}${e.tier ? ` (${e.tier.toLowerCase()} tier)` : ''}. Anyone who takes your waste away must be registered, or you could be fined if it is fly-tipped.`,
-      link: 'Check the registration',
-    };
     case 'charity': return {
       title: `Registered charity number ${e.ref}`,
       detail: e.about ?? '',

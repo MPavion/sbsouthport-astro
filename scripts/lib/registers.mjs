@@ -6,7 +6,6 @@ export const REGISTERS = {
   cqc: 'Care Quality Commission',
   ofsted: 'Ofsted',
   fca: 'Financial Conduct Authority',
-  'waste-carrier': 'Environment Agency waste carriers register',
   charity: 'Charity Commission',
 };
 
@@ -17,11 +16,6 @@ export const FCA_CATEGORIES = new Set([
   'financial-planner', 'financial-consultant', 'finance-broker', 'financial-institution', 'loan-agency',
   'credit-union', 'building-society', 'bank', 'vehicle-broker',
 ]);
-export const WASTE_CATEGORIES = new Set([
-  'rubbish-collection-service', 'waste-management-service', 'scrap-metal-dealer', 'recycling-centre',
-  'builder', 'building-firm', 'construction-company', 'contractor', 'landscaper', 'gardener', 'lawn-care-service',
-  'roofing-contractor', 'plumber', 'home-builder', 'custom-home-builder', 'pressure-washing-service',
-]);
 export const CHARITY_CATEGORIES = new Set([
   'charity', 'non-profit-organization', 'social-services-organisation', 'community-centre', 'youth-club',
   'youth-organization', 'animal-protection-organization', 'arts-organization', 'association-organization',
@@ -31,7 +25,6 @@ export const CHARITY_CATEGORIES = new Set([
 
 const inAny = (cats, set) => (cats ?? []).some((c) => c && set.has(c));
 export const wantsFca = (d) => inAny(d.categories, FCA_CATEGORIES);
-export const wantsWaste = (d) => inAny(d.categories, WASTE_CATEGORIES);
 export const wantsCharity = (d) => d.organisationType === 'charity' || inAny(d.categories, CHARITY_CATEGORIES);
 
 export const normalisePostcode = (pc) => {
@@ -182,7 +175,7 @@ export function cqcCategory(loc) {
   return 'medical-clinic';
 }
 
-// ---------- FCA, waste carriers, charities ----------
+// ---------- FCA, charities ----------
 
 export function fcaEntry(hit, address, today) {
   const frn = String(hit['Reference Number'] ?? '');
@@ -190,33 +183,6 @@ export function fcaEntry(hit, address, today) {
     register: 'fca', ref: frn, name: hit.Name, status: hit.Status,
     url: `https://register.fca.org.uk/s/search?predefined=&q=${encodeURIComponent(frn)}&type=Companies`, checkedAt: today,
     postcode: normalisePostcode(address?.Postcode),
-  };
-}
-
-const text = (v) => (Array.isArray(v) ? text(v[0]) : v && typeof v === 'object' ? text(v['@value'] ?? v.label ?? v.prefLabel) : v == null ? '' : String(v).trim());
-
-/** One item from the Environment Agency register, flattened. */
-export function wasteItem(i) {
-  return {
-    ref: text(i.registrationNumber),
-    name: text(i.holder?.name ?? i.site?.siteAddress?.organization_name),
-    companyNumber: text(i.holder?.companyNumber).toUpperCase(),
-    postcode: normalisePostcode(text(i.site?.siteAddress?.postcode)),
-    tier: text(i.tier?.label),
-    expires: text(i.expiryDate) || null,
-  };
-}
-
-/** The register entry for a listing, or null. Matched on company number, or on name at a local postcode. */
-export function matchWaste(listing, items, isLocalPostcode, today) {
-  const cn = String(listing.companyNumber ?? '').toUpperCase();
-  const live = items.filter((w) => w.ref && (!w.expires || w.expires >= today));
-  const hit = (cn && live.find((w) => w.companyNumber === cn))
-    || live.find((w) => sameBusiness(w.name, listing.name, { samePostcode: w.postcode === normalisePostcode(listing.postcode) }) && isLocalPostcode(w.postcode));
-  if (!hit) return null;
-  return {
-    register: 'waste-carrier', ref: hit.ref, name: hit.name, tier: hit.tier || null,
-    url: `https://environment.data.gov.uk/public-register/waste-carriers-brokers/registration/${encodeURIComponent(hit.ref)}`, checkedAt: today,
   };
 }
 

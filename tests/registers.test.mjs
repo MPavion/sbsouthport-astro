@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   sameBusiness, normalisePostcode, indexByPostcode, matchByPostcode, parseCsv, ofstedRecords, localOfstedSettings,
-  ofstedEntry, ofstedCategory, latestOfstedCsv, cqcEntry, cqcCategory, wasteItem, matchWaste, charityEntry, setRegister,
-  wantsFca, wantsWaste, wantsCharity,
+  ofstedEntry, ofstedCategory, latestOfstedCsv, cqcEntry, cqcCategory, charityEntry, setRegister,
+  wantsFca, wantsCharity,
 } from '../scripts/lib/registers.mjs';
 
 const isLocal = (pc) => /^(PR8|PR9) \d[A-Z]{2}$/.test(normalisePostcode(pc));
@@ -82,20 +82,6 @@ test('CQC entries keep only real ratings', () => {
   assert.equal(cqcCategory({ careHome: 'N', gacServiceTypes: [{ name: 'Homecare agencies' }] }), 'home-health-care-service');
 });
 
-test('waste carriers match on company number or on name at a local postcode, and expired ones are ignored', () => {
-  const items = [
-    { registrationNumber: 'CBDU1', holder: { name: 'JOE BLOGGS SKIPS LTD', companyNumber: '01234567' }, site: { siteAddress: { postcode: 'L1 1AA' } }, tier: { label: 'Upper' }, expiryDate: '2028-01-01' },
-    { registrationNumber: 'CBDL2', holder: { name: 'Southport Gardens' }, site: { siteAddress: { postcode: 'PR8 2AA' } }, tier: { label: 'Lower' } },
-    { registrationNumber: 'CBDU3', holder: { name: 'Old Firm Ltd' }, site: { siteAddress: { postcode: 'PR8 3AA' } }, expiryDate: '2020-01-01' },
-  ].map(wasteItem);
-  assert.equal(matchWaste({ name: 'Joe Bloggs Skip Hire', companyNumber: '01234567', postcode: 'PR9 1AA' }, items, isLocal, today).ref, 'CBDU1');
-  const g = matchWaste({ name: 'Southport Gardens', postcode: 'PR9 9ZZ' }, items, isLocal, today);
-  assert.equal(g.ref, 'CBDL2');
-  assert.equal(g.tier, 'Lower');
-  assert.equal(matchWaste({ name: 'Old Firm Ltd', postcode: 'PR8 3AA' }, items, isLocal, today), null);
-  assert.equal(matchWaste({ name: 'Somebody Else', postcode: 'PR8 2AA' }, items, isLocal, today), null);
-});
-
 test('charity entries never keep trustees or the contact address', () => {
   const e = charityEntry({ reg_charity_number: 1234567, charity_name: 'Southport Sea Cadets', address_line_one: '1 Home Street', address_post_code: 'PR8 1AA', web: 'https://seacadets.example', charity_activities: 'Youth training.' }, today);
   assert.equal(e.ref, '1234567');
@@ -107,7 +93,6 @@ test('charity entries never keep trustees or the contact address', () => {
 test('which listings are looked up', () => {
   assert.ok(wantsFca({ categories: ['mortgage-broker'] }));
   assert.ok(!wantsFca({ categories: ['restaurants'] }));
-  assert.ok(wantsWaste({ categories: ['builder', null] }));
   assert.ok(wantsCharity({ categories: [], organisationType: 'charity' }));
 });
 
