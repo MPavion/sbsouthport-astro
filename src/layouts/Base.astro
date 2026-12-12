@@ -1,5 +1,6 @@
 ---
 import { site, town } from '../lib/site';
+import '@fontsource-variable/bricolage-grotesque';
 import '../styles/global.css';
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
 const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;

@@ -65,3 +65,22 @@ form.lead fieldset.extras legend { font-weight: 600; padding: 0 6px; }
 .breadcrumb { font-size: 0.88rem; color: var(--muted); margin-bottom: 8px; }
 .breadcrumb a { color: var(--muted); }
 main:has(> .hero) { padding-top: 0; }
+
+/* Headings: Bricolage Grotesque (SIL Open Font Licence), self-hosted via @fontsource */
+h1, h2, h3, .logo { font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif; letter-spacing: -0.01em; }
+.hero h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.1; font-weight: 750; margin: 0 0 12px; }
+
+/* Home page category tiles. Icons: Lucide (ISC licence) */
+.cat-tiles { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+@media (max-width: 1000px) { .cat-tiles { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 720px) { .cat-tiles { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 480px) { .cat-tiles { grid-template-columns: repeat(2, 1fr); } }
+.cat-tiles a { display: flex; flex-direction: column; gap: 2px; height: 100%; padding: 14px 12px 12px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); transition: border-color 0.15s, box-shadow 0.15s; }
+.cat-tiles a:hover, .cat-tiles a:focus-visible { border-color: var(--teal); box-shadow: 0 2px 0 var(--teal); }
+.cat-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 8px; border-radius: 12px; background: color-mix(in srgb, var(--teal-light) 22%, #fff); color: var(--teal-dark); }
+.cat-icon svg { width: 24px; height: 24px; stroke-width: 1.75; }
+.cat-tiles a:hover .cat-icon { background: var(--amber); color: #fff; }
+.cat-name { font-weight: 600; line-height: 1.25; }
+.cat-count { font-size: 0.82rem; color: var(--muted); }
+.cat-tiles a.cat-all { justify-content: center; background: var(--teal); border-color: var(--teal); color: #fff; }
+.cat-tiles a.cat-all .cat-count { color: rgba(255, 255, 255, 0.85); }
