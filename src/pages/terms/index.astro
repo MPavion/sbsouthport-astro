@@ -1,5 +1,5 @@
 ---
-import { site, town, operator, operatorLine } from '../../lib/site';
+import { site, town, operator, operatorLine, operatorWhere } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 // Change this date whenever the terms change.
 const updated = '12 December 2026';
@@ -11,7 +11,7 @@ const updated = '12 December 2026';
     <p class="muted">Last updated {updated}</p>
 
     <h2>About these terms</h2>
-    <p>{site.siteName} ({new URL(site.siteUrl).host}) is run by {operatorLine}{operator.address && <>, {operator.address}</>}. By using the site, or sending us a listing, event or group, you agree to these terms. Our <a href="/privacy/">privacy policy</a> explains how we use personal data.</p>
+    <p>{site.siteName} ({new URL(site.siteUrl).host}) is run by {operatorLine}{operatorWhere && <>, {operatorWhere}</>}. By using the site, or sending us a listing, event or group, you agree to these terms. Our <a href="/privacy/">privacy policy</a> explains how we use personal data.</p>
 
     <h2>Using the directory</h2>
     <p>{site.siteName} is a free guide to businesses, events and community groups in {town}. We try to keep it accurate, but details change and some come from public sources, so we can't promise every listing is complete, current or correct. Please check with the business or organiser before you rely on a listing, especially before you travel.</p>

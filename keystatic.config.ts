@@ -76,6 +76,7 @@ export default config({
           name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy, terms and footer' }),
           companyNumber: fields.text({ label: 'Company number', description: 'Companies House number, shown in the footer and legal pages. Leave empty if not a company.' }),
           address: fields.text({ label: 'Its address', description: 'Registered office or business address' }),
+          operatesFrom: fields.text({ label: 'Where it operates from', description: 'e.g. Southport. Shown after the address when the registered office is elsewhere.' }),
           email: fields.text({ label: 'Contact email', description: 'Shown on the contact, privacy and terms pages' }),
         }, { label: 'Owner details' }),
         news: fields.object({

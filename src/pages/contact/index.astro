@@ -17,7 +17,8 @@ import LeadForm from '../../components/LeadForm.astro';
         {(operator.email || operator.address) && (
           <p class="muted">
             {operatorLine}<br />
-            {operator.address && <>{operator.address}<br /></>}
+            {operator.address && <>Registered office: {operator.address}<br /></>}
+            {operator.operatesFrom && <>We operate from {operator.operatesFrom}.<br /></>}
             {operator.email && <a href={`mailto:${operator.email}`}>{operator.email}</a>}
           </p>
         )}
