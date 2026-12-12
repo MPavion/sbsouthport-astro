@@ -33,5 +33,72 @@
     "address": "[ADDRESS]",
     "email": "[EMAIL]"
   },
-  "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time."
+  "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.",
+  "areas": [
+    {
+      "name": "Town centre",
+      "lat": 53.647,
+      "lng": -3.007
+    },
+    {
+      "name": "Hesketh Park",
+      "lat": 53.659,
+      "lng": -2.992
+    },
+    {
+      "name": "Birkdale",
+      "lat": 53.631,
+      "lng": -3.0132
+    },
+    {
+      "name": "Hillside",
+      "lat": 53.6205,
+      "lng": -3.024
+    },
+    {
+      "name": "Ainsdale",
+      "lat": 53.6027,
+      "lng": -3.0368
+    },
+    {
+      "name": "Churchtown",
+      "lat": 53.6576,
+      "lng": -2.9653
+    },
+    {
+      "name": "Crossens",
+      "lat": 53.6719,
+      "lng": -2.9486
+    },
+    {
+      "name": "Marshside",
+      "lat": 53.6728,
+      "lng": -2.9631
+    },
+    {
+      "name": "Banks",
+      "lat": 53.679,
+      "lng": -2.9194
+    },
+    {
+      "name": "Blowick",
+      "lat": 53.6419,
+      "lng": -2.9657
+    },
+    {
+      "name": "Kew",
+      "lat": 53.632,
+      "lng": -2.9725
+    },
+    {
+      "name": "Scarisbrick",
+      "lat": 53.6256,
+      "lng": -2.9545
+    },
+    {
+      "name": "Halsall",
+      "lat": 53.586,
+      "lng": -2.951
+    }
+  ]
 }

@@ -57,6 +57,18 @@ export default config({
           email: fields.text({ label: 'Contact email' }),
         }, { label: 'Owner details' }),
         marketingOptInText: fields.text({ label: 'Marketing tick-box wording on forms', multiline: true }),
+        areas: fields.array(
+          fields.object({
+            name: fields.text({ label: 'Area name', description: 'As it appears in addresses, e.g. Birkdale' }),
+            lat: fields.number({ label: 'Centre latitude', step: 0.0001 }),
+            lng: fields.number({ label: 'Centre longitude', step: 0.0001 }),
+          }),
+          {
+            label: 'Areas (for the "Area" filter on category pages)',
+            description: 'A listing goes in the area named in its address, otherwise the nearest centre within 3 km. Leave empty to filter by postcode district instead.',
+            itemLabel: (p) => p.fields.name.value || 'Area',
+          }
+        ),
       },
     }),
   },

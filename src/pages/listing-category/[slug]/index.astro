@@ -3,6 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
+import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 export async function getStaticPaths() {
   const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
   return cats.map((c) => ({
@@ -12,12 +13,254 @@ export async function getStaticPaths() {
 }
 const { name, intro, items } = Astro.props;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
+const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
+
+const rows = items.map((l) => {
+  const d = l.data;
+  const hasPin = !!(Number(d.lat) && Number(d.lng));
+  return {
+    listing: l,
+    area: areaFor(d, areas),
+    hours: compactHours(d.hours),
+    attrs: {
+      'data-item': '',
+      'data-name': d.name.toLowerCase(),
+      'data-area': '',
+      'data-phone': d.phone ? '1' : '0',
+      'data-web': d.website ? '1' : '0',
+      'data-hours': compactHours(d.hours),
+      ...(hasPin ? { 'data-lat': String(d.lat), 'data-lng': String(d.lng), 'data-slug': l.id } : {}),
+    } as Record<string, string>,
+  };
+});
+for (const r of rows) r.attrs['data-area'] = r.area;
+
+// Only offer a filter when it would actually split the list.
+const areaCounts = new Map<string, number>();
+for (const r of rows) if (r.area) areaCounts.set(r.area, (areaCounts.get(r.area) ?? 0) + 1);
+const areaOrder = areas.length ? areas.map((a) => a.name) : [...areaCounts.keys()].sort();
+const areaOptions = areaOrder.filter((a) => areaCounts.has(a)).map((a) => ({ name: a, count: areaCounts.get(a)! }));
+const elsewhere = rows.filter((r) => !r.area).length;
+const showArea = areaOptions.length + (elsewhere ? 1 : 0) > 1;
+const mixed = (k: string) => { const n = rows.filter((r) => r.attrs[k] === '1').length; return n > 0 && n < rows.length; };
+const showPhone = mixed('data-phone');
+const showWeb = mixed('data-web');
+const showHours = rows.some((r) => r.hours);
+const showName = rows.length > 8;
+const pinned = rows.filter((r) => r.attrs['data-lat']).length;
+const anyFilter = showArea || showPhone || showWeb || showHours || showName;
 ---
 <Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} businesses in ${town}, with phone numbers, addresses and opening hours.`}>
+  <Fragment slot="head">
+    {pinned > 0 && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="" />}
+  </Fragment>
   <div class="wrap">
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
     <h1>{name} in {town}</h1>
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
-    <div class="grid" style="margin-top:20px">{items.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>
+
+    {pinned > 0 && (
+      <div id="catmap" class="map catmap" role="region" aria-label={`Map of ${name.toLowerCase()} in ${town}`}
+        data-lat={site.map.lat} data-lng={site.map.lng} data-zoom={site.map.zoom} data-cluster={pinned > 30 ? '1' : '0'}>
+        <noscript><p class="muted" style="padding:16px">The map needs JavaScript. Every business is listed below.</p></noscript>
+      </div>
+    )}
+
+    {anyFilter && (
+      <form id="filters" class="filters" hidden onsubmit="return false" aria-label="Filter these businesses">
+        {showName && (
+          <label class="f-name">Name
+            <input type="search" name="q" placeholder={`Search ${name.toLowerCase()}`} autocomplete="off" />
+          </label>
+        )}
+        {showArea && (
+          <label>Area
+            <select name="area">
+              <option value="">All areas</option>
+              {areaOptions.map((a) => <option value={a.name}>{a.name} ({a.count})</option>)}
+              {elsewhere > 0 && <option value="-">{areas.length ? 'Elsewhere' : 'No postcode'} ({elsewhere})</option>}
+            </select>
+          </label>
+        )}
+        <div class="f-checks">
+          {showHours && <label class="check"><input type="checkbox" name="open" value="1" /> Open now</label>}
+          {showHours && <label class="check"><input type="checkbox" name="sun" value="1" /> Open Sundays</label>}
+          {showPhone && <label class="check"><input type="checkbox" name="phone" value="1" /> Has a phone number</label>}
+          {showWeb && <label class="check"><input type="checkbox" name="web" value="1" /> Has a website</label>}
+        </div>
+        <p class="f-count" aria-live="polite"><span id="fcount">{items.length}</span> of {items.length} shown <button type="button" class="linkbtn" id="freset" hidden>Clear filters</button></p>
+      </form>
+    )}
+
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} />)}</div>
+    <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
   </div>
 </Base>
+
+<script>
+  import { isOpenAt } from '../../../lib/listing-filters.mjs';
+  import leafletCss from 'leaflet/dist/leaflet.css?url';
+  import clusterCss from 'leaflet.markercluster/dist/MarkerCluster.css?url';
+  import clusterThemeCss from 'leaflet.markercluster/dist/MarkerCluster.Default.css?url';
+
+  type Item = { el: HTMLElement; marker?: any };
+  const form = document.getElementById('filters') as HTMLFormElement | null;
+  const mapEl = document.getElementById('catmap');
+  const items: Item[] = [...document.querySelectorAll<HTMLElement>('[data-item]')].map((el) => ({ el }));
+  let refreshMap: (() => void) | null = null;
+
+  // Day (0 = Monday) and minutes in UK time, whatever the visitor's clock says.
+  function ukNow() {
+    const parts = Object.fromEntries(
+      new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date()).map((p) => [p.type, p.value])
+    );
+    const day = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(parts.weekday);
+    return { day, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
+  }
+
+  function apply() {
+    if (!form) return;
+    const f = new FormData(form);
+    const q = String(f.get('q') ?? '').trim().toLowerCase();
+    const area = String(f.get('area') ?? '');
+    const open = f.has('open'), sun = f.has('sun'), phone = f.has('phone'), web = f.has('web');
+    const now = open ? ukNow() : null;
+    let shown = 0;
+    for (const it of items) {
+      const d = it.el.dataset;
+      const ok =
+        (!q || d.name!.includes(q)) &&
+        (!area || (area === '-' ? !d.area : d.area === area)) &&
+        (!phone || d.phone === '1') &&
+        (!web || d.web === '1') &&
+        (!sun || !!d.hours && !!d.hours.split('|')[6]) &&
+        (!now || isOpenAt(d.hours ?? '', now.day, now.minutes));
+      it.el.hidden = !ok;
+      if (ok) shown++;
+    }
+    document.getElementById('fcount')!.textContent = String(shown);
+    document.getElementById('noresults')!.hidden = shown > 0;
+    const active = !!(q || area || open || sun || phone || web);
+    document.getElementById('freset')!.hidden = !active;
+
+    // Keep the filters in the address so a filtered page can be shared or bookmarked.
+    const params = new URLSearchParams();
+    if (q) params.set('q', q);
+    if (area) params.set('area', area);
+    for (const k of ['open', 'sun', 'phone', 'web']) if (f.has(k)) params.set(k, '1');
+    const qs = params.toString();
+    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+    refreshMap?.();
+  }
+
+  function reset() {
+    form?.reset();
+    apply();
+  }
+
+  if (form) {
+    const params = new URLSearchParams(location.search);
+    for (const [k, v] of params) {
+      const el = form.elements.namedItem(k) as HTMLInputElement | HTMLSelectElement | null;
+      if (!el) continue;
+      if (el instanceof HTMLInputElement && el.type === 'checkbox') el.checked = v === '1';
+      else el.value = v;
+    }
+    form.hidden = false;
+    form.addEventListener('input', apply);
+    form.addEventListener('change', apply);
+    document.getElementById('freset')!.addEventListener('click', reset);
+    document.getElementById('freset2')!.addEventListener('click', reset);
+    if ([...params.keys()].length) apply();
+  }
+
+  // Leaflet is bundled and only fetched when the map is about to be seen, so the list appears first.
+  async function startMap(el: HTMLElement) {
+    const cluster = el.dataset.cluster === '1';
+    const css = (href: string) => document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href }));
+    css(leafletCss);
+    if (cluster) { css(clusterCss); css(clusterThemeCss); }
+    const L = (await import('leaflet')).default;
+    if (cluster) {
+      (window as any).L = L;
+      await import('leaflet.markercluster');
+    }
+    const m = L.map(el, { scrollWheelZoom: false }).setView([Number(el.dataset.lat), Number(el.dataset.lng)], Number(el.dataset.zoom));
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(m);
+    const group = cluster ? (L as any).markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 50 }) : L.featureGroup();
+    const accent = getComputedStyle(document.documentElement).getPropertyValue('--teal').trim() || '#1a748e';
+
+    for (const it of items) {
+      const d = it.el.dataset;
+      if (!d.lat || !d.lng) continue;
+      const pop = document.createElement('div');
+      const a = document.createElement('a');
+      a.href = `/listing/${d.slug}/`;
+      a.textContent = it.el.querySelector('h3')?.textContent ?? '';
+      a.style.fontWeight = '600';
+      pop.append(a);
+      for (const meta of it.el.querySelectorAll('.meta')) {
+        const p = document.createElement('div');
+        p.textContent = meta.textContent;
+        pop.append(p);
+      }
+      it.marker = L.circleMarker([Number(d.lat), Number(d.lng)], { radius: 8, weight: 2, color: '#fff', fillColor: accent, fillOpacity: 0.95 }).bindPopup(pop);
+    }
+
+    refreshMap = () => {
+      group.clearLayers();
+      const visible = items.filter((it) => it.marker && !it.el.hidden).map((it) => it.marker);
+      if (cluster) group.addLayers(visible); else visible.forEach((mk) => group.addLayer(mk));
+      if (visible.length) m.fitBounds(group.getBounds(), { padding: [24, 24], maxZoom: 16 });
+    };
+    m.addLayer(group);
+    refreshMap();
+
+    for (const btn of document.querySelectorAll<HTMLButtonElement>('[data-show-on-map]')) {
+      btn.hidden = false;
+      btn.addEventListener('click', () => {
+        const it = items.find((x) => x.el.dataset.slug === btn.dataset.showOnMap);
+        if (!it?.marker) return;
+        el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+        if (cluster) group.zoomToShowLayer(it.marker, () => it.marker.openPopup());
+        else { m.setView(it.marker.getLatLng(), 17); it.marker.openPopup(); }
+      });
+    }
+  }
+
+  if (mapEl) {
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        io.disconnect();
+        startMap(mapEl).catch(() => {
+          mapEl.innerHTML = '<p class="muted" style="padding:16px">The map could not load just now. Every business is still listed below.</p>';
+        });
+      }
+    }, { rootMargin: '200px' });
+    io.observe(mapEl);
+  }
+</script>
+
+<style>
+  .catmap { height: 380px; margin-top: 16px; background: #e8eef0; }
+  @media (max-width: 640px) { .catmap { height: 280px; } }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: flex-end; margin-top: 16px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+  .filters label { display: grid; gap: 4px; font-weight: 600; font-size: 0.9rem; }
+  .filters input[type='search'], .filters select { font: inherit; font-size: 1rem; font-weight: 400; padding: 10px 12px; min-height: 44px; border: 1px solid #c9d2d8; border-radius: 8px; background: #fff; }
+  .filters .f-name { flex: 1 1 220px; }
+  .filters .f-name input { width: 100%; }
+  .f-checks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .filters .check { display: flex; align-items: center; gap: 8px; font-weight: 400; min-height: 44px; cursor: pointer; }
+  .filters .check input { width: 20px; height: 20px; accent-color: var(--teal); }
+  .f-count { flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--muted); }
+  :global(.linkbtn) { background: none; border: 0; padding: 0; font: inherit; color: var(--teal); text-decoration: underline; cursor: pointer; }
+  :global(.card .linkbtn) { margin-top: 8px; font-size: 0.88rem; min-height: 32px; }
+  :global(.linkbtn:focus-visible), .filters :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+  #noresults { margin-top: 20px; }
+  /* Clusters in the site colours rather than the plugin's traffic-light defaults. */
+  .catmap :global(.marker-cluster) { background: color-mix(in srgb, var(--teal) 30%, transparent); }
+  .catmap :global(.marker-cluster div) { background: var(--teal); color: #fff; font-weight: 700; }
+  .catmap :global(.leaflet-popup-content) { font-size: 0.9rem; line-height: 1.4; }
+  :global([data-item][hidden]) { display: none; }
+</style>
