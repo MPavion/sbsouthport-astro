@@ -1,0 +1,38 @@
+name: Check official registers
+on:
+  schedule:
+    - cron: '0 6 15 * *' # 06:00 UTC on the 15th of each month
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Only these checks (comma separated: cqc, ofsted, fca, charity, wards). Leave empty for all.'
+        default: ''
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  registers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: node scripts/check_registers.mjs
+        timeout-minutes: 75
+        env:
+          REGISTERS_ONLY: ${{ inputs.only }}
+          CQC_API_KEY: ${{ secrets.CQC_API_KEY }}
+          FCA_API_EMAIL: ${{ secrets.FCA_API_EMAIL }}
+          FCA_API_KEY: ${{ secrets.FCA_API_KEY }}
+          CHARITY_COMMISSION_API_KEY: ${{ secrets.CHARITY_COMMISSION_API_KEY }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/check-registers
+          title: Official register check
+          commit-message: Check listings against official registers (CQC, Ofsted, FCA, charities)
+          body-path: registers-summary.md
+          add-paths: |
+            src/data/registers.json
+            src/content/listings

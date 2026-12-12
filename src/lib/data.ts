@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { town } from './site';
 
 export type Listing = CollectionEntry<'listings'>;
 export type Category = CollectionEntry<'categories'>;
@@ -51,4 +52,14 @@ export function hostOf(url: string) {
   } catch {
     return url;
   }
+}
+
+/**
+ * The address to show. New companies from Companies House only have their registered office,
+ * which can be a director's home or an accountant's office, so only the town and postcode
+ * district are shown until a trading address is confirmed.
+ */
+export function displayAddress(d: Listing['data']) {
+  if (d.registeredOfficeOnly) return [town, d.postcode?.trim().split(/\s+/)[0]].filter(Boolean).join(' ');
+  return d.address ?? '';
 }

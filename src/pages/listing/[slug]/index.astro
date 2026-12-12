@@ -2,7 +2,9 @@
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
-import { liveListings, categoryMap, DAYS, telHref, hostOf } from '../../../lib/data';
+import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress } from '../../../lib/data';
+import OfficialRegisters from '../../../components/OfficialRegisters.astro';
+import registers from '../../../data/registers.json';
 export async function getStaticPaths() {
   const listings = await liveListings();
   return listings.map((l) => ({ params: { slug: l.id }, props: { listing: l } }));
@@ -18,13 +20,15 @@ const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => Stri
 const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
 const team = (d.team ?? []).filter((t) => t.name);
 const fmtDate = (s?: string | null) => s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const ward = ((registers as any).listings?.[listing.id]?.ward ?? null) as string | null;
+const address = displayAddress(d);
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
-const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
+const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${address ? ` ${address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
   name: d.name,
-  ...(d.address && { address: { '@type': 'PostalAddress', streetAddress: d.address, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
+  ...(d.address && !d.registeredOfficeOnly && { address: { '@type': 'PostalAddress', streetAddress: d.address, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
   ...(d.phone && { telephone: d.phone }),
   ...(d.website && !isCompaniesHouse && { url: d.website }),
   ...(d.lat && d.lng && { geo: { '@type': 'GeoCoordinates', latitude: Number(d.lat), longitude: Number(d.lng) } }),
@@ -51,6 +55,7 @@ const jsonld = {
             <p class="muted" style="font-size:.85rem"><a href={`https://www.google.com/maps/dir/?api=1&destination=${d.lat},${d.lng}`} rel="nofollow">Get directions</a></p>
           </>
         )}
+        <OfficialRegisters kind="listings" slug={listing.id} name={d.name} />
         {(ownerNews.length > 0 || latestNews.length > 0) && (
           <section style="margin-top:24px">
             <h2>News from {d.name}</h2>
@@ -80,7 +85,8 @@ const jsonld = {
       </div>
       <aside class="card">
         <dl class="info">
-          {d.address && <><dt>Address</dt><dd>{d.address}</dd></>}
+          {address && <><dt>Address</dt><dd>{address}</dd></>}
+          {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
           {d.phone && <><dt>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
           {d.website && !isCompaniesHouse && <><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
           {d.companyNumber && <><dt>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}

@@ -48,6 +48,7 @@ const listings = defineCollection({
     officers: opt,
     extraPhones: opt,
     enrichedAt: opt,
+    registeredOfficeOnly: z.boolean().optional().nullable(),
   }),
 });
 

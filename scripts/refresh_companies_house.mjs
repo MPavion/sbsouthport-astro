@@ -70,6 +70,8 @@ for (const loc of site.companiesHouseLocations) {
         hours: { Monday: '', Tuesday: '', Wednesday: '', Thursday: '', Friday: '', Saturday: '', Sunday: '' },
         image: null, companyNumber: co.company_number, claimed: false, featured: false,
         source: 'companies-house', lastChecked: today, sicCodes: co.sic_codes ?? [],
+        // The registered office can be a director's home: the listing shows only town + district until changed.
+        registeredOfficeOnly: true,
       };
       fs.writeFileSync(path.join(DIR, slug + '.json'), JSON.stringify(rec, null, 2) + '\n');
       known.add(co.company_number); added++;
