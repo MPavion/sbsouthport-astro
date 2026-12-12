@@ -16,6 +16,14 @@ const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => Stri
 const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
 const team = (d.team ?? []).filter((t) => t.name);
 const fmtDate = (s?: string | null) => s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+// Review links: the owner's own review pages (sent via the claim form), plus a plain
+// Tripadvisor search link for hospitality listings. No review data is copied or stored.
+const safeUrl = (u?: string | null) => { try { const x = new URL(u ?? ''); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
+const reviewLinks = (d.reviewLinks ?? []).map((r) => ({ site: r.site || 'Reviews', url: safeUrl(r.url) })).filter((r): r is { site: string; url: string } => !!r.url);
+const ta = site.tripadvisorSearch;
+const taCats = new Set(ta?.categories ?? []);
+const showTaSearch = !!ta?.domain && (d.name.match(/[a-z]/gi)?.length ?? 0) >= 3 && d.categories.some((c) => c && taCats.has(c)) && !reviewLinks.some((r) => /tripadvisor\./i.test(r.url));
+const taSearchUrl = showTaSearch ? `https://${ta.domain}/Search?q=${encodeURIComponent(`${d.name} ${town}`)}` : null;
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
 const desc = d.description || `${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}.${d.address ? ` ${d.address}.` : ''}${d.phone ? ` Call ${d.phone}.` : ''}`;
 const jsonld = {
@@ -85,6 +93,15 @@ const jsonld = {
           {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
           {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
+        {(reviewLinks.length > 0 || taSearchUrl) && (
+          <div class="reviews" data-pagefind-ignore>
+            <h3 style="margin:18px 0 6px;font-size:1rem">Reviews</h3>
+            <ul style="list-style:none;padding:0;margin:0">
+              {reviewLinks.map((r) => <li><a href={r.url} rel="nofollow noopener" target="_blank">Read reviews on {r.site}</a></li>)}
+              {taSearchUrl && <li><a href={taSearchUrl} rel="nofollow noopener" target="_blank">Find {d.name} on Tripadvisor</a></li>}
+            </ul>
+          </div>
+        )}
         {hours && (
           <>
             <h3 style="margin:18px 0 6px;font-size:1rem">Opening hours</h3>

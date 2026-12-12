@@ -46,6 +46,7 @@ const listings = defineCollection({
     officers: opt,
     extraPhones: opt,
     enrichedAt: opt,
+    reviewLinks: z.array(z.object({ site: z.string(), url: z.string() })).optional().nullable(),
   }),
 });
 
