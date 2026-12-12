@@ -16,7 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { site } from './lib/site.mjs';
-import { indexEstablishments, matchListing, normalisePostcode, ratingRecord, ratingLabel } from './lib/hygiene-match.mjs';
+import { indexEstablishments, matchListing, postcodeDistrict, ratingRecord, ratingLabel } from './lib/hygiene-match.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const LISTINGS = path.join(ROOT, 'src/content/listings');
@@ -33,7 +33,7 @@ if (!authorities.length) {
 }
 // The town name is filler in a business name ("Southport Fish Bar" vs "Fish Bar").
 const extraFiller = [site.town, ...(cfg.extraNameFiller ?? [])];
-const districts = new RegExp(`^(${site.postcodeDistricts.join('|')})\\s`, 'i');
+const districts = new Set(site.postcodeDistricts.map((d) => d.toUpperCase()));
 
 async function getJson(url) {
   for (let attempt = 1; ; attempt++) {
@@ -70,7 +70,7 @@ const establishments = [];
 let extractDate = null;
 for (const la of authorities) {
   const r = await establishmentsFor(la);
-  establishments.push(...r.all.filter((e) => districts.test(normalisePostcode(e.PostCode))));
+  establishments.push(...r.all.filter((e) => districts.has(postcodeDistrict(e.PostCode))));
   extractDate = r.extractDate ?? extractDate;
 }
 console.log(`${establishments.length} establishments in ${site.postcodeDistricts.join('/')}`);
@@ -106,7 +106,7 @@ for (const file of fs.readdirSync(LISTINGS).filter((f) => f.endsWith('.json')).s
     continue;
   }
   ratings[slug] = { ...ratingRecord(m.establishment), how: m.how };
-  if (m.how === 'nearby') nearby.push({ l, slug, e: m.establishment });
+  if (m.how !== 'postcode') nearby.push({ l, slug, e: m.establishment });
 }
 
 const prevIds = new Set(Object.keys(previous));
@@ -138,7 +138,7 @@ const lines = [
 if (changed.length) lines.push('## Changed ratings', ...changed.map((s) => `- ${s}: ${previous[s].rating} (${previous[s].ratingDate}) → ${ratings[s].rating} (${ratings[s].ratingDate})`), '');
 if (removed.length) lines.push('## No longer matched', ...removed.map((s) => `- ${s} (was ${previous[s].name})`), '');
 if (ambiguous.length) lines.push('## Not shown: more than one possible match', ...ambiguous.map(({ l, slug, cands }) => `- ${l.name}, ${l.postcode} (\`${slug}\`): ${cands.map(fhrsLink).join('; ')}`), '');
-if (nearby.length) lines.push('## Matched by location (postcodes differ), worth a glance', ...nearby.map(({ l, slug, e }) => `- ${l.name}, ${l.postcode} (\`${slug}\`) → ${fhrsLink(e)}`), '');
+if (nearby.length) lines.push('## Matched by location or by name only (postcodes differ), worth a glance', ...nearby.map(({ l, slug, e }) => `- ${l.name}, ${l.postcode} (\`${slug}\`) → ${fhrsLink(e)}`), '');
 if (forced.length) lines.push('## Overrides that need attention', ...forced, '');
 // Food businesses the FSA lists that no listing matched: candidates for new listings.
 const unmatched = establishments.filter((e) => !matchedIds.has(e.FHRSID) && /Restaurant|Takeaway|Pub|Hotel/.test(e.BusinessType ?? ''));

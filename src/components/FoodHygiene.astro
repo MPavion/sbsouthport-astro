@@ -2,8 +2,10 @@
 // Food hygiene rating box for a listing page. Plain text only: the FSA's rating badges and logo
 // are registered trademarks, so they are not used here.
 import { hygieneFor } from '../lib/hygiene';
-const { slug } = Astro.props as { slug: string };
+const { slug, name } = Astro.props as { slug: string; name: string };
 const h = hygieneFor(slug);
+const simple = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const otherName = h && simple(h.name) !== simple(name) ? h.name : '';
 const fmt = (s: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
 ---
 {h && (
@@ -12,6 +14,7 @@ const fmt = (s: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', {
     <p class="fhrs-rating">
       {h.numeric ? <><span class="fhrs-score">{h.rating}</span><span><strong>{h.label}</strong><br /><span class="fhrs-out">{h.rating} out of 5</span></span></> : <strong>{h.label}</strong>}
     </p>
+    {otherName && <p class="fhrs-meta">Rated as “{otherName}”</p>}
     {h.ratingDate && h.numeric && <p class="fhrs-meta">Inspected {fmt(h.ratingDate)}</p>}
     {h.newRatingPending && <p class="fhrs-meta">A new rating is waiting to be published.</p>}
     <p class="fhrs-meta"><a href={h.url} rel="nofollow noopener" target="_blank">See the full record on the Food Standards Agency website</a></p>

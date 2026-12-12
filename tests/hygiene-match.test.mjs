@@ -70,3 +70,17 @@ test('an exact name beats a longer one on the same postcode', () => {
   const idx = indexEstablishments([est(1, 'Costa Coffee', 'PR8 1AA'), est(2, 'Costa Coffee Kiosk', 'PR8 1AA')]);
   assert.equal(matchListing({ name: 'Costa Coffee', postcode: 'PR8 1AA' }, idx).establishment.FHRSID, 1);
 });
+
+test('listings outside food categories need the exact FSA name', () => {
+  const idx = indexEstablishments([est(1, 'Tesco', 'PR8 1AA')]);
+  assert.equal(matchListing({ name: 'Tesco Bank ATM', postcode: 'PR8 1AA', categories: ['atm'] }, idx), null);
+  assert.equal(matchListing({ name: 'Tesco Express', postcode: 'PR8 1AA', categories: ['supermarket'] }, idx).establishment.FHRSID, 1);
+  assert.equal(matchListing({ name: 'Tesco', postcode: 'PR8 1AA', categories: ['petrol-station'] }, idx).establishment.FHRSID, 1);
+});
+
+test('withheld addresses match on an exact name in the same district', () => {
+  const idx = indexEstablishments([est(1, "Jo's Cake Kitchen", 'PR8 ', { geocode: {} }), est(2, 'Cakes', 'PR8 ')]);
+  assert.equal(matchListing({ name: 'Jos Cake Kitchen', postcode: 'PR8 4AB', categories: ['cake-shop'] }, idx).how, 'name');
+  assert.equal(matchListing({ name: 'Jos Cake Kitchen', postcode: 'PR9 4AB', categories: ['cake-shop'] }, idx), null);
+  assert.equal(matchListing({ name: 'Cakes', postcode: 'PR8 4AB', categories: ['cake-shop'] }, idx), null, 'one word is too vague');
+});

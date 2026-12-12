@@ -1,6 +1,14 @@
 // Matching directory listings to Food Standards Agency food hygiene ratings (FHRS).
 // Pure functions only, so they can be unit-tested without the network.
 
+/** "PR8 1AA" -> "PR8", and "PR8 " (address withheld by the council) -> "PR8". */
+export function postcodeDistrict(pc) {
+  const full = normalisePostcode(pc);
+  if (full) return full.split(' ')[0];
+  const m = String(pc ?? '').toUpperCase().trim().match(/^([A-Z]{1,2}\d[A-Z\d]?)$/);
+  return m ? m[1] : '';
+}
+
 /** "pr8 1aa" / "PR81AA" -> "PR8 1AA". Returns '' for anything that is not a full UK postcode. */
 export function normalisePostcode(pc) {
   const s = String(pc ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
@@ -62,6 +70,31 @@ export function metresBetween(lat1, lng1, lat2, lng2) {
   return 2 * R * Math.asin(Math.sqrt(h));
 }
 
+// Listing categories where a food hygiene rating is expected: food and drink, places to stay,
+// clubs and venues with a bar or kitchen, care homes, nurseries and schools. Listings in other
+// categories (an ATM or pharmacy inside a supermarket, a car park, a hospital department) only
+// get a rating when their name is exactly the name on the FSA record.
+export const FOOD_CATEGORIES = new Set([
+  'restaurants', 'asian-fusion-restaurant', 'cantonese-restaurant', 'hamburger-restaurant', 'modern-british-restaurant',
+  'sushi-restaurant', 'vegan-restaurant', 'chinese-takeaway', 'indian-takeaway', 'fish-and-chips-takeaway', 'pizza-delivery',
+  'cafes', 'coffee-shops', 'dog-cafe', 'snack-bar', 'kiosk', 'bubble-tea-shop', 'ice-cream-shop', 'dessert-shop',
+  'bars', 'hookah-bar', 'night-club', 'live-music-venue', 'dinner-theatre', 'brewery', 'pool-hall',
+  'bakery', 'cake-shop', 'cupcake-shop', 'wedding-bakery', 'pie-shop', 'butchers-shop', 'fish-shop', 'cheese-shop', 'deli',
+  'dairy-shop', 'chocolate-shop', 'confectionery-shop', 'sweet-shop', 'greengrocer', 'grocery-shop', 'gourmet-grocery-shop',
+  'indian-grocery-shop', 'organic-food-shop', 'health-food-shop', 'frozen-food-shop', 'convenience-shop', 'supermarket',
+  'discount-supermarket', 'off-license', 'wine-shop', 'general-shop', 'store', 'variety-shop', 'department-shop',
+  'caterer', 'mobile-caterer', 'cooking-class', 'soup-kitchen', 'food-manufacturer', 'food-producer', 'food-products-supplier',
+  'produce-wholesaler', 'seafood-wholesaler', 'vegetable-wholesaler', 'fruit-and-vegetable-wholesaler',
+  'hotel', 'hotels', 'guest-house', 'bed-and-breakfast', 'lodging', 'indoor-lodging', 'holiday-park', 'campground',
+  'function-room-facility', 'event-venue', 'wedding-venue', 'conference-centre', 'community-centre', 'leisure-centre',
+  'attractions', 'water-park', 'garden-centre', 'social-club', 'club', 'sports-club', 'golf-club', 'tennis-club',
+  'bowling-club', 'cricket-ground', 'football-club', 'rugby-club', 'croquet-club', 'masonic-centre',
+  'nursing-home', 'retirement-home', 'assisted-living-facility', 'adult-day-care-centre', 'hospice', 'day-care-centre',
+  'nursery-school', 'preschool', 'kindergarten', 'playgroup', 'child-minder', 'child-care-agency', 'after-school-program',
+  'childrens-play-centre', 'school', 'primary-school', 'elementary-school', 'secondary-school', 'special-education-school',
+  'college', 'hospitality-high-school',
+]);
+
 export const MATCH_SCORE = 0.8; // same postcode
 export const NEARBY_SCORE = 0.95; // no postcode match, but within NEARBY_METRES
 export const NEARBY_METRES = 75;
@@ -75,6 +108,8 @@ export const NEARBY_METRES = 75;
  * postcode, or two similar names, are left for a person to decide.
  */
 export function matchListing(listing, index, extraFiller = []) {
+  const foodish = !listing.categories || listing.categories.some((c) => FOOD_CATEGORIES.has(c));
+  const minFor = (score) => (foodish ? score : 1);
   const pc = normalisePostcode(listing.postcode) || normalisePostcode(String(listing.address ?? '').match(/[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}/i)?.[0]);
   const pick = (cands, min, how) => {
     const scored = cands
@@ -95,7 +130,7 @@ export function matchListing(listing, index, extraFiller = []) {
     return { ...scored[0], how };
   };
   if (pc && index.byPostcode.has(pc)) {
-    const r = pick(index.byPostcode.get(pc), MATCH_SCORE, 'postcode');
+    const r = pick(index.byPostcode.get(pc), minFor(MATCH_SCORE), 'postcode');
     if (r) return r;
   }
   const lat = Number(listing.lat);
@@ -106,21 +141,32 @@ export function matchListing(listing, index, extraFiller = []) {
       const elng = Number(e.geocode?.longitude);
       return Number.isFinite(elat) && elat && metresBetween(lat, lng, elat, elng) <= NEARBY_METRES;
     });
-    const r = pick(near, NEARBY_SCORE, 'nearby');
+    const r = pick(near, minFor(NEARBY_SCORE), 'nearby');
     if (r) return r;
+  }
+  // Mobile caterers, childminders and home bakers often have their address withheld (postcode
+  // district only). Accept those on an exact name of two or more words in the same district.
+  const district = postcodeDistrict(pc);
+  if (district && foodish && nameTokens(listing.name, extraFiller).length >= 2) {
+    const same = index.withheld.filter((e) => postcodeDistrict(e.PostCode) === district && nameScore(listing.name, e.BusinessName, extraFiller) === 1);
+    if (same.length === 1) return { establishment: same[0], score: 1, how: 'name' };
   }
   return null;
 }
 
 export function indexEstablishments(establishments) {
   const byPostcode = new Map();
+  const withheld = [];
   for (const e of establishments) {
     const pc = normalisePostcode(e.PostCode);
-    if (!pc) continue;
+    if (!pc) {
+      withheld.push(e);
+      continue;
+    }
     if (!byPostcode.has(pc)) byPostcode.set(pc, []);
     byPostcode.get(pc).push(e);
   }
-  return { byPostcode, all: establishments };
+  return { byPostcode, withheld, all: establishments };
 }
 
 /** The fields the site stores and shows for one establishment. */

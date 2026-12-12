@@ -23,7 +23,7 @@ jobs:
         with: { node-version: 22 }
       - run: node --test tests/hygiene-match.test.mjs
       - run: node scripts/refresh_food_hygiene.mjs
-      - run: cat food-hygiene-review.md >> "$GITHUB_STEP_SUMMARY"
+      - run: cat food-hygiene-review.md | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: food-hygiene-review
