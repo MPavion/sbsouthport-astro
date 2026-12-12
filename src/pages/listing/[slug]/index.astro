@@ -1,6 +1,7 @@
 ---
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
+import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
 import { liveListings, categoryMap, DAYS, telHref, hostOf } from '../../../lib/data';
 export async function getStaticPaths() {
   const listings = await liveListings();
@@ -10,6 +11,7 @@ const { listing } = Astro.props;
 const d = listing.data;
 const cats = await categoryMap();
 const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map((c) => ({ id: c, name: cats.get(c)!.data.name }));
+const photo = listingPhoto(d);
 const hours = d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
 const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
 const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
@@ -41,7 +43,7 @@ const jsonld = {
     </div>
     <div class="detail">
       <div>
-        {d.image && <img src={d.image} alt={d.name} style="border-radius:10px;margin-bottom:16px" loading="lazy" />}
+        {photo && <img src={photo} alt={d.name} style="border-radius:10px;margin-bottom:16px;max-width:100%;height:auto" loading="lazy" />}
         {d.description && <p>{d.description}</p>}
         {d.lat && d.lng && (
           <>

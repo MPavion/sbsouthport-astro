@@ -25,6 +25,8 @@ const listings = defineCollection({
     youtube: opt,
     hours: z.record(z.string().nullable()).optional().nullable(),
     image: opt,
+    importedPhoto: opt,
+    importedPhotoApproved: z.boolean().default(false),
     companyNumber: opt,
     claimed: z.boolean().default(false),
     featured: z.boolean().default(false),
