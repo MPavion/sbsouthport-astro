@@ -119,6 +119,26 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "aldi": {
+      "fhrsId": 639499,
+      "name": "Aldi Store",
+      "rating": "5",
+      "ratingDate": "2022-08-24",
+      "businessType": "Retailers - supermarkets/hypermarkets",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "aldi-2": {
+      "fhrsId": 1087946,
+      "name": "Aldi Stores Ltd",
+      "rating": "5",
+      "ratingDate": "2025-10-29",
+      "businessType": "Retailers - supermarkets/hypermarkets",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "all-about-the-rolls": {
       "fhrsId": 1526318,
       "name": "All about the Rolls",
@@ -225,6 +245,16 @@
       "rating": "5",
       "ratingDate": "2025-01-29",
       "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "autism-initiative": {
+      "fhrsId": 1043326,
+      "name": "Autism Initiatives",
+      "rating": "5",
+      "ratingDate": "2026-04-16",
+      "businessType": "Caring Premises",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -909,6 +939,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "clevelands-cafe": {
+      "fhrsId": 105089,
+      "name": "Cleveland Cafe",
+      "rating": "5",
+      "ratingDate": "2025-09-09",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "clinton-cards": {
       "fhrsId": 1125090,
       "name": "Clinton Cards",
@@ -1018,6 +1058,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
+    },
+    "cove": {
+      "fhrsId": 990404,
+      "name": "Cove",
+      "rating": "5",
+      "ratingDate": "2026-10-16",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
     },
     "crete-greek-taverna": {
       "fhrsId": 83981,
@@ -1148,6 +1198,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "nearby"
+    },
+    "diva-fish-chips": {
+      "fhrsId": 859377,
+      "name": "Diva",
+      "rating": "5",
+      "ratingDate": "2026-05-20",
+      "businessType": "Takeaway/sandwich shop",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
     },
     "dobbies-garden-centre": {
       "fhrsId": 71491,
@@ -1478,6 +1538,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
+    },
+    "fylde-road-pharmacy": {
+      "fhrsId": 82976,
+      "name": "Fylde Road Pharmacy",
+      "rating": "Exempt",
+      "ratingDate": "1901-01-01",
+      "businessType": "Retailers - supermarkets/hypermarkets",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
     },
     "garswood": {
       "fhrsId": 131444,
@@ -1969,6 +2039,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "kfc-southport-ocean-plaza": {
+      "fhrsId": 72192,
+      "name": "KFC",
+      "rating": "5",
+      "ratingDate": "2025-07-03",
+      "businessType": "Takeaway/sandwich shop",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "kids-count-pre-school": {
       "fhrsId": 735516,
       "name": "Kids Count Pre-school",
@@ -2115,6 +2195,16 @@
       "rating": "5",
       "ratingDate": "2024-12-17",
       "businessType": "Pub/bar/nightclub",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "level-up-gym": {
+      "fhrsId": 1125030,
+      "name": "Level Up Gyms",
+      "rating": "5",
+      "ratingDate": "2026-09-08",
+      "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -2358,6 +2448,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
+    },
+    "mcdonalds-3": {
+      "fhrsId": 144666,
+      "name": "McDonalds",
+      "rating": "5",
+      "ratingDate": "2025-02-12",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
     },
     "mcdonalds-5": {
       "fhrsId": 1744709,
@@ -3379,6 +3479,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "shakespeares-cafe-and-sandwich-bar": {
+      "fhrsId": 125475,
+      "name": "Shakespeare Cafe",
+      "rating": "5",
+      "ratingDate": "2026-08-18",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "shoreside-county-primary-school": {
       "fhrsId": 133600,
       "name": "Shoreside Primary School",
@@ -3569,6 +3679,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "southport-rock-shop": {
+      "fhrsId": 735539,
+      "name": "Southport Rock Company",
+      "rating": "5",
+      "ratingDate": "2025-09-11",
+      "businessType": "Retailers - other",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "southport-salvation-army": {
       "fhrsId": 466167,
       "name": "Salvation Army",
@@ -3604,6 +3724,36 @@
       "name": "Spar",
       "rating": "5",
       "ratingDate": "2026-07-24",
+      "businessType": "Retailers - other",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "spar-cambridge-road": {
+      "fhrsId": 143333,
+      "name": "Spar",
+      "rating": "5",
+      "ratingDate": "2018-06-20",
+      "businessType": "Retailers - other",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "spar-liverpool-road": {
+      "fhrsId": 143309,
+      "name": "Spar",
+      "rating": "5",
+      "ratingDate": "2025-10-31",
+      "businessType": "Retailers - other",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "spar-roe-lane": {
+      "fhrsId": 920792,
+      "name": "Spar",
+      "rating": "5",
+      "ratingDate": "2025-11-13",
       "businessType": "Retailers - other",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -3729,6 +3879,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "starbucks-3": {
+      "fhrsId": 1672079,
+      "name": "Starbucks",
+      "rating": "5",
+      "ratingDate": "2025-11-10",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
+    },
     "station-house-coffee": {
       "fhrsId": 1367577,
       "name": "Station House Coffee",
@@ -3804,16 +3964,6 @@
       "name": "Sweet Jaspers",
       "rating": "5",
       "ratingDate": "2026-05-06",
-      "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "swimscool": {
-      "fhrsId": 639502,
-      "name": "Swim's Cool",
-      "rating": "Exempt",
-      "ratingDate": "1901-01-01",
       "businessType": "Retailers - other",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -4098,6 +4248,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
+    },
+    "the-bridge-cafe": {
+      "fhrsId": 87903,
+      "name": "Bridge Cafe",
+      "rating": "5",
+      "ratingDate": "2024-10-22",
+      "businessType": "Restaurant/Cafe/Canteen",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
     },
     "the-brunswick": {
       "fhrsId": 104947,
@@ -4409,6 +4569,16 @@
       "scheme": "FHRS",
       "how": "nearby"
     },
+    "the-park": {
+      "fhrsId": 133213,
+      "name": "Park Hotel",
+      "rating": "5",
+      "ratingDate": "2026-09-16",
+      "businessType": "Pub/bar/nightclub",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "the-range": {
       "fhrsId": 1215008,
       "name": "The Range",
@@ -4454,6 +4624,16 @@
       "name": "Ship & Anchor",
       "rating": "5",
       "ratingDate": "2023-08-16",
+      "businessType": "Pub/bar/nightclub",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
+    "the-sir-henry-segrave-jd-wetherspoon": {
+      "fhrsId": 105189,
+      "name": "Wetherspoons",
+      "rating": "5",
+      "ratingDate": "2026-05-01",
       "businessType": "Pub/bar/nightclub",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -4828,6 +5008,16 @@
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
+    },
+    "waterfront-southport-hotel": {
+      "fhrsId": 71547,
+      "name": "Waterfront Southport Hotel",
+      "rating": "5",
+      "ratingDate": "2026-03-26",
+      "businessType": "Hotel/bed & breakfast/guest house",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "nearby"
     },
     "waterloo-road-under-5s": {
       "fhrsId": 706226,
