@@ -1,4 +1,4 @@
-// Weekly refresh of Food Standards Agency food hygiene ratings for listings.
+// Weekly refresh of Food Standards Agency (FSA) food hygiene ratings for listings.
 //
 // Data: FHRS API v2 (https://api.ratings.food.gov.uk), free under the Open Government Licence v3.0.
 // The FSA terms say the current rating must be shown, or the date the data was updated, so this
