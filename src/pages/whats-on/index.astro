@@ -28,7 +28,7 @@ const months = [0, 1, 2].map((i) => {
   return { label: first.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }), weeks };
 });
 ---
-<Base title={`What's On in ${town}`} description={`Events, clubs and community groups in ${town}: what's on this week and coming up, with times, venues and how to join in.`}>
+<Base title={`What's On in ${town}`} description={`Events, clubs and community groups in ${town}: what's on this week and coming up, with times, venues and how to join in.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap">
     <div class="wo-head">
       <div>
@@ -64,7 +64,7 @@ const months = [0, 1, 2].map((i) => {
       <aside class="wo-months" aria-label="Calendar">
         {months.map((mo) => (
           <div class="wo-month">
-            <h3>{mo.label}</h3>
+            <h2>{mo.label}</h2>
             <table>
               <thead><tr>{['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((d) => <th scope="col">{d}</th>)}</tr></thead>
               <tbody>

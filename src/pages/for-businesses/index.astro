@@ -6,7 +6,7 @@ import Base from '../../layouts/Base.astro';
 import plans from '../../data/business-listings.json';
 const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'Price coming soon';
 ---
-<Base title="For businesses" description={`List your ${town} business on ${site.siteName}. Free for small businesses.`}>
+<Base title="For businesses" description={`List your ${town} business on ${site.siteName}. Free for small businesses.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap prose biz">
     <h1>For businesses</h1>
     <p class="lead">{site.siteName} is a guide to businesses in {town}. Most businesses are already listed. Claim yours to check your details and start getting messages from local people.</p>

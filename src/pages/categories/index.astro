@@ -7,7 +7,7 @@ const cats = (await categoriesWithCounts()).sort((a, b) => a.name.localeCompare(
 const groups = new Map<string, typeof cats>();
 for (const c of cats) { const k = c.name[0].toUpperCase(); groups.set(k, [...(groups.get(k) ?? []), c]); }
 ---
-<Base title={`All business categories in ${town}`}>
+<Base title={`All business categories in ${town}`} description={`Browse every type of business in ${town}, from cafés and hairdressers to plumbers and solicitors, with how many we list in each.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap">
     <h1>All categories</h1>
     <p class="muted">{cats.length} categories of {town} business.</p>

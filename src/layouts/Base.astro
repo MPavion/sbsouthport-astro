@@ -1,5 +1,6 @@
 ---
-import { site, town, operatorLine } from '../lib/site';
+import { site, town, operator, operatorLine } from '../lib/site';
+import { clip, abs, breadcrumbLd, type Crumb } from '../lib/seo';
 import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/fraunces/full.css';
 import '../styles/global.css';
@@ -7,10 +8,51 @@ import supportPage from '../data/mental-health.json';
 import interesting from '../data/interesting.json';
 const hasFacts = (interesting.facts ?? []).length > 0;
 const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
-interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
-const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+  jsonld?: object | object[];
+  /** Share picture for this page (path or URL). Falls back to the site's share image. */
+  image?: string | null;
+  /** Breadcrumb trail, without the current page; used for schema.org BreadcrumbList. */
+  breadcrumbs?: Crumb[];
+  ogType?: 'website' | 'article';
+}
+const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld, image, breadcrumbs, ogType = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const fullTitle = title.includes(site.siteName) ? title : `${title} | ${site.siteName}`;
+const withBrand = title.includes(site.siteName) ? title : `${title} | ${site.siteName}`;
+// Keep titles to about 60 characters so search results don't cut them: drop the brand first.
+const fullTitle = withBrand.length > 60 && !title.includes(site.siteName) ? title : withBrand;
+const metaDescription = clip(description, 158);
+const shareDefault = (site as { shareImage?: string }).shareImage || '/images/share.jpg';
+const shareImage = abs(image || shareDefault);
+const isHome = Astro.url.pathname === '/';
+const ld: object[] = [];
+if (isHome) {
+  ld.push({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': abs('/#website'),
+    name: site.siteName,
+    url: abs('/'),
+    inLanguage: 'en-GB',
+    publisher: { '@id': abs('/#organization') },
+    potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: abs('/search/') + '?q={search_term_string}' }, 'query-input': 'required name=search_term_string' },
+  }, {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': abs('/#organization'),
+    name: site.siteName,
+    url: abs('/'),
+    logo: abs('/favicon.svg'),
+    ...(operator.email && { email: operator.email }),
+    areaServed: { '@type': 'City', name: town },
+    parentOrganization: { '@type': 'Organization', name: operator.name, ...(operator.companyNumber && { identifier: operator.companyNumber }) },
+  });
+}
+if (jsonld) ld.push(...(Array.isArray(jsonld) ? jsonld : [jsonld]));
+if (breadcrumbs?.length) ld.push(breadcrumbLd([...breadcrumbs, { name: title, href: Astro.url.pathname }]));
 const c = site.colours as typeof site.colours & { background?: string; sky?: string; sun?: string };
 const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
@@ -20,17 +62,27 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="en_GB" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={site.siteName} />
+    <meta property="og:image" content={shareImage} />
+    {!image && <meta property="og:image:width" content="1200" />}
+    {!image && <meta property="og:image:height" content="630" />}
+    <meta property="og:image:alt" content={image ? title : `A view of ${town}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={shareImage} />
     <style set:html={themeCss}></style>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={`${site.siteName} news`} href="/rss.xml" />
-    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    {ld.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')} />}
     <slot name="head" />
   </head>
   <body>

@@ -10,7 +10,7 @@ const fmt = (s: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', {
 ---
 {h && (
   <section class="fhrs" data-pagefind-ignore>
-    <h3>Food hygiene rating</h3>
+    <h2>Food hygiene rating</h2>
     <p class="fhrs-rating">
       {h.numeric ? <><span class="fhrs-score">{h.rating}</span><span><strong>{h.label}</strong><br /><span class="fhrs-out">{h.rating} out of 5</span></span></> : <strong>{h.label}</strong>}
     </p>
@@ -23,7 +23,7 @@ const fmt = (s: string | null) => (s ? new Date(s).toLocaleDateString('en-GB', {
 )}
 <style>
   .fhrs { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line, #e3e3e3); }
-  .fhrs h3 { margin: 0 0 8px; font-size: 1rem; }
+  .fhrs h2 { margin: 0 0 8px; font-size: 1rem; }
   .fhrs-rating { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; line-height: 1.25; }
   .fhrs-score { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 8px; background: var(--teal, #1a748e); color: #fff; font-size: 1.5rem; font-weight: 700; flex: none; }
   .fhrs-out { font-size: 0.85rem; color: var(--muted, #666); }
