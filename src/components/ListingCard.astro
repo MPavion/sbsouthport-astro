@@ -1,7 +1,7 @@
 ---
 import { displayAddress, directionsUrl, type Listing } from '../lib/data';
-interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; pickable?: boolean; paid?: boolean; why?: string; photo?: string; }
-const { listing, catNames, attrs = {}, mapButton = false, pickable = false, paid = false, why, photo } = Astro.props;
+interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; pickable?: boolean; paid?: boolean; why?: string; photo?: string; status?: boolean; }
+const { listing, catNames, attrs = {}, mapButton = false, pickable = false, paid = false, why, photo, status = false } = Astro.props;
 const d = listing.data;
 const address = displayAddress(d);
 const directions = directionsUrl(d);
@@ -18,6 +18,7 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
   <h3><a href={`/listing/${listing.id}/`}>{d.name}</a></h3>
   {why ? <p class="why">{why}</p> : cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
   {address && <div class="meta">{address}</div>}
+  {status && <div class="meta open-status" data-status hidden></div>}
   {d.phone && <div class="meta">{d.phone}</div>}
   {pickable && (
     <label class="pick" hidden><input type="checkbox" data-pick value={listing.id} data-pick-name={d.name} /> Add to my message</label>
@@ -33,6 +34,8 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
   .featured-tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; }
   .card-photo { display: block; width: calc(100% + 32px); max-width: none; margin: -16px -16px 12px; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border-bottom: 1.5px solid var(--ink); }
+  .open-status { font-weight: 600; }
+  .open-status.is-open { color: var(--teal-dark); }
   .why { margin: 4px 0 6px; font-size: 0.95rem; line-height: 1.45; }
   .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
   .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }

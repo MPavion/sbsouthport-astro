@@ -159,7 +159,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     )}
 
     <h2 class="visually-hidden">{name} in {town}, A to Z</h2>
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} why={visitor ? guidePlace(r.listing.id)?.why : undefined} photo={visitor && !listingPhoto(r.listing.data) ? guidePlace(r.listing.id)?.photo?.url : undefined} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} status={!!r.attrs['data-hours'] && !r.listing.data.publicPlace && !(visitor && guidePlace(r.listing.id))} why={visitor ? guidePlace(r.listing.id)?.why : undefined} photo={visitor && !listingPhoto(r.listing.data) ? guidePlace(r.listing.id)?.photo?.url : undefined} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
     <SponsorBanners page="categories" />
   </div>
@@ -167,7 +167,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
 </Base>
 
 <script>
-  import { isOpenAt } from '../../../lib/listing-filters.mjs';
+  import { isOpenAt, openStatus } from '../../../lib/listing-filters.mjs';
   import leafletCss from 'leaflet/dist/leaflet.css?url';
   import clusterCss from 'leaflet.markercluster/dist/MarkerCluster.css?url';
   import clusterThemeCss from 'leaflet.markercluster/dist/MarkerCluster.Default.css?url';
@@ -187,6 +187,20 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     const day = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(parts.weekday);
     return { day, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
   }
+
+  // Open or closed right now, on each card (UK time). Refreshed every minute.
+  function showStatus() {
+    const now = ukNow();
+    for (const el of document.querySelectorAll<HTMLElement>('[data-status]')) {
+      const hours = el.closest<HTMLElement>('[data-item]')?.dataset.hours ?? '';
+      const text = openStatus(hours, now.day, now.minutes);
+      el.textContent = text;
+      el.hidden = !text;
+      el.classList.toggle('is-open', text.startsWith('Open'));
+    }
+  }
+  showStatus();
+  setInterval(showStatus, 60_000);
 
   function apply() {
     if (!form) return;

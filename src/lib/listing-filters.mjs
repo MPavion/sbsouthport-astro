@@ -34,9 +34,12 @@ export function compactDay(value) {
  */
 export function unsureDays(hours) {
   if (!hours) return [];
+  // "12:00 AM - 12:00 AM" is another importer's filler, found on plumbers, photographers and web
+  // designers as often as on cash machines, so it never counts as real hours.
+  const filler = DAYS.filter((d) => /^12:00\s*AM\s*[-–]\s*12:00\s*AM$/i.test(String(hours[d] ?? '').trim()));
   const allDay = DAYS.filter((d) => /24 hours/i.test(String(hours[d] ?? '')));
-  const timed = DAYS.filter((d) => { const c = compactDay(hours[d]); return c && c !== '0-1440'; });
-  return allDay.length && timed.length ? allDay : [];
+  const timed = DAYS.filter((d) => { const c = compactDay(hours[d]); return c && c !== '0-1440' && !filler.includes(d); });
+  return [...new Set([...filler, ...(allDay.length && timed.length ? allDay : [])])];
 }
 
 /** Seven compact days, Monday first, joined with "|". Empty string when no hours at all. Unsure days count as unknown. */
@@ -103,4 +106,44 @@ export function areaFor(listing, areas, maxKm = 3) {
     }
   }
   return best;
+}
+
+/** "9am", "5:30pm", "midnight". */
+export function clock(minutes) {
+  const m = ((minutes % 1440) + 1440) % 1440;
+  if (m === 0) return 'midnight';
+  if (m === 720) return 'noon';
+  const h = Math.floor(m / 60), mm = m % 60;
+  return `${h % 12 || 12}${mm ? `:${String(mm).padStart(2, '0')}` : ''}${h < 12 ? 'am' : 'pm'}`;
+}
+
+const SHORT = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+
+/**
+ * A short open/closed line for a listing card, e.g. "Open until 5:30pm", "Closed, opens 9am",
+ * "Closed, opens Mon 9am", "Closed now". Empty string when today's hours aren't known (so nothing is claimed).
+ */
+export function openStatus(compact, day, minutes) {
+  if (!compact) return '';
+  const days = compact.split('|');
+  const range = (s) => (s ? s.split('-').map(Number) : null);
+  if (isOpenAt(compact, day, minutes)) {
+    const t = range(days[day]);
+    const inToday = t && (t[1] > t[0] ? minutes >= t[0] && minutes < t[1] : minutes >= t[0]);
+    const [a, b] = inToday ? t : range(days[(day + 6) % 7]);
+    if ((a === 0 && b === 1440) || a === b) return 'Open 24 hours';
+    return `Open until ${clock(b)}`;
+  }
+  // Closed: unknown today means we say nothing.
+  if (!days[day]) return '';
+  const t = range(days[day]);
+  if (t && minutes < t[0]) return `Closed, opens ${clock(t[0])}`;
+  for (let i = 1; i <= 7; i++) {
+    const d = (day + i) % 7;
+    if (days[d] === undefined) continue;
+    const r = range(days[d]);
+    if (r) return `Closed, opens ${i === 1 ? 'tomorrow' : SHORT[d]} ${clock(r[0])}`;
+    if (!days[d]) return 'Closed now';
+  }
+  return 'Closed now';
 }
