@@ -37,12 +37,31 @@ export function normaliseName(name) {
     .replace(/\b(limited|ltd|llp|plc|cic|the|uk)\b/g, '').replace(/[^a-z0-9]/g, '');
 }
 
-const JUNK_EMAIL = /(example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|@sentry|\.(png|jpe?g|gif|webp|svg|css|js)$|^(noreply|no-reply|donotreply)@)/i;
+const JUNK_EMAIL = /(example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|yoursite|mysite\.com|email\.com|@sentry|\.(png|jpe?g|gif|webp|svg|css|js)$|^[0-9a-f]{16,}@)/i;
+// Mailboxes never worth emailing (from Martin's Leads): no-reply, data protection, jobs, placeholders.
+const NEVER_BOX = /^(noreply|no-reply|donotreply|do-not-reply|postmaster|abuse|webmaster|hostmaster|privacy|gdpr|dpo|dataprotection|jobs|careers|recruitment|vacancies|complaints|unsubscribe|example|test|user|name|email|youremail|your\.name|yourname)@/i;
+
+/** Cloudflare "email protection" hides addresses as hex (data-cfemail="..." or /cdn-cgi/l/email-protection#...). */
+export function decodeCfEmail(hex) {
+  if (!/^[0-9a-f]+$/i.test(hex) || hex.length < 4) return null;
+  const key = parseInt(hex.slice(0, 2), 16);
+  let out = '';
+  for (let i = 2; i < hex.length; i += 2) out += String.fromCharCode(parseInt(hex.slice(i, i + 2), 16) ^ key);
+  return out;
+}
 const EMAIL_RE = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}/gi;
 
 /** Emails on a page: mailto links first, then any visible addresses (incl. simple "[at]" obfuscation). */
 export function emailsFromHtml(html) {
   const out = new Set();
+  for (const m of html.matchAll(/(?:data-cfemail=["']|email-protection#)([0-9a-f]{4,})/gi)) {
+    const v = decodeCfEmail(m[1])?.toLowerCase();
+    if (v && /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}$/.test(v)) out.add(v);
+  }
+  // schema.org data in <script type="application/ld+json"> (removed with the other scripts below)
+  for (const m of html.matchAll(/<script[^>]+ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    for (const e of m[1].matchAll(/"email"\s*:\s*"(?:mailto:)?([^"\s]+@[^"\s]+)"/gi)) out.add(e[1].toLowerCase());
+  }
   for (const m of html.matchAll(/href=["']mailto:([^"'?#]+)/gi)) {
     let v = m[1];
     try { v = decodeURIComponent(v); } catch {}
@@ -50,10 +69,10 @@ export function emailsFromHtml(html) {
     if (/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,24}$/.test(v)) out.add(v); // skips "mailto:" with no or broken address
   }
   const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/\s*(\[at\]|\(at\)|\sat\s)\s*/gi, (m) => (/at/i.test(m) && /[\[(]/.test(m) ? '@' : m))
-    .replace(/\s*(\[dot\]|\(dot\))\s*/gi, '.');
+    .replace(/\s*(\[at\]|\(at\)|\{at\}|\sat\s)\s*/gi, (m) => (/at/i.test(m) && /[\[({]/.test(m) ? '@' : m))
+    .replace(/\s*(\[dot\]|\(dot\)|\{dot\})\s*/gi, '.');
   for (const m of text.matchAll(EMAIL_RE)) out.add(m[0].toLowerCase().replace(/\.$/, ''));
-  return [...out].filter((e) => !JUNK_EMAIL.test(e) && e.length < 80);
+  return [...out].filter((e) => !JUNK_EMAIL.test(e) && !NEVER_BOX.test(e) && e.length < 80);
 }
 
 /** Pick the best address: same domain as the website first, then a role address (info@, hello@...), then any. */
@@ -88,13 +107,22 @@ export function contactLinks(html, base) {
   const out = new Set();
   for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
     const label = (m[1] + ' ' + m[2].replace(/<[^>]+>/g, '')).toLowerCase();
-    if (!/contact|get in touch|about|find us|enquir/.test(label)) continue;
+    if (!/contact|get[ -]?in[ -]?touch|about|find[ -]us|enquir|team|our people|location/.test(label)) continue;
     try {
       const u = new URL(m[1], base);
       if (hostOf(u.href) === hostOf(base) && /^https?:$/.test(u.protocol)) out.add(u.href.split('#')[0]);
     } catch {}
   }
-  return [...out].slice(0, 3);
+  // contact pages first
+  return [...out].sort((a, b) => Number(!/contact|touch|enquir/i.test(a)) - Number(!/contact|touch|enquir/i.test(b))).slice(0, 4);
+}
+
+/** Usual contact page addresses, tried when the home page links to none (from Martin's Leads). */
+export function likelyContactPages(base) {
+  try {
+    const root = new URL(base).origin;
+    return ['/contact', '/contact-us', '/about', '/about-us'].map((p) => root + p);
+  } catch { return []; }
 }
 
 /** Same-site privacy, terms and legal pages: a fallback place to find an email address. */

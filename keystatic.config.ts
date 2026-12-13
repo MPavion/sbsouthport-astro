@@ -157,6 +157,18 @@ export default config({
           defaultValue: false,
         }),
         companyNumber: fields.text({ label: 'Companies House number' }),
+        claimVerifiedBy: fields.select({
+          label: 'Claim checked by',
+          description: 'How we know the person who claimed it is from the business. Set automatically when they confirm an emailed code; choose "Checked by hand" if you checked them yourself (phone call, document or Companies House) before ticking Claimed.',
+          options: [
+            { label: 'Not claimed yet', value: '' },
+            { label: 'Code sent to the listing email', value: 'listing-email' },
+            { label: 'Code sent to an email at their website', value: 'domain-email' },
+            { label: 'Checked by hand', value: 'manual' },
+          ],
+          defaultValue: '',
+        }),
+        claimedAt: fields.date({ label: 'Claimed on' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
         featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
         source: fields.select({

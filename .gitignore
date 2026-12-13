@@ -6,5 +6,6 @@ dist/
 .DS_Store
 public/images/imported/
 registers-summary.md
+src/data/claim-index.json
 food-hygiene-review.md
 food-hygiene-new-listings.md

@@ -111,3 +111,13 @@ test('ignores empty or broken mailto links', () => {
   assert.deepEqual(emailsFromHtml('<a href="mailto:">Email</a><a href="mailto:%E0%A4%A">x</a><a href="mailto:info">y</a>'), []);
   assert.equal(bestEmail(['info'], 'https://acme.co.uk'), 'info'); // never throws
 });
+
+test('finds Cloudflare-hidden, schema.org and {at} emails, skips jobs@ and privacy@', async () => {
+  const { decodeCfEmail, likelyContactPages } = await import('../scripts/lib/enrich-core.mjs');
+  assert.equal(decodeCfEmail('2a43444c456a4b49474f044945045f41'), 'info@acme.co.uk');
+  const e = emailsFromHtml(`<a href="/cdn-cgi/l/email-protection#2a43444c456a4b49474f044945045f41">[email&#160;protected]</a>
+    <script type="application/ld+json">{"email":"mailto:Hello@Shop.co.uk"}</script> jobs@shop.co.uk privacy@shop.co.uk bob {at} shop {dot} co {dot} uk`);
+  assert.deepEqual(e.sort(), ['bob@shop.co.uk', 'hello@shop.co.uk', 'info@acme.co.uk']);
+  assert.deepEqual(likelyContactPages('https://a.co.uk/home'), ['https://a.co.uk/contact', 'https://a.co.uk/contact-us', 'https://a.co.uk/about', 'https://a.co.uk/about-us']);
+  assert.deepEqual(contactLinks(`<a href="/about">About</a><a href="/contact-us">Get in touch</a>`, 'https://a.co.uk/'), ['https://a.co.uk/contact-us', 'https://a.co.uk/about']);
+});

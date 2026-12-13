@@ -1,8 +1,10 @@
 import type { APIRoute } from 'astro';
+import index from '../../data/claim-index.json';
+import { officerMatch } from '../../../scripts/lib/claim.mjs';
 
 export const prerender = false;
 
-const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'reviews', 'publish_consent', 'publish_text', 'photo_consent', 'photo_text'];
+const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'reviews', 'publish_consent', 'publish_text', 'photo_consent', 'photo_text', 'claim_id', 'listing_slug'];
 
 // Receives the Add / Claim / Contact forms and forwards them as JSON to
 // LEAD_WEBHOOK_URL (for example an n8n webhook that emails you and logs to a sheet).
@@ -28,6 +30,27 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   if (lead.marketing_consent !== 'yes') lead.marketing_text = '';
 
   const env = (locals as any).runtime?.env ?? {};
+  // Claims: was the claimant checked by an emailed code (/api/claim/)? If not, give a hint for a check by hand.
+  if (lead.kind === 'claim') {
+    const kv = env.CLAIMS ?? env.MESSAGE_LIMITS;
+    const ok = lead.claim_id && kv ? await kv.get(`claim:ok:${lead.claim_id}`) : null;
+    const l = (index as Record<string, { n: string; o: string; p: string }>)[lead.listing_slug];
+    if (ok) {
+      const v = JSON.parse(ok);
+      lead.claim_status = 'verified';
+      lead.claim_method = v.method;
+      lead.claim_verified_email = v.email;
+      lead.listing_slug = v.slug;
+    } else {
+      lead.claim_status = 'not verified: check by hand before changing the listing';
+      const director = l ? officerMatch(lead.name, l.o) : null;
+      lead.claim_checks = [
+        director ? `Name matches Companies House officer ${director} (a hint, not proof)` : l?.o ? `Name does not match the Companies House officers (${l.o})` : '',
+        l?.p ? `Call the number on the listing (${l.p}) and ask for ${lead.name || 'the claimant'}` : '',
+        'Or ask for a document showing the business name and address (bill, rates letter, licence)',
+      ].filter(Boolean).join(' | ');
+    }
+  }
   const hook = env.LEAD_WEBHOOK_URL ?? import.meta.env.LEAD_WEBHOOK_URL;
   if (hook) {
     const res = await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) });

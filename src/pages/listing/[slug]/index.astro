@@ -93,6 +93,9 @@ const jsonld = {
         </div>
       </div>
       <aside class="card">
+        {d.claimed
+          ? <p class="claimed-note" data-pagefind-ignore>✓ Claimed by the business</p>
+          : <a class="btn claim-btn" href={`/claim/${listing.id}/`} data-pagefind-ignore>Claim this listing</a>}
         <dl class="info">
           {address && <><dt>Address</dt><dd>{address}</dd></>}
           {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
@@ -137,3 +140,8 @@ const jsonld = {
     </Fragment>
   )}
 </Base>
+
+<style>
+  .claim-btn { display: block; text-align: center; margin-bottom: 14px; }
+  .claimed-note { margin: 0 0 12px; color: var(--teal-dark); font-weight: 600; font-size: .9rem; }
+</style>
