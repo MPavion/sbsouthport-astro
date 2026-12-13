@@ -1,0 +1,115 @@
+---
+/**
+ * Google Analytics 4 with a cookie choice (UK GDPR / PECR).
+ * Nothing loads and no cookie is set until the visitor says yes. The choice is kept
+ * in localStorage; any link with data-cookie-settings reopens the notice.
+ * Only runs on the live domain, so previews and local builds are not counted.
+ */
+interface Props {
+  /** GA4 measurement ID, e.g. G-XXXXXXXXXX. Empty turns analytics off. */
+  id?: string;
+  /** Live hostname, e.g. example.com (www. also matches). */
+  domain: string;
+  /** Notice text, before the privacy link. */
+  text: string;
+  privacyHref?: string;
+  accept?: string;
+  decline?: string;
+}
+const { id = '', domain, text, privacyHref = '/privacy/', accept = "That's fine", decline = 'No thanks' } = Astro.props;
+const host = domain.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/.*$/, '');
+---
+{id && (
+  <>
+    <div class="ga-notice" id="ga-notice" role="region" aria-label="Cookie choice" hidden>
+      <p>{text}{' '}<a href={privacyHref}>Privacy notice</a></p>
+      <div class="ga-buttons">
+        <button type="button" data-ga-choice="granted">{accept}</button>
+        <button type="button" data-ga-choice="denied" class="ga-quiet">{decline}</button>
+      </div>
+    </div>
+    <script is:inline define:vars={{ gaId: id, gaHost: host }}>
+      (function () {
+        var KEY = 'ga-consent';
+        var h = location.hostname.replace(/^www\./, '');
+        if (h !== gaHost) return;
+        function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+        function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+        var loaded = false;
+        function load() {
+          if (loaded) return;
+          loaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+          gtag('js', new Date());
+          gtag('config', gaId);
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+          document.head.appendChild(s);
+        }
+        function clearCookies() {
+          document.cookie.split(';').forEach(function (c) {
+            var n = c.split('=')[0].trim();
+            if (n.indexOf('_ga') !== 0) return;
+            [location.hostname, '.' + h, h].forEach(function (d) {
+              document.cookie = n + '=; Max-Age=0; path=/; domain=' + d;
+            });
+            document.cookie = n + '=; Max-Age=0; path=/';
+          });
+        }
+        function notice(show) {
+          var el = document.getElementById('ga-notice');
+          if (el) el.hidden = !show;
+        }
+        if (get() === 'granted') load();
+        document.addEventListener('DOMContentLoaded', function () {
+          if (!get()) notice(true);
+        });
+        document.addEventListener('click', function (e) {
+          var t = e.target && e.target.closest ? e.target : null;
+          if (!t) return;
+          var b = t.closest('[data-ga-choice]');
+          if (b) {
+            var v = b.getAttribute('data-ga-choice');
+            set(v);
+            notice(false);
+            if (v === 'granted') load();
+            else if (loaded) { gtag('consent', 'update', { analytics_storage: 'denied' }); clearCookies(); }
+            else clearCookies();
+            return;
+          }
+          if (t.closest('[data-cookie-settings]')) { e.preventDefault(); notice(true); }
+        });
+      })();
+    </script>
+  </>
+)}
+
+<style>
+  .ga-notice {
+    position: fixed; left: clamp(0.75rem, 3vw, 2rem); bottom: clamp(0.75rem, 3vw, 2rem); z-index: 60;
+    max-width: min(26rem, calc(100vw - 1.5rem));
+    padding: 1rem 1.1rem; border-radius: 12px;
+    background: var(--ga-bg, var(--surface, var(--card, #fff)));
+    color: var(--ga-text, var(--text, var(--ink, #1b1b1b)));
+    border: 1px solid var(--ga-border, var(--border, var(--line, rgba(0, 0, 0, 0.15))));
+    box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.45);
+    font-size: 0.9rem; line-height: 1.45;
+  }
+  .ga-notice[hidden] { display: none; }
+  @media (max-width: 600px) { .ga-notice { bottom: 5rem; } }
+  .ga-notice p { margin: 0 0 0.75rem; }
+  .ga-notice a { color: inherit; text-decoration: underline; }
+  .ga-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .ga-buttons button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    padding: 0.5rem 1rem; border-radius: 999px;
+    border: 1px solid currentColor;
+    background: var(--ga-text, var(--text, var(--ink, #1b1b1b)));
+    color: var(--ga-bg, var(--surface, var(--card, #fff)));
+  }
+  .ga-buttons .ga-quiet { background: transparent; color: inherit; }
+  .ga-buttons button:focus-visible { outline: 2px solid var(--accent, var(--teal, #1572a1)); outline-offset: 2px; }
+</style>

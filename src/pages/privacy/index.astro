@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 const host = new URL(site.siteUrl).host;
 const contact = operator.email ? `email ${operator.email} or use our contact page` : 'use our contact page';
 // Change this date whenever the policy changes.
-const updated = '12 December 2026';
+const updated = '13 December 2026';
 ---
 <Base title="Privacy policy" description={`How ${site.siteName} collects, uses and protects personal data, including business listings, messages and forms, and how to ask us to change or remove it.`}>
   <div class="wrap prose">
@@ -41,15 +41,17 @@ const updated = '12 December 2026';
     <h2>Town news</h2>
     <p>Our news pages show headlines from other local news websites, linking to the story on the publisher's own site. Where a publisher supplies a picture in its news feed, the picture is loaded straight from the publisher's servers, so your browser connects to that publisher (which can see your IP address, as with any website). We ask browsers not to send them the page you came from. When you follow a headline you are on the publisher's site, under its own privacy policy.</p>
 
-    <h2>Cookies and analytics</h2>
-    <p>The public site does not use advertising or tracking cookies, so we don't show a cookie banner. Cloudflare, which hosts the site, may set a strictly necessary security cookie to tell people from bots. The site admin area, used only by us, uses a sign-in cookie.</p>
-    <p>We use Cloudflare Web Analytics to count visits and see which pages are popular. It does not use cookies or build a profile of you; it records things like the page, the referring site, and the browser and country, without identifying you.</p>
+    <h2 id="cookies">Cookies and analytics</h2>
+    <p>We use Google Analytics to see how many people visit, which pages they read and how they found us. It sets cookies (their names start with <code>_ga</code>), so it only loads if you pick "That's fine" on the cookie notice. If you pick "No thanks", or ignore the notice, it doesn't load at all. You can change your mind whenever you like with the <a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a> link at the bottom of every page.</p>
+    <p>Google Analytics records the pages you view, your rough location (town or region), your device and browser, and the site that sent you here. It doesn't keep your IP address. Google's advertising features are switched off, so none of this is used to show you ads. The detailed records are deleted after two months. Our lawful basis is your consent.</p>
+    <p>We also use Cloudflare Web Analytics, which counts visits without cookies and without identifying you. Cloudflare, which hosts the site, may set a strictly necessary security cookie to tell people from bots. The site admin area, used only by us, uses a sign-in cookie.</p>
     <p>Maps use map tiles from OpenStreetMap and a map script from unpkg.com, so your browser connects to those services when you view a map.</p>
 
     <h2>Who we share data with</h2>
     <p>We don't sell personal data. We use these services to run the site, each under its own data protection terms:</p>
     <ul>
       <li><strong>Cloudflare</strong> hosts the site and handles form submissions.</li>
+      <li><strong>Google</strong> runs Google Analytics, if you agree to it.</li>
       <li><strong>GitHub</strong> stores the site's content, including listings and events waiting for approval (but not the name or email of the person who sent them).</li>
       <li>Our <strong>form handling and email tools</strong> receive form submissions, store them and send our emails. Messages to businesses are sent through <strong>Resend</strong>.</li>
       <li>Email checking services may be used to check that a business email address works.</li>
