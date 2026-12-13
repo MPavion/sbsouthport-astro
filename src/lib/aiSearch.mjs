@@ -9,7 +9,7 @@ export const AI_DEFAULTS = {
   model: '@cf/meta/llama-3.1-8b-instruct-fp8-fast',
   embeddingModel: '@cf/baai/bge-base-en-v1.5',
   // How close (0 to 1) a trade must be to a category name to count as a match.
-  minSimilarity: 0.78,
+  minSimilarity: 0.8, // 0.78 let "aerial installer" match "Aerial photographer"
   // Ask the AI only when the normal search finds fewer results than this.
   minResults: 3,
   maxSuggestions: 6,
@@ -36,7 +36,7 @@ export function normaliseQuery(raw) {
 }
 
 // Bump when the prompt changes, so cached answers from the old prompt are not reused.
-export const PROMPT_VERSION = 3;
+export const PROMPT_VERSION = 4;
 
 export function buildMessages(query, town) {
   return [
