@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/stephen-waterhouse-0b105129/",
   "youtube": "https://www.youtube.com/channel/UC0GQwzwd6gENYCn9rlHBD8w",
   "hours": {
     "Monday": "07:30 AM - 04:15 PM",
@@ -36,7 +36,7 @@
   "importedPhoto": "lattimer.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.lattimer.com/about",
+  "contactFormUrl": "https://www.lattimer.com/contact",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "contactName": "Richard Lewis",
@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Richard Lewis, David Anthony Poole, Stephen Anthony Waterhouse",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

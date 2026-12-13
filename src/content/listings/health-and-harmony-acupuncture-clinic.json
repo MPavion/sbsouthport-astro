@@ -11,7 +11,7 @@
   "lat": "53.6614188",
   "lng": "-2.9655738",
   "phone": "",
-  "email": "",
+  "email": "enquiries@healthandharmonyacupuncture.co.uk",
   "website": "https://healthandharmony.uk/",
   "facebook": "https://www.facebook.com/HealthAndHarmonyAcupunctureClinicSouthport/",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "mobile": "07837 030399",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

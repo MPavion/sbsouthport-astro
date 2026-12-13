@@ -11,7 +11,7 @@
   "lat": "53.6469437",
   "lng": "-2.985457",
   "phone": "+44 1704 512963",
-  "email": "",
+  "email": "acny@churchofengland.org",
   "website": "https://achurchnearyou.com/church/15256/",
   "facebook": "https://www.facebook.com/thechurchofengland",
   "instagram": "https://www.instagram.com/thechurchofengland",
@@ -39,5 +39,10 @@
   "contactFormUrl": "https://www.achurchnearyou.com/church/15256/get-in-touch/",
   "mobile": "07702 083495",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

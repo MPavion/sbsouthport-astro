@@ -36,9 +36,12 @@
   "importedPhoto": "emmas-therapy-services.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.emmatherapyservices.co.uk/about-5",
+  "contactFormUrl": "https://www.emmatherapyservices.co.uk/contact-5",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

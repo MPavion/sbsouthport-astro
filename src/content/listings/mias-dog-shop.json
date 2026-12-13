@@ -36,11 +36,14 @@
   "importedPhoto": "mias-dog-shop.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.miasdogshop.com/",
+  "contactFormUrl": "https://www.miasdogshop.com/contact-us",
   "contactName": "Dominique Fuentes",
   "contactRole": "director",
   "contactSource": "companies-house",
   "officers": "Dominique Fuentes",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

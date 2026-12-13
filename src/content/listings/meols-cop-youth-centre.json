@@ -11,7 +11,7 @@
   "lat": "53.6386066",
   "lng": "-2.9732059",
   "phone": "+44 1704 380149",
-  "email": "",
+  "email": "ycp@live.co.uk",
   "website": "http://www.the-ycp.co.uk/",
   "facebook": "https://www.facebook.com/ycp.cic",
   "instagram": "http://www.instagram.com/ycpcic",
@@ -40,5 +40,10 @@
   "mobile": "07855 296759",
   "extraPhones": "07759 532963, 07772 957883",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

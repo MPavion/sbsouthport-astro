@@ -11,7 +11,7 @@
   "lat": "53.6295266",
   "lng": "-2.9888036",
   "phone": "",
-  "email": "",
+  "email": "howen@bidfresh.co.uk",
   "website": "http://www.bidfresh.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -41,5 +41,10 @@
   "contactSource": "companies-house",
   "officers": "Stephen David Bender, Alison Brogan, David Edward Cleasby, Andrew James Farnworth",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "643994692",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

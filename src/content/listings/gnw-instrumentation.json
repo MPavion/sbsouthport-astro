@@ -11,7 +11,7 @@
   "lat": "53.6378701",
   "lng": "-3.0003553",
   "phone": "+44 1704 536010",
-  "email": "",
+  "email": "info@gnw.co.uk",
   "website": "http://www.gnw.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -36,11 +36,16 @@
   "importedPhoto": "gnw-instrumentation.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.gnw.co.uk/about/",
+  "contactFormUrl": "https://www.gnw.co.uk/contact/",
   "contactName": "Russell Stuart Edwards",
   "contactRole": "director",
   "contactSource": "companies-house",
   "officers": "Russell Stuart Edwards",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

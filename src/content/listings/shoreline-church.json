@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Simon Peter Cunningham, Daniel Latevi Adesina Kobina Tuakli, Ann Victoria Woodley",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

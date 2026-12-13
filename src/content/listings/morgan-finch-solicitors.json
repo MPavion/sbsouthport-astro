@@ -36,7 +36,7 @@
   "importedPhoto": "morgan-finch-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.morganfinchsolicitors.co.uk/about-us",
+  "contactFormUrl": "https://www.morganfinchsolicitors.co.uk/contact",
   "extraPhones": "01704 504361, 01704 265161",
   "emailSource": "website",
   "emailStatus": "domain-ok",
@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "Claudia Sofia Kaya",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

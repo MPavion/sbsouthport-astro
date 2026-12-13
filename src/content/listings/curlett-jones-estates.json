@@ -36,7 +36,7 @@
   "importedPhoto": "curlett-jones-estates.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://curlettjones.co.uk/about-us/",
+  "contactFormUrl": "https://curlettjones.co.uk/contact/",
   "newsFeedUrl": "https://curlettjones.co.uk/feed/",
   "latestNews": [
     {
@@ -63,5 +63,8 @@
   "emailStatus": "domain-ok",
   "officers": "Peter Curlett, Alan Robert Jones",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

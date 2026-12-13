@@ -11,7 +11,7 @@
   "lat": "53.6310134",
   "lng": "-3.0240486",
   "phone": "+44 7860 902061",
-  "email": "",
+  "email": "grosvenorjazz.mcnair@gmail.com",
   "website": "https://grosvenorjazz.weebly.com/",
   "facebook": "https://www.facebook.com/TheLucaBrasiGroup/",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "mobile": "07817 540133",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

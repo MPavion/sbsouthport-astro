@@ -36,10 +36,13 @@
   "importedPhoto": "birchall-blackburn-law.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.birchallblackburn.co.uk/about-us/",
+  "contactFormUrl": "https://www.birchallblackburn.co.uk/contact-us/",
   "extraPhones": "01612 385634",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "155931747",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

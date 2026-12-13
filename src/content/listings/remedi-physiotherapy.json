@@ -36,11 +36,15 @@
   "importedPhoto": "remedi-physiotherapy.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://remediphysiotherapysouthport.co.uk/about-physiotherapy-southport/",
+  "contactFormUrl": "https://remediphysiotherapysouthport.co.uk/contact/",
   "newsFeedUrl": "https://remediphysiotherapysouthport.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "mobile": "07894 294360",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

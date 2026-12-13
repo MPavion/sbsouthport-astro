@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/michael-gray-18648138/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -39,5 +39,11 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Peter Rigby",
+  "contactRole": "managing director",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6636443",
   "lng": "-2.9545037",
   "phone": "+44 7899 964242",
-  "email": "",
+  "email": "info@guppygraphics.co.uk",
   "website": "http://www.guppygraphics.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -36,7 +36,12 @@
   "importedPhoto": "guppy-graphics.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://guppygraphics.co.uk/about-guppy/",
+  "contactFormUrl": "https://guppygraphics.co.uk/contact-2/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

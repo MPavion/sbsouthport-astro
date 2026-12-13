@@ -11,7 +11,7 @@
   "lat": "53.6495792",
   "lng": "-2.9870833",
   "phone": "+44 1704 500128",
-  "email": "",
+  "email": "webshop.cs@generaltraffic.co.uk",
   "website": "http://www.generaltraffic.co.uk/",
   "facebook": "https://www.facebook.com/GeneralTraffic/",
   "instagram": "",
@@ -39,5 +39,10 @@
   "contactFormUrl": "https://www.generaltraffic.co.uk/contact",
   "extraPhones": "03300 500700",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "389730209",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

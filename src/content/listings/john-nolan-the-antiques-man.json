@@ -36,11 +36,14 @@
   "importedPhoto": "john-nolan-the-antiques-man.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.theantiquesman.com/about-us/",
+  "contactFormUrl": "https://www.theantiquesman.com/contact/",
   "newsFeedUrl": "https://www.theantiquesman.com/feed/",
   "latestNews": [],
   "mobile": "07714 322252",
   "extraPhones": "01704 538329",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

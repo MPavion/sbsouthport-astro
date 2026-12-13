@@ -58,5 +58,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "152638900",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

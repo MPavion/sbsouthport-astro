@@ -36,7 +36,7 @@
   "importedPhoto": "dickinson-parker-hill-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.dphlaw.co.uk/",
+  "contactFormUrl": "https://www.dphlaw.co.uk/contact-us/",
   "contactName": "Professional Negligence",
   "contactRole": "director",
   "contactSource": "website",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

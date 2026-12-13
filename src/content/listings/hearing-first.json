@@ -39,25 +39,28 @@
   "newsFeedUrl": "https://www.hearingfirst.co.uk/feed/",
   "latestNews": [
     {
-      "title": "Rexton Reach B-Li BTE Hearing Aids",
-      "url": "https://www.hearingfirst.co.uk/rexton-reach-b-li-bte-hearing-aids/",
-      "date": "2026-05-13"
+      "title": "Cl-ear Ear Relief Drops for Softer Ear Wax",
+      "url": "https://www.hearingfirst.co.uk/cl-ear-ear-relief-drops/",
+      "date": "2026-12-13"
     },
     {
-      "title": "Rexton inoX CIC Hearing Aids",
-      "url": "https://www.hearingfirst.co.uk/rexton-inox-cic-hearing-aids/",
-      "date": "2026-05-12"
+      "title": "Earol Spray for Ear Wax: How to Use It Safely",
+      "url": "https://www.hearingfirst.co.uk/earol-spray-for-ear-wax/",
+      "date": "2026-12-12"
     },
     {
-      "title": "Rexton Reach R-Li Hearing Aids",
-      "url": "https://www.hearingfirst.co.uk/rexton-reach-r-li-hearing-aids/",
-      "date": "2026-05-12"
+      "title": "Using Sodium Bicarbonate Drops for Ears Safely",
+      "url": "https://www.hearingfirst.co.uk/sodium-bicarbonate-drops-for-ears/",
+      "date": "2026-12-11"
     }
   ],
   "contactName": "Mary Levy",
   "contactRole": "director",
   "contactSource": "website",
-  "extraPhones": "020 3397 9787",
+  "extraPhones": "020 3397 9787, 08001 337987",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

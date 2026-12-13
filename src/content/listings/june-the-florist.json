@@ -36,10 +36,13 @@
   "importedPhoto": "june-the-florist.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.junetheflorist.co.uk/",
+  "contactFormUrl": "https://www.junetheflorist.co.uk/contact-us/",
   "newsFeedUrl": "https://www.junetheflorist.co.uk/feed/",
   "latestNews": [],
   "mobile": "07789 541000",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

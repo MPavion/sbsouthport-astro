@@ -36,9 +36,12 @@
   "importedPhoto": "legal-cost-assistance.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.lcacosts.co.uk/about-us/",
+  "contactFormUrl": "https://www.lcacosts.co.uk/contact-us/",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

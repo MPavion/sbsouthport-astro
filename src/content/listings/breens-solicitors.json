@@ -42,10 +42,13 @@
   "contactName": "Carol Anne Bragg",
   "contactRole": "director",
   "contactSource": "companies-house",
-  "extraPhones": "01519 286544, 01695 317848",
+  "extraPhones": "01519 286544, 01695 317848, 01704 547799",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "officers": "Carol Anne Bragg, John Stephen Breen, Helen Elizabeth Hornby, Deborah Ridehalgh",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "164270964",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

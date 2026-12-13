@@ -11,7 +11,7 @@
   "lat": "53.6518866",
   "lng": "-2.9848052",
   "phone": "+44 1704 537117",
-  "email": "bloomcarecustomercare@connect.studio",
+  "email": "feedback@bloomcare.co.uk",
   "website": "https://bloomcare.co.uk/our-homes/abbotsbury",
   "facebook": "https://www.facebook.com/bloomcarehomes",
   "instagram": "",
@@ -36,10 +36,13 @@
   "importedPhoto": "abbotsbury-care-centre.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.bloomcare.co.uk/our-homes/abbotsbury-care-home",
+  "contactFormUrl": "https://www.bloomcare.co.uk/contact",
   "extraPhones": "03301 755801",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6403864",
   "lng": "-2.9699117",
   "phone": "+44 1704 514700",
-  "email": "u002f@mkm.buildingsupplies",
+  "email": "hello@mkm.com",
   "website": "https://mkm.com/category/kitchens",
   "facebook": "https://www.facebook.com/MKMBS/",
   "instagram": "https://www.instagram.com/mkm.buildingsupplies/",
@@ -38,7 +38,11 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://mkm.com/kitchens/kitchens-enquiry",
   "emailSource": "website",
-  "emailStatus": "invalid",
+  "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01482 387300, 01482 387283",
+  "vatNumber": "721453461",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

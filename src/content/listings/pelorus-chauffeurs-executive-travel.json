@@ -36,7 +36,7 @@
   "importedPhoto": "pelorus-chauffeurs-executive-travel.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://peloruschauffeurs.com/about-us/",
+  "contactFormUrl": "https://peloruschauffeurs.com/contact/",
   "newsFeedUrl": "https://peloruschauffeurs.com/feed/",
   "latestNews": [
     {
@@ -63,5 +63,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "428034805",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

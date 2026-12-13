@@ -11,7 +11,7 @@
   "lat": "53.6479845",
   "lng": "-3.0030565",
   "phone": "+44 1704 535708",
-  "email": "",
+  "email": "maxonline@maxspielmann.com",
   "website": "https://maxphoto.co.uk/photo-store-locator/Southport-London-St",
   "facebook": "https://www.facebook.com/MaxSpielmannPhoto",
   "instagram": "https://www.instagram.com/max_spielmann_photo/",
@@ -39,5 +39,10 @@
   "contactFormUrl": "https://www.maxphoto.co.uk/contact-us",
   "extraPhones": "01616 723124, 03316 302262",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "217915261",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

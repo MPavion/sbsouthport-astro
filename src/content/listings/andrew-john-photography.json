@@ -36,7 +36,7 @@
   "importedPhoto": "andrew-john-photography.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.andrewjohnphoto.com/about-us/",
+  "contactFormUrl": "https://www.andrewjohnphoto.com/contact-us/",
   "newsFeedUrl": "https://www.andrewjohnphoto.com/feed/",
   "latestNews": [
     {
@@ -51,5 +51,8 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

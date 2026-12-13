@@ -11,7 +11,7 @@
   "lat": "53.6020097",
   "lng": "-3.0380162",
   "phone": "+44 1704 575478",
-  "email": "",
+  "email": "ainsdale@rbhealth.co.uk",
   "website": "http://www.fishlockpharmacy.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "extraPhones": "01257 451251",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -36,11 +36,14 @@
   "importedPhoto": "shuttershots.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://shuttershots.co.uk/about/",
+  "contactFormUrl": "https://shuttershots.co.uk/contact/",
   "newsFeedUrl": "https://shuttershots.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

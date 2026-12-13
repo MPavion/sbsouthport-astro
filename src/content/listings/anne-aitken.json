@@ -11,7 +11,7 @@
   "lat": "53.6372136",
   "lng": "-3.017211",
   "phone": "+44 1704 568487",
-  "email": "",
+  "email": "anne.aitken@tiscali.co.uk",
   "website": "http://www.anneaitkencounselling.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "mobile": "07800 553054",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

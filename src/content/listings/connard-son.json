@@ -36,11 +36,14 @@
   "importedPhoto": "connard-son.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://connards.co.uk/about-us/",
+  "contactFormUrl": "https://connards.co.uk/contact/",
   "newsFeedUrl": "https://connards.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

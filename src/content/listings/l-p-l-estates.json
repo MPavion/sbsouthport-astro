@@ -11,7 +11,7 @@
   "lat": "53.634698",
   "lng": "-3.0149509",
   "phone": "+44 1704 320041",
-  "email": "webmaster@brightlogic.co.uk",
+  "email": "help@lplestates.rentals",
   "website": "https://lpl.ltd/",
   "facebook": "https://www.facebook.com/localpropertylettings",
   "instagram": "https://www.instagram.com/lplestates/",
@@ -42,5 +42,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

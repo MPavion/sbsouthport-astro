@@ -11,7 +11,7 @@
   "lat": "53.648316",
   "lng": "-3.0063618",
   "phone": "+44 1704 536283",
-  "email": "",
+  "email": "info@duneradio.co.uk",
   "website": "http://www.duneradio.co.uk/",
   "facebook": "https://www.facebook.com/duneradioofficial",
   "instagram": "",
@@ -41,5 +41,11 @@
   "contactRole": "director",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "020 7981 3040, 03337 723962",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

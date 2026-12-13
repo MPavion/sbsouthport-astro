@@ -35,7 +35,7 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "3dg-design.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "ok",
+  "websiteStatus": "unreachable",
   "contactFormUrl": "https://www.3dgdesign.co.uk/about-3dg-design-architects-2/",
   "newsFeedUrl": "https://www.3dgdesign.co.uk/feed/",
   "latestNews": [],
@@ -43,5 +43,5 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13"
 }

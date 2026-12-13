@@ -11,7 +11,7 @@
   "lat": "53.6493281",
   "lng": "-2.999003",
   "phone": "+44 1704 333088",
-  "email": "rachel.atherton@napthens.co.uk",
+  "email": "info@napthens.co.uk",
   "website": "http://www.napthens.co.uk/",
   "facebook": "https://www.facebook.com/NapthensLLP/",
   "instagram": "https://www.instagram.com/napthensllp/",
@@ -36,7 +36,7 @@
   "importedPhoto": "napthens-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.napthens.co.uk/news/robert-pattinson-james-bond-commercial-contracts/",
+  "contactFormUrl": "https://www.napthens.co.uk/contact-us/",
   "newsFeedUrl": "https://www.napthens.co.uk/feed/",
   "latestNews": [
     {
@@ -58,9 +58,12 @@
   "contactName": "Rachel Atherton",
   "contactRole": "director",
   "contactSource": "website",
-  "extraPhones": "03453 074044, 01772 904252",
+  "extraPhones": "03453 074044, 01772 904252, 01539 767006",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

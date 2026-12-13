@@ -11,12 +11,12 @@
   "lat": "53.6747277",
   "lng": "-2.9623713",
   "phone": "+44 1704 506400",
-  "email": "",
+  "email": "sales@hanleytechnology.com",
   "website": "https://hanleytechnology.com/contact-us/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/eolas-technology/",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -35,7 +35,32 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "hanley-technology.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.hanleytechnology.com/contact-us/",
+  "newsFeedUrl": "https://www.hanleytechnology.com/feed/",
+  "latestNews": [
+    {
+      "title": "GMP Cleanroom HMI",
+      "url": "https://www.hanleytechnology.com/life-science/gmp-cleanroom-hmi/",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "VEGATRUCK is coming to Ireland",
+      "url": "https://www.hanleytechnology.com/news/vegatruck/",
+      "date": "2026-09-14"
+    },
+    {
+      "title": "From Paper to Digital: The WAVE HMI powering NHS’ GMP Aseptic Operations!",
+      "url": "https://www.hanleytechnology.com/life-science/from-paper-to-digital/",
+      "date": "2026-09-03"
+    }
+  ],
+  "extraPhones": "01382 731200",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

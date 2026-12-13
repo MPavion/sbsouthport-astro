@@ -39,5 +39,10 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.churchtown.org.uk/contact",
+  "extraPhones": "01519 344744, 01772 817904",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

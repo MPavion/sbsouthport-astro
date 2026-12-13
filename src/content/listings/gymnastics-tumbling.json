@@ -28,7 +28,7 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09408826",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
@@ -38,6 +38,13 @@
   "websiteStatus": "ok",
   "emailSource": "website",
   "emailStatus": "domain-ok",
-  "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "contactName": "Richard Brooks",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Richard Brooks"
 }

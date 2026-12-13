@@ -36,11 +36,14 @@
   "importedPhoto": "grace-centre-church-office.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.gracebaptist.org.uk/Groups/443561/About_Us.aspx",
+  "contactFormUrl": "https://www.gracebaptist.org.uk/Groups/443565/Contact_Us.aspx",
   "newsFeedUrl": "https://www.gracebaptist.org.uk/publisher/RSS.xml",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

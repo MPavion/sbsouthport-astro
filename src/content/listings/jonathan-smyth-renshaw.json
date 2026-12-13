@@ -11,7 +11,7 @@
   "lat": "53.6606457",
   "lng": "-2.9694351",
   "phone": "+44 7976 913118",
-  "email": "",
+  "email": "dr.jonathan@jsrbusinessconsultancy.com",
   "website": "http://www.jsrbusinessconsultancy.com/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "newsFeedUrl": "https://www.jsrbusinessconsultancy.com/blog-feed.xml",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

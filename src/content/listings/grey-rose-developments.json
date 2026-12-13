@@ -39,5 +39,8 @@
   "contactFormUrl": "https://greyrosedevelopments.co.uk/contact-us",
   "extraPhones": "01704 607716",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "333394894",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

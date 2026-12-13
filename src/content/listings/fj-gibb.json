@@ -36,9 +36,12 @@
   "importedPhoto": "fj-gibb.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "extraPhones": "01704 551666, 08004 561047",
+  "extraPhones": "01704 551666, 08004 561047, 01516 789944",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "486608114",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

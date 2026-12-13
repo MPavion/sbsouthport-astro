@@ -11,7 +11,7 @@
   "lat": "53.6502011",
   "lng": "-3.0067423",
   "phone": "",
-  "email": "",
+  "email": "admin@britishlistedbuildings.co.uk",
   "website": "https://britishlistedbuildings.co.uk/101379712-monument-of-queen-victoria-dukes-ward",
   "facebook": "",
   "instagram": "",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

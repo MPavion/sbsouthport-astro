@@ -36,10 +36,13 @@
   "importedPhoto": "queenscourt-hospice-charity-shop-2.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "http://www.queenscourt.org.uk/about-us/virtual-tour/",
+  "contactFormUrl": "https://www.queenscourt.org.uk/contact-us/",
   "extraPhones": "01704 544645",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

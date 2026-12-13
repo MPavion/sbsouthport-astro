@@ -37,7 +37,7 @@
   "importedPhoto": "queenscourt-hospice.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.queenscourt.org.uk/about-us/virtual-tour/",
+  "contactFormUrl": "https://www.queenscourt.org.uk/contact-us/",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "contactName": "Carol Bernard",
@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "Carol Bernard, Jacqui Campbell, Mark Jeremy Flannagan, Sharryn Gardner",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

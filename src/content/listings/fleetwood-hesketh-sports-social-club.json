@@ -15,7 +15,7 @@
   "website": "https://fleetwoodhesketh.com/",
   "facebook": "https://www.facebook.com/FleetwoodHeskethClub",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/fhcricketclub",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -39,5 +39,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

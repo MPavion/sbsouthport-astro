@@ -36,7 +36,7 @@
   "importedPhoto": "level-up-gym.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://levelupgyms.co.uk/about-us/",
+  "contactFormUrl": "https://levelupgyms.co.uk/contact-us/",
   "newsFeedUrl": "https://levelupgyms.co.uk/feed/",
   "latestNews": [],
   "contactName": "Danny Milanesi",
@@ -46,5 +46,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

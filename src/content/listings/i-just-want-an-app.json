@@ -11,7 +11,7 @@
   "lat": "53.6401422",
   "lng": "-3.0030675",
   "phone": "+44 1704 542546",
-  "email": "",
+  "email": "info@ijustwantanapp.com",
   "website": "http://ijustwantanapp.com/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "http://ijustwantanapp.com/contact/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

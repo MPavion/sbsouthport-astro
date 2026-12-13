@@ -11,7 +11,7 @@
   "lat": "53.6453123",
   "lng": "-3.0080331",
   "phone": "+44 1704 545113",
-  "email": "",
+  "email": "info@christophermaerevoet.co.uk",
   "website": "http://www.christophermaerevoet.co.uk/",
   "facebook": "https://www.facebook.com/christophermaerevoet",
   "instagram": "https://www.instagram.com/christophermaerevoet/",
@@ -42,5 +42,10 @@
   "contactSource": "companies-house",
   "officers": "Christopher John Maerevoet",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

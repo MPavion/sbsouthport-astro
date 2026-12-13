@@ -42,5 +42,9 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.caffenero.com/uk/help/contact-us",
+  "vatNumber": "795871659",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

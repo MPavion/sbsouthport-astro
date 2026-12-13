@@ -36,9 +36,12 @@
   "importedPhoto": "blossom-space-clinic.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.aestheticssouthport.co.uk/about.html",
+  "contactFormUrl": "https://www.aestheticssouthport.co.uk/contact.html",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6467838",
   "lng": "-3.0051086",
   "phone": "+44 330 058 2640",
-  "email": "gdpr@hollandandbarrett.com",
+  "email": "casework@ico.org.uk",
   "website": "https://hollandandbarrett.com/stores/southport-3330/?utm_source=google",
   "facebook": "https://www.facebook.com/hollandandbarrett",
   "instagram": "https://www.instagram.com/hollandandbarrett/",
@@ -42,5 +42,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "211727395",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

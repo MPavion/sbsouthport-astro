@@ -11,7 +11,7 @@
   "lat": "53.62272",
   "lng": "-3.0104737",
   "phone": "+44 7779 643045",
-  "email": "",
+  "email": "bladerunners22@outlook.com",
   "website": "http://bladerunnerslandscapes.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -44,5 +44,10 @@
   "contactSource": "companies-house",
   "officers": "David John Blease",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

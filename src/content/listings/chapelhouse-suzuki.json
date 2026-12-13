@@ -36,10 +36,14 @@
   "importedPhoto": "chapelhouse-suzuki.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.chapelhouse.co.uk/suzuki/our-locations/",
+  "contactFormUrl": "https://www.chapelhouse.co.uk/contact-us/",
   "contactName": "Full Service History",
   "contactRole": "owner",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01254 867575, 01253 204444",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

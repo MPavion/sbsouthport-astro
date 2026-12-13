@@ -36,9 +36,12 @@
   "importedPhoto": "baz-todd-events.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.baztoddevents.com/about-baz-todd/",
+  "contactFormUrl": "https://www.baztoddevents.com/contact/",
   "newsFeedUrl": "https://www.baztoddevents.com/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

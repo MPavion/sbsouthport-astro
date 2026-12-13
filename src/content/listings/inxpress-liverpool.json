@@ -11,7 +11,7 @@
   "lat": "53.6464948",
   "lng": "-3.0108651",
   "phone": "+44 151 924 3007",
-  "email": "",
+  "email": "info.uk@inxpress.com",
   "website": "https://gb.inxpress.com",
   "facebook": "",
   "instagram": "",
@@ -36,11 +36,16 @@
   "importedPhoto": "inxpress-liverpool.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://gb.inxpress.com/technology/",
+  "contactFormUrl": "https://gb.inxpress.com/contact/",
   "contactName": "Jack Donovan",
   "contactRole": "manager",
   "contactSource": "website",
   "extraPhones": "08001 952125",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

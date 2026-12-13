@@ -36,12 +36,15 @@
   "importedPhoto": "claire-williams.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://cwpianoandvocaltuition.co.uk/about-me/",
+  "contactFormUrl": "https://cwpianoandvocaltuition.co.uk/contact/",
   "newsFeedUrl": "https://cwpianoandvocaltuition.co.uk/feed/",
   "latestNews": [],
   "mobile": "07766 515780",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

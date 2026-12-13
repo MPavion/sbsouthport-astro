@@ -36,10 +36,13 @@
   "importedPhoto": "bainlye-drake-wealth.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://bdwealth.co.uk/about-us/",
+  "contactFormUrl": "https://bdwealth.co.uk/contact-us/",
   "extraPhones": "03450 091969, 08000 234567, 01245 979000",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

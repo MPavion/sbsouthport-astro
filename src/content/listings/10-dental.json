@@ -35,7 +35,7 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "10-dental.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "ok",
+  "websiteStatus": "unreachable",
   "contactFormUrl": "https://10dental.co.uk/contact-us/",
   "newsFeedUrl": "https://10dental.co.uk/feed/",
   "latestNews": [],
@@ -47,5 +47,5 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13"
 }

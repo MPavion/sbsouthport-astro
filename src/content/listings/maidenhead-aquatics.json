@@ -11,7 +11,7 @@
   "lat": "53.628758",
   "lng": "-2.996936",
   "phone": "+44 1704 569701",
-  "email": "",
+  "email": "marketing@maidenheadaquatics.co.uk",
   "website": "http://www.fishkeeper.co.uk/storefinder/southport",
   "facebook": "https://www.facebook.com/1852903561658710/",
   "instagram": "https://www.instagram.com/the_fishkeeper",
@@ -38,5 +38,13 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.fishkeeper.co.uk/contact",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Joshua Bunyan",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

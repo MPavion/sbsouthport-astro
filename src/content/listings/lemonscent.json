@@ -11,7 +11,7 @@
   "lat": "53.6179793",
   "lng": "-3.0163231",
   "phone": "+44 7702 071774",
-  "email": "",
+  "email": "cain@lemonscent.co.uk",
   "website": "http://lemonscent.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -42,5 +42,10 @@
   "contactSource": "companies-house",
   "officers": "Cain Gaudie",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

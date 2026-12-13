@@ -11,7 +11,7 @@
   "lat": "53.6493651",
   "lng": "-3.0001224",
   "phone": "+44 1704 778668",
-  "email": "david@arnoldandphillips.com",
+  "email": "chorley@arnoldandphillips.com",
   "website": "https://arnoldandphillips.com/",
   "facebook": "https://www.facebook.com/pages/Arnold-Phillips-Estate-Agents/430481386987292",
   "instagram": "https://www.instagram.com/arnoldandphillips/",
@@ -40,5 +40,9 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.arnoldandphillips.com/contact-us/contact-chorley.html",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

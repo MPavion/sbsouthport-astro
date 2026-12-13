@@ -36,7 +36,7 @@
   "importedPhoto": "home-instead.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.homeinstead.co.uk/office/southport-formby/?utm_source=google-my-business",
+  "contactFormUrl": "https://www.homeinstead.co.uk/general-enquiry/",
   "contactName": "Irene Hough",
   "contactRole": "owner",
   "contactSource": "website",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

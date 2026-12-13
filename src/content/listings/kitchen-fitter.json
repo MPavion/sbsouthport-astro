@@ -36,12 +36,15 @@
   "importedPhoto": "kitchen-fitter.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://getquartz.co.uk/about-us/",
+  "contactFormUrl": "https://getquartz.co.uk/contact/",
   "newsFeedUrl": "https://getquartz.co.uk/feed/",
   "latestNews": [],
   "extraPhones": "01704 533994",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

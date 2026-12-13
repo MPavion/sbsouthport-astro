@@ -36,11 +36,14 @@
   "importedPhoto": "a-green-son-plumbing-and-heating.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://southport-heating.co.uk/",
+  "contactFormUrl": "https://southport-heating.co.uk/contact/",
   "newsFeedUrl": "https://southport-heating.co.uk/feed/",
   "latestNews": [],
   "mobile": "07717 882207",
   "extraPhones": "07795 231199",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

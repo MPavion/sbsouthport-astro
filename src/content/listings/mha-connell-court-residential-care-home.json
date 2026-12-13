@@ -40,5 +40,9 @@
   "contactRole": "director",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01332 296200",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

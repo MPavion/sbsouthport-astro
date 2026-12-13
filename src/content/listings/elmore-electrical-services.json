@@ -11,7 +11,7 @@
   "lat": "53.6312436",
   "lng": "-3.0178391",
   "phone": "+44 7516 693883",
-  "email": "",
+  "email": "info@mi6marketing.co.uk",
   "website": "https://electricianlancashire.co.uk/electrician-in-birkdale/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "newsFeedUrl": "https://www.electricianlancashire.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

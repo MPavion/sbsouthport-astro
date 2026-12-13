@@ -11,7 +11,7 @@
   "lat": "53.6465767",
   "lng": "-3.0110081",
   "phone": "+44 1704 889455",
-  "email": "info@flexi-agent.co.uk",
+  "email": "sales@flexi-agent.co.uk",
   "website": "http://www.flexi-agent.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -46,5 +46,8 @@
   "contactSource": "companies-house",
   "officers": "Andrea Leader, Jack Leader",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Corridor Bar & Eatery",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,7 +28,7 @@
     "Sunday": "11:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11604349",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
@@ -41,6 +41,9 @@
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
-  "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

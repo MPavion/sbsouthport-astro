@@ -42,5 +42,8 @@
   "mobile": "07802 266697",
   "extraPhones": "07843 480842",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.645529",
   "lng": "-2.9872569",
   "phone": "+44 1704 500610",
-  "email": "",
+  "email": "admin@meals4u.net",
   "website": "https://pandagardensouthport.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.pandagardensouthport.co.uk/contact",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

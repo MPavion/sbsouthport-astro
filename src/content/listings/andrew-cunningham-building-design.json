@@ -35,11 +35,14 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "andrew-cunningham-building-design.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "contactName": "Andrew Mark Cunningham",
   "contactRole": "director",
   "contactSource": "companies-house",
   "officers": "Andrew Mark Cunningham, David Pastor Head",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

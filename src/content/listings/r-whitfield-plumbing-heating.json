@@ -11,7 +11,7 @@
   "lat": "53.6450747",
   "lng": "-2.9874609",
   "phone": "+44 7850 029077",
-  "email": "robertwhitfield@uwclub.net",
+  "email": "rwhitfieldheatingandplumbing@gmail.com",
   "website": "https://whitfieldheatingandplumbing.co.uk/",
   "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
@@ -43,5 +43,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,10 +36,13 @@
   "importedPhoto": "scooty-mobility.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://scootymobility.com/about/",
+  "contactFormUrl": "https://scootymobility.com/contact/",
   "newsFeedUrl": "https://scootymobility.com/feed/",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,9 +36,12 @@
   "importedPhoto": "autoclarity.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://autoclaritydirect.co.uk/about/our-team/",
+  "contactFormUrl": "https://autoclaritydirect.co.uk/contact/",
   "mobile": "07968 395686",
   "extraPhones": "07418 605488",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "334840112",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,11 +36,14 @@
   "importedPhoto": "ear-wax-care.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://earwaxcare.co.uk/about/",
+  "contactFormUrl": "https://earwaxcare.co.uk/contact/",
   "newsFeedUrl": "https://earwaxcare.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

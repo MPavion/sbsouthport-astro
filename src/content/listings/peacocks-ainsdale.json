@@ -39,5 +39,8 @@
   "contactFormUrl": "https://www.peacocks.co.uk/contact.html",
   "extraPhones": "03301 242184, 01234 567899",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "375922564",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

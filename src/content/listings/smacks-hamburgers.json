@@ -36,10 +36,13 @@
   "importedPhoto": "smacks-hamburgers.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.eatsmacks.com/",
+  "contactFormUrl": "https://www.eatsmacks.com/join-us/",
   "newsFeedUrl": "https://www.eatsmacks.com/feed/",
   "latestNews": [],
   "extraPhones": "020 8688 5527, 020 3903 0724, 020 8688 0807",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

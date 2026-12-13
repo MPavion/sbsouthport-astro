@@ -36,12 +36,15 @@
   "importedPhoto": "homesrus-co-uk-estate-agents.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://homesrus.co.uk/about/",
+  "contactFormUrl": "https://homesrus.co.uk/contact/",
   "newsFeedUrl": "https://homesrus.co.uk/feed/",
   "latestNews": [],
   "extraPhones": "020 8087 0644, 01157 720344",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

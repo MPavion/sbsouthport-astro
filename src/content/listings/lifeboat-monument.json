@@ -11,7 +11,7 @@
   "lat": "53.6485095",
   "lng": "-3.0096108",
   "phone": "",
-  "email": "",
+  "email": "admin@britishlistedbuildings.co.uk",
   "website": "https://britishlistedbuildings.co.uk/101379732-lifeboat-monument-opposite-scarisbrick-avenue-dukes-ward",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "organisationType": "not-found",
   "enrichedAt": "2026-12-13",
-  "publicPlace": true
+  "publicPlace": true,
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

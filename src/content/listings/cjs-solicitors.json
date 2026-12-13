@@ -36,12 +36,15 @@
   "importedPhoto": "cjs-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://cjssolicitors.co.uk/about/",
+  "contactFormUrl": "https://cjssolicitors.co.uk/contact-us/",
   "newsFeedUrl": "https://cjssolicitors.co.uk/feed/",
   "latestNews": [],
   "extraPhones": "01513 292092",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

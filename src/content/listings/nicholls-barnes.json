@@ -28,7 +28,7 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13063148",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
@@ -36,11 +36,18 @@
   "importedPhoto": "nicholls-barnes.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.nichollsandbarnes.net/about-us",
+  "contactFormUrl": "https://www.nichollsandbarnes.net/contact-us",
   "newsFeedUrl": "https://www.nichollsandbarnes.net/feed/blog.xml",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
-  "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "contactName": "Matthew Peter Mcveigh",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Matthew Peter Mcveigh"
 }

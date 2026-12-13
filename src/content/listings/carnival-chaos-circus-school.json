@@ -11,7 +11,7 @@
   "lat": "53.6332224",
   "lng": "-3.0083642",
   "phone": "+44 7751 213280",
-  "email": "privacy@linktr.ee",
+  "email": "press@linktr.ee",
   "website": "https://linktr.ee/carnivalchaos",
   "facebook": "",
   "instagram": "https://instagram.com/carnival_chaos_circus_school",
@@ -42,5 +42,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

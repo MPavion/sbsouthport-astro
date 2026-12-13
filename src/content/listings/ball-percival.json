@@ -11,7 +11,7 @@
   "lat": "53.602567",
   "lng": "-3.036715",
   "phone": "+44 1704 574224",
-  "email": "",
+  "email": "southport@venmores.co.uk",
   "website": "http://www.ballandpercival.com/",
   "facebook": "",
   "instagram": "",
@@ -41,5 +41,10 @@
   "contactSource": "website",
   "extraPhones": "01704 536900",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

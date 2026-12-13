@@ -39,6 +39,9 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11",
-  "publicPlace": true
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true,
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

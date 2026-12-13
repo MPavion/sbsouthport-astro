@@ -36,7 +36,7 @@
   "importedPhoto": "community-care-direct.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://communitycaredirect.co.uk/about-us/",
+  "contactFormUrl": "https://communitycaredirect.co.uk/contact-us/",
   "newsFeedUrl": "https://communitycaredirect.co.uk/feed/",
   "latestNews": [],
   "mobile": "07967 041138",
@@ -47,5 +47,8 @@
   "contactSource": "companies-house",
   "officers": "Sara Louise Mellor",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6291962",
   "lng": "-3.0081613",
   "phone": "+44 7549 341604",
-  "email": "",
+  "email": "info@mi6marketing.co.uk",
   "website": "https://northwestdogwalking.co.uk/dog-walking-in-birkdale/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "newsFeedUrl": "https://www.northwestdogwalking.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

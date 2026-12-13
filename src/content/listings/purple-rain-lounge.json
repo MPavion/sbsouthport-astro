@@ -11,7 +11,7 @@
   "lat": "53.6456433",
   "lng": "-3.005852",
   "phone": "",
-  "email": "privacy@linktr.ee",
+  "email": "press@linktr.ee",
   "website": "https://linktr.ee/purplerainlounge",
   "facebook": "https://www.facebook.com/profile.php",
   "instagram": "https://www.instagram.com/linktr.ee/",
@@ -42,5 +42,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

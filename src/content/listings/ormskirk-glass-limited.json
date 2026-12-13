@@ -36,12 +36,15 @@
   "importedPhoto": "ormskirk-glass-limited.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://ormskirkglass.com/about/",
+  "contactFormUrl": "https://ormskirkglass.com/contact-us/",
   "newsFeedUrl": "https://ormskirkglass.com/feed/",
   "latestNews": [],
   "extraPhones": "01695 572330",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

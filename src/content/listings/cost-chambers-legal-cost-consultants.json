@@ -36,7 +36,7 @@
   "importedPhoto": "cost-chambers-legal-cost-consultants.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "http://www.cost-chambers.com/about/",
+  "contactFormUrl": "http://www.cost-chambers.com/contact-us/",
   "newsFeedUrl": "http://www.cost-chambers.com/feed/",
   "latestNews": [],
   "emailSource": "website",
@@ -46,5 +46,8 @@
   "contactSource": "companies-house",
   "officers": "Simon Parkin",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

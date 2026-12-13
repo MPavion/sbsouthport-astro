@@ -47,5 +47,8 @@
   "contactSource": "companies-house",
   "officers": "James William Harrison, Louise Harrison, Peter John Mackarell, Yvonne Mackarell",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

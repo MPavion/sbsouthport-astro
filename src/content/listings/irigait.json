@@ -11,12 +11,12 @@
   "lat": "53.6530593",
   "lng": "-3.0030749",
   "phone": "+44 7734 014112",
-  "email": "",
+  "email": "info@irigait.com",
   "website": "http://www.irigait.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Irigait",
+  "instagram": "http://www.instagram.com/irigait",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/irigaituk",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -39,5 +39,12 @@
   "newsFeedUrl": "https://www.irigait.com/blog-feed.xml",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.irigait.com/contact",
+  "extraPhones": "01704 260071",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

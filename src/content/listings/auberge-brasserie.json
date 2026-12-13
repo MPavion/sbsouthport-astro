@@ -11,7 +11,7 @@
   "lat": "53.651501",
   "lng": "-3.000879",
   "phone": "+44 7803 367707",
-  "email": "",
+  "email": "restaurant@aubergebrasserie.co.uk",
   "website": "http://aubergebrasserie.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -41,5 +41,10 @@
   "contactSource": "companies-house",
   "officers": "Linda Burnside, Russell Adam Caines",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

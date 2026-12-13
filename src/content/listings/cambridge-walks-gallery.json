@@ -12,7 +12,7 @@
   "lat": "53.6470708",
   "lng": "-3.0058639",
   "phone": "+44 7720 819757",
-  "email": "privacy@linktr.ee",
+  "email": "press@linktr.ee",
   "website": "https://linktr.ee/cambridgewalksgallery",
   "facebook": "https://www.facebook.com/CambridgeWalksGallery",
   "instagram": "https://www.instagram.com/cambridgewalksgallery/",
@@ -43,5 +43,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

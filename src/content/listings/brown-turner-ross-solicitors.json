@@ -36,12 +36,15 @@
   "importedPhoto": "brown-turner-ross-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.brownturnerross.com/about-us/",
+  "contactFormUrl": "https://www.brownturnerross.com/contact/",
   "contactName": "Sam Bushell",
   "contactRole": "managing director",
   "contactSource": "website",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

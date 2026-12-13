@@ -11,7 +11,7 @@
   "lat": "53.649605",
   "lng": "-2.998552",
   "phone": "+44 1704 639121",
-  "email": "",
+  "email": "contact@phaeria.com",
   "website": "https://phaeria.com/",
   "facebook": "https://www.facebook.com/phaeria",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.phaeria.com/about-us/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "152246530",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

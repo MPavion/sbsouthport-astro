@@ -36,7 +36,7 @@
   "importedPhoto": "itp-packaging.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://itppackaging.com/about-us",
+  "contactFormUrl": "https://itppackaging.com/contact-us",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "contactName": "James Gwynne",
@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "James Gwynne, Thomas James Wareing",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "153402934",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

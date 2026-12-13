@@ -35,7 +35,15 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "birkdale-urc-church.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Contact Alison Chisholm",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "mobile": "07817 540133",
+  "extraPhones": "07860 902061, 01704 808296",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

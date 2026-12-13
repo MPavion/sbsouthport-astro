@@ -11,7 +11,7 @@
   "lat": "53.6464948",
   "lng": "-3.0108651",
   "phone": "+44 1565 740740",
-  "email": "",
+  "email": "info@manchesterrealestate.online",
   "website": "http://manchesterrealestate.online",
   "facebook": "",
   "instagram": "",
@@ -44,5 +44,10 @@
   "contactSource": "companies-house",
   "officers": "Cargill Bruce",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

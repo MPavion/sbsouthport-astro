@@ -13,7 +13,7 @@
   "phone": "+44 1704 773229",
   "email": "",
   "website": "https://randbclinical.com/?utm_source=google",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -43,5 +43,8 @@
   "contactSource": "companies-house",
   "officers": "Sujoy Biswas, Robert Caudwell",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

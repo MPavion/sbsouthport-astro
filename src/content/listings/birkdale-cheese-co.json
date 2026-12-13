@@ -36,11 +36,14 @@
   "importedPhoto": "birkdale-cheese-co.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.birkdalecheese.com/about-us/",
+  "contactFormUrl": "https://www.birkdalecheese.com/contact-us/",
   "newsFeedUrl": "https://www.birkdalecheese.com/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

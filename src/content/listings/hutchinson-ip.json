@@ -36,7 +36,7 @@
   "importedPhoto": "hutchinson-ip.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://hutchinsonip.com/about-hutchinson-ip/",
+  "contactFormUrl": "https://hutchinsonip.com/contact/",
   "newsFeedUrl": "https://hutchinsonip.com/feed/",
   "latestNews": [],
   "mobile": "07803 037808",
@@ -47,5 +47,8 @@
   "contactSource": "companies-house",
   "officers": "Thomas Owen Hutchinson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "111165074",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

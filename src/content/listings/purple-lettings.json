@@ -11,7 +11,7 @@
   "lat": "53.6545971",
   "lng": "-2.989901",
   "phone": "+44 1704 538222",
-  "email": "",
+  "email": "info@purplelettings.com",
   "website": "http://www.purplelettings.com/",
   "facebook": "",
   "instagram": "",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6020978",
   "lng": "-3.0316824",
   "phone": "+44 1704 578479",
-  "email": "",
+  "email": "info@mi6marketing.co.uk",
   "website": "https://northwest-electrician.co.uk/electrician-in-ainsdale/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "newsFeedUrl": "https://www.northwest-electrician.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

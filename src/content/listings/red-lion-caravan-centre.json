@@ -36,9 +36,12 @@
   "importedPhoto": "red-lion-caravan-centre.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.rlcaravans.co.uk/about",
+  "contactFormUrl": "https://www.rlcaravans.co.uk/contact",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

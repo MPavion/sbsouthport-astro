@@ -11,7 +11,7 @@
   "lat": "53.6453619",
   "lng": "-3.0039442",
   "phone": "+44 1704 512134",
-  "email": "",
+  "email": "hello@omnomzerowaste.co.uk",
   "website": "http://www.omnomzerowaste.co.uk/",
   "facebook": "https://www.facebook.com/OmNomZW",
   "instagram": "https://www.instagram.com/omnomzerowaste/",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

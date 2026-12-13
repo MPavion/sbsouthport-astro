@@ -11,7 +11,7 @@
   "lat": "53.625046",
   "lng": "-3.016409",
   "phone": "+44 1704 551414",
-  "email": "",
+  "email": "mail@jrostron.co.uk",
   "website": "http://www.jrostron.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "mobile": "07753 532763",
   "extraPhones": "01704 568432",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

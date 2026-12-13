@@ -36,10 +36,13 @@
   "importedPhoto": "jd-paving-specialist.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.jdpavingspecialist.co.uk/index.html",
+  "contactFormUrl": "https://www.jdpavingspecialist.co.uk/contact.html",
   "extraPhones": "01704 220743",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Paul Andrew Gregson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "884249290",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

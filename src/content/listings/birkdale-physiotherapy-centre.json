@@ -36,7 +36,7 @@
   "importedPhoto": "birkdale-physiotherapy-centre.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://birkdalephysiotherapy.co.uk/about/",
+  "contactFormUrl": "https://birkdalephysiotherapy.co.uk/contact/",
   "newsFeedUrl": "https://birkdalephysiotherapy.co.uk/feed/",
   "latestNews": [],
   "mobile": "07932 799668",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

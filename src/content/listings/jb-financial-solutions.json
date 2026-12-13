@@ -36,7 +36,7 @@
   "importedPhoto": "jb-financial-solutions.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://jbfinancialsolutions.co.uk/about-us-header/about-us",
+  "contactFormUrl": "https://jbfinancialsolutions.co.uk/about-us-header/contact",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "contactName": "James Maxwell Blundell",
@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "James Maxwell Blundell",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

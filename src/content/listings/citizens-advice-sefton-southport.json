@@ -36,12 +36,15 @@
   "importedPhoto": "citizens-advice-sefton-southport.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://seftoncab.org.uk/about-us/",
+  "contactFormUrl": "https://seftoncab.org.uk/contact-us/",
   "newsFeedUrl": "https://seftoncab.org.uk/feed/",
   "latestNews": [],
   "extraPhones": "01513 186407, 08001 448444, 03000 231900",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

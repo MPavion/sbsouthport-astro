@@ -36,10 +36,16 @@
   "importedPhoto": "puredental.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.puredental.co.uk/about-us/",
+  "contactFormUrl": "https://www.puredental.co.uk/contact-us/",
   "extraPhones": "01517 220884, 01517 091317",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Joyce Lopez",
+  "contactRole": "practice manager",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

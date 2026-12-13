@@ -36,7 +36,7 @@
   "importedPhoto": "premier-wealth-management.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.titanwh.com/en-GB/individual-investor/about",
+  "contactFormUrl": "https://www.titanwh.com/en-GB/individual-investor/contact",
   "contactName": "Kelsall Steele Investment",
   "contactRole": "principal",
   "contactSource": "website",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "393019590",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

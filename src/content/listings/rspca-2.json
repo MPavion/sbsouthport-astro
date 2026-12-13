@@ -36,9 +36,12 @@
   "importedPhoto": "rspca-2.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "extraPhones": "03001 230346",
+  "extraPhones": "03001 230346, 03301 348576, 01524 752903",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

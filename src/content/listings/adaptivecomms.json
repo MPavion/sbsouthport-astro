@@ -34,7 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "websiteStatus": "ok",
-  "contactFormUrl": "https://adaptivecomms.co.uk/",
+  "contactFormUrl": "https://adaptivecomms.co.uk/contact-us",
   "contactName": "James Brayshaw",
   "contactRole": "director",
   "contactSource": "companies-house",
@@ -43,5 +43,8 @@
   "emailStatus": "domain-ok",
   "officers": "James Brayshaw, John Brayshaw",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

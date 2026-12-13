@@ -39,9 +39,12 @@
   "contactName": "Nicky Howard",
   "contactRole": "principal",
   "contactSource": "website",
-  "extraPhones": "01704 577786",
+  "extraPhones": "01704 577786, 01519 342011, 08450 530021",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

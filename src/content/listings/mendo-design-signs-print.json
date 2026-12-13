@@ -36,11 +36,14 @@
   "importedPhoto": "mendo-design-signs-print.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.mendodesign.co.uk/about-us/",
+  "contactFormUrl": "https://www.mendodesign.co.uk/contact-us/",
   "newsFeedUrl": "https://www.mendodesign.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

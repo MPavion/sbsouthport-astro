@@ -36,7 +36,7 @@
   "importedPhoto": "access-point.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://apuk.net/booking-form/",
+  "contactFormUrl": "https://apuk.net/contact-us/",
   "newsFeedUrl": "https://apuk.net/feed/",
   "latestNews": [
     {
@@ -62,5 +62,8 @@
   "emailStatus": "domain-ok",
   "officers": "Caroline Louise Chong, Amanda Robertshaw, David James Robertshaw, Amanda Jane Shaw",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

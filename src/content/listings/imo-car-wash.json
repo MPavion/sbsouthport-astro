@@ -11,7 +11,7 @@
   "lat": "53.6314614",
   "lng": "-2.9678594",
   "phone": "+44 1704 549774",
-  "email": "",
+  "email": "office@imo-carwash.at",
   "website": "https://imocarwash.com",
   "facebook": "https://www.facebook.com/IMOcarwash/",
   "instagram": "https://www.instagram.com/official_imo_carwash/",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.imocarwash.com/help-and-contact/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

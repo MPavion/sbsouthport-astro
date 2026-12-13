@@ -11,7 +11,7 @@
   "lat": "53.6323469",
   "lng": "-2.9691774",
   "phone": "+44 808 281 4444",
-  "email": "",
+  "email": "info@instavolt.co.uk",
   "website": "https://instavolt.co.uk/electric-vehicle-charging-station-scarisbrick-000249/?utm_source=google",
   "facebook": "https://www.facebook.com/InstaVoltUK",
   "instagram": "https://www.instagram.com/instavoltuk/",
@@ -39,5 +39,10 @@
   "contactFormUrl": "https://instavolt.co.uk/contact/",
   "extraPhones": "01256 305900, 023 8038 1932",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

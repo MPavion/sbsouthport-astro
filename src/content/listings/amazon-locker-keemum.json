@@ -11,13 +11,13 @@
   "lat": "53.65444",
   "lng": "-2.98998",
   "phone": "+44 800 496 1081",
-  "email": "",
+  "email": "accessrequests@amazon.co.uk",
   "website": "https://amazon.co.uk/ulp/view",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/AmazonUK/",
+  "instagram": "https://www.instagram.com/amazonuk/",
+  "twitter": "https://x.com/AmazonNewsUK",
+  "linkedin": "https://www.linkedin.com/company/amazon",
+  "youtube": "https://www.youtube.com/c/AmazonUK",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

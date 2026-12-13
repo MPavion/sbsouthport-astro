@@ -36,12 +36,15 @@
   "importedPhoto": "rebeccas-jewellers.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://rebeccasjewellers.com/about/",
+  "contactFormUrl": "https://rebeccasjewellers.com/contact-us/",
   "contactName": "Google Tag Manager",
   "contactRole": "manager",
   "contactSource": "website",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.5988158",
   "lng": "-3.0333604",
   "phone": "+44 1704 578427",
-  "email": "",
+  "email": "admin@ainsdalestjohns.sefton.org.ukasj.admin",
   "website": "http://www.ainsdalestjohns.com/",
   "facebook": "",
   "instagram": "",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

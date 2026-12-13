@@ -11,7 +11,7 @@
   "lat": "53.6468014",
   "lng": "-2.9690772",
   "phone": "+44 1704 233664",
-  "email": "",
+  "email": "wantrobus@hotmail.co.uk",
   "website": "http://www.jantrobusandson.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -35,7 +35,12 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "antrobus-son-builders.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

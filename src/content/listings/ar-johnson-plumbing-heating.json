@@ -28,7 +28,7 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11959744",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
@@ -40,6 +40,13 @@
   "newsFeedUrl": "https://arjohnson-heating-plumbing.co.uk/feed/",
   "latestNews": [],
   "mobile": "07703 729074",
-  "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "contactName": "Anthony Johnson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Anthony Johnson"
 }

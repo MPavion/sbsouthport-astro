@@ -44,5 +44,8 @@
   "emailStatus": "domain-ok",
   "officers": "James William Brown, Nicholas Davies, Lorraine Ousey, David John Southworth",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,12 +36,15 @@
   "importedPhoto": "mayflower-thai-massage.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://mayflowerthaispa.co.uk/about-us/",
+  "contactFormUrl": "https://mayflowerthaispa.co.uk/contact-us/",
   "newsFeedUrl": "https://mayflowerthaispa.co.uk/feed/",
   "latestNews": [],
   "mobile": "07519 398449",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }
