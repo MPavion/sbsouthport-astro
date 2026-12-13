@@ -88,6 +88,7 @@ export default config({
         town: fields.text({ label: 'Town', description: 'Used in page titles, e.g. "Plumbers in Southport"', validation: { isRequired: true } }),
         siteUrl: fields.url({ label: 'Website address', description: 'With https:// and no slash at the end', validation: { isRequired: true } }),
         githubRepo: fields.text({ label: 'GitHub repository (owner/name)', description: 'Where this site lives, e.g. MPavion/sbsouthport-astro. Only change this if the repository moves.' }),
+        googleAnalyticsId: fields.text({ label: 'Google Analytics ID', description: 'The GA4 measurement ID, e.g. G-XXXXXXXXXX. Leave empty to turn analytics off. It only runs once a visitor accepts cookies.' }),
         postcodeDistricts: fields.array(fields.text({ label: 'Postcode district' }), {
           label: 'Local postcode districts', description: 'e.g. PR8 and PR9. New companies are only added if their address is in one of these.', itemLabel: (p) => p.value,
         }),
