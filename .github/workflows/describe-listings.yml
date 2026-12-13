@@ -1,0 +1,38 @@
+name: Listing descriptions
+# Daily: one plain line per listing from the business's own website, written by Cloudflare Workers AI
+# (scripts/describe_listings.mjs). Committed straight to the branch; each line is logged in the
+# data check log, where the admin can undo it (Directory > Data check log).
+# Needs repository secrets CF_ACCOUNT_ID and CF_AI_TOKEN. Without them the job does nothing.
+on:
+  schedule:
+    - cron: '30 4 * * *' # 04:30 UTC every day
+  workflow_dispatch:
+    inputs:
+      limit: { description: 'How many listings to try', default: '300' }
+permissions:
+  contents: write
+concurrency:
+  group: describe-${{ github.ref }}
+jobs:
+  describe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/describe.test.mjs
+      - run: node scripts/describe_listings.mjs "${{ inputs.limit || '300' }}"
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+      - run: if [ -f describe-summary.md ]; then cat describe-summary.md >> "$GITHUB_STEP_SUMMARY"; rm describe-summary.md; fi
+      - name: Commit the descriptions
+        run: |
+          if [ -z "$(git status --porcelain -- src/content/listings src/data)" ]; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/listings src/data/data-check-log.json src/data/describe-tried.json
+          git commit -m "Listing descriptions from business websites (see Data check log in the admin)"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
