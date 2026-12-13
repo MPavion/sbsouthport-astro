@@ -204,3 +204,28 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .search-dialog-head h2 { margin: 0; }
 .search-close { width: 44px; height: 44px; border: 0; background: none; font-size: 2rem; line-height: 1; color: var(--ink); cursor: pointer; border-radius: var(--radius); }
 .search-close:hover { background: var(--sky); }
+
+/* "Show my location" map button (public/js/locate.js) */
+.sb-locate { display: flex; align-items: center; background: #fff; }
+.sb-locate a { display: flex !important; align-items: center; justify-content: center; width: 34px !important; height: 34px !important; color: var(--ink, #1d2b33); }
+.sb-locate.busy a { color: var(--teal); animation: sb-pulse 1s ease-in-out infinite; }
+.sb-locate-msg:empty { display: none; }
+.sb-locate-msg { padding: 0 10px; font-size: 0.8rem; white-space: nowrap; }
+@keyframes sb-pulse { 50% { opacity: 0.4; } }
+@media (prefers-reduced-motion: reduce) { .sb-locate.busy a { animation: none; } }
+
+/* Business cards: a little striped canopy with a scalloped valance, like the pier and Lord Street verandas,
+   an ink outline and an offset "screen-print" shadow. Pure CSS, nothing extra to download. */
+.listing-card { --canopy: var(--teal); position: relative; border: 1.5px solid var(--ink); border-radius: 2px 2px 8px 8px; padding: 30px 16px 16px; box-shadow: 4px 4px 0 color-mix(in srgb, var(--canopy) 35%, transparent); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.listing-card:nth-child(3n+2) { --canopy: var(--amber); }
+.listing-card:nth-child(3n) { --canopy: #d9b46a; }
+.listing-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 17px; pointer-events: none;
+  background:
+    radial-gradient(circle at 8px 9px, var(--canopy) 7.5px, transparent 8px) 0 0 / 16px 17px repeat-x,
+    repeating-linear-gradient(90deg, var(--canopy) 0 16px, color-mix(in srgb, var(--canopy) 70%, #fff) 16px 32px) 0 0 / 100% 9px no-repeat; }
+.listing-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 color-mix(in srgb, var(--canopy) 45%, transparent); }
+@media (prefers-reduced-motion: reduce) { .listing-card { transition: none; } .listing-card:hover { transform: none; } }
+
+/* "Sole trader" badge: only for owners who told us (soleTrader in the listing), never guessed. */
+.sole-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--sun); color: var(--ink); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; transform: rotate(-1.5deg); }
+.detail-head .sole-tag, h1 + .sole-tag { margin-top: 8px; }

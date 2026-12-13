@@ -63,3 +63,11 @@ export function displayAddress(d: Listing['data']) {
   if (d.registeredOfficeOnly) return [town, d.postcode?.trim().split(/\s+/)[0]].filter(Boolean).join(' ');
   return d.address ?? '';
 }
+
+/** Google Maps directions to a listing: by name and street address when we show one, otherwise by map pin. */
+export function directionsUrl(d: Listing['data']): string | null {
+  const base = 'https://www.google.com/maps/dir/?api=1&destination=';
+  if (d.address && !d.registeredOfficeOnly) return base + encodeURIComponent(`${d.name}, ${d.address}`);
+  if (Number(d.lat) && Number(d.lng)) return `${base}${d.lat},${d.lng}`;
+  return null;
+}
