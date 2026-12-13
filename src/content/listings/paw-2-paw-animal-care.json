@@ -11,7 +11,7 @@
   "lat": "53.636906",
   "lng": "-2.9832447",
   "phone": "+44 7720 833293",
-  "email": "",
+  "email": "info@chipsfarm.co.uk",
   "website": "http://www.paw2paw.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "paw-2-paw-animal-care.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.chipsfarm.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.chipsfarm.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07917 178650",
+  "extraPhones": "01695 386304",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6444047",
   "lng": "-2.9923175",
   "phone": "+44 1704 500279",
-  "email": "",
+  "email": "enquiries@ondis.co.uk",
   "website": "http://www.ngsystems.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ng-systems.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ondis.co.uk/contact",
+  "extraPhones": "08006 906264",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

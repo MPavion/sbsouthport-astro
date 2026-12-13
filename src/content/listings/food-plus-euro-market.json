@@ -11,10 +11,10 @@
   "lat": "53.6459799",
   "lng": "-2.9996614",
   "phone": "+44 7512 159895",
-  "email": "",
+  "email": "hello@foodplus.eu",
   "website": "http://www.foodplus.eu/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/play4trade/",
+  "instagram": "https://www.instagram.com/foodplus.eu/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "food-plus-euro-market.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.foodplus.eu/en/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

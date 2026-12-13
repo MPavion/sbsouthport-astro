@@ -11,7 +11,7 @@
   "lat": "53.6471066",
   "lng": "-2.9964257",
   "phone": "+44 1704 535989",
-  "email": "",
+  "email": "david@prescott.co.uk",
   "website": "http://www.southportdesign.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-design.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 880881",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

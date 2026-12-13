@@ -11,12 +11,12 @@
   "lat": "53.6737141",
   "lng": "-2.9302771",
   "phone": "+44 7977 252961",
-  "email": "",
+  "email": "sales@jajones.co.uk",
   "website": "https://jajones.co.uk/cash-and-carry/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "instagram": "https://www.instagram.com/jajonesuk/",
+  "twitter": "https://x.com/jajonesUK",
+  "linkedin": "https://www.linkedin.com/company/19814375/admin/page-posts/published/",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 04:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "j-a-jones-sons-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 228235",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

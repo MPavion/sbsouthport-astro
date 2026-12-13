@@ -11,7 +11,7 @@
   "lat": "53.6447917",
   "lng": "-3.0015049",
   "phone": "",
-  "email": "",
+  "email": "enquiries@lkaerobicgymnastics.co.uk",
   "website": "http://lkaerobicgymnastics.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,22 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11887404",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lk-aerobic-gymnastics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://lkaerobicgymnastics.co.uk/contact-us",
+  "mobile": "07736 047217",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Leanne Michelle Markey",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Leanne Michelle Markey",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

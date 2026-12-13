@@ -11,13 +11,13 @@
   "lat": "53.6689126",
   "lng": "-2.9702574",
   "phone": "+44 7773 337681",
-  "email": "",
+  "email": "keith@jkhmusic.co.uk",
   "website": "http://www.jkhmusic.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/jkhmusic.co.uk",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/JKHMUSICPRO",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jkh-music-productions.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

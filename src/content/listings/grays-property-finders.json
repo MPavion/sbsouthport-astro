@@ -1,6 +1,6 @@
 {
   "name": "Grays Property Finders",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "09:00 AM - 05:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11690358",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "grays-property-finders.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

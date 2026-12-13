@@ -13,8 +13,8 @@
   "phone": "+44 1704 792923",
   "email": "",
   "website": "https://smackshamburgers.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SmacksHamburgers/",
+  "instagram": "https://www.instagram.com/reel/Co7uruSIpSf/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "smacks-hamburgers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.eatsmacks.com/",
+  "newsFeedUrl": "https://www.eatsmacks.com/feed/",
+  "latestNews": [],
+  "extraPhones": "020 8688 5527, 020 3903 0724, 020 8688 0807",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

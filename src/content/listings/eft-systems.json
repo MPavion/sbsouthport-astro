@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01172575",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "eft-systems.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Jordan Helen Ellis Duggan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jordan Helen Ellis Duggan, Adam Thornhill Watts, Kyla Watts",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

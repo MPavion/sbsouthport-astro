@@ -11,10 +11,10 @@
   "lat": "53.6659937",
   "lng": "-2.9632799",
   "phone": "+44 1704 228624",
-  "email": "",
+  "email": "admin@crossensnursery.sefton.org.uk",
   "website": "http://www.crossensnursery.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/238876252081146/posts/1113374301297999",
+  "instagram": "https://www.instagram.com/cns982025",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "crossens-nursery-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.crossensnursery.co.uk/contact-us",
+  "newsFeedUrl": "https://www.crossensnursery.co.uk/feeds/pages.asp?pid=1&lang=en",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

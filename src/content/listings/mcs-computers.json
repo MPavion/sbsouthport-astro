@@ -11,12 +11,12 @@
   "lat": "53.6370949",
   "lng": "-3.0093139",
   "phone": "+44 1704 562333",
-  "email": "",
+  "email": "info@mcsgroup.com",
   "website": "http://www.mcscomputers.net/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/MCSGroupMSP",
+  "instagram": "https://www.instagram.com/mcsgroup",
+  "twitter": "https://twitter.com/mcsgroup_it",
+  "linkedin": "https://www.linkedin.com/company/mcsgroup",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mcs-computers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://mcsgroup.com/contact-us",
+  "extraPhones": "03300 244222",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

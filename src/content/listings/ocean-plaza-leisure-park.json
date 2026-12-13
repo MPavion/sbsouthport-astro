@@ -13,8 +13,8 @@
   "phone": "+44 1704 542074",
   "email": "",
   "website": "http://www.oceanplazaleisure.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/OceanPlazaSouthport",
+  "instagram": "https://www.instagram.com/oceanplazasouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,28 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ocean-plaza-leisure-park.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.oceanplazaleisure.com/contact/",
+  "newsFeedUrl": "https://www.oceanplazaleisure.com/feed/",
+  "latestNews": [
+    {
+      "title": "Ocean Plaza Leisure kicks off three-year partnership with Southport Rugby Club",
+      "url": "https://www.oceanplazaleisure.com/ocean-plaza-leisure-kicks-off-three-year-partnership-with-southport-rugby-club/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "A New Look for Everlast Gyms at Ocean Plaza",
+      "url": "https://www.oceanplazaleisure.com/a-new-look-for-everlast-gyms-at-ocean-plaza/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "InflataNation is Opening at Ocean Plaza!",
+      "url": "https://www.oceanplazaleisure.com/inflatanation-is-opening-at-ocean-plaza/",
+      "date": "2026-10-27"
+    }
+  ],
+  "extraPhones": "01384 400123",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6456433",
   "lng": "-3.005852",
   "phone": "",
-  "email": "",
+  "email": "privacy@linktr.ee",
   "website": "https://linktr.ee/purplerainlounge",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/linktr.ee/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "purple-rain-lounge.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "New Features Product",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

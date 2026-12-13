@@ -13,10 +13,10 @@
   "phone": "+44 1704 512963",
   "email": "",
   "website": "https://achurchnearyou.com/church/15256/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/thechurchofengland",
+  "instagram": "https://www.instagram.com/thechurchofengland",
+  "twitter": "https://www.twitter.com/churchofengland",
+  "linkedin": "https://www.linkedin.com/company/thechurchofengland",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "saint-lukes-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.achurchnearyou.com/church/15256/get-in-touch/",
+  "mobile": "07702 083495",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

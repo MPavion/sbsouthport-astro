@@ -11,13 +11,13 @@
   "lat": "53.6519162",
   "lng": "-2.9963829",
   "phone": "+44 1704 226751",
-  "email": "",
+  "email": "enquiries@quaker.org.uk",
   "website": "https://quaker.org.uk/meetings/southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/pages/Religious-Society-of-Friends-Quakers-in-Britain/211509828866178",
+  "instagram": "https://www.instagram.com/britishquakers/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC-7B_EL78gQI7IHpmUGMyTQ",
   "hours": {
     "Monday": "24 hours open",
     "Tuesday": "24 hours open",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "friends-meeting-house.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://quaker.org.uk/meetings/southport",
+  "extraPhones": "020 7663 1000, 01704 548198, 020 7663 1017",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

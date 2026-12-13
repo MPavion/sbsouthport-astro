@@ -11,7 +11,7 @@
   "lat": "53.6488948",
   "lng": "-2.9994486",
   "phone": "+44 808 100 9995",
-  "email": "",
+  "email": "enquiries@cycle-sos.co.uk",
   "website": "http://www.cycle-sos.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,23 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cycle-sos.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.cycle-sos.co.uk/contact-us/",
+  "newsFeedUrl": "http://www.cycle-sos.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Rebuilding Confidence After a Devastating Cycling Collision",
+      "url": "http://www.cycle-sos.co.uk/rebuilding-confidence-after-a-devastating-cycling-collision/",
+      "date": "2026-04-08"
+    }
+  ],
+  "contactName": "Caroline Morris",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "08085 008103",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

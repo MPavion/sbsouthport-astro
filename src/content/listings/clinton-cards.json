@@ -11,10 +11,10 @@
   "lat": "53.6468437",
   "lng": "-3.0048982",
   "phone": "+44 1704 534260",
-  "email": "",
+  "email": "customercare@clintonscards.co.uk",
   "website": "https://clintonsretail.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ClintonsUK",
+  "instagram": "https://www.instagram.com/clintonscards/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "clinton-cards.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.clintonscards.co.uk/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

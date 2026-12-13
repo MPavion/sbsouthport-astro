@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08404100",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fresh-maintenance.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Stephen George Donnell",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stephen George Donnell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

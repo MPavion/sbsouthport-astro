@@ -11,10 +11,10 @@
   "lat": "53.6564948",
   "lng": "-2.9960429",
   "phone": "+44 1704 530718",
-  "email": "",
+  "email": "enquiries@edendalehotel.co.uk",
   "website": "http://www.edendalehotel.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/EdendaleHouse/",
+  "instagram": "https://www.instagram.com/edendalebedandbreakfast/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,24 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "edendale-house.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.edendalehotel.co.uk/contact/",
+  "newsFeedUrl": "https://www.edendalehotel.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Cristal Palace",
+      "url": "https://www.edendalehotel.co.uk/cristal-palace/",
+      "date": "2026-02-18"
+    },
+    {
+      "title": "Lightport",
+      "url": "https://www.edendalehotel.co.uk/lightport/",
+      "date": "2026-02-16"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03895323",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "outreach-sefton.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Kara Marie Nelson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Kara Marie Nelson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05240723",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "esmiras-beauty-room.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Esmira Mamedova",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Esmira Mamedova",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

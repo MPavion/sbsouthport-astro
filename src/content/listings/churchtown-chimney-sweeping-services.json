@@ -11,10 +11,10 @@
   "lat": "53.6495259",
   "lng": "-2.97544",
   "phone": "+44 7745 067149",
-  "email": "",
+  "email": "info@churchtownchimneysweep.co.uk",
   "website": "https://churchtownchimneysweep.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Churchtown-Chimney-sweeping-services-490523591148503/",
+  "instagram": "https://www.instagram.com/churchtown_chimneysweep/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "churchtown-chimney-sweeping-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://churchtownchimneysweep.co.uk/contact/",
+  "newsFeedUrl": "https://churchtownchimneysweep.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6491779",
   "lng": "-2.9991394",
   "phone": "+44 7710 482087",
-  "email": "",
+  "email": "antonia@findingmeaningthroughtherapy.co.uk",
   "website": "https://findingmeaningthroughtherapy.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/antoniafindingmeaningthroughtherapy",
+  "instagram": "https://www.instagram.com/findingmeaningthroughtherapy/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "finding-meaning-through-therapy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://findingmeaningthroughtherapy.co.uk/contact/",
+  "newsFeedUrl": "https://findingmeaningthroughtherapy.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

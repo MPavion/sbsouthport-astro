@@ -11,7 +11,7 @@
   "lat": "53.600577",
   "lng": "-3.032929",
   "phone": "+44 1704 264720",
-  "email": "",
+  "email": "martin@soundsgood.co.uk",
   "website": "https://mlaerialphotography.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,16 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ml-aerial-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://mlaerialphotography.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Glastonbury Festival",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "mobile": "07973 223394",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

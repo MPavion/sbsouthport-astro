@@ -11,10 +11,10 @@
   "lat": "53.6482703",
   "lng": "-3.0040917",
   "phone": "+44 1704 795008",
-  "email": "",
+  "email": "groups@prezzo.co.uk",
   "website": "https://prezzo.co.uk/restaurants/southport/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/prezzoitalian",
+  "instagram": "https://www.instagram.com/prezzoitalian/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "prezzo-italian-restaurant.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

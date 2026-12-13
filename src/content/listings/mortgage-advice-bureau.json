@@ -13,10 +13,10 @@
   "phone": "+44 1704 560006",
   "email": "",
   "website": "http://www.mortgageadvicebureau.com/?id=150",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/mabgroupuk",
+  "instagram": "https://www.instagram.com/mabgroupuk",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/mabgroupuk",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 08:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mortgage-advice-bureau.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.mortgageadvicebureau.com/contact-us/",
+  "mobile": "07946 177876",
+  "extraPhones": "03303 414040, 01332 200020",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

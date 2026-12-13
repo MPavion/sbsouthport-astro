@@ -11,9 +11,9 @@
   "lat": "53.6672361",
   "lng": "-2.9617254",
   "phone": "+44 1704 506682",
-  "email": "",
+  "email": "admin@aipeterhouse.org",
   "website": "https://peterhouseschool.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/160276370654968_1673729797882063",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "peterhouse-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.peterhouseschool.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

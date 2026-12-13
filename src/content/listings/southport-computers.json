@@ -13,10 +13,10 @@
   "phone": "+44 1704 564047",
   "email": "",
   "website": "http://www.southportcomputers.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/dolphinict/",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://x.com/DolphinICT",
+  "linkedin": "https://uk.linkedin.com/company/dolphin-uk",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,28 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-computers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.dolphin.uk/about-us/",
+  "newsFeedUrl": "https://www.dolphin.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Cloud Backup vs On-Site Backup: Which Suits Your Business?",
+      "url": "https://www.dolphin.uk/cloud-backup-vs-on-site-backup-which-suits-your-business/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "AI Threats to Encryption: How Businesses Can Stay Ahead",
+      "url": "https://www.dolphin.uk/ai-threats-to-encryption-how-businesses-can-stay-ahead/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Explore the Key Benefits of Azure Cloud for Local Businesses",
+      "url": "https://www.dolphin.uk/explore-the-key-benefits-of-azure-cloud-for-local-businesses/",
+      "date": "2026-12-09"
+    }
+  ],
+  "extraPhones": "01302 638722",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

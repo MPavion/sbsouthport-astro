@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08496716",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "elite-marquees.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Mark Raymond Dilley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Mark Raymond Dilley",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

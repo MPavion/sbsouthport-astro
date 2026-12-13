@@ -11,12 +11,12 @@
   "lat": "53.646459",
   "lng": "-3.002247",
   "phone": "+44 151 955 2419",
-  "email": "",
+  "email": "consumer.services@nisaretail.com",
   "website": "https://nisalocally.co.uk/stores/lancashire/southport/m-to-go",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/nisalocally",
+  "instagram": "http://instagram.com/nisalocally",
+  "twitter": "https://twitter.com/NisaLocally",
+  "linkedin": "https://uk.linkedin.com/company/nisa-retail",
   "youtube": "",
   "hours": {
     "Monday": "05:30 AM - 11:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mersey-rail-electric.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01724 282028, 03456 044999",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

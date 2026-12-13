@@ -11,12 +11,12 @@
   "lat": "53.6436702",
   "lng": "-3.0047495",
   "phone": "+44 1704 548698",
-  "email": "",
+  "email": "info@eavesandco.co.uk",
   "website": "https://eavesandco.co.uk/?utm_source=googlemaps",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/eaves-and-co",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 05:30 PM",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "eaves-co.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://eavesandco.co.uk/contact-us",
+  "contactName": "David Stebbings",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "01144 420288, 01132 443502",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6390345",
   "lng": "-2.9946388",
   "phone": "+44 1704 500911",
-  "email": "",
+  "email": "info@communitychurch.org.uk",
   "website": "http://www.communitychurch.org.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheCommunityChurchSouthport",
+  "instagram": "https://www.instagram.com/southportcommunitychurch",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC6BkDwxCRuj1_oQXtbcQ6ow",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "community-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

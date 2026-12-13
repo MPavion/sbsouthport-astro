@@ -13,11 +13,11 @@
   "phone": "+44 345 600 3824",
   "email": "",
   "website": "https://community.petsathome.com/store/southport/?utm_source=Google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/petsukofficial",
+  "instagram": "https://www.instagram.com/petsukofficial",
+  "twitter": "https://x.com/Petsukofficial",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/petsathomeonline",
   "hours": {
     "Monday": "09:00 AM - 08:00 PM",
     "Tuesday": "09:00 AM - 08:00 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pets-at-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -14,10 +14,10 @@
   "email": "",
   "website": "http://extinctaudio.co.uk/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "instagram": "https://www.instagram.com/extinctaudio/",
+  "twitter": "https://twitter.com/ExtinctLtd",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCSTk2uifvALBmKOe3O7A3CA",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -28,11 +28,21 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10684071",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "extinct-audio.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.extinctaudio.co.uk/contact/",
+  "newsFeedUrl": "https://www.extinctaudio.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Stewart John Tavener",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stewart John Tavener, Adam John Watson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

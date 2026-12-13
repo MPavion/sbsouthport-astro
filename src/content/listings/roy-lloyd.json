@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01981294",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "roy-lloyd.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Clifton Roy Lloyd",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Clifton Roy Lloyd, Justin Lawrence Lloyd",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

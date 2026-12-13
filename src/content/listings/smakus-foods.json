@@ -1,6 +1,6 @@
 {
   "name": "Smakus Foods",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -13,7 +13,7 @@
   "phone": "",
   "email": "",
   "website": "https://m.facebook.com/profile.php?id=2169912436376241",
-  "facebook": "",
+  "facebook": "https://m.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,13 @@
     "Sunday": "10:00 AM - 07:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08114468",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "smakus-foods.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

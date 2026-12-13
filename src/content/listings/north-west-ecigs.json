@@ -11,11 +11,11 @@
   "lat": "53.6463501",
   "lng": "-3.0054995",
   "phone": "+44 1704 807280",
-  "email": "",
+  "email": "admin@northwestecigs.uk",
   "website": "http://www.northwestecigs.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/northwestecigs",
+  "instagram": "https://www.instagram.com/northwestecigs/",
+  "twitter": "https://x.com/nwecigs",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "north-west-ecigs.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.northwestecigs.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

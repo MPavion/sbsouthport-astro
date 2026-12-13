@@ -13,8 +13,8 @@
   "phone": "+44 7792 470289",
   "email": "",
   "website": "http://www.maddogclub.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/maddogclub",
+  "instagram": "https://instagram.com/maddogclub",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mad-dog-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

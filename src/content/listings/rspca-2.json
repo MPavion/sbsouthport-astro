@@ -11,13 +11,13 @@
   "lat": "53.6450662",
   "lng": "-3.0043483",
   "phone": "+44 1704 546210",
-  "email": "",
+  "email": "supportercare@rspca.org.uk",
   "website": "http://www.rspca.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/RSPCA",
+  "instagram": "https://www.instagram.com/rspca_official",
+  "twitter": "https://x.com/RSPCA_official",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/rspcauk",
   "hours": {
     "Monday": "11:00 AM - 04:00 PM",
     "Tuesday": "10:00 AM - 04:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rspca-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03001 230346",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

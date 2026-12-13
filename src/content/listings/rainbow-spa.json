@@ -1,6 +1,6 @@
 {
   "name": "Rainbow Spa",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,14 @@
     "Sunday": "09:00 AM - 10:30 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14510411",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rainbow-spa.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

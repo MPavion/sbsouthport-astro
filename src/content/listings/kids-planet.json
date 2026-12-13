@@ -11,10 +11,10 @@
   "lat": "53.6023971",
   "lng": "-3.0435896",
   "phone": "+44 1704 570800",
-  "email": "",
+  "email": "ainsdale@kidsplanetdaynurseries.co.uk",
   "website": "https://kidsplanetdaynurseries.co.uk/find-a-nursery/ainsdale",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/kidsplanetliverpoolcityregion",
+  "instagram": "https://www.instagram.com/kidsplanetliverpool",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,31 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kids-planet.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.kidsplanetdaynurseries.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Allergies, Asthma and Diagnosis: Real Stories, Practical Advice and the Power of Parent Support",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/allergies-asthma-and-diagnosis-real-stories-practical-advice-and-the-power-of-parent-support/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Apprenticeships at any age: it's never too late to learn",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/apprenticeships-at-any-age/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Understanding Bullying in Children: A Parent's Guide",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/understanding-bullying-in-children-a-parents-guide/",
+      "date": "2026-12-01"
+    }
+  ],
+  "contactName": "Nicola Critchley",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

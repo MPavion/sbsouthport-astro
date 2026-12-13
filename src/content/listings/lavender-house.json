@@ -13,9 +13,9 @@
   "phone": "+44 1704 531400",
   "email": "",
   "website": "https://lavender.house/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/lavenderhousesouthport/",
+  "instagram": "https://www.instagram.com/lavenderhousedayspa/",
+  "twitter": "https://twitter.com/Daylavender1",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lavender-house.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://lavender.house/search_results.php?q=about",
+  "contactName": "Cert Ed Teaching",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

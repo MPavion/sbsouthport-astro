@@ -13,11 +13,11 @@
   "phone": "+44 1704 333862",
   "email": "",
   "website": "https://coxmotorgroup.com/locations/dealership/southport-automart",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/SouthportAutomart",
+  "instagram": "https://www.instagram.com/southport.automart",
+  "twitter": "https://twitter.com/SouthpAutomart",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCFWQfoVtDFHE6XwVtJqPOVw",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-automart.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://coxmotorgroup.com/locations/dealership/southport-automart",
+  "contactName": "Christyna O'",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "extraPhones": "01704 333868, 01253 547516, 01253 547570",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

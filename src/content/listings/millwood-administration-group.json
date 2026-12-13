@@ -11,12 +11,12 @@
   "lat": "53.6346406",
   "lng": "-3.0148945",
   "phone": "+44 333 050 8926",
-  "email": "",
+  "email": "enquiry@millwoodgroup.co.uk",
   "website": "http://millwoodgroup.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/millwoodgroup/",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 05:30 PM",
@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13679303",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "millwood-administration-group.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.millwoodgroup.co.uk/",
+  "contactName": "Lidia Serra",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Lidia Serra",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

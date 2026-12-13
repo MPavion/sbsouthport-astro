@@ -28,11 +28,17 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06368309",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-rest-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Faith Avril Choueke",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Faith Avril Choueke, Peter Gordon, Mark Shaun Howard, Eileen Lippa",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

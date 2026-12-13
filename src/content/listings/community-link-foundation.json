@@ -11,11 +11,11 @@
   "lat": "53.6483736",
   "lng": "-3.0021478",
   "phone": "+44 1704 531080",
-  "email": "",
+  "email": "info@clfoundation.co.uk",
   "website": "http://clfoundation.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/CommunityLinkFoundation",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/clfcharity",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,39 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08672447",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "community-link-foundation.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://clfoundation.co.uk/about-us/",
+  "newsFeedUrl": "https://clfoundation.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Grant Awarded to Support Community Café in Woodvale",
+      "url": "https://clfoundation.co.uk/grant-awarded-to-support-community-cafe-in-woodvale/",
+      "date": "2026-11-15"
+    },
+    {
+      "title": "Specialist Buggy Grant Award",
+      "url": "https://clfoundation.co.uk/specialist-buggy-grant-award/",
+      "date": "2026-07-22"
+    },
+    {
+      "title": "Community Link Foundation helps make Elaine’s Christmas wish come true",
+      "url": "https://clfoundation.co.uk/community-link-foundation-helps-make-elaines-christmas-wish-come-true/",
+      "date": "2026-01-15"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Christopher Harding",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christopher Harding, Michael Stephen Hughes, Jennifer Nicola Jackson, Enda Patrick Rylands",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

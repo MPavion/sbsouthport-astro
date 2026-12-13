@@ -11,12 +11,12 @@
   "lat": "53.650466",
   "lng": "-3.0020797",
   "phone": "+44 1704 885273",
-  "email": "",
+  "email": "helpline@scope.org.uk",
   "website": "https://scope.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/Scope/",
+  "instagram": "https://www.instagram.com/scopecharity",
+  "twitter": "https://twitter.com/scope",
+  "linkedin": "https://uk.linkedin.com/company/scope",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "scope.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08088 003333, 03002 225744, 020 7619 7270",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "name": "MR Super Store",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "09:00 AM - 03:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14886887",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mr-super-store.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

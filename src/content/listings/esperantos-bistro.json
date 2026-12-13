@@ -13,8 +13,8 @@
   "phone": "+44 1704 571116",
   "email": "",
   "website": "https://esperantosbistro.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/esperantosbistro/",
+  "instagram": "https://www.instagram.com/esperantosbistro/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "esperantos-bistro.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

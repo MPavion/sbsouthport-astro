@@ -11,9 +11,9 @@
   "lat": "53.6378261",
   "lng": "-2.9956259",
   "phone": "+44 1704 880294",
-  "email": "",
+  "email": "info@ormsbys.co.uk",
   "website": "http://www.ormsbys.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Ormsbyofscarisbrickltd",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ormsby-church-supplies.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

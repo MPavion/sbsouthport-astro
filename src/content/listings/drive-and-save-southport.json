@@ -13,11 +13,11 @@
   "phone": "+44 1704 222700",
   "email": "",
   "website": "http://www.md-travel.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/pages/Md-travel/152701461463065",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://twitter.com/md_travel",
+  "linkedin": "https://uk.linkedin.com/in/mike-heybourne-8440b846",
+  "youtube": "https://www.youtube.com/channel/UCXRxmxLIXqHzEDYtR96YFWg",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
     "Tuesday": "08:30 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "drive-and-save-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.md-travel.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.md-travel.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 211555",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

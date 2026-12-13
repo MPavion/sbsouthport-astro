@@ -13,10 +13,10 @@
   "phone": "+44 333 999 8507",
   "email": "",
   "website": "https://hc-one.co.uk/Carehomes/Dale-Park.aspx",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/HCOneKindcare/",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://uk.linkedin.com/company/hc-one",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dale-park-care-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03339 998699, 08001 690229",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6448972",
   "lng": "-3.0121978",
   "phone": "+44 7896 968809",
-  "email": "",
+  "email": "pwrbox.boxing@gmail.com",
   "website": "http://www.pwrboxstudio.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "http://www.instagram.com/pwr_box_studio_southport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pwr-box.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07715 358087",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6480102",
   "lng": "-3.0010242",
   "phone": "+44 1704 530521",
-  "email": "",
+  "email": "info@littletheatresouthport.co.uk",
   "website": "https://littletheatresouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SouthportLittleTheatre",
+  "instagram": "https://www.instagram.com/little_theatre_southport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,40 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09679816",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-dramatic-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://littletheatresouthport.co.uk/get-involved/about-the-southport-dramatic-club/",
+  "newsFeedUrl": "https://littletheatresouthport.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Big Night at the Little Theatre – spectacular gala fund raiser",
+      "url": "https://littletheatresouthport.co.uk/news/big-night-at-the-little-theatre-spectacular-gala-fund-raiser/",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "The Incident Room: Inside Britain’s Biggest Ever Manhunt",
+      "url": "https://littletheatresouthport.co.uk/news/the-incident-room-inside-britains-biggest-ever-manhunt/",
+      "date": "2026-10-25"
+    },
+    {
+      "title": "BSL Interpreted Panto Is Back: Oh Yes It Is!",
+      "url": "https://littletheatresouthport.co.uk/news/bsl-interpreted-panto-is-back-oh-yes-it-is/",
+      "date": "2026-10-05"
+    }
+  ],
+  "contactName": "Trudi Louise Hirsch",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "extraPhones": "01704 530460",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Trudi Louise Hirsch, Diane Hutchinson, Adrienne Frances Ledson, Catherine Elizabeth Leight",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

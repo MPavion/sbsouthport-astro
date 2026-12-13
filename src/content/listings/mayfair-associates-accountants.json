@@ -11,7 +11,7 @@
   "lat": "53.6486096",
   "lng": "-3.0015375",
   "phone": "+44 1704 542782",
-  "email": "",
+  "email": "info@mayfairassoc.co.uk",
   "website": "http://mayfairassoc.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mayfair-associates-accountants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://mayfairassoc.co.uk/contact-us/",
+  "newsFeedUrl": "http://mayfairassoc.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

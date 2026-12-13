@@ -11,12 +11,12 @@
   "lat": "53.6413039",
   "lng": "-3.0137972",
   "phone": "+44 1704 566181",
-  "email": "",
+  "email": "mail@earleconsulting.net",
   "website": "https://earleconsulting.net/",
-  "facebook": "",
+  "facebook": "http://facebook.com/earleconsulting",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/723036",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "earle-consulting.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.earleconsulting.net/contact/",
+  "newsFeedUrl": "https://www.earleconsulting.net/feed/",
+  "latestNews": [],
+  "mobile": "07762 884702",
+  "extraPhones": "07840 383882",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

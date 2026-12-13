@@ -13,7 +13,7 @@
   "phone": "+44 1704 808267",
   "email": "",
   "website": "http://www.purplenails.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Purple-Nails-369486199740763",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "purple-nails.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

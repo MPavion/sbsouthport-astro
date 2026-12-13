@@ -11,13 +11,13 @@
   "lat": "53.6319919",
   "lng": "-2.967249",
   "phone": "+44 1704 620943",
-  "email": "",
+  "email": "customer.service@poundstretcher.co.uk",
   "website": "http://www.poundstretcher.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Poundstretcher",
+  "instagram": "https://instagram.com/poundstretcher/",
+  "twitter": "https://twitter.com/Poundstretcher1",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@poundstretcher",
   "hours": {
     "Monday": "09:00 AM - 07:00 PM",
     "Tuesday": "09:00 AM - 07:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "poundstretcher.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://poundstretcher.co.uk/pages/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

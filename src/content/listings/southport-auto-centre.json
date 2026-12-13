@@ -11,9 +11,9 @@
   "lat": "53.6489297",
   "lng": "-2.9989028",
   "phone": "+44 1704 884418",
-  "email": "",
+  "email": "info@southportautocentre.co.uk",
   "website": "https://southportautocentre.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/southportautocentre",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,29 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-auto-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportautocentre.co.uk/contact/",
+  "newsFeedUrl": "https://southportautocentre.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Volvo V40 Cross Country Pro T3",
+      "url": "https://southportautocentre.co.uk/for-sale/volvo-v40-cross-country-pro-t3/",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "Volvo V90 T4 Inscription Auto",
+      "url": "https://southportautocentre.co.uk/for-sale/volvo-v90-t4/",
+      "date": "2026-10-01"
+    },
+    {
+      "title": "Volvo V40 T3 Inscription",
+      "url": "https://southportautocentre.co.uk/for-sale/volvo-v40-t3-incription/",
+      "date": "2026-08-18"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

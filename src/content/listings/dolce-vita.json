@@ -11,10 +11,10 @@
   "lat": "53.6022568",
   "lng": "-3.0401182",
   "phone": "+44 1704 575535",
-  "email": "",
+  "email": "hello@dolcevitaainsdale.com",
   "website": "http://www.dolcevitaainsdale.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/dolcevitaainsdale",
+  "instagram": "https://www.instagram.com/dolcevitaainsdale/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dolce-vita.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://dolcevitaainsdale.com/contact/",
+  "newsFeedUrl": "https://dolcevitaainsdale.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

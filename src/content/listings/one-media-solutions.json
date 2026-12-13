@@ -13,11 +13,11 @@
   "phone": "+44 1704 807230",
   "email": "",
   "website": "http://www.onemediasolutions.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/OneMediaSolutions",
+  "instagram": "https://instagram.com/onemediasolutions_",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://youtube.com/channel/UCHi4EDv2r-Sybp9Lk2GaHiw",
   "hours": {
     "Monday": "08:00 AM - 06:00 PM",
     "Tuesday": "08:00 AM - 06:00 PM",
@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07919365",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "one-media-solutions.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.onemediasolutions.com/",
+  "newsFeedUrl": "https://www.onemediasolutions.com/feed/",
+  "latestNews": [],
+  "contactName": "Andrew Ross Henry Mcgregor",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew Ross Henry Mcgregor, Fiona Harriet Elisabeth Mcgregor",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

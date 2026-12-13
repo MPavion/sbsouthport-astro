@@ -11,12 +11,12 @@
   "lat": "53.6654167",
   "lng": "-2.95325",
   "phone": "+44 1704 228235",
-  "email": "",
+  "email": "sales@jajones.co.uk",
   "website": "http://www.jajones.co.uk/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "instagram": "https://www.instagram.com/jajonesuk/",
+  "twitter": "https://x.com/jajonesUK",
+  "linkedin": "https://www.linkedin.com/company/19814375/admin/page-posts/published/",
   "youtube": "",
   "hours": {
     "Monday": "07:30 AM - 05:30 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "j-a-jones-sons.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

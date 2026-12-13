@@ -11,7 +11,7 @@
   "lat": "53.6378261",
   "lng": "-2.9956259",
   "phone": "+44 7743 229377",
-  "email": "",
+  "email": "info@lcacosts.co.uk",
   "website": "https://lcacosts.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "legal-cost-assistance.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.lcacosts.co.uk/about-us/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

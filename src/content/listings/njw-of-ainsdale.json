@@ -1,6 +1,6 @@
 {
   "name": "NJW of Ainsdale",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.5947665",
   "lng": "-3.0433878",
   "phone": "+44 7414 870478",
-  "email": "",
+  "email": "info@njwainsdale.co.uk",
   "website": "https://njwainsdale.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/nick_walker_properties_ltd",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12628784",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "njw-of-ainsdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://njwainsdale.co.uk/contact-us/",
+  "newsFeedUrl": "https://njwainsdale.co.uk/feed/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

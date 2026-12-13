@@ -11,7 +11,7 @@
   "lat": "53.6317587",
   "lng": "-3.0143988",
   "phone": "+44 7929 014575",
-  "email": "",
+  "email": "orientalyoga@outlook.com",
   "website": "http://www.orientalyoga.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "oriental-yoga.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.orientalyoga.co.uk/contact-form",
+  "contactName": "Devon School",
+  "contactRole": "director",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

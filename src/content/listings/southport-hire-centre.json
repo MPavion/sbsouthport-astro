@@ -11,9 +11,9 @@
   "lat": "53.6172287",
   "lng": "-3.0083317",
   "phone": "+44 7759 930757",
-  "email": "",
+  "email": "southportonlinehirecentre@yahoo.com",
   "website": "http://www.southporthirecentre.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Southport-Online-Tool-Hire-100910018271720/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-hire-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://southporthirecentre.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

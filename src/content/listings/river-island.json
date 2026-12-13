@@ -11,13 +11,13 @@
   "lat": "53.647587",
   "lng": "-3.0032742",
   "phone": "+44 344 826 9871",
-  "email": "",
+  "email": "customer.services@river-island.com",
   "website": "http://www.riverisland.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/riverisland",
+  "instagram": "https://instagram.com/riverisland",
+  "twitter": "https://x.com/riverisland",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/RiverIslandTV",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "river-island.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.riverisland.com/how-can-we-help/contact-us",
+  "extraPhones": "03445 766444",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

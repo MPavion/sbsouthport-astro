@@ -13,11 +13,11 @@
   "phone": "+44 20 3966 5566",
   "email": "",
   "website": "https://lidl.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/lidlgb/",
+  "instagram": "https://www.instagram.com/lidlgb/",
+  "twitter": "https://twitter.com/lidlgb",
+  "linkedin": "https://www.linkedin.com/company/lidl-gb",
+  "youtube": "https://www.youtube.com/user/lidlukofficial",
   "hours": {
     "Monday": "08:00 AM - 08:00 PM",
     "Tuesday": "08:00 AM - 10:00 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lidl.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

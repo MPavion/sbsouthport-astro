@@ -11,10 +11,10 @@
   "lat": "53.65197",
   "lng": "-2.999454",
   "phone": "+44 1704 543814",
-  "email": "",
+  "email": "info@lordscafebar.co.uk",
   "website": "http://www.lordscafebar.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/lordscafebarsouthport",
+  "instagram": "https://www.instagram.com/lordscafebar/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lords-cafe-bar.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://lordscafebar.co.uk/contact/",
+  "newsFeedUrl": "https://lordscafebar.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.5963223",
   "lng": "-3.0365198",
   "phone": "+44 1704 808703",
-  "email": "",
+  "email": "secretary@ampat.co.uk",
   "website": "http://www.ampat.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/ampatortho",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/in/ampat/",
+  "youtube": "https://www.youtube.com/c/GeorgeAmpat",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,24 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "george-ampat.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://ampat.co.uk/dr-george-ampat/",
+  "newsFeedUrl": "https://ampat.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Stay Steady, Strong and Independent",
+      "url": "https://ampat.co.uk/stay-steady-strong-and-independent/",
+      "date": "2026-03-05"
+    },
+    {
+      "title": "Can Exercise Help You Avoid Surgery for Lumbar Spinal Stenosis?",
+      "url": "https://ampat.co.uk/can-exercise-help-you-avoid-surgery-for-lumbar-spinal-stenosis/",
+      "date": "2026-03-04"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

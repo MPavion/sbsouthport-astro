@@ -1,6 +1,6 @@
 {
   "name": "Just Caribbean",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "10:00 AM - 03:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04620341",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "just-caribbean.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6417727",
   "lng": "-3.0011188",
   "phone": "+44 1704 548101",
-  "email": "",
+  "email": "sales@molloysfurnishers.co.uk",
   "website": "http://www.molloysfurnishers.co.uk/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/molloysfurnishers",
+  "instagram": "https://www.instagram.com/molloysfurnishers/",
+  "twitter": "https://x.com/molloysfurnish",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCcscugVV3J93awMRw6M7_Jg",
   "hours": {
     "Monday": "10:00 AM - 04:00 PM",
     "Tuesday": "10:00 AM - 04:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "riser-recliner-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.molloysfurnishers.co.uk/page/contact",
+  "extraPhones": "01704 535204, 01253 731433",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

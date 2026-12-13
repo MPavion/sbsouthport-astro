@@ -1,6 +1,6 @@
 {
   "name": "Southport Gardening",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14863803",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-gardening.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://gardener-southport.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 551144",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "costa-coffee-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://simtrava.co.uk/contact-us/",
+  "newsFeedUrl": "https://simtrava.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Store Manager",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "extraPhones": "01619 268888",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

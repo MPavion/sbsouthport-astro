@@ -11,9 +11,9 @@
   "lat": "53.6199094",
   "lng": "-3.0217981",
   "phone": "+44 7976 949827",
-  "email": "",
+  "email": "info@clinic-al.co.uk",
   "website": "http://www.clinic-al.co.uk/",
-  "facebook": "",
+  "facebook": "http://www.facebook.com/Clinicalsouthport",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "clinic-al.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 565744",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

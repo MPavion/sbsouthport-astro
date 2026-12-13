@@ -28,11 +28,18 @@
     "Sunday": "09:00 AM - 04:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05378469",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "portland-hall-spa.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Evelyn Nina Siddle",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Evelyn Nina Siddle, Nina Francesca Siddle",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

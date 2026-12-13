@@ -11,10 +11,10 @@
   "lat": "53.651368",
   "lng": "-3.015453",
   "phone": "+44 1704 778444",
-  "email": "",
+  "email": "info@playtownsouthport.co.uk",
   "website": "http://playtownsouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/playtownsouthport",
+  "instagram": "https://www.instagram.com/playtownsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "playtown-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://playtownsouthport.co.uk/",
+  "newsFeedUrl": "https://playtownsouthport.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6448248",
   "lng": "-2.9969415",
   "phone": "",
-  "email": "",
+  "email": "southport@snapfitness.co.uk",
   "website": "https://snapfitness.com/uk/gyms/southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/snapfitnesssouthport247/",
+  "instagram": "https://www.instagram.com/snapfitnesssouthport247/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/35699352",
+  "youtube": "https://www.youtube.com/user/snapfitness247",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "snap-fitness.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 619066",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

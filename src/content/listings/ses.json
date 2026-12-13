@@ -28,11 +28,21 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03057795",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ses.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ses.ltd.uk/",
+  "newsFeedUrl": "https://www.ses.ltd.uk/feed/",
+  "latestNews": [],
+  "contactName": "Stephen Michael Mawdsley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stephen Michael Mawdsley, David Christopher Quinn, Clare Shuker",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

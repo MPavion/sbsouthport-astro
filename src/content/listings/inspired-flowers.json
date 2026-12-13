@@ -11,13 +11,13 @@
   "lat": "53.6332768",
   "lng": "-3.0123759",
   "phone": "+44 1704 568288",
-  "email": "",
+  "email": "inspiredflowersofficial@gmail.com",
   "website": "http://www.inspiredflowers.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/inspiredflowersbirkdale",
+  "instagram": "http://instagram.com/inspiredflowersbirkdale",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCTac-Gi_tjJSWY5o2_WrE-g",
   "hours": {
     "Monday": "24 hours open",
     "Tuesday": "09:30 AM - 05:00 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "inspired-flowers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://inspiredflowers.co.uk/pages/contact-page",
+  "contactName": "Sarah Dobb",
+  "contactRole": "owner",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

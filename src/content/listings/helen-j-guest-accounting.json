@@ -11,7 +11,7 @@
   "lat": "53.6088683",
   "lng": "-3.0249638",
   "phone": "+44 1704 579680",
-  "email": "",
+  "email": "info@hjgaccounting.co.uk",
   "website": "http://www.hjgaccounting.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,21 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11868739",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "helen-j-guest-accounting.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07948 972197",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Helen Jane Guest",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Helen Jane Guest",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

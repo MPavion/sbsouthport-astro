@@ -11,13 +11,13 @@
   "lat": "53.6027288",
   "lng": "-3.035459",
   "phone": "+44 330 808 5456",
-  "email": "",
+  "email": "noreply.priority@evri.com",
   "website": "https://evri.com/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/evridelivery",
+  "instagram": "https://www.instagram.com/evridelivery/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/evridelivery",
+  "youtube": "https://www.youtube.com/c/evridelivery",
   "hours": {
     "Monday": "10:00 AM - 05:30 PM",
     "Tuesday": "10:00 AM - 05:30 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "evri-parcelshop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

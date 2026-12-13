@@ -11,7 +11,7 @@
   "lat": "53.6224876",
   "lng": "-3.0121636",
   "phone": "+44 7384 388736",
-  "email": "",
+  "email": "info@purebirkdale.co.uk",
   "website": "http://www.purebirkdale.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "massage-therapies.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://purebirkdale.co.uk/pages/contact",
+  "extraPhones": "01704 551169",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

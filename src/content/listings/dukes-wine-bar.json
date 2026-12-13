@@ -11,10 +11,10 @@
   "lat": "53.6021919",
   "lng": "-3.0411732",
   "phone": "+44 1704 809650",
-  "email": "",
+  "email": "hello@dukesbarandbistro.co.uk",
   "website": "https://dukesbarandbistro.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/DukesAinsdale",
+  "instagram": "https://www.instagram.com/dukesainsdale_",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dukes-wine-bar.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://dukesbarandbistro.co.uk/contact/",
+  "newsFeedUrl": "https://dukesbarandbistro.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

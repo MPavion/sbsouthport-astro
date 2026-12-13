@@ -1,6 +1,6 @@
 {
   "name": "Ryan Electrical Services",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.6443909",
   "lng": "-2.9855826",
   "phone": "+44 7856 326569",
-  "email": "",
+  "email": "ryanelectricalsouthport@gmail.com",
   "website": "https://ryanelectricalservices.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/RyanElectricalSouthport",
+  "instagram": "https://www.instagram.com/ryan.electrical.services/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,16 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10873092",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ryan-electrical-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

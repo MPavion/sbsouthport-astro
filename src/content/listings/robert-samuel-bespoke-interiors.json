@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04365308",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "robert-samuel-bespoke-interiors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Colin Maxwell Alcock",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Colin Maxwell Alcock",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

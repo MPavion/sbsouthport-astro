@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07160372",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mail-order-online.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "John Rushton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "John Rushton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

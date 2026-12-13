@@ -11,10 +11,10 @@
   "lat": "53.6440809",
   "lng": "-2.9869707",
   "phone": "+44 1704 544031",
-  "email": "",
+  "email": "grisedaleupholstery@gmail.com",
   "website": "http://www.grisedaleupholstery.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "http://www.facebook.com/grisedale.upholstery",
+  "instagram": "http://instagram.com/grisedaleupholstery",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "grisedale-upholstery-interiors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07963 484174",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

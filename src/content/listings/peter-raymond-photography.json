@@ -11,7 +11,7 @@
   "lat": "53.6292507",
   "lng": "-3.0173338",
   "phone": "+44 7971 253483",
-  "email": "",
+  "email": "studio@prphoto.co.uk",
   "website": "http://www.prphoto.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "peter-raymond-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://prphoto.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

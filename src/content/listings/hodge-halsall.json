@@ -1,6 +1,6 @@
 {
   "name": "Hodge Halsall",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,12 +11,12 @@
   "lat": "53.6026865",
   "lng": "-3.0342465",
   "phone": "+44 1704 577171",
-  "email": "",
+  "email": "info@hhlegal.co.uk",
   "website": "http://www.hodgehalsall.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/pages/Hodge-Halsall/1381540182134552",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/HodgeHalsall",
+  "linkedin": "https://www.linkedin.com/company/hodge-halsall-llp",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:15 PM",
@@ -28,11 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "OC328351",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hodge-halsall.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://hodgehalsall.co.uk/contact/",
+  "newsFeedUrl": "https://hodgehalsall.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 531991",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

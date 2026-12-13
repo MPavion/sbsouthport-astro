@@ -11,7 +11,7 @@
   "lat": "53.6602914",
   "lng": "-2.9648742",
   "phone": "+44 1704 224922",
-  "email": "",
+  "email": "jillshepherdacupuncture@yahoo.com",
   "website": "http://www.jillshepherdacupunctureclinic.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,16 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jill-shepherd-acupuncture-clinic.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://jillshepherdacupunctureclinic.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Dolores Krieger",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "mobile": "07864 528203",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

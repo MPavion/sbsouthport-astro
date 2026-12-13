@@ -11,13 +11,13 @@
   "lat": "53.6738158",
   "lng": "-2.9615947",
   "phone": "+44 1704 509090",
-  "email": "",
+  "email": "fnyrf@cpv-vafgehzragf.pbz",
   "website": "http://www.pci-instruments.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "http://www.facebook.com/pcisouthport",
+  "instagram": "http://www.instagram.com/pci_instruments/",
+  "twitter": "https://www.twitter.com/pci_news",
+  "linkedin": "https://linkedin.com/company/pci-instruments",
+  "youtube": "https://www.youtube.com/channel/UCrdDGdZnw-l8lrbM0IqE-qw",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
     "Tuesday": "08:30 AM - 05:00 PM",
@@ -28,11 +28,30 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03959111",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pci-instruments.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.pci-instruments.com/contact/",
+  "newsFeedUrl": "https://www.pci-instruments.com/feed/",
+  "latestNews": [
+    {
+      "title": "What Is a Thermowell? How Temperature Sensor Protection Works",
+      "url": "https://www.pci-instruments.com/resources/what-is-a-thermowell/",
+      "date": "2025-12-17"
+    }
+  ],
+  "extraPhones": "01704 509091",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "contactName": "Adam Jonathan Haughton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Adam Jonathan Haughton, Richard William Haughton, Sheila Margaret Haughton, Stephen Haughton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

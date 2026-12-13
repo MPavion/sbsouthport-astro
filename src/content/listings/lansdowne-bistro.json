@@ -1,6 +1,6 @@
 {
   "name": "Lansdowne Bistro",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.648874",
   "lng": "-3.0017375",
   "phone": "+44 1704 500002",
-  "email": "",
+  "email": "bookings@lansdownebistro.co.uk",
   "website": "http://www.lansdownebistrosouthport.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08002359",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lansdowne-bistro.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

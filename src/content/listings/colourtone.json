@@ -11,12 +11,12 @@
   "lat": "53.6448681",
   "lng": "-2.993693",
   "phone": "+44 1704 539462",
-  "email": "",
+  "email": "info@colourtone.com",
   "website": "https://colourtone.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/p/Colourtone-Limited-100063523243687/",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/colourtone-limited",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "colourtone.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.colourtone.com/contact/",
+  "extraPhones": "01614 776970, 01704 536130, 01516 431171",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

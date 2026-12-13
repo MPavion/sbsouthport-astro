@@ -11,7 +11,7 @@
   "lat": "53.6439513",
   "lng": "-3.0028094",
   "phone": "+44 1704 807074",
-  "email": "",
+  "email": "info@hotfrox.com",
   "website": "https://hotfrox.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hotfrox-bridal-prom.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.hotfrox.com/contact/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

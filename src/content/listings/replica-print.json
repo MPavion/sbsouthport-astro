@@ -11,11 +11,11 @@
   "lat": "53.6509042",
   "lng": "-3.0029414",
   "phone": "+44 1704 549977",
-  "email": "",
+  "email": "info@replica-print.co.uk",
   "website": "https://replica-print.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/ReplicaPrint/",
+  "instagram": "https://www.instagram.com/replicaprint/",
+  "twitter": "https://twitter.com/replicaprint",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,39 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08329816",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "replica-print.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://replica-print.co.uk/about-us/",
+  "newsFeedUrl": "https://replica-print.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "RGB? CMYK? What does it mean for my prints?",
+      "url": "https://replica-print.co.uk/rgb-cmyk-what-does-it-mean-for-me/",
+      "date": "2026-11-14"
+    },
+    {
+      "title": "Are You Throwing Your Marketing Budget in the Bin? The Brutal Truth About Print Conversions",
+      "url": "https://replica-print.co.uk/marketing/",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Mastering Your Event Setup: The Ultimate Guide to Event Signage Materials",
+      "url": "https://replica-print.co.uk/signage/",
+      "date": "2026-11-04"
+    }
+  ],
+  "contactName": "Richard Mawdsley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Richard Mawdsley",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

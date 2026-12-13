@@ -11,7 +11,7 @@
   "lat": "53.6427359",
   "lng": "-2.9667858",
   "phone": "+44 1704 537337",
-  "email": "",
+  "email": "enquiries@rigbygroup.co.uk",
   "website": "https://rigbygroup.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,40 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03234368",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rigby-building-contractors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://rigbygroup.co.uk/about/",
+  "newsFeedUrl": "https://rigbygroup.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "MOD – Commercial Office &#038; Electrical Refurbishment",
+      "url": "https://rigbygroup.co.uk/mod-commercial-office-electrical-refurbishment/",
+      "date": "2026-09-21"
+    },
+    {
+      "title": "DFT – Civils &#038; Electrical Infrastructure Project",
+      "url": "https://rigbygroup.co.uk/dft-civils-electrical-infrastructure-project/",
+      "date": "2026-09-21"
+    },
+    {
+      "title": "Home Office Liverpool – Office Refurbishment",
+      "url": "https://rigbygroup.co.uk/home-office-liverpool-office-refurbishment/",
+      "date": "2026-09-21"
+    }
+  ],
+  "contactName": "Lisa Marie Jones",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "extraPhones": "01704 549723",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Lisa Marie Jones, Darren John Middleton, Darren Charles Rigby",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

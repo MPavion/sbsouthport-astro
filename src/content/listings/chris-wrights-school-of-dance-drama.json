@@ -11,10 +11,10 @@
   "lat": "53.6623662",
   "lng": "-2.9665792",
   "phone": "+44 7734 305348",
-  "email": "",
+  "email": "alison@wrightsperformingarts.co.uk",
   "website": "http://www.chriswrightdancendrama.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/wrightsperformingarts",
+  "instagram": "https://www.instagram.com/wrightsperformingarts/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "chris-wrights-school-of-dance-drama.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

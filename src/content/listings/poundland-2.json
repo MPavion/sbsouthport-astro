@@ -11,7 +11,7 @@
   "lat": "53.6448003",
   "lng": "-2.9956937",
   "phone": "+44 1704 536045",
-  "email": "",
+  "email": "enquiries@cdrl.org.uk",
   "website": "https://poundland.co.uk/store-finder",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "poundland-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "020 3540 8063, 03332 341877, 01215 687000",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

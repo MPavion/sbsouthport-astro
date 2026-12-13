@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13776956",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cleeves-landscaping.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Leon Richard Monchet",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Leon Richard Monchet",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

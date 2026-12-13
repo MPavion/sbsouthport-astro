@@ -28,11 +28,18 @@
     "Sunday": "11:00 AM - 04:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15025929",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "precision-auto-group.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Paul Massey",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul Massey, Matthew Simpson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

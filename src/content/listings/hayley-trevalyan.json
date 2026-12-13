@@ -28,11 +28,17 @@
     "Sunday": "09:00 AM - 08:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12752892",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hayley-trevalyan.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Hayley Jane Trevalyan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Hayley Jane Trevalyan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

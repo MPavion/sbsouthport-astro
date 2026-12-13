@@ -13,8 +13,8 @@
   "phone": "+44 1704 546363",
   "email": "",
   "website": "http://www.davidhmyers.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/DHMOpticians/",
+  "instagram": "https://www.instagram.com/davidhmyersopticians/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "david-h-myers-opticians.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://davidhmyers.com/contact-lenses/",
+  "newsFeedUrl": "https://davidhmyers.com/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 227744, 01253 795795, 01132 421111",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

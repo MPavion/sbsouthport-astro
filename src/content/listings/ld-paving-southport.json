@@ -13,7 +13,7 @@
   "phone": "+44 7542 326899",
   "email": "",
   "website": "https://facebook.com/LDPAVINGG/",
-  "facebook": "",
+  "facebook": "https://facebook.com/LDPAVINGG/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ld-paving-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

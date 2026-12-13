@@ -11,10 +11,10 @@
   "lat": "53.635548",
   "lng": "-3.0071038",
   "phone": "",
-  "email": "",
+  "email": "jake@jbboxing.co.uk",
   "website": "http://www.jbboxing.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/jakespartanbarton",
+  "instagram": "https://www.instagram.com/jakebarton94/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jb-boxing-gym.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07523 210932",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

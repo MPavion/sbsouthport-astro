@@ -11,13 +11,13 @@
   "lat": "53.6231765",
   "lng": "-2.9827961",
   "phone": "",
-  "email": "",
+  "email": "dataprotectionmanager@barrattredrow.co.uk",
   "website": "https://dwh.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/davidwilsonhomes/",
+  "instagram": "https://www.instagram.com/davidwilsonhomes_",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCX2oEiDkIDm5g0LTDcrmtoA",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "david-wilson-homes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

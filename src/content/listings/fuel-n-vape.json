@@ -11,10 +11,10 @@
   "lat": "53.6464144",
   "lng": "-3.0044723",
   "phone": "+44 7410 532352",
-  "email": "",
+  "email": "info@fuelnvape.co.uk",
   "website": "http://www.fuelnvape.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/fuelnvape/",
+  "instagram": "https://www.instagram.com/fuelnvxpe/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fuel-n-vape.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://fuelnvape.co.uk/pages/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

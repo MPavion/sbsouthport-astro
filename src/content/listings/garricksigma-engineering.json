@@ -11,7 +11,7 @@
   "lat": "53.6416917",
   "lng": "-2.9682354",
   "phone": "+44 1704 500949",
-  "email": "",
+  "email": "info@garricksigma.co.uk",
   "website": "http://www.garricksigma.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "garricksigma-engineering.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://garricksigma.co.uk/contact/",
+  "newsFeedUrl": "https://garricksigma.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01213 131313",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

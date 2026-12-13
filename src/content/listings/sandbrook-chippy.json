@@ -13,7 +13,7 @@
   "phone": "+44 1704 577896",
   "email": "",
   "website": "https://m.facebook.com/sandbrookchippy/?locale2=en_GB",
-  "facebook": "",
+  "facebook": "https://m.facebook.com/sandbrookchippy/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sandbrook-chippy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

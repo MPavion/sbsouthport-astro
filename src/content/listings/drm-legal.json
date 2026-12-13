@@ -11,7 +11,7 @@
   "lat": "53.6323379",
   "lng": "-3.0221191",
   "phone": "+44 151 329 3444",
-  "email": "",
+  "email": "enquiries@drmlegal.co.uk",
   "website": "http://www.drmlegal.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,19 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "drm-legal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://drmlegal.co.uk/about-data-breach-solicitors/",
+  "newsFeedUrl": "https://drmlegal.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "10 NHS Staff suspended over Noah Woods data breach",
+      "url": "https://drmlegal.co.uk/2026/11/20/10-nhs-staff-suspended-over-noah-woods-data-breach/",
+      "date": "2026-11-20"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

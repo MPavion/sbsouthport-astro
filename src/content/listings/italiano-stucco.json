@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10268599",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "italiano-stucco.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Julie Thistleton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Julie Thistleton, Paul Thistleton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

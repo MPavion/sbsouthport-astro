@@ -13,8 +13,8 @@
   "phone": "+44 1704 828611",
   "email": "",
   "website": "https://gouldbarbers.co.uk/locations/southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/gouldbarbers",
+  "instagram": "https://www.instagram.com/gouldbarbers/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gould-barbers-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.gouldbarbers.co.uk/contact",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

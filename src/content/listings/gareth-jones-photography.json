@@ -11,11 +11,11 @@
   "lat": "53.6047278",
   "lng": "-3.0314414",
   "phone": "+44 7971 984912",
-  "email": "",
+  "email": "garethjonesphotographer@gmail.com",
   "website": "https://garethjonesphotographer.com/contact-gareth-jones-liverpool-award-winning-photographer-liverpool.php",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/photogareth",
+  "instagram": "https://instagram.com/photogarethliverpool",
+  "twitter": "https://twitter.com/photogareth",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gareth-jones-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.garethjonesphotographer.com/contact-gareth-jones-liverpool-award-winning-photographer-liverpool.php",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

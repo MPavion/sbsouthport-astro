@@ -28,11 +28,17 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08730344",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mighty-radio.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Sean Douglas Connolly",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Sean Douglas Connolly, Trevor Anthony Ford, Jonathan James Metcalfe",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

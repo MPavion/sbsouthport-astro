@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06660046",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "parkinson-vehicle-refinishers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Thomas Richard Parkinson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Thomas Richard Parkinson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

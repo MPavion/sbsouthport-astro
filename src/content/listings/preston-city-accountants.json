@@ -13,9 +13,9 @@
   "phone": "+44 1772 760554",
   "email": "",
   "website": "http://www.prestoncityaccountants.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Prestoncityaccountants/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/PCA_Accountancy",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,22 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05284623",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "preston-city-accountants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.accountantsinpreston.co.uk/contact/",
+  "newsFeedUrl": "https://www.accountantsinpreston.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07980 540890",
+  "contactName": "Leighton Robert Gerald Matchett",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Leighton Robert Gerald Matchett",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

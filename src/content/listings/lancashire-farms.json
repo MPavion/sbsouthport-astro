@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01158036",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lancashire-farms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Amy Jayne Clarkson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Amy Jayne Clarkson, Daniel James Clarkson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

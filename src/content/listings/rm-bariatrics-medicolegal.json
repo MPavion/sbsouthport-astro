@@ -11,7 +11,7 @@
   "lat": "53.6019064",
   "lng": "-3.041639",
   "phone": "",
-  "email": "",
+  "email": "rob@liabilityandcausation.co.uk",
   "website": "http://liabilityandcausation.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rm-bariatrics-medicolegal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.liabilityandcausation.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.liabilityandcausation.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

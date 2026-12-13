@@ -11,9 +11,9 @@
   "lat": "53.6550274",
   "lng": "-2.9629857",
   "phone": "+44 1704 227149",
-  "email": "",
+  "email": "north.meols.club@gmail.com",
   "website": "http://north-meols-ltc.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/NMLTC",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "north-meols-lawn-tennis-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://north-meols-ltc.co.uk/contact/",
+  "newsFeedUrl": "http://north-meols-ltc.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

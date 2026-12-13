@@ -11,10 +11,10 @@
   "lat": "53.6436585",
   "lng": "-3.0112726",
   "phone": "+44 1704 534347",
-  "email": "",
+  "email": "enquiries@thelodgesouthport.com",
   "website": "http://www.thelodgesouthport.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SouthportMasonicHall/",
+  "instagram": "https://www.instagram.com/thelodge_southportmasonichall/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-masonic-hall-co.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://thelodgesouthport.com/about-us/",
+  "newsFeedUrl": "https://thelodgesouthport.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

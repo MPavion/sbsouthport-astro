@@ -11,12 +11,12 @@
   "lat": "53.6483579",
   "lng": "-3.0028922",
   "phone": "+44 1704 534123",
-  "email": "",
+  "email": "brewery@frederic-robinson.co.uk",
   "website": "https://robinsonsbrewery.com/pubs/masons-arms-southport/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/RobinsonsBrewery",
+  "instagram": "https://www.instagram.com/robinsonsbrewery",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/robinsons-brewery/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 PM - 10:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "masons-arms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01616 124001",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

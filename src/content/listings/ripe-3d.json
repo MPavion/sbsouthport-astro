@@ -11,7 +11,7 @@
   "lat": "53.669482",
   "lng": "-2.9721958",
   "phone": "",
-  "email": "",
+  "email": "rob@ripe3d.co.uk",
   "website": "http://www.ripe3d.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ripe-3d.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ripe3d.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

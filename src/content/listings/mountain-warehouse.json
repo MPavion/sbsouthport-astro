@@ -13,11 +13,11 @@
   "phone": "+44 1704 534115",
   "email": "",
   "website": "https://mountainwarehouse.com/stores/southport---central-twelve/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/MountainWarehouse",
+  "instagram": "https://www.instagram.com/mountainwarehouse/",
+  "twitter": "https://twitter.com/MountainWHouse",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "http://www.youtube.com/user/MWOutdoorsOfficial/",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mountain-warehouse.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

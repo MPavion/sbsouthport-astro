@@ -11,9 +11,9 @@
   "lat": "53.6324486",
   "lng": "-3.0162597",
   "phone": "+44 7787 551359",
-  "email": "",
+  "email": "stuart.coldwell2@gmail.com",
   "website": "http://www.woodwindlessonsouthport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/musicforyousouthport/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "music-for-you.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://woodwindlessonsouthport.co.uk/contact/",
+  "newsFeedUrl": "https://woodwindlessonsouthport.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 568369",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,22 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gregs-heating-and-plumbing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://gregsheating.co.uk/",
+  "newsFeedUrl": "https://gregsheating.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Winter boiler service",
+      "url": "https://gregsheating.co.uk/winter-boiler-service/",
+      "date": "2026-09-18"
+    },
+    {
+      "title": "Boiler rip out",
+      "url": "https://gregsheating.co.uk/boiler-rip-out/",
+      "date": "2026-09-07"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

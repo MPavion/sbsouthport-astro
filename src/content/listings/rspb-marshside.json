@@ -11,13 +11,13 @@
   "lat": "53.6766894",
   "lng": "-2.9820907",
   "phone": "+44 1704 211690",
-  "email": "",
+  "email": "ribble.reserves@rspb.org.uk",
   "website": "https://rspb.org.uk/days-out/reserves/marshside",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheRSPB",
+  "instagram": "https://www.instagram.com/rspb/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/c/RSPBVideo",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
     "Tuesday": "08:30 AM - 05:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rspb-marshside.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

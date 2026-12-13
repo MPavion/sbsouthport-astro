@@ -11,7 +11,7 @@
   "lat": "53.6390722",
   "lng": "-2.9772826",
   "phone": "+44 1704 541601",
-  "email": "",
+  "email": "mail@route3.co.uk",
   "website": "http://www.route3.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04496864",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "route3.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://route3.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Peter Martland",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Peter Martland",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

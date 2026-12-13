@@ -11,10 +11,10 @@
   "lat": "53.649506",
   "lng": "-2.9901",
   "phone": "+44 1704 534855",
-  "email": "",
+  "email": "southport@kidsplanetdaynurseries.co.uk",
   "website": "https://kidsplanetdaynurseries.co.uk/find-a-nursery/southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/kidsplanetliverpoolcityregion",
+  "instagram": "https://www.instagram.com/kidsplanetliverpool",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,31 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kids-planet-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.kidsplanetdaynurseries.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Allergies, Asthma and Diagnosis: Real Stories, Practical Advice and the Power of Parent Support",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/allergies-asthma-and-diagnosis-real-stories-practical-advice-and-the-power-of-parent-support/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Apprenticeships at any age: it's never too late to learn",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/apprenticeships-at-any-age/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Understanding Bullying in Children: A Parent's Guide",
+      "url": "https://www.kidsplanetdaynurseries.co.uk/blog/understanding-bullying-in-children-a-parents-guide/",
+      "date": "2026-12-01"
+    }
+  ],
+  "contactName": "Laura Howard",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

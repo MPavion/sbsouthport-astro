@@ -11,13 +11,13 @@
   "lat": "53.635824",
   "lng": "-2.9996105",
   "phone": "+44 7956 153652",
-  "email": "",
+  "email": "hq@train-and-build.app",
   "website": "http://macdigitals.technology/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/TEPAuditApp",
+  "instagram": "https://www.instagram.com/auditapp/",
+  "twitter": "https://twitter.com/profileTBSC",
+  "linkedin": "https://www.linkedin.com/in/claire-moffatt-lonsdale-~-mior-~-oscar-87310b21/",
+  "youtube": "https://www.youtube.com/channel/UCVhK0UYpccH9U9leUFVVS4Q",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -28,11 +28,29 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08498977",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mac-digitals-technology.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.train-and-build.app/mac-digitals",
+  "newsFeedUrl": "https://www.train-and-build.app/feed/rss2",
+  "latestNews": [
+    {
+      "title": "Season Greetings 2026",
+      "url": "https://www.train-and-build.app/season-greetings-2026",
+      "date": "2026-11-25"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Claire Antonia Alexandria Moffatt-Lonsdale",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Claire Antonia Alexandria Moffatt-Lonsdale",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

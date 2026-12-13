@@ -28,11 +28,18 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01960633",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "midplant.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Karen Ibbotson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Karen Ibbotson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

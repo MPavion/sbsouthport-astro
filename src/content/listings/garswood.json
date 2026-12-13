@@ -13,7 +13,7 @@
   "phone": "+44 1704 568105",
   "email": "",
   "website": "http://www.cch-uk.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/cch.fb/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,29 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "garswood.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://cch-uk.com/about-us/",
+  "newsFeedUrl": "https://cch-uk.com/feed/",
+  "latestNews": [
+    {
+      "title": "Christadelphian Care Homes Annual Report 2025 - 2026",
+      "url": "https://cch-uk.com/christadelphian-care-homes-annual-report-2025-2026/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Receptionist - Eden House, Coventry",
+      "url": "https://cch-uk.com/receptionist-eden-house-coventry/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "Gardener - Fair Haven, Bournemouth",
+      "url": "https://cch-uk.com/gardener-fair-haven-bournemouth/",
+      "date": "2026-11-01"
+    }
+  ],
+  "mobile": "07837 253238",
+  "extraPhones": "024 7644 8383, 01202 553503, 01202 319003",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01150899",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "n-t-nolan-roofing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "John David Gow",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "John David Gow",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

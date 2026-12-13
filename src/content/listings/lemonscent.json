@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/cain-gaudie-856929167/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10975041",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lemonscent.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.lemonscent.co.uk/contact/",
+  "contactName": "Cain Gaudie",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Cain Gaudie",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

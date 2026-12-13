@@ -1,6 +1,6 @@
 {
   "name": "Radwraps",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,13 +11,13 @@
   "lat": "53.6347723",
   "lng": "-3.0152906",
   "phone": "+44 1704 567083",
-  "email": "",
+  "email": "enquiries@radwraps.co.uk",
   "website": "http://www.radwraps.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/RadWrapsLtd",
+  "instagram": "https://www.instagram.com/radwraps_ltd/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/radwraps",
   "hours": {
     "Monday": "09:00 AM - 04:00 PM",
     "Tuesday": "09:00 AM - 04:00 PM",
@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08458046",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "radwraps.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.radwraps.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.radwraps.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

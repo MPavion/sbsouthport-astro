@@ -11,10 +11,10 @@
   "lat": "53.6394135",
   "lng": "-3.0049435",
   "phone": "+44 1704 542220",
-  "email": "",
+  "email": "info@fallenangelz.co.uk",
   "website": "http://www.fallenangelz.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/FallenAngelzBoutique",
+  "instagram": "https://www.instagram.com/fallenangelzuk/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fallen-angelz-boutique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://fallenangelz.co.uk/about-us/",
+  "newsFeedUrl": "https://fallenangelz.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,9 +11,9 @@
   "lat": "53.6380565",
   "lng": "-2.99384",
   "phone": "+44 1704 513596",
-  "email": "",
+  "email": "service@lukesgarage.co.uk",
   "website": "http://lukesgarage.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lukes-garage.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://lukesgarage.co.uk/contact/",
+  "newsFeedUrl": "https://lukesgarage.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,11 +13,11 @@
   "phone": "+44 1704 533907",
   "email": "",
   "website": "http://www.clinique.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/cliniqueuk/",
+  "instagram": "https://www.instagram.com/CliniqueUK/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/Clinique",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "clinique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08082 810226",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

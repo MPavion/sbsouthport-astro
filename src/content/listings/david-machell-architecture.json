@@ -11,10 +11,10 @@
   "lat": "53.646519",
   "lng": "-3.0075474",
   "phone": "+44 7376 960709",
-  "email": "",
+  "email": "contact@dm-a.co.uk",
   "website": "https://dm-a.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/DMachellArchitecture/",
+  "instagram": "https://www.instagram.com/machell.architect/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,39 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12787126",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "david-machell-architecture.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://dm-a.co.uk/about-us/",
+  "newsFeedUrl": "https://dm-a.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Finding the Right Architect in Ormskirk, Southport or Formby – It Starts With the Right Conversation",
+      "url": "https://dm-a.co.uk/finding-an-architect-in-ormskirk-or-southport/",
+      "date": "2026-06-28"
+    },
+    {
+      "title": "Why More Homeowners in Burscough Are Choosing to Extend Rather Than Move",
+      "url": "https://dm-a.co.uk/functional-design-trends-that-blend-style-and-comfort/",
+      "date": "2026-06-15"
+    },
+    {
+      "title": "Innovative Interior Ideas to Refresh Your Living Space",
+      "url": "https://dm-a.co.uk/innovative-interior-ideas-to-refresh-your-living-space/",
+      "date": "2026-06-02"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "David Stephen Machell",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Stephen Machell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

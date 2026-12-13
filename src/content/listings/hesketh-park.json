@@ -11,11 +11,11 @@
   "lat": "53.6565667",
   "lng": "-2.9870319",
   "phone": "+44 7375 951141",
-  "email": "",
+  "email": "info@heskethpark.co.uk",
   "website": "https://heskethpark.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/HeskethParkOfficial",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/heskethpark1",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hesketh-park.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://heskethpark.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,12 +11,12 @@
   "lat": "53.6482243",
   "lng": "-3.0022103",
   "phone": "+44 1704 321577",
-  "email": "",
+  "email": "info@lloydis.co.uk",
   "website": "http://www.lloydis.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/lloyd-co-insurance-services/home/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lloyd-co-insurance-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.lloydis.co.uk/contact/",
+  "extraPhones": "020 7183 6487",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

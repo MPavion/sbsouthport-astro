@@ -13,9 +13,9 @@
   "phone": "+44 1704 566217",
   "email": "",
   "website": "http://www.southportrfc.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/SouthportRugby",
+  "instagram": "https://www.instagram.com/southportrugby/",
+  "twitter": "https://twitter.com/SouthportRFC",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,20 @@
     "Sunday": "08:30 AM - 09:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06924304",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-rugby-football-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Michael John Dale",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "mobile": "07913 253872",
+  "extraPhones": "07500 546102, 01704 569610, 07716 657577",
+  "officers": "Michael John Dale, Edward Barron Fletcher, Gareth Andrew Lang, Enda Patrick Rylands",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

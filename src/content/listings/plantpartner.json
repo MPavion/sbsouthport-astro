@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04439979",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "plantpartner.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Adam Bruce Lurie",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Adam Bruce Lurie, Asako Lurie",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "name": "SCC Southport",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.6427803",
   "lng": "-2.9903203",
   "phone": "+44 7900 632211",
-  "email": "",
+  "email": "sales@scc-ltd.biz",
   "website": "http://www.scc-ltd.biz/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06891091",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "scc-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://scc-ltd.biz/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }
