@@ -10,11 +10,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { Resvg } from '@resvg/resvg-js';
 import { art, artNameFor } from '../../src/lib/categoryArt.ts';
 import { areaFor } from '../../src/lib/listing-filters.mjs';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+// Two folders up from this file, or the working folder when the site build has bundled it.
+const HERE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const ROOT = fs.existsSync(path.join(HERE, 'site.config.json')) ? HERE : process.cwd();
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'));
 const FONT = path.join(ROOT, 'scripts/social/fonts/BricolageGrotesque.ttf');
 const POSTED = path.join(ROOT, 'src/data/social-posted.json');
@@ -208,6 +209,16 @@ function postcard(post, w, ill, label) {
 
 const LAYOUTS = { kiosk, beachHut, postcard };
 
+/** Everything another tool (YEUK Marketing) needs to draw these cards itself. */
+export function feedBrand() {
+  return { siteName: config.siteName, town, logoFirst: config.logoFirst, logoSecond: config.logoSecond, colours: c, artCss: ART_CSS };
+}
+
+/** The drawing's inner SVG (64x64 viewBox), for the feed. */
+export function artInner(name) {
+  return art(name).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
+}
+
 /** Picks layout, colourway and footer label from the slug, so a card never changes. */
 export function cardSvg(post, { layout, way } = {}) {
   const h = hash(post.slug);
@@ -218,7 +229,9 @@ export function cardSvg(post, { layout, way } = {}) {
   <style>${ART_CSS}</style>${LAYOUTS[L](post, WAYS[W], ill, LABELS[Math.floor(h / 9) % LABELS.length])}</svg>`;
 }
 
-export function cardPng(post, opts) {
+export async function cardPng(post, opts) {
+  const lib = '@resvg/resvg-js'; // a variable keeps the site build from bundling the native module
+  const { Resvg } = await import(/* @vite-ignore */ lib);
   return new Resvg(cardSvg(post, opts), {
     font: { fontFiles: [FONT], loadSystemFonts: false, defaultFontFamily: 'Bricolage Grotesque' },
   }).render().asPng();
@@ -247,7 +260,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     pick = all.filter((r) => !posted[r.slug]).slice(0, Number(opt('next', 3)));
   }
   const posts = pick.map(postFor);
-  for (const p of posts) fs.writeFileSync(path.join(out, `${p.slug}.png`), cardPng(p));
+  for (const p of posts) fs.writeFileSync(path.join(out, `${p.slug}.png`), await cardPng(p));
   fs.writeFileSync(path.join(out, 'posts.json'), JSON.stringify(posts, null, 2));
   console.log(`${all.length} eligible listings; wrote ${posts.length} posts to ${out}`);
   for (const p of posts) console.log(`\n--- ${p.slug}\n${p.caption}`);
