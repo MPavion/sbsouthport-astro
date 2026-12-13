@@ -11,7 +11,7 @@
   "lat": "53.6216436",
   "lng": "-3.013289",
   "phone": "+44 7988 418880",
-  "email": "",
+  "email": "ruthwareing@willowhousecare.co.uk",
   "website": "http://www.willowhousecare.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10226404",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "willow-house-care.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.willowhousecare.co.uk/contact-us/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Ruth Louise Beardsworth",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Ruth Louise Beardsworth",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

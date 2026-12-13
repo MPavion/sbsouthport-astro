@@ -11,11 +11,11 @@
   "lat": "53.6347266",
   "lng": "-3.0150574",
   "phone": "+44 1704 550850",
-  "email": "",
+  "email": "customerservices@bargainbooze.co.uk",
   "website": "http://www.winerack.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/winerackonline/",
+  "instagram": "https://www.instagram.com/wine_rack_uk/",
+  "twitter": "https://twitter.com/winerackonline",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "wine-rack.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.winerack.co.uk/contact/",
+  "extraPhones": "03303 030333",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

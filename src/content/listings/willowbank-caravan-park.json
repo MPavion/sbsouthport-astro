@@ -11,10 +11,10 @@
   "lat": "53.5898287",
   "lng": "-3.0441528",
   "phone": "+44 1704 571566",
-  "email": "",
+  "email": "reception@willowbankcp.co.uk",
   "website": "http://www.willowbankcp.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/people/Willowbank/61552712668020/",
+  "instagram": "https://www.instagram.com/willowbank_holiday_park/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "willowbank-caravan-park.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.willowbankcp.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

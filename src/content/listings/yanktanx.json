@@ -28,11 +28,18 @@
     "Sunday": "10:00 AM - 01:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08379984",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "yanktanx.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Graham Henry Golightly",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Graham Henry Golightly",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

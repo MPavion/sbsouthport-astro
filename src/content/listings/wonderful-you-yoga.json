@@ -11,7 +11,7 @@
   "lat": "53.647828",
   "lng": "-3.0073675",
   "phone": "+44 7951 044571",
-  "email": "",
+  "email": "customercare@jambitoto.com",
   "website": "http://wonderfulyouyoga.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "wonderful-you-yoga.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }
