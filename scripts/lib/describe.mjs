@@ -35,7 +35,7 @@ const SALES = /\b(best|leading|premier|number one|no\.? ?1|top[- ]rated|award[- 
 /** Tidies the AI's answer. Returns '' when it should not be used (no answer, too long, salesy, a URL...). */
 export function cleanLine(raw, name = '') {
   let s = String(raw ?? '').replace(/\s+/g, ' ').trim().replace(/^["'“‘]+|["'”’]+$/g, '').trim();
-  if (!s || /^none\b/i.test(s) || /\b(I |I'm|sorry|cannot|can't|unable|the text|the website|provided)\b/i.test(s)) return '';
+  if (!s || /\bNONE\b/.test(s) || /\b(I |I'm|sorry|cannot|can't|unable|the text|the website|provided|does not appear|doesn't appear|appears to be|not clear|unclear|this business)\b/i.test(s)) return '';
   if (/https?:|www\.|@|\d{5,}/.test(s)) return '';
   if (SALES.test(s)) return '';
   const words = s.split(' ').length;
