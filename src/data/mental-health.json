@@ -44,7 +44,8 @@
       "name": "Samaritans",
       "keywords": [
         "Crisis",
-        "Suicide prevention"
+        "Suicide",
+        "Loneliness"
       ],
       "who": "Anyone",
       "access": "Call any time",
@@ -62,7 +63,7 @@
       "name": "Shout",
       "keywords": [
         "Crisis",
-        "Suicide prevention"
+        "Suicide"
       ],
       "who": "Anyone who would rather text",
       "access": "Text SHOUT to 85258",
@@ -98,7 +99,7 @@
       "name": "CALM (Campaign Against Living Miserably)",
       "keywords": [
         "Crisis",
-        "Suicide prevention",
+        "Suicide",
         "Men"
       ],
       "who": "Anyone",
@@ -112,21 +113,40 @@
       "hours": "",
       "note": "Suicide prevention helpline.",
       "logo": "https://calm-site.files.svdcdn.com/production/general/calm-logo.svg?dm=1649933274"
+    },
+    {
+      "name": "Childline",
+      "keywords": [
+        "Crisis",
+        "Children and young people"
+      ],
+      "who": "Children and young people",
+      "access": "Call any time",
+      "cost": "Free",
+      "phone": "0800 1111",
+      "text": "",
+      "email": "",
+      "url": "https://www.childline.org.uk",
+      "address": "",
+      "hours": "",
+      "note": "Free, confidential help for children and young people.",
+      "logo": ""
     }
   ],
   "keywordList": [
     "Advocacy and advice",
+    "Alcohol and drugs",
     "Anxiety and depression",
     "Bereavement",
     "Carers",
     "Children and young people",
     "Counselling and therapy",
     "Crisis",
-    "Drugs and alcohol",
     "Families and parents",
     "Gambling",
+    "Loneliness",
     "Men",
-    "Suicide prevention",
+    "Suicide",
     "Wellbeing and courses"
   ],
   "local": [
@@ -153,7 +173,8 @@
       "name": "The Life Rooms Southport (Mersey Care)",
       "keywords": [
         "Wellbeing and courses",
-        "Anxiety and depression"
+        "Anxiety and depression",
+        "Loneliness"
       ],
       "who": "Adults in Sefton",
       "access": "Refer yourself",
@@ -172,7 +193,8 @@
       "name": "Southport and District Samaritans",
       "keywords": [
         "Crisis",
-        "Suicide prevention"
+        "Suicide",
+        "Loneliness"
       ],
       "who": "Anyone",
       "access": "Call any time",
@@ -211,7 +233,8 @@
       "name": "Living Well Sefton (Sefton CVS)",
       "keywords": [
         "Wellbeing and courses",
-        "Advocacy and advice"
+        "Advocacy and advice",
+        "Loneliness"
       ],
       "who": "Sefton residents",
       "access": "Call or email",
@@ -285,7 +308,7 @@
     {
       "name": "Change Grow Live Sefton (Southport)",
       "keywords": [
-        "Drugs and alcohol",
+        "Alcohol and drugs",
         "Families and parents"
       ],
       "who": "Adults, and family and friends",
@@ -306,7 +329,7 @@
       "keywords": [
         "Gambling",
         "Bereavement",
-        "Suicide prevention",
+        "Suicide",
         "Counselling and therapy"
       ],
       "who": "Anyone affected by gambling; people bereaved by suicide",
@@ -430,6 +453,43 @@
       "address": "",
       "hours": "",
       "note": "Free NHS tips to help with stress, sleep, low mood and anxiety.",
+      "logo": ""
+    },
+    {
+      "name": "Alder Hey CAMHS (Sefton)",
+      "keywords": [
+        "Children and young people",
+        "Anxiety and depression"
+      ],
+      "who": "Children and young people up to 18",
+      "access": "Referral by phone or email; urgent help through NHS 111, mental health option",
+      "cost": "Free",
+      "phone": "0151 282 4527",
+      "text": "",
+      "email": "camhs.referrals@alderhey.nhs.uk",
+      "url": "",
+      "address": "",
+      "hours": "",
+      "note": "NHS child and adolescent mental health service for Sefton.",
+      "logo": ""
+    },
+    {
+      "name": "ANDYSMANCLUB",
+      "keywords": [
+        "Men",
+        "Suicide",
+        "Loneliness"
+      ],
+      "who": "Men aged 18 and over",
+      "access": "Turn up; find your nearest group on their website",
+      "cost": "Free",
+      "phone": "",
+      "text": "",
+      "email": "",
+      "url": "https://andysmanclub.co.uk/",
+      "address": "",
+      "hours": "Mondays at 7pm, except bank holidays",
+      "note": "Free, peer-to-peer talking groups for men. Their website lists the group nearest to you.",
       "logo": ""
     }
   ],
