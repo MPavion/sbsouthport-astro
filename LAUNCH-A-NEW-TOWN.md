@@ -56,3 +56,7 @@ Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new
 ## Keeping towns in step
 
 Each town is its own repo, so one can be sold without the others. To bring a fix from Southport into another town, copy the changed files across (everything except `site.config.json`, `wrangler.toml`, `public/_redirects`, `src/content/` and `src/data/food-hygiene*.json`), or ask Claude to do it.
+
+## Mental health support page
+
+`/mental-health-support/` lists urgent help first, then local services, then directory listings. Its words and services live in `src/data/mental-health.json` (admin: Pages → Mental health support page). For a new town, keep the national lines (999, NHS 111 mental health option, Samaritans 116 123, Shout 85258), then replace the local services with ones you have checked on each service's own official page or the council's. Set the "Details last checked on" date, and untick "Show the link" until the list is ready.

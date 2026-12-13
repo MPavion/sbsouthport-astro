@@ -3,6 +3,7 @@ import { site, town, operatorLine } from '../lib/site';
 import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/fraunces/full.css';
 import '../styles/global.css';
+import supportPage from '../data/mental-health.json';
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
 const { title, description = `Find local businesses in ${town}: shops, trades, restaurants and services, with phone numbers, opening hours and maps.`, noindex = false, jsonld } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -37,6 +38,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           <a href="/categories/">Categories</a>
           <a href="/whats-on/">What's On</a>
           <a href="/news/">News</a>
+          {supportPage.showLink && <a href="/mental-health-support/">{supportPage.linkLabel}</a>}
           <a href="/search/">Search</a>
           <a href="/add-business/" class="cta">Add your business</a>
         </nav>
