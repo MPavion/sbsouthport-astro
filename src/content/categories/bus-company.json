@@ -1,4 +1,5 @@
 {
   "name": "Bus company",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "bus-and-coach-company"
 }

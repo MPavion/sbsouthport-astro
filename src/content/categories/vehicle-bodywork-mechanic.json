@@ -1,4 +1,5 @@
 {
-  "name": "Vehicle Bodywork Mechanic",
-  "intro": ""
+  "name": "Vehicle bodywork mechanic",
+  "intro": "",
+  "mergedInto": "vehicle-body-shop"
 }

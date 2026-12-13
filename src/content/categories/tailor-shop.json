@@ -1,4 +1,5 @@
 {
-  "name": "Tailor Shop",
-  "intro": ""
+  "name": "Tailor shop",
+  "intro": "",
+  "mergedInto": "tailor"
 }

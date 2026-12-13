@@ -1,4 +1,5 @@
 {
   "name": "Moving company",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "moving-and-storage-service"
 }

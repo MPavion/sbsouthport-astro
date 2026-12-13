@@ -1,4 +1,5 @@
 {
   "name": "Flooring",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "flooring-shop"
 }

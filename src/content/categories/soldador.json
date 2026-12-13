@@ -1,4 +1,5 @@
 {
   "name": "Soldador",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "welder"
 }

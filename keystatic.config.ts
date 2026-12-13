@@ -431,6 +431,7 @@ export default config({
       schema: {
         name: fields.slug({ name: { label: 'Category name' } }),
         intro: fields.text({ label: 'Intro text for the category page', multiline: true }),
+        mergedInto: fields.text({ label: 'Merged into (category id)', description: 'Set when this category was merged into another. Its old address then goes to that category.' }),
       },
     }),
     posts: collection({

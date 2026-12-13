@@ -62,7 +62,7 @@ const listings = defineCollection({
 
 const categories = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/categories' }),
-  schema: z.object({ name: z.string(), intro: opt }),
+  schema: z.object({ name: z.string(), intro: opt, mergedInto: opt }),
 });
 
 const posts = defineCollection({

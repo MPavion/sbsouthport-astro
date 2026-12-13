@@ -1,4 +1,5 @@
 {
   "name": "Storage facility",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "self-storage-facility"
 }

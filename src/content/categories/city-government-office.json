@@ -1,4 +1,5 @@
 {
   "name": "City government office",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "council"
 }

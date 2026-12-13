@@ -28,7 +28,7 @@ for (const e of log.entries) {
   const l = byId.get(e.listing);
   if (l && show(l.data[e.field]) === show(e.after)) {
     if (e.before === '' && e.field === 'duplicateOf') delete l.data[e.field];
-    else l.data[e.field] = e.before;
+    else l.data[e.field] = Array.isArray(l.data[e.field]) ? e.before.split(',').filter(Boolean) : e.before;
     dirty.add(l.id);
   }
   e.undone = today;
