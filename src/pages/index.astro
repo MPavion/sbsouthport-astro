@@ -24,12 +24,15 @@ const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCateg
   .map((f) => ({ ...f, href: f.href ?? `/listing-category/${f.id}/`, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
-// Headlines with a picture come first, but no one source fills more than 60% of the row.
-const news = pickForHome(await allNews(), 6);
+// Bigger screens: only headlines whose source gave a picture (Martin, Dec 2026), newest first.
+// Phones: no pictures, just the 3 newest headlines as a short list (no one source taking all 3 where others exist).
+const allItems = await allNews();
+const pictured = allItems.filter((i) => i.image).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+const headlines = pickForHome(allItems, 3);
+const day = (iso: string) => { const d = new Date(iso); return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: d.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' }); };
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
-const searchHints = ['plumber', 'hairdresser', 'electrician', 'dentist', 'takeaway'];
 const n = (x: number) => x.toLocaleString('en-GB');
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`} description={`The free directory of ${town}'s small businesses: shops, cafés, trades and services, plus What's On, community groups and local news. Phone numbers, opening hours and maps.`}>
@@ -38,7 +41,7 @@ const n = (x: number) => x.toLocaleString('en-GB');
     <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
     <div class="wrap">
       <h1>Find a local business in {town}</h1>
-      <p>{n(listings.length)} shops, trades, cafés and services across {town}. Each listing has a phone number, opening hours and a map.</p>
+      <p>{n(listings.length)} shops, trades, cafés and services across {town}.</p>
       <form class="searchbox" action="/search/" method="get" role="search">
         <label class="sr-only" for="home-q">Search {n(listings.length)} {town} businesses</label>
         <span class="searchbox-field">
@@ -47,7 +50,6 @@ const n = (x: number) => x.toLocaleString('en-GB');
         </span>
         <button class="btn" type="submit">Search</button>
       </form>
-      <p class="search-hints">Try: {searchHints.map((h, i) => <>{i > 0 && ' · '}<a href={`/search/?q=${encodeURIComponent(h)}`}>{h}</a></>)}</p>
     </div>
     <svg class="shore" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 30c120-18 240-18 360 0s240 18 360 0 240-18 360 0 240 18 360 0v18H0z" /></svg>
   </section>
@@ -75,12 +77,22 @@ const n = (x: number) => x.toLocaleString('en-GB');
     </>)}
     <SponsorBanners page="home" />
   </div>
-  {news.length > 0 && (
+  {headlines.length > 0 && (
   <section class="band-sky" aria-labelledby="news-h"><div class="wrap">
     <h2 id="news-h">Latest {town} news</h2>
-    <div class="news-grid">
-      {news.map((item, i) => <div class:list={['news-slot', i >= 3 && 'hide-sm', i >= 4 && 'hide-md']}><NewsCard item={item} /></div>)}
-    </div>
+    {pictured.length > 0 && (
+      <div class="news-grid hide-sm">
+        {pictured.map((item) => <NewsCard item={item} />)}
+      </div>
+    )}
+    <ul class:list={['news-list', pictured.length > 0 && 'show-sm']}>
+      {headlines.map((item) => (
+        <li>
+          <a href={item.url} {...(item.internal ? {} : { rel: 'noopener', target: '_blank' })}>{item.title}{!item.internal && <span class="visually-hidden"> (opens {item.source} in a new tab)</span>}</a>
+          <span class="news-meta">{item.source} · <time datetime={item.date.slice(0, 10)}>{day(item.date)}</time></span>
+        </li>
+      ))}
+    </ul>
     <p class="more"><a href="/news/">More {town} news →</a></p>
   </div></section>
   )}
