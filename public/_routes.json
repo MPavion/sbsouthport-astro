@@ -6,6 +6,8 @@
     "/keystatic/*",
     "/setup",
     "/setup/*",
+    "/admin",
+    "/admin/*",
     "/go/*",
     "/sponsor-stats",
     "/sponsor-stats/*",

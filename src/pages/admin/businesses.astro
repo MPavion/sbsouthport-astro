@@ -1,0 +1,166 @@
+---
+// Admin table of every business, with filters. Only for people signed in to the admin (/keystatic):
+// it reads the admin sign-in cookie and asks GitHub whether that person can edit the site's repo.
+// The rows come from src/data/admin-table.json (scripts/build_admin_table.mjs, built before each
+// deploy), so the table shows the site as last deployed. "Edit" opens the listing in Keystatic.
+import Base from '../../layouts/Base.astro';
+import { site } from '../../lib/site';
+import data from '../../data/admin-table.json';
+export const prerender = false;
+
+Astro.response.headers.set('Cache-Control', 'no-store');
+Astro.response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+
+const token = Astro.cookies.get('keystatic-gh-access-token')?.value ?? '';
+let allowed = false;
+if (import.meta.env.DEV) allowed = true; // on your own computer the admin edits local files, no sign-in
+else if (token) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${site.githubRepo}`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'site-admin-table' },
+    });
+    if (r.ok) allowed = !!(await r.json()).permissions?.push;
+  } catch {}
+}
+if (!allowed) Astro.response.status = 401;
+const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : '/keystatic/branch/main/collection/listings/item/';
+---
+<Base title="Businesses (admin)" noindex>
+  <div class="wrap admin-table">
+    {!allowed ? (
+      <>
+        <h1>Businesses</h1>
+        <p>Please <a href="/keystatic">sign in to the admin</a> first, then come back to this page.</p>
+        <p class="muted">Signed in already? Your sign-in lasts 8 hours. Opening the admin renews it.</p>
+      </>
+    ) : (
+      <>
+        <div class="head">
+          <h1>Businesses</h1>
+          <p class="muted">As of the last deploy. Changes you save in the admin show here after the next deploy (a few minutes). <a href="/keystatic/collection/listings">Admin list</a></p>
+        </div>
+        <form id="f" class="filters" onsubmit="return false">
+          <input type="search" name="q" placeholder="Name, email, phone, website or company number" aria-label="Search" />
+          <select name="cat" aria-label="Category"><option value="">All categories</option></select>
+          <select name="area" aria-label="Area"><option value="">All areas</option></select>
+          <select name="st" aria-label="Status">
+            <option value="">Any status</option><option value="live">Live</option><option value="hidden">Hidden</option><option value="closed">Closed</option>
+          </select>
+          <select name="cl" aria-label="Claimed"><option value="">Claimed or not</option><option value="1">Claimed</option><option value="0">Not claimed</option></select>
+          <select name="e" aria-label="Email"><option value="">Email: any</option><option value="1">Has email</option><option value="0">No email</option></select>
+          <select name="p" aria-label="Phone"><option value="">Phone: any</option><option value="1">Has phone</option><option value="0">No phone</option></select>
+          <select name="w" aria-label="Website"><option value="">Website: any</option><option value="1">Has website</option><option value="0">No website</option></select>
+          <select name="v" aria-label="VAT"><option value="">VAT: any</option></select>
+          <select name="t" aria-label="Type"><option value="">Type: any</option></select>
+          <select name="en" aria-label="Enriched"><option value="">Enriched or not</option><option value="1">Enriched</option><option value="0">Not enriched</option></select>
+          <button type="button" id="reset" class="linkish">Clear</button>
+        </form>
+        <p class="count"><b id="count"></b> <a href="#" id="csv">Download these as CSV</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr>
+              <th data-k="n">Business</th><th data-k="c">Categories</th><th data-k="a">Area</th><th data-k="st">Status</th>
+              <th data-k="cl">Claimed</th><th data-k="e">Email</th><th data-k="p">Phone</th><th data-k="w">Website</th>
+              <th data-k="v">VAT</th><th data-k="t">Type</th><th data-k="en">Enriched</th>
+            </tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p><button type="button" id="more" class="btn" hidden>Show more</button></p>
+        <script type="application/json" id="data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+        <script define:vars={{ editBase }}>
+          const { cats, rows } = JSON.parse(document.getElementById('data').textContent);
+          const f = document.getElementById('f');
+          const tbody = document.getElementById('rows');
+          const more = document.getElementById('more');
+          const PAGE = 200;
+          let shown = PAGE, sortKey = 'n', sortDir = 1, list = rows;
+          const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+          const catName = (id) => cats[id] || id;
+          const LABELS = { 'none-found': 'None found', 'number-on-website': 'Number on website', registered: 'Registered', 'not-at-hmrc': 'Not at HMRC',
+            'not checked': 'Not checked', company: 'Company', 'sole-trader': 'Sole trader', 'not-found': 'Unknown', unknown: 'Unknown' };
+          const label = (v) => LABELS[v] || (v ? v[0].toUpperCase() + v.slice(1).replace(/-/g, ' ') : '');
+          const fill = (name, values, label = (v) => v) => {
+            const sel = f.elements[name];
+            [...new Set(values)].filter(Boolean).sort((a, b) => label(a).localeCompare(label(b)))
+              .forEach((v) => sel.add(new Option(label(v), v)));
+          };
+          fill('cat', rows.flatMap((r) => r.c || []), catName);
+          fill('area', rows.map((r) => r.a));
+          fill('v', rows.map((r) => r.v || 'not checked'), label);
+          fill('t', rows.map((r) => r.t || 'unknown'), label);
+          const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+          const yes = (want, has) => want === '' || (want === '1') === !!has;
+          function apply() {
+            const v = Object.fromEntries(new FormData(f));
+            const q = v.q.trim().toLowerCase();
+            list = rows.filter((r) =>
+              (!q || [r.n, r.e, r.p, r.w, r.co, r.s].some((x) => x && String(x).toLowerCase().includes(q))) &&
+              (!v.cat || (r.c || []).includes(v.cat)) && (!v.area || r.a === v.area) && (!v.st || r.st === v.st) &&
+              yes(v.cl, r.cl) && yes(v.e, r.e) && yes(v.p, r.p) && yes(v.w, r.w) && yes(v.en, r.en) &&
+              (!v.v || (r.v || 'not checked') === v.v) && (!v.t || (r.t || 'unknown') === v.t));
+            const val = (r) => { const x = r[sortKey]; return Array.isArray(x) ? x.map(catName).join(', ') : x ?? ''; };
+            list.sort((a, b) => String(val(a)).localeCompare(String(val(b)), 'en', { numeric: true }) * sortDir);
+            shown = PAGE;
+            render();
+          }
+          function render() {
+            document.getElementById('count').textContent = `${list.length.toLocaleString()} of ${rows.length.toLocaleString()} businesses`;
+            tbody.innerHTML = list.slice(0, shown).map((r) => `<tr>
+              <td><a href="/listing/${esc(r.s)}/" target="_blank" rel="noopener">${esc(r.n)}</a>${r.f ? ' <span class="tag">featured</span>' : ''} <a class="edit" href="${editBase}${encodeURIComponent(r.s)}" target="_blank">Edit</a></td>
+              <td>${esc((r.c || []).map(catName).join(', '))}</td><td>${esc(r.a)}</td>
+              <td><span class="st st-${esc(r.st)}">${esc(label(r.st))}</span></td><td>${r.cl ? 'Yes' : ''}</td>
+              <td>${r.e ? `<a href="mailto:${esc(r.e)}">${esc(r.e)}</a>${r.es === 'invalid' ? ' <span class="tag">bad</span>' : ''}` : ''}</td>
+              <td class="nw">${esc(r.p)}</td>
+              <td>${r.w ? `<a href="${esc(r.w)}" target="_blank" rel="noopener nofollow">${esc(host(r.w))}</a>` : ''}</td>
+              <td>${esc(label(r.v))}${r.vn ? `<br><small>${esc(r.vn)}</small>` : ''}</td><td>${esc(label(r.t))}</td><td class="nw">${esc(r.en)}</td></tr>`).join('');
+            more.hidden = list.length <= shown;
+          }
+          f.addEventListener('input', apply);
+          document.getElementById('reset').onclick = () => { f.reset(); apply(); };
+          more.onclick = () => { shown += PAGE; render(); };
+          document.querySelectorAll('th[data-k]').forEach((th) => th.addEventListener('click', () => {
+            sortDir = sortKey === th.dataset.k ? -sortDir : 1;
+            sortKey = th.dataset.k;
+            document.querySelectorAll('th[data-k]').forEach((h) => h.removeAttribute('aria-sort'));
+            th.setAttribute('aria-sort', sortDir > 0 ? 'ascending' : 'descending');
+            apply();
+          }));
+          document.getElementById('csv').onclick = (ev) => {
+            ev.preventDefault();
+            const cols = [['id', 's'], ['name', 'n'], ['categories', 'c'], ['area', 'a'], ['status', 'st'], ['claimed', 'cl'], ['email', 'e'], ['phone', 'p'], ['website', 'w'], ['vat', 'v'], ['vat_number', 'vn'], ['type', 't'], ['company_number', 'co'], ['enriched', 'en']];
+            const cell = (x) => { const s = Array.isArray(x) ? x.join('; ') : String(x ?? ''); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+            const csv = [cols.map((c) => c[0]).join(','), ...list.map((r) => cols.map((c) => cell(r[c[1]])).join(','))].join('\n');
+            const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([csv], { type: 'text/csv' })), download: 'businesses.csv' });
+            a.click();
+          };
+          apply();
+        </script>
+      </>
+    )}
+  </div>
+</Base>
+
+<style is:global>
+  .admin-table { max-width: none; padding-bottom: 32px; }
+  .admin-table .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+  .admin-table .head h1 { margin-bottom: 0; }
+  .admin-table .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .admin-table .filters input { flex: 1 1 260px; }
+  .admin-table .filters input, .admin-table .filters select { padding: 6px 8px; font: inherit; font-size: 0.9rem; }
+  .admin-table .linkish { background: none; border: 0; text-decoration: underline; cursor: pointer; font: inherit; }
+  .admin-table .count { margin: 4px 0 8px; }
+  .admin-table .count a { margin-left: 12px; font-size: 0.9rem; }
+  .admin-table .scroll { overflow-x: auto; }
+  .admin-table table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+  .admin-table th, .admin-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e5e0d6; vertical-align: top; }
+  .admin-table th { position: sticky; top: 0; background: #f7f3ea; cursor: pointer; white-space: nowrap; }
+  .admin-table th[aria-sort='ascending']::after { content: ' ▲'; }
+  .admin-table th[aria-sort='descending']::after { content: ' ▼'; }
+  .admin-table td { max-width: 260px; overflow-wrap: break-word; }
+  .admin-table .nw { white-space: nowrap; }
+  .admin-table .edit { font-size: 0.8rem; margin-left: 4px; }
+  .admin-table .tag { font-size: 0.75rem; background: #eee; border-radius: 4px; padding: 0 4px; }
+  .admin-table .st-hidden { color: #8a6d00; }
+  .admin-table .st-closed { color: #a33; }
+</style>
