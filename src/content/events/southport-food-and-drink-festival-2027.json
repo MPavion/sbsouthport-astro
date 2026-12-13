@@ -1,0 +1,28 @@
+{
+  "status": "live",
+  "group": null,
+  "organiser": "Sefton Council",
+  "startTime": null,
+  "endTime": null,
+  "endDate": "2027-06-06",
+  "repeat": "none",
+  "repeatUntil": null,
+  "skipDates": [],
+  "address": null,
+  "postcode": "PR8 1RX",
+  "cost": "Free entry",
+  "contactEmail": null,
+  "contactPhone": null,
+  "source": "admin",
+  "submittedAt": null,
+  "description": null,
+  "title": "Southport Food and Drink Festival 2027",
+  "category": "markets",
+  "audience": [
+    "everyone"
+  ],
+  "summary": "Street food, local producers, bars and live music over three days. These dates are provisional, so check before you travel.",
+  "date": "2027-06-04",
+  "venue": "Victoria Park",
+  "website": null
+}

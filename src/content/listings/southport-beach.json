@@ -1,0 +1,39 @@
+{
+  "name": "Southport Beach",
+  "status": "live",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "attractions"
+  ],
+  "address": "Marine Drive, Southport PR8",
+  "postcode": "PR8",
+  "lat": "53.6545",
+  "lng": "-3.0205",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "manual-2026-12",
+  "lastChecked": "2026-12-13",
+  "importedPhoto": "",
+  "importedPhotoApproved": false,
+  "publicPlace": true
+}

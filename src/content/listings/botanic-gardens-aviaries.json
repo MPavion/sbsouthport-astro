@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Bird Cages, B5244, Southport PR9 7NB",
   "postcode": "PR9 7NB",
@@ -36,5 +36,6 @@
   "importedPhoto": "botanic-gardens-aviaries.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }

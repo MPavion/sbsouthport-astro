@@ -1,0 +1,28 @@
+{
+  "status": "live",
+  "group": null,
+  "organiser": "Southport Flower Show",
+  "startTime": "10:00",
+  "endTime": "18:00",
+  "endDate": "2027-08-22",
+  "repeat": "none",
+  "repeatUntil": null,
+  "skipDates": [],
+  "address": "Rotten Row",
+  "postcode": "PR8 1RX",
+  "cost": "Tickets needed",
+  "contactEmail": null,
+  "contactPhone": null,
+  "source": "admin",
+  "submittedAt": null,
+  "description": null,
+  "title": "Southport Flower Show 2027",
+  "category": "markets",
+  "audience": [
+    "everyone"
+  ],
+  "summary": "Show gardens, floral displays, specialist growers, food and shopping. Open 10am to 6pm, closing at 5pm on the Sunday.",
+  "date": "2027-08-19",
+  "venue": "Victoria Park",
+  "website": "https://southportflowershow.co.uk/"
+}

@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "64 Promenade, Southport PR9 0HZ",
   "postcode": "PR9 0HZ",
@@ -36,5 +36,6 @@
   "importedPhoto": "north-island.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Southport PR8 1SB",
   "postcode": "PR8 1SB",
@@ -37,5 +37,6 @@
   "importedPhotoApproved": false,
   "websiteStatus": "unreachable",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

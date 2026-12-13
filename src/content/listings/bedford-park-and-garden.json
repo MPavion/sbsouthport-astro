@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Kew Rd, Bedford Rd, Lyndhurst Rd, Southport PR8 4JE",
   "postcode": "PR8 4JE",
@@ -36,5 +36,6 @@
   "importedPhoto": "bedford-park-and-garden.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }

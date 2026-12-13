@@ -1,0 +1,28 @@
+{
+  "status": "live",
+  "group": null,
+  "organiser": "Southport Comedy Festival",
+  "startTime": null,
+  "endTime": null,
+  "endDate": "2027-10-17",
+  "repeat": "none",
+  "repeatUntil": null,
+  "skipDates": [],
+  "address": null,
+  "postcode": "PR8 1RX",
+  "cost": "Tickets needed",
+  "contactEmail": null,
+  "contactPhone": null,
+  "source": "admin",
+  "submittedAt": null,
+  "description": null,
+  "title": "Southport Comedy Festival 2027",
+  "category": "arts",
+  "audience": [
+    "adults"
+  ],
+  "summary": "Over two weeks of stand-up from well-known names and new acts, in a big marquee on Victoria Park.",
+  "date": "2027-10-01",
+  "venue": "Comedy marquee, Victoria Park",
+  "website": "https://southportcomedyfestival.com/"
+}

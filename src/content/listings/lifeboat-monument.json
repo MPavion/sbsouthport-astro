@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "memorial"
   ],
   "address": "Scarisbrick Ave, Southport PR8 1NW",
   "postcode": "PR8 1NW",
@@ -37,5 +37,6 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

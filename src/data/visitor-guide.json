@@ -1,0 +1,443 @@
+{
+  "category": "attractions",
+  "tags": [
+    {
+      "id": "family",
+      "label": "For families"
+    },
+    {
+      "id": "grown-ups",
+      "label": "For grown-ups"
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors"
+    },
+    {
+      "id": "rainy-day",
+      "label": "Rainy day"
+    },
+    {
+      "id": "free",
+      "label": "Free"
+    },
+    {
+      "id": "dogs",
+      "label": "Dog friendly"
+    },
+    {
+      "id": "accessible",
+      "label": "Step-free"
+    }
+  ],
+  "places": [
+    {
+      "listing": "ainsdale-beach-southport",
+      "why": "Miles of flat sand backed by the Sefton Coast dunes. The tide goes out a very long way.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ainsdale_Beach_and_Sand_Dunes_-_geograph.org.uk_-_71543.jpg",
+        "author": "David Crocker",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ainsdale_Beach_and_Sand_Dunes_-_geograph.org.uk_-_71543.jpg"
+      }
+    },
+    {
+      "listing": "ainsdale-dunes",
+      "why": "National nature reserve with high dunes and pine woods, home to rare natterjack toads and sand lizards.",
+      "tags": [
+        "outdoors",
+        "free"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg/960px-Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg",
+        "author": "Mike Pennington",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg"
+      }
+    },
+    {
+      "listing": "botanic-gardens",
+      "why": "Victorian gardens in Churchtown with a boating lake, aviary, fernery and café.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flowerbeds%2C_Botanic_Gardens%2C_Churchtown_2.JPG/960px-Flowerbeds%2C_Botanic_Gardens%2C_Churchtown_2.JPG",
+        "author": "Rept0n1x",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Flowerbeds,_Botanic_Gardens,_Churchtown_2.JPG"
+      }
+    },
+    {
+      "listing": "british-lawnmower-museum",
+      "why": "Over 300 restored mowers, including ones that belonged to famous owners. Quirky and much loved.",
+      "tags": [
+        "grown-ups",
+        "rainy-day"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/British_Lawnmower_Museum%2C_Southport.jpg/960px-British_Lawnmower_Museum%2C_Southport.jpg",
+        "author": "Rept0n1x",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Lawnmower_Museum,_Southport.jpg"
+      }
+    },
+    {
+      "listing": "hall-of-mirrors",
+      "why": "Seaside amusements by the pier, with arcade games, a Victorian carousel and an old-style hall of mirrors.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Silcock%27s_Funland%2C_Southport_%282%29.JPG/960px-Silcock%27s_Funland%2C_Southport_%282%29.JPG",
+        "author": "Rept0n1x",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Silcock%27s_Funland,_Southport_(2).JPG"
+      }
+    },
+    {
+      "listing": "hesketh-park",
+      "why": "Large Victorian park with a lake, rock gardens and an old observatory.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hesketh_Park%2C_Southport_-_geograph.org.uk_-_7535787.jpg/960px-Hesketh_Park%2C_Southport_-_geograph.org.uk_-_7535787.jpg",
+        "author": "Ian S",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hesketh_Park,_Southport_-_geograph.org.uk_-_7535787.jpg"
+      }
+    },
+    {
+      "listing": "kings-gardens",
+      "why": "Restored Victorian seafront gardens with listed shelters, the Venetian Bridge, the Model Railway Village and crazy golf.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Play_park%2C_King%27s_Gardens%2C_Southport_-_geograph.org.uk_-_5727990.jpg/960px-Play_park%2C_King%27s_Gardens%2C_Southport_-_geograph.org.uk_-_5727990.jpg",
+        "author": "Graham Robson",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Play_park,_King%27s_Gardens,_Southport_-_geograph.org.uk_-_5727990.jpg"
+      }
+    },
+    {
+      "listing": "lakeside-miniature-railway",
+      "why": "Little trains along Marine Lake, on one of the oldest 15-inch gauge railways still running.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Lakeside_Miniature_Railway_-_geograph.org.uk_-_2566645.jpg",
+        "author": "Gerald England",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lakeside_Miniature_Railway_-_geograph.org.uk_-_2566645.jpg"
+      }
+    },
+    {
+      "listing": "marine-lake",
+      "why": "Large lake between the town and the sea. Hire a pedalo or powerboat, or walk over Marine Way Bridge.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Southport_Marine_Lake_2011-1.jpg/960px-Southport_Marine_Lake_2011-1.jpg",
+        "author": "Mike Peel",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Marine_Lake_2011-1.jpg"
+      }
+    },
+    {
+      "listing": "masters-putting-course",
+      "why": "Crazy golf in King's Gardens, by the lake.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "rspb-marshside",
+      "why": "Saltmarsh nature reserve with hides. Huge flocks of pink-footed geese arrive every winter.",
+      "tags": [
+        "outdoors",
+        "free",
+        "grown-ups"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg/960px-RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg",
+        "author": "Bill Boaden",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg"
+      }
+    },
+    {
+      "listing": "southport-beach",
+      "why": "Wide, flat sands by the pier and Marine Drive. The sea goes out a very long way, so check the tide before you walk out.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sands_beside_Southport_Pier_-_geograph.org.uk_-_5885329.jpg/960px-Sands_beside_Southport_Pier_-_geograph.org.uk_-_5885329.jpg",
+        "author": "DS Pugh",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sands_beside_Southport_Pier_-_geograph.org.uk_-_5885329.jpg"
+      }
+    },
+    {
+      "listing": "southport-model-railway-village",
+      "why": "A miniature town in King's Gardens with model trains running through it. Open from spring to autumn.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Southport_Model_Railway_Village.jpg/960px-Southport_Model_Railway_Village.jpg",
+        "author": "Frombowen",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Model_Railway_Village.jpg"
+      }
+    },
+    {
+      "listing": "southport-pleasureland",
+      "why": "Rides and rollercoasters on the seafront, formerly Southport Pleasureland. Open on set days from spring to autumn.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Southport_Pleasureland%2C_Merseyside_%28370364%29_%289455638740%29.jpg/960px-Southport_Pleasureland%2C_Merseyside_%28370364%29_%289455638740%29.jpg",
+        "author": "Robert Linsdell",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Pleasureland,_Merseyside_(370364)_(9455638740).jpg"
+      }
+    },
+    {
+      "listing": "splash-world",
+      "why": "Indoor water park and swimming pool at the Dunes leisure centre on the seafront, with slides and splash areas.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg/960px-Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg",
+        "author": "Oliver Dixon",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg"
+      }
+    },
+    {
+      "listing": "the-atkinson",
+      "why": "Arts centre on Lord Street with a free museum and art gallery, a library and a theatre.",
+      "tags": [
+        "family",
+        "grown-ups",
+        "rainy-day",
+        "free"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg/960px-Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg",
+        "author": "Stephen Craven",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg"
+      }
+    },
+    {
+      "listing": "victoria-park-southport",
+      "why": "Large park by the seafront where the Flower Show, fireworks and many festivals are held.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Victoria_Park%2C_Southport_-_entrance_from_Rotten_Row_-_geograph.org.uk_-_7531677.jpg/960px-Victoria_Park%2C_Southport_-_entrance_from_Rotten_Row_-_geograph.org.uk_-_7531677.jpg",
+        "author": "Stephen Craven",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoria_Park,_Southport_-_entrance_from_Rotten_Row_-_geograph.org.uk_-_7531677.jpg"
+      }
+    }
+  ],
+  "nearbyFood": {
+    "categories": [
+      "cafes",
+      "coffee-shops",
+      "restaurants",
+      "fish-and-chips-takeaway",
+      "ice-cream-shop",
+      "modern-british-restaurant",
+      "vegan-restaurant",
+      "dessert-shop"
+    ],
+    "maxMiles": 0.6,
+    "count": 4
+  },
+  "yearlyEvents": [
+    {
+      "name": "Lightport",
+      "when": "February",
+      "where": "Light trail around the town"
+    },
+    {
+      "name": "Big Top Festival",
+      "when": "Early May",
+      "where": "Open-air stages around the town"
+    },
+    {
+      "name": "Southport Food and Drink Festival",
+      "when": "Late spring",
+      "where": "Victoria Park",
+      "event": "southport-food-and-drink-festival-2027"
+    },
+    {
+      "name": "Southport Air Show",
+      "when": "Summer",
+      "where": "Over the beach and seafront",
+      "event": "southport-air-show-2027"
+    },
+    {
+      "name": "Southport Flower Show",
+      "when": "August, over four days",
+      "where": "Victoria Park",
+      "listing": "southport-flower-show",
+      "event": "southport-flower-show-2027"
+    },
+    {
+      "name": "British Musical Fireworks Championship",
+      "when": "Late September",
+      "where": "Victoria Park"
+    },
+    {
+      "name": "Southport Comedy Festival",
+      "when": "October, for about two weeks",
+      "where": "Marquee in Victoria Park",
+      "event": "southport-comedy-festival-2027"
+    },
+    {
+      "name": "Christmas markets and Santa's grotto",
+      "when": "December",
+      "where": "Town centre"
+    }
+  ],
+  "dayOut": {
+    "title": "A day out in Southport",
+    "intro": "Some ideas for a day in Southport, whatever the weather and whoever you're with, plus the practical things worth knowing before you come.",
+    "plans": [
+      {
+        "title": "With children",
+        "text": "Start on the seafront. The Model Railway Village and crazy golf are in King's Gardens, and Adventure Coast (the old Pleasureland) and Dunes Splash World are a short walk along the Esplanade.",
+        "places": [
+          "southport-beach",
+          "southport-model-railway-village",
+          "kings-gardens",
+          "lakeside-miniature-railway",
+          "southport-pleasureland",
+          "splash-world"
+        ]
+      },
+      {
+        "title": "When it rains",
+        "text": "The Atkinson on Lord Street is free, and the glass verandas along Lord Street keep you mostly dry between the shops.",
+        "places": [
+          "the-atkinson",
+          "splash-world",
+          "british-lawnmower-museum",
+          "hall-of-mirrors",
+          "tenpin-southport",
+          "playtown-southport"
+        ]
+      },
+      {
+        "title": "A grown-up day",
+        "text": "Walk the length of Lord Street under its glass verandas, call in at The Atkinson, then head out to the Botanic Gardens or the birds at Marshside.",
+        "places": [
+          "lord-street-gardens",
+          "the-atkinson",
+          "british-lawnmower-museum",
+          "botanic-gardens",
+          "rspb-marshside"
+        ]
+      },
+      {
+        "title": "Out in nature",
+        "text": "Ainsdale's dunes and beach are one stop down the line on the train. The RSPB reserve at Marshside is north along the coast road.",
+        "places": [
+          "ainsdale-dunes",
+          "ainsdale-beach-southport",
+          "rspb-marshside",
+          "hesketh-park",
+          "botanic-gardens"
+        ]
+      }
+    ],
+    "practical": [
+      {
+        "title": "Getting here",
+        "text": "Merseyrail trains run from Liverpool Central about every 15 minutes in the daytime and take around 45 minutes. Northern trains come from Wigan and Manchester. Southport station is on Chapel Street, a minute from Lord Street."
+      },
+      {
+        "title": "Parking",
+        "text": "There are car parks all over the town centre and along the seafront.",
+        "link": "/listing-category/car-park/",
+        "linkText": "See car parks on the map"
+      },
+      {
+        "title": "The pier",
+        "text": "Southport Pier has been closed since December 2022 while it is repaired.",
+        "link": "https://www.sefton.gov.uk/SouthportPier",
+        "linkText": "News from Sefton Council"
+      },
+      {
+        "title": "The sea and the sands",
+        "text": "The tide goes out a very long way here and comes back in fast. Keep off the mud and soft sand far from the shore, and check the tide times before you walk out.",
+        "link": "https://easytide.admiralty.co.uk/",
+        "linkText": "Tide times (Admiralty EasyTide)"
+      },
+      {
+        "title": "What's on",
+        "text": "Festivals, shows and local events, plus the big events through the year.",
+        "link": "/whats-on/",
+        "linkText": "What's On in Southport"
+      }
+    ]
+  }
+}

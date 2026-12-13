@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "6 Compton Rd, Southport PR8 4HA",
   "postcode": "PR8 4HA",
@@ -36,5 +36,6 @@
   "importedPhoto": "compton-road-park.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

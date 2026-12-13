@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "10-16 Coronation Walk, Southport PR8 1RE",
   "postcode": "PR8 1RE",
@@ -36,5 +36,6 @@
   "importedPhoto": "the-fountain-garden.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

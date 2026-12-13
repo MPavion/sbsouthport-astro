@@ -5,6 +5,7 @@
   "town": "Southport",
   "siteUrl": "https://sbsouthport.com",
   "githubRepo": "MPavion/sbsouthport-astro",
+  "googleAnalyticsId": "G-KLK6QQCWW0",
   "postcodeDistricts": [
     "PR8",
     "PR9"
@@ -208,5 +209,10 @@
     ],
     "maxAgeDays": 45,
     "maxItems": 120
+  },
+  "advertising": {
+    "pricePerMonth": 29.99,
+    "minimumMonths": 3,
+    "currency": "gbp"
   }
 }

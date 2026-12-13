@@ -72,7 +72,15 @@ export function occurrences(ev, from, to) {
   const out = [];
   const push = (d) => { if (d >= from && d <= end && d >= start && !skip.has(d)) out.push(d); };
 
-  if (repeat === 'none') { if (start >= from && start <= to && !skip.has(start)) out.push(start); return out; }
+  if (repeat === 'none') {
+    // An event over several days (endDate) is listed once, on its first day inside the window.
+    const last = isDate(ev.endDate) && ev.endDate > start ? ev.endDate : start;
+    if (last >= from && start <= to) {
+      const first = start >= from ? start : from;
+      if (!skip.has(first) || last > start) out.push(first);
+    }
+    return out;
+  }
 
   if (repeat === 'weekly' || repeat === 'fortnightly') {
     const step = repeat === 'weekly' ? 7 : 14;
@@ -110,6 +118,16 @@ export function occurrences(ev, from, to) {
 }
 
 /** Plain-English repeat pattern, e.g. "Every Tuesday" or "2nd Tuesday of the month". */
+/** "19 to 22 August 2027" for a one-off event over several days, else ''. */
+export function spanLabel(ev) {
+  if ((ev?.repeat || 'none') !== 'none' || !isDate(ev?.date) || !isDate(ev?.endDate) || ev.endDate <= ev.date) return '';
+  const fmt = (d, opts) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...opts }).format(new Date(toMs(d)));
+  const [a, b] = [ev.date, ev.endDate];
+  if (a.slice(0, 7) === b.slice(0, 7)) return `${fmt(a, { day: 'numeric' })} to ${fmt(b, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+  if (a.slice(0, 4) === b.slice(0, 4)) return `${fmt(a, { day: 'numeric', month: 'long' })} to ${fmt(b, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+  return `${fmt(a, { day: 'numeric', month: 'long', year: 'numeric' })} to ${fmt(b, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+}
+
 export function repeatLabel(ev) {
   if (!isDate(ev?.date)) return '';
   const s = new Date(toMs(ev.date));
@@ -142,7 +160,7 @@ export function rrule(ev) {
     case 'monthly-weekday': return `FREQ=MONTHLY;BYDAY=${Math.ceil(s.getUTCDate() / 7)}${by}${until}`;
     case 'monthly-last': return `FREQ=MONTHLY;BYDAY=-1${by}${until}`;
     case 'monthly-date': return `FREQ=MONTHLY;BYMONTHDAY=${s.getUTCDate()}${until}`;
-    default: return '';
+    default: return isDate(ev.endDate) && ev.endDate > ev.date && (ev.repeat || 'none') === 'none' ? `FREQ=DAILY;UNTIL=${ev.endDate.replaceAll('-', '')}T235959Z` : '';
   }
 }
 

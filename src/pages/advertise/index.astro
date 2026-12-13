@@ -1,0 +1,89 @@
+---
+// "Advertise with us": self-serve banner adverts. The form posts to /api/advertise/, which saves the banner
+// for approval and sends the advertiser to Stripe to pay. Price and minimum term are in site settings.
+import { site, town } from '../../lib/site';
+import Base from '../../layouts/Base.astro';
+import { SLOTS } from '../../lib/sponsors';
+const ad = (site as any).advertising ?? {};
+const price = Number(ad.pricePerMonth ?? 29.99).toFixed(2);
+const months = Number(ad.minimumMonths ?? 3);
+const portal = import.meta.env.STRIPE_PORTAL_URL || (Astro.locals as any).runtime?.env?.STRIPE_PORTAL_URL || '';
+const TERMS_TEXT = `I agree to the ${site.siteName} advertising terms: £${price} a month, for at least ${months} months, then monthly until I cancel. My banner shows once it has been checked.`;
+const MARKETING_TEXT = site.marketingOptInText;
+const CONSENT_VERSION = '2026-12-13-advert';
+export const prerender = false;
+const cancelled = Astro.url.searchParams.has('cancelled');
+---
+<Base title="Advertise with us" description={`Put your business in front of people looking for ${town} businesses. Banner adverts from £${price} a month.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'For businesses', href: '/for-businesses/' }]}>
+  <div class="wrap prose adv">
+    <h1>Advertise with us</h1>
+    {cancelled && <p class="note">Payment wasn't finished, so nothing has been charged. You can try again below.</p>}
+    <p class="intro">A banner on {site.siteName}, seen by people looking for local businesses, events and news in {town}.</p>
+
+    <div class="facts">
+      <p><b>£{price} a month</b><br /><span class="muted">Minimum {months} months, then monthly until you cancel</span></p>
+      <p><b>Where it shows</b><br /><span class="muted">The home page, News, What's On and category pages. Banners take turns when there are more advertisers than spaces ({SLOTS.home} on the home page, 1 elsewhere).</span></p>
+      <p><b>Clicks</b><br /><span class="muted">Every click is counted, and visits arrive tagged so you can see them in your own website stats.</span></p>
+    </div>
+
+    <h2>Your banner</h2>
+    <p>Upload a ready-made banner (1200 × 200 pixels), or just your logo and a line or two of words and we'll lay it out in the site's style. We check every advert before it goes up, usually within a working day. If we can't take it, we refund you in full.</p>
+
+    <form class="lead" method="post" action="/api/advertise/" enctype="multipart/form-data">
+      <input type="hidden" name="started" value="" />
+      <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+      <label>Business name<input name="business" required maxlength="80" autocomplete="organization" /></label>
+      <label>Where should the banner link to?<input type="url" name="url" required placeholder="https://" /></label>
+      <label>Headline<input name="headline" maxlength="70" placeholder="e.g. Fresh bread daily on Lord Street" /></label>
+      <label>Second line <span class="hint">(optional)</span><input name="subline" maxlength="110" /></label>
+      <div class="row2">
+        <label>Your logo <span class="hint">(PNG, JPG or WebP, under 400 KB)</span><input type="file" name="logo" accept="image/png,image/jpeg,image/webp" /></label>
+        <label>Or a finished banner <span class="hint">(1200 × 200, under 400 KB)</span><input type="file" name="banner" accept="image/png,image/jpeg,image/webp" /></label>
+      </div>
+      <fieldset class="extras">
+        <legend>Show it on</legend>
+        <div class="aud">
+          <label class="check"><input type="checkbox" name="pages" value="home" checked /><span>Home page</span></label>
+          <label class="check"><input type="checkbox" name="pages" value="news" checked /><span>News</span></label>
+          <label class="check"><input type="checkbox" name="pages" value="whats-on" checked /><span>What's On</span></label>
+          <label class="check"><input type="checkbox" name="pages" value="categories" checked /><span>Category pages</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="extras">
+        <legend>About you (not shown on the site)</legend>
+        <label>Your name<input name="name" required autocomplete="name" /></label>
+        <label>Your email<input type="email" name="email" required autocomplete="email" /></label>
+        <label>Phone <span class="hint">(optional)</span><input type="tel" name="phone" autocomplete="tel" /></label>
+        <label>Anything else we should know?<textarea name="message" rows="2" maxlength="1000"></textarea></label>
+      </fieldset>
+
+      <input type="hidden" name="consent_version" value={CONSENT_VERSION} />
+      <input type="hidden" name="terms_text" value={TERMS_TEXT} />
+      <label class="check"><input type="checkbox" name="terms_consent" value="yes" required />
+        <span>I agree to the {site.siteName} <a href="/terms/#advertising" target="_blank">advertising terms</a>: £{price} a month, for at least {months} months, then monthly until I cancel. My banner shows once it has been checked.</span></label>
+      <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
+      <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
+        <span>{MARKETING_TEXT} (optional)</span></label>
+      <button class="btn" type="submit">Continue to payment</button>
+      <p class="muted" style="font-size:.85rem">Payment is taken by Stripe. We never see your card details. See our <a href="/privacy/">privacy policy</a>.</p>
+    </form>
+
+    <h2>Already advertising?</h2>
+    {portal
+      ? <p><a href={portal}>Update your card or cancel</a> with the email you paid with. Cancelling stops the payments; your banner stays up until the end of the time you've paid for, or the end of the first {months} months if that's later.</p>
+      : <p>To change your banner or cancel, <a href="/contact/">get in touch</a>. Your banner stays up until the end of the time you've paid for, or the end of the first {months} months if that's later.</p>}
+  </div>
+</Base>
+<script is:inline>
+  document.querySelectorAll('form.lead input[name=started]').forEach(function (i) { i.value = String(Date.now()); });
+</script>
+
+<style>
+  .adv { max-width: 760px; }
+  .intro { font-size: 1.1rem; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0; }
+  .facts p { margin: 0; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+  @media (max-width: 720px) { .facts { grid-template-columns: 1fr; } }
+  .note { padding: 12px 16px; background: var(--sun); border-radius: var(--radius); }
+</style>
