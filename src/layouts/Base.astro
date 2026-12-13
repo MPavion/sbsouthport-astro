@@ -42,7 +42,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           <a href="/whats-on/">What's On</a>
           <a href="/news/">News</a>
           {hasFacts && <a href="/interesting/">Interesting</a>}
-          {supportPage.showLink && <a href="/mental-health-support/">{supportPage.linkLabel}</a>}
+          <a href="/about/">About</a>
           <a href="/search/" data-search-open>Search</a>
           <a href="/add-business/" class="cta">Add your business</a>
         </nav>
@@ -97,6 +97,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         <ul class="foot-links">
           <li><a href="/news/">{town} news</a></li>
           <li><a href="/whats-on/">What's On</a></li>
+          {supportPage.showLink && <li><a href="/mental-health-support/">{supportPage.linkLabel}</a></li>}
           {hasFacts && <li><a href="/interesting/">Interesting {town}</a></li>}
         </ul>
         <div class="foot-note">Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (Companies House, Care Quality Commission, Ofsted, Charity Commission).</div>
