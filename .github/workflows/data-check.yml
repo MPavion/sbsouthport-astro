@@ -1,21 +1,13 @@
 name: Listing data check
-# Weekly check of the listings (scripts/data_check.mjs).
-#  - Safe fixes (odd characters, lost "&" in names, exact duplicates hidden) arrive as a pull
-#    request on branch auto/data-check for a person to merge.
-#  - Things to check go to Martin's brain as to-dos. Needs the repository secret BRAIN_MCP_TOKEN
-#    (a brain client token with write access). The record of what was already sent
-#    (src/data/data-check-sent.json) is committed straight to the branch so nothing is sent twice.
+# Weekly check of the listings (scripts/data_check.mjs). Fixes are applied and committed straight to
+# the branch (Cloudflare Pages then rebuilds the site). Each change is logged in
+# src/data/data-check-log.json, where the admin can undo it (Directory > Data check log).
 on:
   schedule:
     - cron: '0 6 * * 2' # 06:00 UTC every Tuesday
   workflow_dispatch:
-    inputs:
-      max_todos:
-        description: Most new to-dos to send this run
-        default: '15'
 permissions:
   contents: write
-  pull-requests: write
 concurrency:
   group: data-check-${{ github.ref }}
 jobs:
@@ -28,27 +20,13 @@ jobs:
         with: { node-version: 22 }
       - run: node --test tests/data-check.test.mjs
       - run: node scripts/data_check.mjs
-        env:
-          BRAIN_MCP_URL: ${{ vars.BRAIN_MCP_URL || 'https://brain.pavion.net/mcp' }}
-          BRAIN_MCP_TOKEN: ${{ secrets.BRAIN_MCP_TOKEN }}
-          MAX_TODOS: ${{ github.event.inputs.max_todos || '15' }}
-      - run: cat data-check-summary.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Save the list of to-dos already sent
+      - run: cat data-check-summary.md >> "$GITHUB_STEP_SUMMARY" && rm data-check-summary.md
+      - name: Commit the fixes
         run: |
-          if [ -z "$(git status --porcelain -- src/data/data-check-sent.json)" ]; then echo "Nothing new sent"; exit 0; fi
+          if [ -z "$(git status --porcelain -- src/content/listings src/data/data-check-log.json)" ]; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/data-check-sent.json
-          git commit -m "Data check: record to-dos sent to the brain"
-          # --autostash keeps this week's listing fixes for the pull request step below.
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git add src/content/listings src/data/data-check-log.json
+          git commit -m "Data check: automatic listing fixes (see Data check log in the admin)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
-      - run: rm data-check-summary.md
-      - uses: peter-evans/create-pull-request@v7
-        if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
-        with:
-          branch: auto/data-check
-          title: 'Data check: fixes to listings'
-          commit-message: 'Data check: fix names and characters, hide exact duplicates'
-          body-path: data-check-report.md
-          add-paths: src/content/listings

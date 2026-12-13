@@ -1,87 +1,67 @@
 // Weekly listing data check. Run by .github/workflows/data-check.yml (or by hand: node scripts/data_check.mjs).
-//  1. Safe fixes are written to the listing files: odd characters from the 2024 import, "&" lost
-//     from names, and exact duplicates (same name and address) hidden with "duplicateOf" set,
-//     so their old addresses redirect to the listing kept. The workflow puts these in a pull request.
-//  2. Things a person should check go to Martin's brain as to-dos (BRAIN_MCP_URL + BRAIN_MCP_TOKEN),
-//     at most MAX_TODOS new ones a run, never the same one twice (src/data/data-check-sent.json).
-// Writes data-check-report.md (pull request text) and data-check-summary.md (job summary).
+// Fixes are applied straight to the listing files and each one is logged in src/data/data-check-log.json
+// with the old value. In the admin (Directory > Data check log) ticking "Undo" on an entry puts the old
+// value back on the next run, and the check never makes that change again.
+// Writes data-check-summary.md for the job summary.
 import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { fixListing, findProblems } from './lib/data-check.mjs';
-import { brainClient } from './lib/brain.mjs';
+import { textFixes, findFixes } from './lib/data-check.mjs';
 
 const root = new URL('../', import.meta.url).pathname;
 const dir = join(root, 'src/content/listings');
-const site = JSON.parse(readFileSync(join(root, 'site.config.json'), 'utf8'));
-const origin = site.siteUrl.replace(/\/$/, '');
-const sentPath = join(root, 'src/data/data-check-sent.json');
-const MAX_TODOS = Number(process.env.MAX_TODOS ?? 15);
+const logPath = join(root, 'src/data/data-check-log.json');
 const today = new Date().toISOString().slice(0, 10);
+const MAX_LOG = 2000;
 
-const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
-const listings = files.map((f) => ({ id: f.slice(0, -5), file: join(dir, f), raw: readFileSync(join(dir, f), 'utf8') }))
-  .map((l) => ({ ...l, data: JSON.parse(l.raw) }));
-const write = (l) => writeFileSync(l.file, JSON.stringify(l.data, null, 2) + '\n');
+const listings = readdirSync(dir).filter((f) => f.endsWith('.json'))
+  .map((f) => ({ id: f.slice(0, -5), file: join(dir, f), data: JSON.parse(readFileSync(join(dir, f), 'utf8')) }));
+const byId = new Map(listings.map((l) => [l.id, l]));
+const dirty = new Set();
+const log = existsSync(logPath) ? JSON.parse(readFileSync(logPath, 'utf8')) : { entries: [] };
+log.entries ??= [];
+const show = (v) => (v === undefined || v === null ? '' : String(v));
 
-// 1. Safe fixes.
-const fixed = [];
+// 1. Undo what the admin ticked, and remember not to make those changes again.
+let undone = 0;
+for (const e of log.entries) {
+  if (!e.undo || e.undone) continue;
+  const l = byId.get(e.listing);
+  if (l && show(l.data[e.field]) === show(e.after)) {
+    if (e.before === '' && e.field === 'duplicateOf') delete l.data[e.field];
+    else l.data[e.field] = e.before;
+    dirty.add(l.id);
+  }
+  e.undone = today;
+  undone++;
+}
+const blocked = new Set(log.entries.filter((e) => e.undo).map((e) => `${e.listing}|${e.field}`));
+
+// 2. Fix and log.
+const added = [];
+const apply = (l, field, after, reason) => {
+  if (blocked.has(`${l.id}|${field}`) || show(l.data[field]) === show(after)) return false;
+  added.push({ date: today, listing: l.id, name: l.data.name, field, before: show(l.data[field]), after: show(after), reason, undo: false });
+  l.data[field] = after;
+  dirty.add(l.id);
+  return true;
+};
 for (const l of listings) {
   if (l.data.status !== 'live') continue;
-  const changes = fixListing(l.data);
-  if (changes.length) { fixed.push({ id: l.id, name: l.data.name, changes }); write(l); }
+  for (const f of textFixes(l.data)) apply(l, f.field, f.after, f.reason);
 }
-const { duplicates, suggestions } = findProblems(listings);
-const byId = new Map(listings.map((l) => [l.id, l]));
-for (const dup of duplicates) {
-  for (const id of dup.hide) {
-    const l = byId.get(id);
-    Object.assign(l.data, { status: 'hidden', duplicateOf: dup.keep });
-    write(l);
-  }
+for (const f of findFixes(listings)) {
+  const l = byId.get(f.id);
+  // A duplicate is only hidden when both fields can change (neither was undone before).
+  if (Object.keys(f.set).some((k) => blocked.has(`${l.id}|${k}`))) continue;
+  for (const [k, v] of Object.entries(f.set)) apply(l, k, v, f.reason);
 }
 
-// 2. Suggestions to the brain.
-const sent = existsSync(sentPath) ? JSON.parse(readFileSync(sentPath, 'utf8')) : {};
-const fresh = suggestions.filter((s) => !sent[s.key]);
-const link = (id) => `[${byId.get(id)?.data.name ?? id}](${origin}/listing/${id}/) ([edit](${origin}/keystatic/branch/main/collection/listings/item/${id}))`;
-let posted = 0;
-const url = process.env.BRAIN_MCP_URL;
-const token = process.env.BRAIN_MCP_TOKEN;
-if (url && token && fresh.length) {
-  const brain = brainClient(url, token);
-  for (const s of fresh.slice(0, MAX_TODOS)) {
-    await brain.call('create-item', {
-      type: 'task',
-      title: `${site.siteName}: ${s.title}`,
-      body_md: `${s.body}\n\n${s.ids.map((id) => `- ${link(id)}`).join('\n')}\n\nFrom the weekly data check (${today}).`,
-      tags: ['sbsouthport', 'data-check'],
-      source_name: `${site.siteName} weekly data check`,
-    });
-    sent[s.key] = today;
-    posted++;
-  }
-  writeFileSync(sentPath, JSON.stringify(Object.fromEntries(Object.entries(sent).sort()), null, 2) + '\n');
-}
+for (const id of dirty) { const l = byId.get(id); writeFileSync(l.file, JSON.stringify(l.data, null, 2) + '\n'); }
+log.entries = [...added, ...log.entries].slice(0, MAX_LOG);
+writeFileSync(logPath, JSON.stringify(log, null, 2) + '\n');
 
-// Reports.
-const lines = [`Weekly data check, ${today}.`, ''];
-if (duplicates.length) {
-  lines.push(`## Duplicates hidden (${duplicates.reduce((n, d) => n + d.hide.length, 0)})`, 'Same name and same address. The fuller listing is kept; the others are hidden and their pages redirect to it.', '');
-  for (const d of duplicates) lines.push(`- Kept ${link(d.keep)}; hid ${d.hide.map((id) => `\`${id}\``).join(', ')}`);
-  lines.push('');
-}
-if (fixed.length) {
-  lines.push(`## Names and characters fixed (${fixed.length})`, '');
-  for (const f of fixed) lines.push(`- \`${f.id}\`: ${f.changes.join('; ')}`);
-  lines.push('');
-}
-if (!duplicates.length && !fixed.length) lines.push('No safe fixes this week.', '');
-const summary = [
-  ...lines,
-  `## To check (${suggestions.length} found, ${fresh.length} not sent before, ${posted} sent to the brain this run)`,
-  ...(!url || !token ? ['', 'BRAIN_MCP_URL or BRAIN_MCP_TOKEN is not set, so nothing was sent to the brain.'] : []),
-  '', ...fresh.slice(0, 40).map((s) => `- ${s.title}`),
-];
-writeFileSync(join(root, 'data-check-report.md'), lines.join('\n') + '\n');
+const counts = {};
+for (const a of added) counts[a.reason.replace(/ \(.*$/, '').replace(/^Duplicate of .*/, 'Duplicate hidden')] = (counts[a.reason.replace(/ \(.*$/, '').replace(/^Duplicate of .*/, 'Duplicate hidden')] ?? 0) + 1;
+const summary = [`Data check ${today}: ${added.length} changes, ${undone} undone.`, '', ...Object.entries(counts).map(([k, n]) => `- ${k}: ${n}`)];
 writeFileSync(join(root, 'data-check-summary.md'), summary.join('\n') + '\n');
-console.log(`Fixed ${fixed.length}, duplicates hidden ${duplicates.reduce((n, d) => n + d.hide.length, 0)}, suggestions ${suggestions.length} (${fresh.length} new, ${posted} sent).`);
+console.log(summary.join('\n'));

@@ -1,6 +1,6 @@
 {
   "name": "Costa Coffee",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -36,5 +36,6 @@
   "importedPhoto": "costa-coffee-5.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "costa-coffee-4"
 }

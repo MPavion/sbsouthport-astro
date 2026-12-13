@@ -1,0 +1,3664 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-13",
+      "listing": "costa-coffee-5",
+      "name": "Costa Coffee",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of costa-coffee-4 (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "costa-coffee-5",
+      "name": "Costa Coffee",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "costa-coffee-4",
+      "reason": "Duplicate of costa-coffee-4 (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "david-roberts-partners-2",
+      "name": "David Roberts & Partners",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of david-roberts-partners (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "david-roberts-partners-2",
+      "name": "David Roberts & Partners",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "david-roberts-partners",
+      "reason": "Duplicate of david-roberts-partners (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "laureston-designs-2",
+      "name": "Laureston Designs",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of laureston-designs (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "laureston-designs-2",
+      "name": "Laureston Designs",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "laureston-designs",
+      "reason": "Duplicate of laureston-designs (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-3",
+      "name": "Morrisons Daily",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of morrisons-daily-2 (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-3",
+      "name": "Morrisons Daily",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "morrisons-daily-2",
+      "reason": "Duplicate of morrisons-daily-2 (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-marks-medical-centre-3",
+      "name": "St Marks Medical Centre",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of st-marks-medical-centre (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-marks-medical-centre-3",
+      "name": "St Marks Medical Centre",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "st-marks-medical-centre",
+      "reason": "Duplicate of st-marks-medical-centre (same name and postcode)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "above-beyond",
+      "name": "Above & Beyond",
+      "field": "website",
+      "before": "https://abovebeyondroofingbuildingservices.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "acacia-court-care-centre-bloomcare",
+      "name": "Acacia Court Care Centre – Bloomcare",
+      "field": "website",
+      "before": "https://bloomcare.co.uk/acacia-court",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "adventure-babies",
+      "name": "Adventure Babies",
+      "field": "website",
+      "before": "http://www.adventurebabies.co.uk/liverpool",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "aesthetics-with-medics",
+      "name": "Aesthetics with Medics",
+      "field": "website",
+      "before": "http://www.aestheticswithmedics.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-dental-practice",
+      "name": "Ainsdale Dental Practice",
+      "field": "website",
+      "before": "http://w2.ainsdaledentalpractice.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-picnic-on-the-green",
+      "name": "Ainsdale Picnic on the Green",
+      "field": "website",
+      "before": "https://picniconthegreen.org.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ak-aesthetics",
+      "name": "AK Aesthetics",
+      "field": "website",
+      "before": "http://akaesthetics.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "alder-training",
+      "name": "Alder Training",
+      "field": "website",
+      "before": "http://www.aldertraining.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "alison-paul-designs",
+      "name": "Alison Paul Designs",
+      "field": "website",
+      "before": "http://www.alisonpauldesigns.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "allwell-medicals",
+      "name": "Allwell Medicals",
+      "field": "website",
+      "before": "http://www.allwellmedicals.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "alpine-village",
+      "name": "Alpine Village",
+      "field": "website",
+      "before": "https://bigwheelsouthport.com/alpine-village/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anchor-street-chambers",
+      "name": "Anchor Street Chambers",
+      "field": "website",
+      "before": "https://anchorstreetchambers.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anelli-hotel",
+      "name": "Anelli Hotel",
+      "field": "website",
+      "before": "https://anellihotel.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "angela-kerr",
+      "name": "Angela Kerr",
+      "field": "website",
+      "before": "http://akaesthetics.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "angelight",
+      "name": "Angelight",
+      "field": "website",
+      "before": "http://angelight.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anthony-mitchell-decorating-services",
+      "name": "Anthony Mitchell Decorating Services.",
+      "field": "website",
+      "before": "http://www.anthonymitchelldecoratingservices.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "antrobus-electrical",
+      "name": "Antrobus Electrical",
+      "field": "website",
+      "before": "https://antrobus-electrical.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "armed-forces-community-hub",
+      "name": "Armed Forces Community Hub",
+      "field": "website",
+      "before": "http://www.branches.britishlegion.org.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "artartisans-uk",
+      "name": "ARTartisans UK",
+      "field": "website",
+      "before": "http://artartisansuk.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "at-hirons",
+      "name": "AT Hirons",
+      "field": "website",
+      "before": "http://www.athirons.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "autograph-signs",
+      "name": "Autograph Signs",
+      "field": "website",
+      "before": "http://www.autograph-signs.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "aziz-curries",
+      "name": "Aziz Curries",
+      "field": "website",
+      "before": "https://azizcurries.com/order-now",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "banks-barbers",
+      "name": "Banks Barbers",
+      "field": "website",
+      "before": "http://banksbarbers.nearcut.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "banks-methodist-primary-school",
+      "name": "Banks Methodist Primary School",
+      "field": "website",
+      "before": "https://banks.lancsngfl.ac.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bargain-booze-3",
+      "name": "Bargain Booze",
+      "field": "website",
+      "before": "https://branches.bargainbooze.co.uk/birkdale/8-weald-parade.html",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bargain-booze",
+      "name": "Bargain Booze",
+      "field": "website",
+      "before": "https://branches.bargainbooze.co.uk/southport/563-liverpool-avenue.html?type=0",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bdh-best-dissertation-help",
+      "name": "BDH Best Dissertation Help",
+      "field": "website",
+      "before": "https://west-lancashire.findyouressay.com/?utm_source=GMB",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "beachwood-vintage",
+      "name": "Beachwood vintage",
+      "field": "website",
+      "before": "http://www.beachwoodvintage.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "beales",
+      "name": "Beales",
+      "field": "website",
+      "before": "https://beales.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "beautiful-garden-services",
+      "name": "Beautiful Garden Services",
+      "field": "website",
+      "before": "http://beautifulgardenservices.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ben-carter",
+      "name": "Ben Carter",
+      "field": "website",
+      "before": "https://bencarterelectrical.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "birkdale-motorist-centre",
+      "name": "Birkdale Motorist Centre",
+      "field": "website",
+      "before": "https://birkdalemotoristgarage.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "black-stamp-tattoo",
+      "name": "Black Stamp Tattoo",
+      "field": "website",
+      "before": "https://blackstamptattooco.bigcartel.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bln-growth",
+      "name": "BLN Growth",
+      "field": "website",
+      "before": "https://blngrowth.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bloomin-crafty-florists",
+      "name": "Bloomin Crafty Florists",
+      "field": "website",
+      "before": "http://www.bloomincrafty.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boehm-roofing",
+      "name": "Boehm Roofing",
+      "field": "website",
+      "before": "http://boehmroofingsouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "botaneco-trees-and-gardens",
+      "name": "Botaneco Trees and Gardens",
+      "field": "website",
+      "before": "https://botaneco-trees-and-gardens.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "botanic-road-kitchen",
+      "name": "Botanic Road Kitchen",
+      "field": "website",
+      "before": "http://www.botanicroad.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "breakfast-unlimited",
+      "name": "Breakfast Unlimited",
+      "field": "website",
+      "before": "https://breakfastunlimited.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bridal-reloved-southport",
+      "name": "Bridal Reloved Southport",
+      "field": "website",
+      "before": "http://www.bridalreloved.co.uk/southport",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "british-heart-foundation-2",
+      "name": "British Heart Foundation",
+      "field": "website",
+      "before": "http://www.bhf.org.uk/what-we-do/find-bhf-near-you/southport-bhf-shop",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "broadley-developments",
+      "name": "Broadley Developments",
+      "field": "website",
+      "before": "http://www.broadleydevelopments.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "burrata",
+      "name": "Burrata",
+      "field": "website",
+      "before": "http://eatburrata.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "by-sophie-louise-boutique",
+      "name": "By Sophie Louise Boutique",
+      "field": "website",
+      "before": "http://www.bysophielouiseboutique.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "caci-turn-back-time",
+      "name": "Caci Turn Back Time",
+      "field": "website",
+      "before": "http://www.veronicasmith.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "cafe-1821",
+      "name": "Café 1821",
+      "field": "website",
+      "before": "http://christchurchsouthport.org.uk/cafe-1821/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "cancer-research-uk",
+      "name": "Cancer Research UK",
+      "field": "website",
+      "before": "https://cancerresearchuk.org/get-involved/find-a-shop/southport?utm_source=google",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "capelli-remi",
+      "name": "Capelli Remi",
+      "field": "website",
+      "before": "http://www.capelliremiwholesale.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "caremark-sefton",
+      "name": "Caremark Sefton",
+      "field": "website",
+      "before": "http://www.caremark.co.uk/locations/sefton",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "carpet-cleaner",
+      "name": "Carpet Cleaner",
+      "field": "website",
+      "before": "http://www.carpetcleanersouthport.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "castletown-care",
+      "name": "Castletown Care",
+      "field": "website",
+      "before": "http://www.castletowncare.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "champs-ainsdale",
+      "name": "Champs Ainsdale",
+      "field": "website",
+      "before": "http://champsainsdale.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "cherubs-day-nursery",
+      "name": "Cherubs Day Nursery",
+      "field": "website",
+      "before": "http://cherubsnursery.co/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chillos-boxing",
+      "name": "Chillos Boxing",
+      "field": "website",
+      "before": "https://chillosboxingacademy.com/?utm_source=google",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chiquito",
+      "name": "Chiquito",
+      "field": "website",
+      "before": "https://chiquito.co.uk/restaurants/north-west/southport/southport",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chris-taylor-electrical",
+      "name": "Chris Taylor Electrical",
+      "field": "website",
+      "before": "http://christaylorelectrical.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "citydoc-in-pharmacy-travel-clinic",
+      "name": "CityDoc In-Pharmacy Travel Clinic",
+      "field": "website",
+      "before": "https://citydoc.org.uk/clinics/southport/?utm_source=Yext",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "coast-hypnotherapy",
+      "name": "Coast Hypnotherapy",
+      "field": "website",
+      "before": "https://coast-hypnotherapy.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "cockshott-peck-lewis-2",
+      "name": "Cockshott Peck Lewis",
+      "field": "website",
+      "before": "https://cockshotts.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "cockshott-peck-lewis-3",
+      "name": "Cockshott Peck Lewis",
+      "field": "website",
+      "before": "https://cockshotts.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "colour-purple-therapy",
+      "name": "Colour Purple Therapy",
+      "field": "website",
+      "before": "https://colourpurpletherapy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "coopers-pizzacraft",
+      "name": "Coopers Pizzacraft",
+      "field": "website",
+      "before": "https://cooperspizzacraftcoffee.com/order-now",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "countess-crystal-creations",
+      "name": "Countess Crystal Creations",
+      "field": "website",
+      "before": "https://countesscrystalcreations.co.uk/contact",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "curry-house",
+      "name": "Curry House",
+      "field": "website",
+      "before": "http://curryhouseindiantakeaway.com/our_menu.php",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "david-gordon-photography",
+      "name": "David Gordon Photography",
+      "field": "website",
+      "before": "https://davidgordonphotography.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "dirty-americana",
+      "name": "Dirty Americana",
+      "field": "website",
+      "before": "https://stewsbrewstakeaway.co.uk/contact-us",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "dominique-fuentes-school-speech-drama",
+      "name": "Dominique Fuentes School Speech & Drama",
+      "field": "website",
+      "before": "https://seftondirectory.com/kb5/sefton/directory/service.page?id=c4Dzd7OQegE",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "dr-charlotte",
+      "name": "Dr Charlotte",
+      "field": "website",
+      "before": "http://www.southportosteopathy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "drain-unblocking-surveying-and-repairs",
+      "name": "Drain Unblocking, Surveying and Repairs",
+      "field": "website",
+      "before": "https://merseyrod.co.uk/blocked-drains-unblocking-services-southport/?utm_source=GMB",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "dreambows",
+      "name": "Dreambows",
+      "field": "website",
+      "before": "https://dreambows.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "dreams",
+      "name": "Dreams",
+      "field": "website",
+      "before": "https://dreams.co.uk/store/southport?utm_source=google",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "elm-house-nursing-home",
+      "name": "Elm House Nursing Home",
+      "field": "website",
+      "before": "http://www.elmhousenursing.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "energency",
+      "name": "Energency",
+      "field": "website",
+      "before": "http://www.energency.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fairfield-dental-surgery",
+      "name": "Fairfield Dental Surgery",
+      "field": "website",
+      "before": "https://nhs.uk/services/dentist/fairfield-dental-surgery/V030022",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fellini-pizza-and-grill-2",
+      "name": "Fellini Pizza And Grill",
+      "field": "website",
+      "before": "https://fellinionline.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fellini-pizza-and-grill",
+      "name": "Fellini Pizza And Grill",
+      "field": "website",
+      "before": "https://fellinionline.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fiona-brannigan",
+      "name": "Fiona Brannigan",
+      "field": "website",
+      "before": "http://www.southportosteopathy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "first-choice-design-build",
+      "name": "First Choice Design & Build",
+      "field": "website",
+      "before": "https://firstchoicedesignbuild.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "first-laptop-shop",
+      "name": "First Laptop Shop",
+      "field": "website",
+      "before": "http://www.firstlaptopshop.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "first-steps-childrens-centre",
+      "name": "First Steps Childrens Centre",
+      "field": "website",
+      "before": "http://firststepschildrenscentre.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fish-loves-chips",
+      "name": "Fish Loves Chips",
+      "field": "website",
+      "before": "https://fishloveschipsainsdale.com",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fletcherhill-photography",
+      "name": "Fletcherhill Photography",
+      "field": "website",
+      "before": "http://www.fletcherhillphotography.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "formby-construction-2",
+      "name": "Formby Construction",
+      "field": "website",
+      "before": "http://www.formby.construction/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fox-cubs-nursery",
+      "name": "Fox Cubs Nursery",
+      "field": "website",
+      "before": "https://bank-st-stephens.lancs.sch.uk/our-school/foxcubs",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fy-hair",
+      "name": "FY Hair",
+      "field": "website",
+      "before": "https://fyhair.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gannets-not-just-ribs",
+      "name": "Gannets not Just Ribs",
+      "field": "website",
+      "before": "http://www.gannetstakeaway.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gb-man-and-van-removals",
+      "name": "GB Man and Van Removals",
+      "field": "website",
+      "before": "http://gbmanandvanremovals.com/?utm_source=gmb",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gemma-collins-counsellling",
+      "name": "Gemma Collins Counsellling",
+      "field": "website",
+      "before": "http://gemmacollinscounselling.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gilston-building",
+      "name": "Gilston Building",
+      "field": "website",
+      "before": "https://gilston-building-services.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "grant-searl-the-northerner",
+      "name": "Grant Searl – The Northerner",
+      "field": "website",
+      "before": "https://grantseralart.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "grays-plumbing-heating-services",
+      "name": "Grays Plumbing & Heating Services",
+      "field": "website",
+      "before": "https://graysplumbingheating.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "grays-plumbing-heating",
+      "name": "Grays Plumbing & Heating",
+      "field": "website",
+      "before": "https://graysplumbingheating.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gromagine-engineering-solutions",
+      "name": "GroMagine Engineering Solutions",
+      "field": "website",
+      "before": "http://www.gromagine.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hallmark",
+      "name": "Hallmark",
+      "field": "website",
+      "before": "http://www.hallmark.co.uk/InStore/Store-Finder/?storeid=3726309",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "headlines-smp",
+      "name": "Headlines SMP",
+      "field": "website",
+      "before": "https://headlines-smp.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "heatwise-nw-plumbing-and-heating",
+      "name": "Heatwise NW Plumbing and Heating",
+      "field": "website",
+      "before": "http://heatwisenw.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hesketh-centre-and-nhs-park-unit",
+      "name": "Hesketh Centre and NHS Park Unit",
+      "field": "website",
+      "before": "http://www.nhs.uk/Pages/HomePage.aspx",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hesketh-mount",
+      "name": "Hesketh Mount",
+      "field": "website",
+      "before": "http://www.heskethmount.net/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hesketh-park-pharmacy",
+      "name": "Hesketh Park Pharmacy",
+      "field": "website",
+      "before": "http://www.pharmacycareplus.co.uk/pages/contact_us_184098.cfm",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hewitt-heating",
+      "name": "Hewitt Heating",
+      "field": "website",
+      "before": "http://www.hewittheating.com/profile.php",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "highroad-the-car-shop",
+      "name": "Highroad The Car Shop",
+      "field": "website",
+      "before": "http://www.highroadsouthport.co.uk/",
+      "after": "",
+      "reason": "Website is a parked domain",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hoghton-coffee-lounge-bar",
+      "name": "Hoghton Coffee Lounge & Bar",
+      "field": "website",
+      "before": "https://hoghtoncoffeelounge.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hotel-21",
+      "name": "Hotel 21",
+      "field": "website",
+      "before": "https://hotel21.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "house-of-evelyn",
+      "name": "House of Evelyn",
+      "field": "website",
+      "before": "https://houseofevelyn.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hr-solutions",
+      "name": "HR Solutions",
+      "field": "website",
+      "before": "http://cwhrs.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hypnotherapy-southport",
+      "name": "Hypnotherapy Southport",
+      "field": "website",
+      "before": "http://www.hypnotherapysouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "innovation-cars",
+      "name": "Innovation Cars",
+      "field": "website",
+      "before": "https://innovationcars.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "interview-and-public-speaking",
+      "name": "Interview and Public Speaking",
+      "field": "website",
+      "before": "http://www.hypnotherapysouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ironing-services",
+      "name": "Ironing Services",
+      "field": "website",
+      "before": "http://www.holistict.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "italiano-stucco",
+      "name": "Italiano Stucco",
+      "field": "website",
+      "before": "http://italianostucco.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "j-a-fell",
+      "name": "J & A Fell",
+      "field": "website",
+      "before": "http://www.jafell.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "j-clegg-heating-and-plumbing",
+      "name": "J Clegg Heating and Plumbing",
+      "field": "website",
+      "before": "http://www.jclegg-heating.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "j-d-tree-bereavement-counselling",
+      "name": "J D Tree Bereavement Counselling",
+      "field": "website",
+      "before": "http://jdtreebereavementcounselling.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jade-gardens",
+      "name": "Jade Gardens",
+      "field": "website",
+      "before": "http://jadegardensrestaurant.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jake-scott-yoga",
+      "name": "Jake Scott Yoga",
+      "field": "website",
+      "before": "http://jakescottyoga.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "james-gray",
+      "name": "James Gray",
+      "field": "website",
+      "before": "http://jamesgrayarts.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jewson-southport",
+      "name": "Jewson Southport",
+      "field": "website",
+      "before": "https://jewson.co.uk/branch-finder/southport-bispham-road-branch?utm_source=google",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jj-care-recruitment",
+      "name": "JJ Care Recruitment",
+      "field": "website",
+      "before": "http://jjcarerecruitment.co.uk/contact.html",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jk-construction",
+      "name": "JK Construction",
+      "field": "website",
+      "before": "http://www.jkconstruction.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "joannah-owen-beauty-therapy",
+      "name": "Joannah Owen Beauty Therapy",
+      "field": "website",
+      "before": "https://ohbeautysalon.co.uk/whoarewe",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jon-williams-electrician",
+      "name": "Jon Williams Electrician",
+      "field": "website",
+      "before": "http://www.jonwilliamselectriciansouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "just-boilers-plumbing",
+      "name": "Just Boilers & Plumbing",
+      "field": "website",
+      "before": "http://www.justboilersltd.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "justlets",
+      "name": "Justlets",
+      "field": "website",
+      "before": "http://www.justletssouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kfit-bathrooms",
+      "name": "Kfit Bathrooms",
+      "field": "website",
+      "before": "http://www.kfitbathrooms.co.uk/whykfit.html",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kinderworld-play-barn",
+      "name": "Kinderworld Play Barn",
+      "field": "website",
+      "before": "https://kinderworld.co.uk/PlaybarnSouthport.html",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kodelo",
+      "name": "Kodelo",
+      "field": "website",
+      "before": "https://kodelo-furniture.com/contact-us/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "l-a-roofing",
+      "name": "L & A Roofing",
+      "field": "website",
+      "before": "https://southportroofing.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "l-b-pro-touch-plasterers",
+      "name": "L & B Pro Touch Plasterers",
+      "field": "website",
+      "before": "https://lbprotouchplasterers.co.uk/home",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lawnmower-world",
+      "name": "Lawnmower World",
+      "field": "website",
+      "before": "http://lawnmowerworldsouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lcf-montserrat",
+      "name": "LCF Montserrat",
+      "field": "website",
+      "before": "http://montserratlcf.wix.com/montserratlcf",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "les-dodd-snooker-pool-centre",
+      "name": "Les Dodd Snooker & Pool Centre",
+      "field": "website",
+      "before": "http://www.doddys-snooker-pool.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "level-up-coaching-guru",
+      "name": "Level Up Coaching Guru",
+      "field": "website",
+      "before": "https://levelupcoachingguru.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lift-and-live-counselling-and-hypnotherapy",
+      "name": "Lift and Live Counselling and Hypnotherapy",
+      "field": "website",
+      "before": "https://liftandlive.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "little-feet-boutique",
+      "name": "Little Feet Boutique",
+      "field": "website",
+      "before": "http://www.littlefeetchurchtown.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "living-faith-fellowship",
+      "name": "Living Faith Fellowship",
+      "field": "website",
+      "before": "https://livingfaith.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lloyd-co",
+      "name": "Lloyd & Co.",
+      "field": "website",
+      "before": "http://lloydta.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "loggia-products",
+      "name": "Loggia Products",
+      "field": "website",
+      "before": "https://loggiaproducts.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lord-street-apartments",
+      "name": "Lord Street Apartments",
+      "field": "website",
+      "before": "https://lordstreetapartments.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lourdes-deli",
+      "name": "Lourdes Deli",
+      "field": "website",
+      "before": "http://www.lourdesdeli.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "loveworld-southport-christ-embassy",
+      "name": "Loveworld Southport Christ Embassy",
+      "field": "website",
+      "before": "https://loveworldsouthport.org/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lucky-star-chinese-takeaway",
+      "name": "Lucky Star Chinese Takeaway",
+      "field": "website",
+      "before": "https://southportluckystar.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lumen-laser-aesthetics",
+      "name": "Lumen Laser Aesthetics",
+      "field": "website",
+      "before": "http://www.lumenlaseraesthetics.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "luxury-at-no-39",
+      "name": "Luxury at No 39",
+      "field": "website",
+      "before": "https://luxuryatno39.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "magnolia-classics-wedding-cars",
+      "name": "Magnolia Classics Wedding Cars",
+      "field": "website",
+      "before": "http://www.magnoliaclassics.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "man-to-man",
+      "name": "Man To Man",
+      "field": "website",
+      "before": "http://www.mantomanmenswear.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "marmorino-tools",
+      "name": "Marmorino Tools",
+      "field": "website",
+      "before": "http://www.marmorinotools.co/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "maureen-jeffery-school-of-dance",
+      "name": "Maureen Jeffery School of Dance",
+      "field": "website",
+      "before": "https://mjdanceschool.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "max-p-coaching",
+      "name": "Max P Coaching",
+      "field": "website",
+      "before": "https://maxpcoaching.com/?utm_source=google",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mccains-of-birkdale",
+      "name": "McCains of Birkdale",
+      "field": "website",
+      "before": "https://mccainsofbirkdale.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "megafauna",
+      "name": "Megafauna",
+      "field": "website",
+      "before": "https://megafauna.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "midplant",
+      "name": "Midplant",
+      "field": "website",
+      "before": "http://www.promenadecarehome.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mobile-bar-suppliers",
+      "name": "Mobile Bar Suppliers",
+      "field": "website",
+      "before": "http://mobilebarsuppliers.co.uk/?utm_source=gmb",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "monkey-puzzle-day-nursery",
+      "name": "Monkey Puzzle Day Nursery",
+      "field": "website",
+      "before": "http://www.monkeypuzzlesouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-2",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/64784/morrisons-daily-southport-st-james-street",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-4",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/66539/morrisons-daily-southport-weld-parade",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-5",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/61129/morrisons-daily-southport-83-queens-road",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-6",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/61397/morrisons-daily-southport-sussex-road",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily-7",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/64803/morrisons-daily-churchtown-115-marshside-rd",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-daily",
+      "name": "Morrisons Daily",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/61367/morrisons-daily-southport-portland-street",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons-petrol-station",
+      "name": "Morrisons Petrol Station",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/134",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "morrisons",
+      "name": "Morrisons",
+      "field": "website",
+      "before": "https://my.morrisons.com/storefinder/134",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mosscrop",
+      "name": "Mosscrop",
+      "field": "website",
+      "before": "http://mosscropcycles.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "muddy-boots",
+      "name": "Muddy Boots",
+      "field": "website",
+      "before": "http://www.muddy-boots.biz/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "natsfilms",
+      "name": "NatsFilms",
+      "field": "website",
+      "before": "http://www.natsfilms.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "natural-stone-designs",
+      "name": "Natural Stone Designs",
+      "field": "website",
+      "before": "http://www.naturalstonedesigns.co.uk/",
+      "after": "",
+      "reason": "Website is a parked domain",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "new-look-kitchens",
+      "name": "New Look Kitchens",
+      "field": "website",
+      "before": "https://newlookkitchenssouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "nicolas-spooner-dip-couns",
+      "name": "Nicolas Spooner Dip.Couns.",
+      "field": "website",
+      "before": "http://www.southportosteopathy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "no-9-the-folly",
+      "name": "No. 9 The Folly",
+      "field": "website",
+      "before": "http://www.cityandshore.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "obrien-cars",
+      "name": "OBrien Cars",
+      "field": "website",
+      "before": "http://obriencars.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "octansweb",
+      "name": "OctansWeb",
+      "field": "website",
+      "before": "https://octansweb.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "oh-beauty-2",
+      "name": "Oh Beauty",
+      "field": "website",
+      "before": "http://www.ohbeautysalon.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "omgloss",
+      "name": "OMGloss",
+      "field": "website",
+      "before": "http://wwe.omglossbeautystudio.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "one-below",
+      "name": "One Below",
+      "field": "website",
+      "before": "http://www.one-below.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "parklands-lodge",
+      "name": "Parklands Lodge",
+      "field": "website",
+      "before": "https://parklandslodge.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pathways-in-learning",
+      "name": "Pathways in Learning",
+      "field": "website",
+      "before": "https://pathwaysinlearning.org/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "paul-mccoy-photography",
+      "name": "Paul McCoy Photography",
+      "field": "website",
+      "before": "http://www.paulmccoyphotography.com/",
+      "after": "",
+      "reason": "Website is a parked domain",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pavers-shoes",
+      "name": "Pavers Shoes",
+      "field": "website",
+      "before": "https://store.pavers.co.uk/pavers-shoes-53beb87388a8",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pe-garden-and-window-cleaning-services",
+      "name": "PE Garden and Window Cleaning Services",
+      "field": "website",
+      "before": "http://pegardenandwindowcleaningservices.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "peter-equizi",
+      "name": "Peter Equizi",
+      "field": "website",
+      "before": "http://www.hoghtonstreetdentalpractice.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "phillip-godfrey-designer-goldsmith",
+      "name": "Phillip Godfrey Designer Goldsmith",
+      "field": "website",
+      "before": "http://www.phillipgodfreydesignergoldsmith.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "phoenix-tyres",
+      "name": "Phoenix Tyres",
+      "field": "website",
+      "before": "https://phoenix-tyres.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pinnacle",
+      "name": "Pinnacle",
+      "field": "website",
+      "before": "http://www.pinnaclevaletinganddetailing.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pomodoro-ristorante",
+      "name": "Pomodoro Ristorante",
+      "field": "website",
+      "before": "https://pomodorosouthport.co.uk/hT0I",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "powerhouse-electrics",
+      "name": "PowerHouse Electrics",
+      "field": "website",
+      "before": "https://powerhouseelectrics.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "prime-legal",
+      "name": "Prime Legal",
+      "field": "website",
+      "before": "http://primelegal.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "printers-northwest-nip",
+      "name": "Printers Northwest Nip",
+      "field": "website",
+      "before": "http://nip-ltd.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "racunion-projects",
+      "name": "Racunion Projects",
+      "field": "website",
+      "before": "https://racunion.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rad-motors",
+      "name": "RAD Motors",
+      "field": "website",
+      "before": "https://radmotors.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rados-world-tapas",
+      "name": "Rados World Tapas",
+      "field": "website",
+      "before": "http://www.radosworldtapas.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ramsco-sports",
+      "name": "Ramsco Sports",
+      "field": "website",
+      "before": "http://www.ramcosports.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rccg-fellowship-centre-southport",
+      "name": "RCCG Fellowship Centre, Southport",
+      "field": "website",
+      "before": "http://www.fcsouthport.org/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "reflexology",
+      "name": "Reflexology",
+      "field": "phone",
+      "before": "+44 1704",
+      "after": "",
+      "reason": "Phone number incomplete",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "respect-for-health-professionals",
+      "name": "RESPECT for Health Professionals",
+      "field": "website",
+      "before": "https://respectforhealthprofessionals.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "revitalise-sandpipers",
+      "name": "Revitalise Sandpipers",
+      "field": "website",
+      "before": "http://revitalise.org.uk/respite-holidays/our-centres/sandpipers/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "richmond-house",
+      "name": "Richmond House",
+      "field": "website",
+      "before": "https://richmondhousebbsouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rider-training-north-west",
+      "name": "Rider Training North West",
+      "field": "website",
+      "before": "https://ridertrainingnw.com/our-courses",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "riverside-wills-estate-planning",
+      "name": "Riverside Wills & Estate Planning",
+      "field": "website",
+      "before": "https://riversidewills.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "robert-samuel-bespoke-interiors",
+      "name": "Robert Samuel Bespoke Interiors",
+      "field": "website",
+      "before": "http://www.robertsamuel.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "roe-lane-surgery",
+      "name": "Roe Lane Surgery",
+      "field": "website",
+      "before": "http://www.roelanesurgery.nhs.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rosetta-thomas-solicitors",
+      "name": "Rosetta Thomas Solicitors",
+      "field": "website",
+      "before": "http://rosettathomas.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rowlands-out-patients-pharmacy",
+      "name": "Rowlands Out Patients Pharmacy",
+      "field": "website",
+      "before": "http://www.rowlandspharmacy.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sapb-bookkeeping",
+      "name": "SAPB Bookkeeping",
+      "field": "website",
+      "before": "http://www.sapb-bookkeeping.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sarah-love-graphic-design",
+      "name": "Sarah Love Graphic Design",
+      "field": "website",
+      "before": "https://sarahlove.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "season-coffee-bar-kitchen",
+      "name": "Season Coffee, Bar & Kitchen",
+      "field": "website",
+      "before": "http://www.seasonsouthport.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sefton-advocacy",
+      "name": "Sefton Advocacy",
+      "field": "website",
+      "before": "https://directory.seftoncvs.org.uk/organisation/904/sefton-advocacy",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "shoreside-craft-studio",
+      "name": "Shoreside Craft Studio",
+      "field": "website",
+      "before": "https://shoreside-craft-studio.mailchimpsites.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "silcocks-embassy",
+      "name": "Silcocks Embassy",
+      "field": "website",
+      "before": "http://www.silcock-leisure.co.uk/embassy.htm",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "silcocks-flavours-ice-cream-parlour",
+      "name": "Silcocks Flavours Ice Cream Parlour",
+      "field": "website",
+      "before": "http://www.silcock-leisure.co.uk/icecream-fns.htm",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "silcocks-pier-family-restaurant",
+      "name": "Silcocks Pier Family Restaurant",
+      "field": "website",
+      "before": "http://www.silcock-leisure.co.uk/pierfc.htm",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "simply-gifts",
+      "name": "Simply Gifts",
+      "field": "website",
+      "before": "http://simplygiftsouthport.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "simply-the-best-odds",
+      "name": "Simply The Best Odds",
+      "field": "website",
+      "before": "https://simplythebestodds.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sitting-pretty-salon",
+      "name": "Sitting Pretty Salon",
+      "field": "website",
+      "before": "https://sittingprettybirkdale.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "skiinsense-birkdale",
+      "name": "Skiinsense Birkdale",
+      "field": "website",
+      "before": "http://skiinsense.gettimely.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "smileomatic-photobooth",
+      "name": "Smileomatic Photobooth",
+      "field": "website",
+      "before": "http://www.smileomatic.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sophie-stableford",
+      "name": "Sophie Stableford",
+      "field": "website",
+      "before": "http://www.southportosteopathy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-aquarium",
+      "name": "Southport Aquarium",
+      "field": "website",
+      "before": "http://southportaquarium.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-bespoke-cabinets",
+      "name": "Southport Bespoke Cabinets",
+      "field": "website",
+      "before": "http://www.southport-cabinets.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-cycle-hire",
+      "name": "Southport Cycle Hire",
+      "field": "website",
+      "before": "http://visitseftonandwestlancs.co.uk/cyclehire",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-dogwalker",
+      "name": "Southport Dogwalker",
+      "field": "website",
+      "before": "http://www.southportdogwalker.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-fancy-dress",
+      "name": "Southport Fancy Dress",
+      "field": "website",
+      "before": "https://southportfancydress.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-raw-feeding",
+      "name": "Southport Raw Feeding",
+      "field": "website",
+      "before": "http://southportrawfeeding.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-whisky-trail",
+      "name": "Southport Whisky Trail",
+      "field": "website",
+      "before": "https://southportwhiskytrail.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "special-days-photography",
+      "name": "Special Days Photography",
+      "field": "website",
+      "before": "http://specialdaysphotography.org/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "spice-of-bengal",
+      "name": "Spice Of Bengal",
+      "field": "website",
+      "before": "http://www.spiceofbengalrestaurant.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-marks-pharmacy",
+      "name": "St Marks Pharmacy",
+      "field": "website",
+      "before": "http://www.pharmacycareplus.co.uk/pages/southport__derby_rd_184091.cfm",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "steve-thorp-photography",
+      "name": "Steve Thorp Photography",
+      "field": "website",
+      "before": "https://stevethorpphotography.com",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "stocks-house",
+      "name": "Stocks House",
+      "field": "website",
+      "before": "https://stockshouse.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "subway-2",
+      "name": "Subway",
+      "field": "website",
+      "before": "https://restaurants.subway.com/united-kingdom/en/southport/unit-g1-ocean-plaza-developmentmarine-drive?utm_source=yxt-goog",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "superdrug-pharmacy",
+      "name": "Superdrug Pharmacy",
+      "field": "website",
+      "before": "https://onlinepharmacy.superdrug.com/store-locator",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "surestore",
+      "name": "Surestore",
+      "field": "website",
+      "before": "https://surestore.co.uk/locations/southport",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "surplus-trading",
+      "name": "Surplus Trading",
+      "field": "website",
+      "before": "http://surplustrading.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "t-a-hall-and-sons",
+      "name": "T & A Hall and Sons",
+      "field": "website",
+      "before": "http://www.tahall.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "t-d-nutrition",
+      "name": "T.D. Nutrition",
+      "field": "website",
+      "before": "http://www.tdnutrition.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "t-j-b-joinery-building-services",
+      "name": "T J B Joinery & Building Services",
+      "field": "website",
+      "before": "http://www.tjbjoinery.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tbl-cleaning-2",
+      "name": "TBL Cleaning",
+      "field": "website",
+      "before": "https://localcleanerssouthport.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tbl-cleaning",
+      "name": "TBL Cleaning",
+      "field": "website",
+      "before": "http://tbl-housecleaning.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-1881-lounge",
+      "name": "The 1881 Lounge",
+      "field": "website",
+      "before": "https://southportfc.net/the-1881-lounge/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-alloy-surgeon",
+      "name": "The Alloy Surgeon",
+      "field": "website",
+      "before": "http://thealloysurgeon.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-barr",
+      "name": "The Barr",
+      "field": "website",
+      "before": "https://thebarr.co/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-braemar",
+      "name": "The Braemar",
+      "field": "website",
+      "before": "http://www.thebraemarsouthport.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-church-of-jesus-christ-of-latter-day-saints",
+      "name": "The Church of Jesus Christ of Latter-day Saints",
+      "field": "website",
+      "before": "https://local.churchofjesuschrist.org/en/gb/merseyside/southport/preston-new-road",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-clifton-villa-hotel",
+      "name": "The Clifton Villa Hotel",
+      "field": "website",
+      "before": "http://www.cliftonvilla.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-feather-blade-charcoal-steak-house",
+      "name": "The Feather Blade Charcoal Steak House",
+      "field": "website",
+      "before": "http://thefeatherbladesteakhouse.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-hideaway-beauty",
+      "name": "The Hideaway Beauty",
+      "field": "website",
+      "before": "http://www.thehideawaybeautyltd.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-hungry-monk-ale-house-kitchen",
+      "name": "The Hungry Monk Ale House & Kitchen",
+      "field": "website",
+      "before": "http://www.thehungrymonk.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-pauline-quirke-academy-of-performing-arts",
+      "name": "The Pauline Quirke Academy Of Performing Arts",
+      "field": "website",
+      "before": "http://www.pqacademy.com/academy_locator/southport/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-relaxology-spa",
+      "name": "The Relaxology Spa",
+      "field": "website",
+      "before": "http://www.therelaxologyspa.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "therapyroom-by-jenny",
+      "name": "Therapyroom by Jenny",
+      "field": "website",
+      "before": "https://therapyroombyjenny.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "three",
+      "name": "Three",
+      "field": "website",
+      "before": "https://locator.three.co.uk/north/southport/17-marble-place-shopping-centr",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tidy-paws",
+      "name": "Tidy Paws",
+      "field": "website",
+      "before": "http://tidypaws-southport.co.uk/?utm_source=gmb",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tmi-interiors",
+      "name": "TMI Interiors",
+      "field": "website",
+      "before": "http://www.tminteriors.org/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "traditional-tree-care",
+      "name": "Traditional Tree Care",
+      "field": "website",
+      "before": "https://traditionaltreesurgery.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "treats-fellini",
+      "name": "Treats @ Fellini",
+      "field": "website",
+      "before": "http://fellinitreats.co.uk/e9xQ",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "trm-international",
+      "name": "TRM International",
+      "field": "website",
+      "before": "http://trminternational.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "usc",
+      "name": "USC",
+      "field": "website",
+      "before": "https://usc.co.uk/southport-tulketh-store-10947",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "vale-house",
+      "name": "Vale House",
+      "field": "website",
+      "before": "http://www.valehousesouthport.co.uk/",
+      "after": "",
+      "reason": "Website is a parked domain",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "vets4pets",
+      "name": "Vets4Pets",
+      "field": "website",
+      "before": "http://www.vets4pets.com/find-a-practice/vets4pets-vets-in-southport",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "vincent-cafe-restaurant",
+      "name": "Vincent Café & Restaurant",
+      "field": "website",
+      "before": "http://www.thevincenthotel.com/restaurant-bar/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "vip-hq",
+      "name": "VIP HQ",
+      "field": "website",
+      "before": "https://viphqbirkdale.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "we-care-living",
+      "name": "We Care Living",
+      "field": "website",
+      "before": "http://wecareliving.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "we-grow-it",
+      "name": "We Grow It",
+      "field": "website",
+      "before": "https://autisminitiatives.org/wegrow",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "we-love-collectables",
+      "name": "We Love Collectables",
+      "field": "website",
+      "before": "http://www.welovecollectables.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "westcliffe-apartments",
+      "name": "Westcliffe Apartments",
+      "field": "website",
+      "before": "http://www.westcliffeapartments.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "western-union-2",
+      "name": "Western Union",
+      "field": "phone",
+      "before": "+44 800 833833",
+      "after": "",
+      "reason": "Phone number incomplete",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "western-union",
+      "name": "Western Union",
+      "field": "phone",
+      "before": "+44 800 833833",
+      "after": "",
+      "reason": "Phone number incomplete",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "%c2%8akoda-approved-accident-repair",
+      "name": "ŠKODA Approved Accident Repair",
+      "field": "name",
+      "before": "KODA Approved Accident Repair",
+      "after": "ŠKODA Approved Accident Repair",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "abbey-flooring-carpets",
+      "name": "Abbey Flooring & Carpets",
+      "field": "name",
+      "before": "Abbey Flooring  Carpets",
+      "after": "Abbey Flooring & Carpets",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-medical-centre-2",
+      "name": "Ainsdale Medical Centre",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of ainsdale-medical-centre (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-medical-centre-2",
+      "name": "Ainsdale Medical Centre",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "ainsdale-medical-centre",
+      "reason": "Duplicate of ainsdale-medical-centre (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-village-surgery-2",
+      "name": "Ainsdale Village Surgery",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of ainsdale-village-surgery (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-village-surgery-2",
+      "name": "Ainsdale Village Surgery",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "ainsdale-village-surgery",
+      "reason": "Duplicate of ainsdale-village-surgery (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsley-dale-sand-lizards-mural-by-paul-curtis",
+      "name": "Ainsley Dale, Sand Lizards Mural by Paul Curtis",
+      "field": "name",
+      "before": "Ainsley  Dale, Sand Lizards Mural by Paul Curtis",
+      "after": "Ainsley Dale, Sand Lizards Mural by Paul Curtis",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "all-digital-websites",
+      "name": "All Digital Websites",
+      "field": "address",
+      "before": "6 St Lukes Buildings, Hart St, Southport PR8 6BP",
+      "after": "6 St Luke’s Buildings, Hart St, Southport PR8 6BP",
+      "reason": "Odd characters from the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anderton-associates",
+      "name": "Anderton & Associates",
+      "field": "name",
+      "before": "Anderton  Associates",
+      "after": "Anderton & Associates",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "andrews-carpet-upholstery-cleaning",
+      "name": "Andrews Carpet & Upholstery Cleaning",
+      "field": "name",
+      "before": "Andrews Carpet  Upholstery Cleaning",
+      "after": "Andrews Carpet & Upholstery Cleaning",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "aquarius-carpet-upholstery",
+      "name": "Aquarius Carpet & Upholstery",
+      "field": "name",
+      "before": "Aquarius Carpet  Upholstery",
+      "after": "Aquarius Carpet & Upholstery",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ar-johnson-plumbing-heating",
+      "name": "AR Johnson Plumbing & Heating",
+      "field": "name",
+      "before": "AR Johnson Plumbing  Heating",
+      "after": "AR Johnson Plumbing & Heating",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "arnold-phillips",
+      "name": "Arnold & Phillips",
+      "field": "name",
+      "before": "Arnold  Phillips",
+      "after": "Arnold & Phillips",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "auto-services-mot-tyre-centre",
+      "name": "Auto Services MOT & Tyre Centre",
+      "field": "name",
+      "before": "Auto Services MOT  & Tyre Centre",
+      "after": "Auto Services MOT & Tyre Centre",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bates-farms-dairy",
+      "name": "Bates Farms & Dairy",
+      "field": "name",
+      "before": "Bates Farms  Dairy",
+      "after": "Bates Farms & Dairy",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "baxter-j-j-c",
+      "name": "Baxter J & J C",
+      "field": "name",
+      "before": "Baxter J  J C",
+      "after": "Baxter J & J C",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bloomfield-co",
+      "name": "Bloomfield & Co",
+      "field": "name",
+      "before": "Bloomfield  Co",
+      "after": "Bloomfield & Co",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boots-pharmacy-5",
+      "name": "Boots Pharmacy",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of boots-pharmacy-3 (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boots-pharmacy-5",
+      "name": "Boots Pharmacy",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "boots-pharmacy-3",
+      "reason": "Duplicate of boots-pharmacy-3 (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boots-pharmacy-6",
+      "name": "Boots Pharmacy",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of boots-pharmacy-2 (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boots-pharmacy-6",
+      "name": "Boots Pharmacy",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "boots-pharmacy-2",
+      "reason": "Duplicate of boots-pharmacy-2 (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "botanicals-beauty-wellness",
+      "name": "Botanicals Beauty & Wellness",
+      "field": "name",
+      "before": "Botanicals Beauty  Wellness",
+      "after": "Botanicals Beauty & Wellness",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "child-family-connect",
+      "name": "Child & Family Connect",
+      "field": "name",
+      "before": "Child  Family Connect",
+      "after": "Child & Family Connect",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chocolate-cards",
+      "name": "Chocolate & Cards",
+      "field": "name",
+      "before": "Chocolate  Cards",
+      "after": "Chocolate & Cards",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "churchtown-computers-repairs",
+      "name": "Churchtown Computers & Repairs",
+      "field": "name",
+      "before": "Churchtown Computers  Repairs",
+      "after": "Churchtown Computers & Repairs",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "claire-beauty",
+      "name": "Claire & Beauty",
+      "field": "name",
+      "before": "Claire  Beauty",
+      "after": "Claire & Beauty",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "corporate-networks-communications",
+      "name": "Corporate Networks & Communications",
+      "field": "name",
+      "before": "Corporate Networks  Communications",
+      "after": "Corporate Networks & Communications",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "corridor-bar-eatery",
+      "name": "Corridor Bar & Eatery",
+      "field": "name",
+      "before": "Corridor Bar  Eatery",
+      "after": "Corridor Bar & Eatery",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "d-j-garmory-associates",
+      "name": "D J Garmory & Associates",
+      "field": "name",
+      "before": "D J Garmory  Associates",
+      "after": "D J Garmory & Associates",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "eco-electrical-building-services",
+      "name": "Eco Electrical & Building Services",
+      "field": "name",
+      "before": "Eco Electrical  Building Services",
+      "after": "Eco Electrical & Building Services",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "element5-hairdressing-beauty",
+      "name": "Element5 Hairdressing & Beauty",
+      "field": "name",
+      "before": "Element5 Hairdressing  Beauty",
+      "after": "Element5 Hairdressing & Beauty",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "elixir-studio-nail-beauty",
+      "name": "Elixir Studio Nail & Beauty",
+      "field": "name",
+      "before": "Elixir Studio Nail  Beauty",
+      "after": "Elixir Studio Nail & Beauty",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fleet-removals-2",
+      "name": "Fleet Removals",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of fleet-removals (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fleet-removals-2",
+      "name": "Fleet Removals",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "fleet-removals",
+      "reason": "Duplicate of fleet-removals (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "g-e-murgatroyd",
+      "name": "G & E Murgatroyd",
+      "field": "name",
+      "before": "G  E Murgatroyd",
+      "after": "G & E Murgatroyd",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "greenwood-wallace-sons",
+      "name": "Greenwood Wallace & Sons",
+      "field": "name",
+      "before": "Greenwood Wallace  Sons",
+      "after": "Greenwood Wallace & Sons",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gymnastics-tumbling",
+      "name": "Gymnastics & Tumbling",
+      "field": "name",
+      "before": "Gymnastics  Tumbling",
+      "after": "Gymnastics & Tumbling",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hand-car-wash-valeting-centre",
+      "name": "Hand Car Wash & Valeting Centre",
+      "field": "name",
+      "before": "Hand Car Wash  Valeting Centre",
+      "after": "Hand Car Wash & Valeting Centre",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "harrison-latham-company",
+      "name": "Harrison Latham & Company",
+      "field": "name",
+      "before": "Harrison Latham  Company",
+      "after": "Harrison Latham & Company",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "hotfrox-bridal-prom",
+      "name": "Hotfrox Bridal & Prom",
+      "field": "name",
+      "before": "Hotfrox Bridal  Prom",
+      "after": "Hotfrox Bridal & Prom",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ij-hampson-plumbing-heating",
+      "name": "IJ Hampson Plumbing & Heating",
+      "field": "name",
+      "before": "IJ Hampson Plumbing  Heating",
+      "after": "IJ Hampson Plumbing & Heating",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jo-johnson-fitness",
+      "name": "Jo & Johnson Fitness",
+      "field": "name",
+      "before": "Jo  Johnson Fitness",
+      "after": "Jo & Johnson Fitness",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jo-kellys-news-general-store",
+      "name": "Jo Kellys News & General Store",
+      "field": "name",
+      "before": "Jo Kellys News  General Store",
+      "after": "Jo Kellys News & General Store",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "john-nolan-the-antiques-man",
+      "name": "John Nolan – The Antiques Man",
+      "field": "name",
+      "before": "John Nolan –  The Antiques Man",
+      "after": "John Nolan – The Antiques Man",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "john-rimmer-son",
+      "name": "John Rimmer & Son",
+      "field": "name",
+      "before": "John Rimmer  Son",
+      "after": "John Rimmer & Son",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kew-surgery-dental-practice",
+      "name": "Kew Surgery & Dental Practice",
+      "field": "name",
+      "before": "Kew Surgery  & Dental Practice",
+      "after": "Kew Surgery & Dental Practice",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lloyd-co",
+      "name": "Lloyd & Co.",
+      "field": "name",
+      "before": "Lloyd  Co.",
+      "after": "Lloyd & Co.",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "maloneys-bar-snug",
+      "name": "Maloneys Bar & Snug",
+      "field": "name",
+      "before": "Maloneys Bar  Snug",
+      "after": "Maloneys Bar & Snug",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "marine-lake-cafe-bar",
+      "name": "Marine Lake Cafe & Bar",
+      "field": "name",
+      "before": "Marine Lake Cafe  Bar",
+      "after": "Marine Lake Cafe & Bar",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mimi-lottis-coffee-house",
+      "name": "Mimi & Lottis Coffee House",
+      "field": "name",
+      "before": "Mimi  Lottis Coffee House",
+      "after": "Mimi & Lottis Coffee House",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mother-child",
+      "name": "Mother & Child",
+      "field": "name",
+      "before": "Mother  Child",
+      "after": "Mother & Child",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "next-2",
+      "name": "Next",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of next (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "next-2",
+      "name": "Next",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "next",
+      "reason": "Duplicate of next (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "nicholls-barnes",
+      "name": "Nicholls & Barnes",
+      "field": "name",
+      "before": "Nicholls  Barnes",
+      "after": "Nicholls & Barnes",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "organic-seasonal-produce",
+      "name": "Organic & Seasonal Produce",
+      "field": "name",
+      "before": "Organic  Seasonal Produce",
+      "after": "Organic & Seasonal Produce",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "p-berry-trees-landscapes",
+      "name": "P.Berry Trees & Landscapes",
+      "field": "name",
+      "before": "P.Berry Trees  Landscapes",
+      "after": "P.Berry Trees & Landscapes",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "paulas-pet-services",
+      "name": "Paulas Pet Services",
+      "field": "address",
+      "before": "Paulas Pet Services Head Office, Everton Rd, Birkdale, Southport PR8 4BT",
+      "after": "Paula’s Pet Services Head Office, Everton Rd, Birkdale, Southport PR8 4BT",
+      "reason": "Odd characters from the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pelorus-chauffeurs-executive-travel",
+      "name": "Pelorus Chauffeurs & Executive Travel",
+      "field": "name",
+      "before": "Pelorus Chauffeurs  Executive Travel",
+      "after": "Pelorus Chauffeurs & Executive Travel",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pep-co",
+      "name": "Pep & Co",
+      "field": "name",
+      "before": "Pep  Co",
+      "after": "Pep & Co",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "prescott-co",
+      "name": "Prescott & Co",
+      "field": "name",
+      "before": "Prescott  Co",
+      "after": "Prescott & Co",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "proaesthetics-2",
+      "name": "ProAesthetics",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of proaesthetics (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "proaesthetics-2",
+      "name": "ProAesthetics",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "proaesthetics",
+      "reason": "Duplicate of proaesthetics (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pudding-pie",
+      "name": "Pudding & Pie",
+      "field": "name",
+      "before": "Pudding  Pie",
+      "after": "Pudding & Pie",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pure-carpet-upholstery-cleaning-southport",
+      "name": "Pure Carpet & Upholstery Cleaning Southport",
+      "field": "name",
+      "before": "Pure Carpet  Upholstery Cleaning Southport",
+      "after": "Pure Carpet & Upholstery Cleaning Southport",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "r-t-event-education",
+      "name": "R T Event & Education",
+      "field": "name",
+      "before": "R T Event  Education",
+      "after": "R T Event & Education",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "riverside-bar-family-room",
+      "name": "Riverside Bar & Family Room",
+      "field": "name",
+      "before": "Riverside Bar  Family Room",
+      "after": "Riverside Bar & Family Room",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "riverside-holiday-park-2",
+      "name": "Riverside Holiday Park",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of riverside-holiday-park (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "riverside-holiday-park-2",
+      "name": "Riverside Holiday Park",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "riverside-holiday-park",
+      "reason": "Duplicate of riverside-holiday-park (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "riversway-computers-it",
+      "name": "Riversway Computers & IT",
+      "field": "name",
+      "before": "Riversway Computers  IT",
+      "after": "Riversway Computers & IT",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sacrebleu-bar-coffee-lounge",
+      "name": "Sacrebleu Bar & Coffee Lounge",
+      "field": "name",
+      "before": "Sacrebleu Bar  Coffee Lounge",
+      "after": "Sacrebleu Bar & Coffee Lounge",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "season-coffee-bar-kitchen",
+      "name": "Season Coffee, Bar & Kitchen",
+      "field": "name",
+      "before": "Season Coffee, Bar &  Kitchen",
+      "after": "Season Coffee, Bar & Kitchen",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "shot-chaser",
+      "name": "Shot & Chaser",
+      "field": "name",
+      "before": "Shot  Chaser",
+      "after": "Shot & Chaser",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sinclairs-bar-lounge-rooms",
+      "name": "Sinclairs Bar Lounge & Rooms",
+      "field": "name",
+      "before": "Sinclairs Bar Lounge  Rooms",
+      "after": "Sinclairs Bar Lounge & Rooms",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "smart-lashes-aesthetics",
+      "name": "Smart Lashes & Aesthetics",
+      "field": "name",
+      "before": "Smart Lashes  Aesthetics",
+      "after": "Smart Lashes & Aesthetics",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "sophie-anna-maddocks-dressmakers",
+      "name": "Sophie & Anna Maddocks Dressmakers",
+      "field": "name",
+      "before": "Sophie  Anna Maddocks Dressmakers",
+      "after": "Sophie & Anna Maddocks Dressmakers",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-district-temperance-society",
+      "name": "Southport & District Temperance Society",
+      "field": "name",
+      "before": "Southport  District Temperance Society",
+      "after": "Southport & District Temperance Society",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "spencer-gilbert",
+      "name": "Spencer & Gilbert",
+      "field": "name",
+      "before": "Spencer  Gilbert",
+      "after": "Spencer & Gilbert",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-marks-medical-centre-2",
+      "name": "St Marks Medical Centre",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of st-marks-medical-centre (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-marks-medical-centre-2",
+      "name": "St Marks Medical Centre",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "st-marks-medical-centre",
+      "reason": "Duplicate of st-marks-medical-centre (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "st-stephens-institute-club",
+      "name": "St Stephens Institute & Club",
+      "field": "name",
+      "before": "St Stephens Institute  Club",
+      "after": "St Stephens Institute & Club",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "t-dobson-sons",
+      "name": "T Dobson & Sons",
+      "field": "name",
+      "before": "T Dobson  Sons",
+      "after": "T Dobson & Sons",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tax-debts-help-advice",
+      "name": "Tax Debts Help & Advice",
+      "field": "name",
+      "before": "Tax Debts Help  Advice",
+      "after": "Tax Debts Help & Advice",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-macmillan-information-support-centre",
+      "name": "The Macmillan Information & Support Centre",
+      "field": "name",
+      "before": "The Macmillan Information  Support Centre",
+      "after": "The Macmillan Information & Support Centre",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-old-ship-public-house-kitchen",
+      "name": "The Old Ship Public House & kitchen",
+      "field": "name",
+      "before": "The Old Ship Public House  kitchen",
+      "after": "The Old Ship Public House & kitchen",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-sandgrounder-traditional-fish-chips",
+      "name": "The Sandgrounder Traditional Fish & Chips",
+      "field": "name",
+      "before": "The Sandgrounder Traditional Fish  Chips",
+      "after": "The Sandgrounder Traditional Fish & Chips",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-ship-anchor",
+      "name": "The Ship & Anchor",
+      "field": "name",
+      "before": "The Ship  Anchor",
+      "after": "The Ship & Anchor",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "toms-fish-chips",
+      "name": "Toms Fish & Chips",
+      "field": "name",
+      "before": "Toms Fish  Chips",
+      "after": "Toms Fish & Chips",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tw-electrical",
+      "name": "TW Electrical",
+      "field": "status",
+      "before": "live",
+      "after": "hidden",
+      "reason": "Duplicate of twelectrical (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tw-electrical",
+      "name": "TW Electrical",
+      "field": "duplicateOf",
+      "before": "",
+      "after": "twelectrical",
+      "reason": "Duplicate of twelectrical (same name and address)",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "urban-flowers-gifts",
+      "name": "Urban Flowers & Gifts",
+      "field": "name",
+      "before": "Urban Flowers  & Gifts",
+      "after": "Urban Flowers & Gifts",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "wdg-building-maintenance",
+      "name": "WDG Building & Maintenance",
+      "field": "name",
+      "before": "WDG Building  Maintenance",
+      "after": "WDG Building & Maintenance",
+      "reason": "Characters lost in the 2024 import",
+      "undo": false
+    }
+  ]
+}
