@@ -1,6 +1,6 @@
 {
   "name": "St Marks Medical Centre",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -36,5 +36,6 @@
   "importedPhoto": "st-marks-medical-centre-2.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "st-marks-medical-centre"
 }

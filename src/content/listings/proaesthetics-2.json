@@ -1,6 +1,6 @@
 {
   "name": "ProAesthetics",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -45,5 +45,6 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "proaesthetics"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Ainsdale Medical Centre",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -36,5 +36,6 @@
   "importedPhoto": "ainsdale-medical-centre-2.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "duplicateOf": "ainsdale-medical-centre"
 }

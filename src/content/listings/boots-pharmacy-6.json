@@ -1,6 +1,6 @@
 {
   "name": "Boots Pharmacy",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -37,5 +37,6 @@
   "importedPhotoApproved": false,
   "websiteStatus": "unreachable",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "duplicateOf": "boots-pharmacy-2"
 }

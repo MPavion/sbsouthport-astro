@@ -1,6 +1,6 @@
 {
   "name": "Ainsdale Village Surgery",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -36,5 +36,6 @@
   "importedPhoto": "ainsdale-village-surgery-2.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "duplicateOf": "ainsdale-village-surgery"
 }

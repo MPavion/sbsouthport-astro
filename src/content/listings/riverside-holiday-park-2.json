@@ -1,6 +1,6 @@
 {
   "name": "Riverside Holiday Park",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -35,5 +35,6 @@
   "lastChecked": "2024-08-30",
   "websiteStatus": "unreachable",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "riverside-holiday-park"
 }

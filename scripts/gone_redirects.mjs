@@ -23,6 +23,8 @@ for (const f of readdirSync(listingsDir).filter((n) => n.endsWith('.json'))) {
   const slug = f.replace(/\.json$/, '');
   const d = JSON.parse(readFileSync(join(listingsDir, f), 'utf8'));
   if (d.status === 'live') continue;
+  // A duplicate goes to the listing it repeats (set by scripts/data_check.mjs).
+  if (d.duplicateOf && has(`/listing/${d.duplicateOf}/`)) { add(`/listing/${slug}/`, `/listing/${d.duplicateOf}/`); continue; }
   const cat = (d.categories ?? []).find((c) => c && has(`/listing-category/${c}/`));
   add(`/listing/${slug}/`, cat ? `/listing-category/${cat}/` : '/categories/');
 }

@@ -54,6 +54,7 @@ const listings = defineCollection({
     officers: opt,
     extraPhones: opt,
     enrichedAt: opt,
+    duplicateOf: opt,
     registeredOfficeOnly: z.boolean().optional().nullable(),
     reviewLinks: z.array(z.object({ site: z.string(), url: z.string() })).optional().nullable(),
   }),
