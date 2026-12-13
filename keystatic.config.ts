@@ -409,6 +409,9 @@ export default config({
         extraPhones: fields.text({ label: 'Other phone numbers', description: 'Other numbers found on their website, comma separated' }),
         contactFormUrl: fields.url({ label: 'Contact form page', description: 'Page on their website with a contact form, found by the monthly check' }),
         enrichedAt: fields.date({ label: 'Last enriched' }),
+        vatNumber: fields.text({ label: 'VAT number', description: 'Found on their website by the monthly check. Not shown on the site.' }),
+        vatStatus: fields.text({ label: 'VAT check', description: 'registered (confirmed with HMRC), number-on-website, none-found (no number on their site: likely not registered, not proof), not-at-hmrc' }),
+        vatCheckedAt: fields.date({ label: 'VAT last checked' }),
         duplicateOf: fields.text({ label: 'Duplicate of', description: 'Set by the weekly data check: the slug of the listing this one repeats. Hidden duplicates redirect there.' }),
         reviewLinks: fields.array(
           fields.object({

@@ -11,13 +11,15 @@
 // Env: COMPANIES_HOUSE_API_KEY (optional but recommended), REOON_API_KEY or ZEROBOUNCE_API_KEY (optional),
 //      ENRICH_LIMIT (default 800 listings per run), ENRICH_MAX_AGE_DAYS (default 90),
 //      ENRICH_LISTING_TIMEOUT_SECONDS (default 120), ENRICH_DEADLINE_MINUTES (default 35),
+//      HMRC_CLIENT_ID + HMRC_CLIENT_SECRET (optional: confirms VAT numbers found on websites with HMRC),
+//      ENRICH_VAT_RECHECK=1 (look again at listings with a working website whose VAT number hasn't been looked for),
 //      ENRICH_RECHECK_NO_EMAIL=1 (look again at listings with a website but no email, however recently checked).
 import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
 import {
   emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, likelyContactPages, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, feedLink, headlinesFromFeed, normaliseName, organisationTypeFor,
-  isOwnSite, isPublicHttpUrl, PARKED,
+  isOwnSite, vatNumbersFromHtml, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
 import { site, localPostcode } from './lib/site.mjs';
 
@@ -31,6 +33,9 @@ const LISTING_TIMEOUT_MS = Number(process.env.ENRICH_LISTING_TIMEOUT_SECONDS ?? 
 const DEADLINE = Date.now() + Number(process.env.ENRICH_DEADLINE_MINUTES ?? 35) * 60_000;
 const RECHECK = process.env.ENRICH_RECHECK_NO_EMAIL === '1' || process.env.ENRICH_RECHECK_NO_EMAIL === 'true';
 const CH_KEY = process.env.COMPANIES_HOUSE_API_KEY;
+// VAT-only mode: look again at every live listing with a working website whose VAT number hasn't been checked yet.
+const VAT_RECHECK = process.env.ENRICH_VAT_RECHECK === '1' || process.env.ENRICH_VAT_RECHECK === 'true';
+const HMRC_ID = process.env.HMRC_CLIENT_ID, HMRC_SECRET = process.env.HMRC_CLIENT_SECRET;
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const UA = `Mozilla/5.0 (compatible; ${site.siteName.replace(/\W/g, '')}Bot/1.0; +${site.siteUrl}/about/)`;
@@ -118,6 +123,33 @@ async function ch(url) {
   return null;
 }
 
+// HMRC "Check a UK VAT number" API v2 (application-restricted: client credentials token, scope read:vat).
+// At most about 3 calls a second, so calls are spaced 400 ms apart.
+let hmrcToken = null, hmrcTokenUntil = 0, hmrcNext = 0, hmrcGate = Promise.resolve(), hmrcBroken = false;
+async function hmrcVat(vrn) {
+  if (hmrcBroken) return null;
+  hmrcGate = hmrcGate.then(async () => { const w = hmrcNext - Date.now(); if (w > 0) await sleep(w); hmrcNext = Date.now() + 400; });
+  await hmrcGate;
+  try {
+    if (!hmrcToken || Date.now() > hmrcTokenUntil) {
+      const t = await fetch('https://api.service.hmrc.gov.uk/oauth/token', {
+        method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ grant_type: 'client_credentials', scope: 'read:vat', client_id: HMRC_ID, client_secret: HMRC_SECRET }),
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!t.ok) { hmrcBroken = true; console.log(`HMRC sign-in failed (${t.status}); VAT numbers left unconfirmed this run`); return null; }
+      const j = await t.json();
+      hmrcToken = j.access_token; hmrcTokenUntil = Date.now() + ((j.expires_in ?? 3600) - 300) * 1000;
+    }
+    const r = await fetch(`https://api.service.hmrc.gov.uk/organisations/vat/check-vat-number/lookup/${vrn}`, {
+      headers: { Accept: 'application/vnd.hmrc.2.0+json', Authorization: `Bearer ${hmrcToken}` }, signal: AbortSignal.timeout(20000),
+    });
+    if (r.ok) return 'valid';
+    if (r.status === 404) return 'not-found';
+    return null;
+  } catch { return null; }
+}
+
 async function companiesHouse(d) {
   if (!CH_KEY) return null;
   let co = d.companyNumber ? await ch(`/company/${encodeURIComponent(d.companyNumber)}`) : null;
@@ -181,14 +213,21 @@ async function enrich(d) {
       const others = extra.filter((n) => !known.has(n)).slice(0, 3);
       if (others.length) d.extraPhones = [...new Set([...(d.extraPhones ? d.extraPhones.split(/,\s*/) : []), ...others])].slice(0, 4).join(', ');
       let found = emailsFromHtml(html);
-      // No email yet: privacy and terms pages often name one.
-      if (!found.length) {
+      let vats = vatNumbersFromHtml(html);
+      // No email or VAT number yet: privacy and terms pages often name them.
+      if (!found.length || !vats.length) {
         for (const link of legalLinks(home.html, home.finalUrl)) {
           const p = await fetchPage(link);
-          if (p.ok) found = found.concat(emailsFromHtml(p.html));
-          if (found.length) { notes.push('email from privacy/terms page'); break; }
+          if (!p.ok) continue;
+          if (!found.length) { found = emailsFromHtml(p.html); if (found.length) notes.push('email from privacy/terms page'); }
+          if (!vats.length) vats = vatNumbersFromHtml(p.html);
+          if (found.length && vats.length) break;
         }
       }
+      // VAT: a number printed on their own site means they're registered; none found means unknown, not "not registered".
+      d.vatNumber = vats[0] ?? '';
+      d.vatStatus = vats.length ? 'number-on-website' : 'none-found';
+      d.vatCheckedAt = today;
       const email = bestEmail(found, home.finalUrl);
       if (email && email !== d.email) { d.email = email; d.emailSource = 'website'; d.emailStatus = ''; }
       for (const [k, v] of Object.entries(socialsFromHtml(html))) if (!d[k]) d[k] = v;
@@ -212,6 +251,12 @@ async function enrich(d) {
       notes.push(`company ${co.companyStatus}`);
     }
   }
+  // 3b. VAT number confirmed with HMRC, when credentials are set
+  if (d.vatNumber && HMRC_ID && HMRC_SECRET) {
+    const r = await hmrcVat(d.vatNumber);
+    if (r === 'valid') d.vatStatus = 'registered';
+    else if (r === 'not-found') { d.vatStatus = 'not-at-hmrc'; notes.push(`VAT number ${d.vatNumber} not found at HMRC`); }
+  }
   // 4. email check
   if (d.email && !d.emailStatus) d.emailStatus = await verifyEmail(d.email);
   d.enrichedAt = today;
@@ -220,13 +265,15 @@ async function enrich(d) {
 
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json'))
   .map((f) => ({ f, d: JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
-  .filter(({ d }) => d.status === 'live' && (RECHECK
+  .filter(({ d }) => d.status === 'live' && (VAT_RECHECK
+    ? d.website && isOwnSite(d.website) && !d.vatCheckedAt && !['dead', 'parked'].includes(d.websiteStatus)
+    : RECHECK
     ? d.website && isOwnSite(d.website) && !d.email && d.websiteStatus !== 'parked'
     : !d.enrichedAt || Date.now() - Date.parse(d.enrichedAt) > MAX_AGE))
   .sort((a, b) => (a.d.enrichedAt ?? '').localeCompare(b.d.enrichedAt ?? ''))
   .slice(0, LIMIT);
 
-const stats = { skipped: 0, notStarted: 0, checked: 0, emails: 0, deadSites: 0, unreachable: 0, closed: 0, incorporated: 0 };
+const stats = { vat: 0, skipped: 0, notStarted: 0, checked: 0, emails: 0, deadSites: 0, unreachable: 0, closed: 0, incorporated: 0 };
 const review = [];
 const queue = [...files];
 async function worker() {
@@ -249,6 +296,7 @@ async function worker() {
     stats.checked++;
     if (stats.checked % 50 === 0) console.log(`${new Date().toISOString().slice(11, 19)} checked ${stats.checked} of ${queue.length + stats.checked}`);
     if (!hadEmail && item.d.email) stats.emails++;
+    if (item.d.vatNumber) stats.vat++;
     if (item.d.websiteStatus === 'dead' || item.d.websiteStatus === 'parked') stats.deadSites++;
     if (item.d.websiteStatus === 'unreachable') stats.unreachable++;
     if (item.d.status === 'closed') stats.closed++;
@@ -263,7 +311,7 @@ await Promise.all(Array.from({ length: 6 }, worker));
 const summary = [
   ...(CH_KEY ? [] : ['**No Companies House key was found, so company types and directors were not checked.**', '']),
   `Enrichment ${today}: ${stats.checked} listings checked, ${stats.emails} new emails found, ` +
-    `${stats.incorporated} confirmed incorporated, ${stats.deadSites} dead or parked websites, ${stats.unreachable} websites that block automated checks (left as they are), ${stats.closed} marked closed.`,
+    `${stats.incorporated} confirmed incorporated, ${stats.deadSites} dead or parked websites, ${stats.unreachable} websites that block automated checks (left as they are), ${stats.closed} marked closed, ${stats.vat} with a VAT number on their website.`,
   ...(stats.skipped ? ['', `${stats.skipped} listings took too long and were skipped; they'll be tried again next run.`] : []),
   ...(stats.notStarted ? ['', `Time limit reached: ${stats.notStarted} listings were not started; they'll be first in line next run.`] : []),
   ...(review.length ? ['', 'Needs a look:', ...review.slice(0, 200)] : []),

@@ -11,6 +11,10 @@ on:
         description: Only look again at listings that have a website but no email yet
         type: boolean
         default: false
+      vat:
+        description: Only look for VAT numbers on listings with a working website not yet checked for one
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
@@ -31,6 +35,9 @@ jobs:
         env:
           ENRICH_LIMIT: ${{ inputs.limit || '800' }}
           ENRICH_RECHECK_NO_EMAIL: ${{ inputs.recheck && '1' || '' }}
+          ENRICH_VAT_RECHECK: ${{ inputs.vat && '1' || '' }}
+          HMRC_CLIENT_ID: ${{ secrets.HMRC_CLIENT_ID }}
+          HMRC_CLIENT_SECRET: ${{ secrets.HMRC_CLIENT_SECRET }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY || secrets.COMPANIES_HOUSE_API }}
           REOON_API_KEY: ${{ secrets.REOON_API_KEY }}
           ZEROBOUNCE_API_KEY: ${{ secrets.ZEROBOUNCE_API_KEY }}

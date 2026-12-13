@@ -250,3 +250,27 @@ export function isPublicHttpUrl(url) {
 }
 
 export const PARKED = /domain (is )?for sale|buy this domain|this domain (may be|is) for sale|parked free|godaddy\.com\/domainsearch|sedoparking|hugedomains/i;
+
+/** True when a 9-digit UK VAT number passes HMRC's check-digit rule (old mod-97 or the newer 9755 variant). */
+export function ukVatChecksumOk(vrn) {
+  if (!/^\d{9}$/.test(vrn) || /^0+$/.test(vrn)) return false;
+  const base = vrn.slice(0, 7), check = Number(vrn.slice(7));
+  const sum = [...base].reduce((s, c, i) => s + Number(c) * (8 - i), 0);
+  const b = Number(base);
+  if ((sum + check) % 97 === 0) return !(b >= 100000 && b <= 999999) && !(b >= 9490001 && b <= 9700000) && !(b >= 9990001);
+  if ((sum + 55 + check) % 97 === 0) return b > 1000000;
+  return false;
+}
+
+/** UK VAT numbers printed on a page ("VAT No: GB 123 4567 89", "VAT Reg. 123456789"), check-digit valid, de-duplicated. */
+export function vatNumbersFromHtml(html) {
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ').slice(0, 1_000_000);
+  const out = new Set();
+  // Next to the word VAT (with or without GB), or any GB-prefixed number.
+  const res = [/\bVAT\b[^0-9]{0,40}?(?:GB)?\s?(\d{3})[\s.-]?(\d{4})[\s.-]?(\d{2})(?![\d])/gi, /\bGB\s?(\d{3})[\s.-]?(\d{4})[\s.-]?(\d{2})(?![\d])/g];
+  for (const re of res) for (const m of text.matchAll(re)) {
+    const vrn = m[1] + m[2] + m[3];
+    if (ukVatChecksumOk(vrn)) out.add(vrn);
+  }
+  return [...out];
+}
