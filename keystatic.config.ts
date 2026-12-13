@@ -1,4 +1,5 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
+import visitorGuideData from './src/data/visitor-guide.json';
 import site from './site.config.json';
 import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from './src/lib/recurrence.mjs';
 
@@ -34,7 +35,7 @@ export default config({
     navigation: {
       Settings: ['settings'],
       Pages: ['about', 'mentalHealth'],
-      Directory: ['listings', 'categories'],
+      Directory: ['listings', 'categories', 'visitorGuide'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
       Advertisers: ['sponsors'],
@@ -61,6 +62,25 @@ export default config({
           keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'Keywords', itemLabel: (p) => p.value }),
         }), { label: 'Directory categories to include', description: 'Listings in these categories join the list, tagged with these keywords', itemLabel: (p) => p.fields.category.value }),
         footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
+      },
+    }),
+    // The visitor guide: hand-picked places for day visitors, shown on the Attractions page with
+    // a "why go" line and tags visitors can filter by. Saved to src/data/visitor-guide.json.
+    visitorGuide: singleton({
+      label: 'Visitor guide (Attractions)',
+      path: 'src/data/visitor-guide',
+      format: { data: 'json' },
+      schema: {
+        category: fields.text({ label: 'Category page it shows on', description: 'Category id, usually attractions', defaultValue: 'attractions' }),
+        tags: fields.array(fields.object({
+          id: fields.text({ label: 'Tag id', description: 'Short, lower case, no spaces, e.g. rainy-day' }),
+          label: fields.text({ label: 'Button wording', description: 'e.g. Rainy day' }),
+        }), { label: 'Tags visitors can filter by', description: 'A tag only shows as a button once at least one place has it', itemLabel: (p) => p.fields.label.value }),
+        places: fields.array(fields.object({
+          listing: fields.relationship({ label: 'Place', collection: 'listings' }),
+          why: fields.text({ label: 'Why go (one sentence)', multiline: true }),
+          tags: fields.multiselect({ label: 'Good for', options: visitorGuideData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+        }), { label: 'Places', itemLabel: (p) => p.fields.listing.value ?? 'Pick a place' }),
       },
     }),
     // The About page. Edit the words here; the page is at /about/.
@@ -202,6 +222,11 @@ export default config({
         registeredOfficeOnly: fields.checkbox({
           label: 'Address is only the registered office',
           description: 'Ticked for new companies from Companies House. The site then shows just the town and postcode district, because a registered office can be someone\'s home. Untick once you have the trading address.',
+          defaultValue: false,
+        }),
+        publicPlace: fields.checkbox({
+          label: 'Public place, not a business',
+          description: 'Tick for beaches, parks, gardens and memorials. Hides "Claim this listing", the message button and opening hours.',
           defaultValue: false,
         }),
         postcode: fields.text({ label: 'Postcode' }),

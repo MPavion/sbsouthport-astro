@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "570 Liverpool Rd, Southport PR8 3BG",
   "postcode": "PR8 3BG",
@@ -36,5 +36,6 @@
   "importedPhoto": "ainsdale-rec.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }

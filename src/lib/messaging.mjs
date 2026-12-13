@@ -29,6 +29,8 @@ export function consentText(siteName) {
 export function canMessage(d) {
   if (!d || d.status && d.status !== 'live') return false;
   if (d.messagesOptOut) return false;
+  // Beaches, parks and memorials: nobody to message, even if an email was found for the council or a friends group.
+  if (d.publicPlace) return false;
   const email = String(d.email ?? '').trim();
   if (!isEmail(email)) return false;
   return !['invalid', 'bounced'].includes(String(d.emailStatus ?? '').toLowerCase());

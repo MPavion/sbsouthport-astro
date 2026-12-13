@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Southport PR8 3ED",
   "postcode": "PR8 3ED",
@@ -36,5 +36,6 @@
   "importedPhoto": "carr-lane-field.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }

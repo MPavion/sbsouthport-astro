@@ -11,6 +11,7 @@ test('canMessage needs a live listing with a usable email and no opt-out', () =>
   assert.equal(canMessage({ status: 'live', email: 'a@b.co.uk', emailStatus: 'invalid' }), false);
   assert.equal(canMessage({ status: 'closed', email: 'a@b.co.uk' }), false);
   assert.equal(canMessage({ status: 'live', email: 'a@b.co.uk', messagesOptOut: true }), false);
+  assert.equal(canMessage({ status: 'live', email: 'a@b.co.uk', publicPlace: true }), false);
   assert.equal(canMessage({ status: 'live', email: 'not an email' }), false);
 });
 

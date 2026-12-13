@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Marine Lake, Southport PR8 1QX",
   "postcode": "PR8 1QX",
@@ -36,5 +36,6 @@
   "importedPhoto": "southport-marine-lake-bird-feeding-area.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

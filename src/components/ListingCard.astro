@@ -1,7 +1,7 @@
 ---
 import { displayAddress, directionsUrl, type Listing } from '../lib/data';
-interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; pickable?: boolean; paid?: boolean; }
-const { listing, catNames, attrs = {}, mapButton = false, pickable = false, paid = false } = Astro.props;
+interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Record<string, string>; mapButton?: boolean; pickable?: boolean; paid?: boolean; why?: string; }
+const { listing, catNames, attrs = {}, mapButton = false, pickable = false, paid = false, why } = Astro.props;
 const d = listing.data;
 const address = displayAddress(d);
 const directions = directionsUrl(d);
@@ -15,7 +15,7 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
     </div>
   )}
   <h3><a href={`/listing/${listing.id}/`}>{d.name}</a></h3>
-  {cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
+  {why ? <p class="why">{why}</p> : cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
   {address && <div class="meta">{address}</div>}
   {d.phone && <div class="meta">{d.phone}</div>}
   {pickable && (
@@ -31,6 +31,7 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
 <style>
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
   .featured-tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; }
+  .why { margin: 4px 0 6px; font-size: 0.95rem; line-height: 1.45; }
   .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
   .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }
 </style>

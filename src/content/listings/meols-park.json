@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Southport PR9 7RG",
   "postcode": "PR9 7RG",
@@ -34,5 +34,6 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

@@ -1,0 +1,292 @@
+{
+  "category": "attractions",
+  "tags": [
+    {
+      "id": "family",
+      "label": "For families"
+    },
+    {
+      "id": "grown-ups",
+      "label": "For grown-ups"
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors"
+    },
+    {
+      "id": "rainy-day",
+      "label": "Rainy day"
+    },
+    {
+      "id": "free",
+      "label": "Free"
+    },
+    {
+      "id": "dogs",
+      "label": "Dog friendly"
+    },
+    {
+      "id": "accessible",
+      "label": "Step-free"
+    }
+  ],
+  "places": [
+    {
+      "listing": "ainsdale-beach-southport",
+      "why": "Miles of flat sand backed by the Sefton Coast dunes. The tide goes out a very long way.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "ainsdale-dunes",
+      "why": "National nature reserve with high dunes and pine woods, home to rare natterjack toads and sand lizards.",
+      "tags": [
+        "outdoors",
+        "free"
+      ]
+    },
+    {
+      "listing": "ainsley-dale-sand-lizards-mural-by-paul-curtis",
+      "why": "Large painted mural of sand lizards by local artist Paul Curtis.",
+      "tags": [
+        "outdoors",
+        "free"
+      ]
+    },
+    {
+      "listing": "botanic-gardens",
+      "why": "Victorian gardens in Churchtown with a boating lake, aviary, fernery and café.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "british-lawnmower-museum",
+      "why": "Over 300 restored mowers, including ones that belonged to famous owners. Quirky and much loved.",
+      "tags": [
+        "grown-ups",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "hall-of-mirrors",
+      "why": "Old-style hall of mirrors at Silcock's Funland on the pier forecourt.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "hesketh-park",
+      "why": "Large Victorian park with a lake, rock gardens and an old observatory.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "kings-gardens",
+      "why": "Restored Victorian gardens on the seafront, next to the Model Railway Village and crazy golf.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "lakeside-miniature-railway",
+      "why": "Little trains along Marine Lake, on one of the oldest 15-inch gauge railways still running.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "lifeboat-monument",
+      "why": "Memorial to the 27 lifeboatmen lost in the Mexico disaster of December 1886.",
+      "tags": [
+        "outdoors",
+        "free",
+        "grown-ups"
+      ]
+    },
+    {
+      "listing": "lord-street-gardens",
+      "why": "Mile-long Victorian boulevard of shops under glass verandas, with gardens and fountains along one side.",
+      "tags": [
+        "grown-ups",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "marine-lake",
+      "why": "Large lake between the town and the sea. Walk over Marine Way Bridge, watch the sailing or take a boat trip.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "masters-putting-course",
+      "why": "Crazy golf in Kings Gardens, by the boats.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "meols-hall-events",
+      "why": "Historic house in Churchtown, open on set days and for events through the year.",
+      "tags": [
+        "grown-ups"
+      ]
+    },
+    {
+      "listing": "playtown-southport",
+      "why": "Indoor soft play at Ocean Plaza.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "princes-park",
+      "why": "Seafront park by Marine Lake, near the skatepark and Splash World.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ]
+    },
+    {
+      "listing": "red-rum-mural",
+      "why": "Mural of the three-time Grand National winner, who trained on Southport sands.",
+      "tags": [
+        "outdoors",
+        "free"
+      ]
+    },
+    {
+      "listing": "rspb-marshside",
+      "why": "Saltmarsh nature reserve with hides. Huge flocks of pink-footed geese arrive every winter.",
+      "tags": [
+        "outdoors",
+        "free",
+        "grown-ups"
+      ]
+    },
+    {
+      "listing": "southport-belle",
+      "why": "Boat trips around Marine Lake.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "southport-cycle-hire",
+      "why": "Bike hire at the Eco Centre on the Esplanade, handy for the coastal path. Check it is open before you go.",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "southport-dramatic-club",
+      "why": "The Little Theatre, where the town's long-running amateur company puts on plays through the year.",
+      "tags": [
+        "grown-ups",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "southport-flower-show",
+      "why": "The UK's biggest independent flower show, held over four days each August in Victoria Park.",
+      "tags": [
+        "family",
+        "grown-ups",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "southport-model-railway-village",
+      "why": "A miniature town in Kings Gardens with model trains running through it.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "southport-pleasureland",
+      "why": "Rides and rollercoasters on the seafront. Open on set days, mostly spring to autumn.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    },
+    {
+      "listing": "southport-war-memorial",
+      "why": "The town's war memorial on London Square, an obelisk between two colonnades.",
+      "tags": [
+        "outdoors",
+        "free",
+        "grown-ups"
+      ]
+    },
+    {
+      "listing": "southport-whisky-trail",
+      "why": "Guided whisky tastings in the town's bars.",
+      "tags": [
+        "grown-ups"
+      ]
+    },
+    {
+      "listing": "splash-world",
+      "why": "Indoor water park on the seafront with slides and splash areas.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "tenpin-southport",
+      "why": "Ten-pin bowling and arcade games at Ocean Plaza.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ]
+    },
+    {
+      "listing": "the-atkinson",
+      "why": "Arts centre on Lord Street with a free museum and art gallery, a library and a theatre.",
+      "tags": [
+        "family",
+        "grown-ups",
+        "rainy-day",
+        "free"
+      ]
+    },
+    {
+      "listing": "viking-golf",
+      "why": "Adventure golf on the Esplanade.",
+      "tags": [
+        "family",
+        "outdoors"
+      ]
+    }
+  ]
+}

@@ -55,5 +55,6 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }

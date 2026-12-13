@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Cambridge Rd, Southport PR9 7LR",
   "postcode": "PR9 7LR",
@@ -36,5 +36,6 @@
   "importedPhoto": "north-meols-garden.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

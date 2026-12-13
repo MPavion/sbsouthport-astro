@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "2A St Paul's Square, Southport PR8 1NQ",
   "postcode": "PR8 1NQ",
@@ -34,5 +34,6 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "st-pauls-square.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "publicPlace": true
 }

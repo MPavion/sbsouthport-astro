@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Southport PR8 4HQ",
   "postcode": "PR8 4HQ",
@@ -34,5 +34,6 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "town-lane-forestry-commission.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "publicPlace": true
 }

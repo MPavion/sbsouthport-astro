@@ -10,15 +10,21 @@ import { isPaid } from '../../../lib/paid.mjs';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 import { categoryArt } from '../../../lib/categoryArt';
+import { guideCategory, guideSlugs, guidePlace, visitorTags } from '../../../lib/visitorGuide';
 export async function getStaticPaths() {
   const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
-  return cats.map((c) => ({
-    params: { slug: c.id },
-    props: { name: plural(c.name, c.count), intro: map.get(c.id)?.data.intro, items: listings.filter((l) => l.data.categories.includes(c.id)) },
-  }));
+  // The visitor guide's category (Attractions) also shows every place picked in the guide,
+  // wherever else those places are filed (The Atkinson sits in Museums, for example).
+  const inGuide = new Set(guideSlugs());
+  return cats.map((c) => {
+    const items = listings.filter((l) => l.data.categories.includes(c.id) || (c.id === guideCategory && inGuide.has(l.id)));
+    return { params: { slug: c.id }, props: { name: plural(c.name, items.length), intro: map.get(c.id)?.data.intro, items } };
+  });
 }
 const { name, intro, items } = Astro.props;
 const id = Astro.params.slug as string;
+// Visitor pages swap the business filters (phone, website, messages, opening hours) for visitor tags.
+const visitor = id === guideCategory;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
 
@@ -40,6 +46,7 @@ const rows = sorted.map((l) => {
       'data-web': d.website ? '1' : '0',
       'data-hours': compactHours(d.hours),
       'data-msg': canMessage(d) ? '1' : '0',
+      ...(visitor ? { 'data-tags': (guidePlace(l.id)?.tags ?? []).join(' ') } : {}),
       ...(hasPin ? { 'data-lat': String(d.lat), 'data-lng': String(d.lng), 'data-slug': l.id } : {}),
     } as Record<string, string>,
   };
@@ -54,17 +61,19 @@ const areaOptions = areaOrder.filter((a) => areaCounts.has(a)).map((a) => ({ nam
 const elsewhere = rows.filter((r) => !r.area).length;
 const showArea = areaOptions.length + (elsewhere ? 1 : 0) > 1;
 const mixed = (k: string) => { const n = rows.filter((r) => r.attrs[k] === '1').length; return n > 0 && n < rows.length; };
-const showPhone = mixed('data-phone');
-const showWeb = mixed('data-web');
-const showHours = rows.some((r) => r.hours);
+const showPhone = !visitor && mixed('data-phone');
+const showWeb = !visitor && mixed('data-web');
+// Most opening hours came from an old scrape and are often wrong for seasonal places, so visitor pages leave them out.
+const showHours = !visitor && rows.some((r) => r.hours);
+const tagOptions = visitor ? visitorTags.filter((t) => rows.some((r) => r.attrs['data-tags']?.split(' ').includes(t.id))) : [];
 const showName = rows.length > 8;
 const messageable = rows.filter((r) => r.attrs['data-msg'] === '1').length;
-const showMsg = messageable > 0 && messageable < rows.length;
+const showMsg = !visitor && messageable > 0 && messageable < rows.length;
 const pinned = rows.filter((r) => r.attrs['data-lat']).length;
 const showNear = pinned > 1;
 // A few names for the meta description, featured listings first.
 const examples = sorted.slice(0, 3).map((l) => l.data.name).join(', ');
-const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg || showNear;
+const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg || showNear || tagOptions.length > 0;
 ---
 <Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} in ${town}${examples ? `, including ${examples}` : ''}. Phone numbers, addresses, opening hours and a map.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Categories', href: '/categories/' }]}>
   <Fragment slot="head">
@@ -75,7 +84,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
     <h1 class="h1-art"><span set:html={categoryArt(id)} />{name} in {town}</h1>
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
-    {messageable > 0 && (
+    {messageable > 0 && !visitor && (
       <p class="msg-intro">
         {messageable === 1
           ? <><b>You can message this business from here.</b>{' '}Tick “Add to my message” on its card, then write your message.</>
@@ -108,13 +117,19 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
             </select>
           </label>
         )}
-        <div class="f-checks">
+        {tagOptions.length > 0 && (
+          <fieldset class="f-tags">
+            <legend>Good for</legend>
+            {tagOptions.map((t) => <label class="tag-check"><input type="checkbox" name={`tag-${t.id}`} value="1" data-tag={t.id} /> {t.label}</label>)}
+          </fieldset>
+        )}
+        {(showHours || showPhone || showWeb || showMsg) && <div class="f-checks">
           {showHours && <label class="check"><input type="checkbox" name="open" value="1" /> Open now</label>}
           {showHours && <label class="check"><input type="checkbox" name="sun" value="1" /> Open Sundays</label>}
           {showPhone && <label class="check"><input type="checkbox" name="phone" value="1" /> Has a phone number</label>}
           {showWeb && <label class="check"><input type="checkbox" name="web" value="1" /> Has a website</label>}
           {showMsg && <label class="check"><input type="checkbox" name="msg" value="1" /> Takes messages</label>}
-        </div>
+        </div>}
         {showNear && (
           <label>Sort
             <select name="sort">
@@ -142,7 +157,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     )}
 
     <h2 class="visually-hidden">{name} in {town}, A to Z</h2>
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} why={visitor ? guidePlace(r.listing.id)?.why : undefined} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
     <SponsorBanners page="categories" />
   </div>
@@ -178,6 +193,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     const area = String(f.get('area') ?? '');
     const open = f.has('open'), sun = f.has('sun'), phone = f.has('phone'), web = f.has('web'), msg = f.has('msg');
     const now = open ? ukNow() : null;
+    const tags = [...form.querySelectorAll<HTMLInputElement>('[data-tag]:checked')].map((c) => c.dataset.tag!);
     let shown = 0;
     for (const it of items) {
       const d = it.el.dataset;
@@ -188,21 +204,22 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
         (!web || d.web === '1') &&
         (!msg || d.msg === '1') &&
         (!sun || !!d.hours && !!d.hours.split('|')[6]) &&
-        (!now || isOpenAt(d.hours ?? '', now.day, now.minutes));
+        (!now || isOpenAt(d.hours ?? '', now.day, now.minutes)) &&
+        tags.every((t) => (d.tags ?? '').split(' ').includes(t));
       it.el.hidden = !ok;
       if (ok) shown++;
     }
     sortList(String(f.get('sort') ?? ''));
     document.getElementById('fcount')!.textContent = String(shown);
     document.getElementById('noresults')!.hidden = shown > 0;
-    const active = !!(q || area || open || sun || phone || web || msg);
+    const active = !!(q || area || open || sun || phone || web || msg || tags.length);
     document.getElementById('freset')!.hidden = !active;
 
     // Keep the filters in the address so a filtered page can be shared or bookmarked.
     const params = new URLSearchParams();
     if (q) params.set('q', q);
     if (area) params.set('area', area);
-    for (const k of ['open', 'sun', 'phone', 'web', 'msg']) if (f.has(k)) params.set(k, '1');
+    for (const k of ['open', 'sun', 'phone', 'web', 'msg', ...tags.map((t) => `tag-${t}`)]) if (f.has(k)) params.set(k, '1');
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     refreshMap?.();
@@ -401,6 +418,12 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   .f-checks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .filters .check { display: flex; align-items: center; gap: 8px; font-weight: 400; min-height: 44px; cursor: pointer; }
   .filters .check input { width: 20px; height: 20px; accent-color: var(--teal); }
+  .f-tags { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; border: 0; }
+  .f-tags legend { font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; padding: 0; }
+  .tag-check { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink, #1d2b33); border-radius: 999px; background: #fff; font-weight: 600; cursor: pointer; }
+  .tag-check input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .tag-check:has(input:checked) { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .tag-check:has(input:focus-visible) { outline: 2px solid var(--teal); outline-offset: 2px; }
   .f-count { flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--muted); }
   :global(.linkbtn) { background: none; border: 0; padding: 0; font: inherit; color: var(--teal); text-decoration: underline; cursor: pointer; }
   :global(.card .linkbtn) { margin-top: 8px; font-size: 0.88rem; min-height: 32px; }
