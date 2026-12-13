@@ -47,3 +47,22 @@ test('a lone "24 hours open" day next to normal hours is treated as unknown', ()
   assert.deepEqual(unsureDays(allWeek), []);
   assert.equal(isOpenAt(compactHours(allWeek), 6, 600), true);
 });
+
+test('openStatus gives a short card line', async () => {
+  const { openStatus, compactHours } = await import('../src/lib/listing-filters.mjs');
+  const week = { Monday: '9 AM–5:30 PM', Tuesday: '9 AM–5:30 PM', Wednesday: '9 AM–5:30 PM', Thursday: '9 AM–5:30 PM', Friday: '9 AM–5:30 PM', Saturday: 'Closed', Sunday: 'Closed' };
+  const c = compactHours(week);
+  assert.equal(openStatus(c, 0, 600), 'Open until 5:30pm');
+  assert.equal(openStatus(c, 0, 480), 'Closed, opens 9am');
+  assert.equal(openStatus(c, 0, 1100), 'Closed, opens tomorrow 9am');
+  assert.equal(openStatus(c, 4, 1100), 'Closed now');
+  assert.equal(openStatus('', 0, 600), '');
+  const late = compactHours({ Monday: '6 PM–2 AM' });
+  assert.equal(openStatus(late, 1, 60), 'Open until 2am');
+});
+
+test('12 AM to 12 AM filler is never trusted', () => {
+  const h = { Monday: '12:00 AM - 12:00 AM', Tuesday: '12:00 AM - 12:00 AM' };
+  assert.deepEqual(unsureDays(h), ['Monday', 'Tuesday']);
+  assert.equal(compactHours(h), '');
+});
