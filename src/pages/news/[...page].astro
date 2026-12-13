@@ -2,9 +2,10 @@
 import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import { allNews } from '../../lib/news';
+import { allNews, balance } from '../../lib/news';
 export async function getStaticPaths({ paginate }) {
-  return paginate(await allNews(), { pageSize: 24 });
+  // No one source fills more than 60% of a page; its extra stories move further down.
+  return paginate(balance(await allNews()), { pageSize: 24 });
 }
 const { page } = Astro.props;
 const sources = [...new Set((await allNews()).filter((i) => !i.internal).map((i) => i.source))].sort();
