@@ -4,9 +4,13 @@ import { town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import '../../styles/whats-on.css';
 import { upcoming, groupMap, organiserOf } from '../../lib/whatson';
+import { yearlyEvents } from '../../lib/visitorGuide';
+import { allNews } from '../../lib/news';
 import { EVENT_CATEGORIES, AUDIENCES, audienceLabels, categoryLabel, longDate, timeRange, repeatLabel, todayLocal, toMs, fromMs } from '../../lib/recurrence.mjs';
 
 const items = await upcoming(90);
+// The local news sites publish a weekly "What's On" round-up. Point to the latest one from the last fortnight.
+const roundUp = (await allNews()).find((n) => /what[’']?s on/i.test(n.title) && !n.internal && Date.now() - new Date(n.date).getTime() < 14 * 864e5);
 const groups = await groupMap();
 const byDate = new Map<string, typeof items>();
 for (const it of items) byDate.set(it.date, [...(byDate.get(it.date) ?? []), it]);
@@ -84,6 +88,9 @@ const months = [0, 1, 2].map((i) => {
       </aside>
 
       <div>
+        {roundUp && (
+          <p class="wo-roundup">This week's round-up from {roundUp.source}: <a href={roundUp.url} target="_blank" rel="noopener">{roundUp.title}<span class="visually-hidden"> (opens {roundUp.source} in a new tab)</span></a></p>
+        )}
         {byDate.size === 0 && (
           <div class="wo-empty">
             <p><strong>Nothing listed yet.</strong></p>
@@ -116,6 +123,20 @@ const months = [0, 1, 2].map((i) => {
         <p class="muted" style="margin-top:24px">Something wrong or cancelled? <a href="/contact/">Tell us</a> and we'll update it.</p>
       </div>
     </div>
+    {yearlyEvents.length > 0 && (
+      <section class="wo-yearly" aria-labelledby="yearly-h">
+        <h2 id="yearly-h">Big events through the year</h2>
+        <p class="muted">Dates change from year to year, so check before you travel.</p>
+        <ul>
+          {yearlyEvents.map((e) => (
+            <li>
+              <span class="when">{e.when}</span>
+              <span><strong>{e.listing ? <a href={`/listing/${e.listing}/`}>{e.name}</a> : e.name}</strong>{e.where && <span class="muted">, {e.where}</span>}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
     <SponsorBanners page="whats-on" />
   </div>
 

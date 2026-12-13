@@ -15,3 +15,16 @@ const bySlug = new Map(places.map((p) => [p.listing, p]));
 export const guideSlugs = (): string[] => places.map((p) => p.listing);
 export const guidePlace = (slug: string): GuidePlace | undefined => bySlug.get(slug);
 export const tagLabel = (id: string) => visitorTags.find((t) => t.id === id)?.label ?? id;
+
+export type YearlyEvent = { name: string; when: string; where?: string; listing?: string };
+export const yearlyEvents: YearlyEvent[] = ((guide as { yearlyEvents?: YearlyEvent[] }).yearlyEvents ?? []).filter((e) => e.name);
+
+type NearbyFood = { categories: string[]; maxMiles: number; count: number };
+export const nearbyFood: NearbyFood = { categories: [], maxMiles: 0.6, count: 4, ...((guide as { nearbyFood?: Partial<NearbyFood> }).nearbyFood ?? {}) };
+
+/** Straight-line distance in miles. */
+export function milesBetween(lat1: number, lng1: number, lat2: number, lng2: number) {
+  const r = (x: number) => (x * Math.PI) / 180;
+  const h = Math.sin(r(lat2 - lat1) / 2) ** 2 + Math.cos(r(lat1)) * Math.cos(r(lat2)) * Math.sin(r(lng2 - lng1) / 2) ** 2;
+  return 3958.8 * 2 * Math.asin(Math.sqrt(h));
+}

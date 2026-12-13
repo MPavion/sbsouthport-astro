@@ -288,5 +288,62 @@
         "outdoors"
       ]
     }
+  ],
+  "nearbyFood": {
+    "categories": [
+      "cafes",
+      "coffee-shops",
+      "restaurants",
+      "fish-and-chips-takeaway",
+      "ice-cream-shop",
+      "modern-british-restaurant",
+      "vegan-restaurant",
+      "dessert-shop"
+    ],
+    "maxMiles": 0.6,
+    "count": 4
+  },
+  "yearlyEvents": [
+    {
+      "name": "Lightport",
+      "when": "February",
+      "where": "Light trail around the town"
+    },
+    {
+      "name": "Big Top Festival",
+      "when": "Early May",
+      "where": "Open-air stages around the town"
+    },
+    {
+      "name": "Southport Food and Drink Festival",
+      "when": "Late May",
+      "where": "Town centre"
+    },
+    {
+      "name": "Southport Flower Show",
+      "when": "August, over four days",
+      "where": "Victoria Park",
+      "listing": "southport-flower-show"
+    },
+    {
+      "name": "Southport Air Show",
+      "when": "Late August",
+      "where": "Over the beach and seafront"
+    },
+    {
+      "name": "British Musical Fireworks Championship",
+      "when": "Late September",
+      "where": "Victoria Park"
+    },
+    {
+      "name": "Southport Comedy Festival",
+      "when": "October, for about two weeks",
+      "where": "Marquee in Victoria Park"
+    },
+    {
+      "name": "Christmas markets and Santa's grotto",
+      "when": "December",
+      "where": "Town centre"
+    }
   ]
 }
