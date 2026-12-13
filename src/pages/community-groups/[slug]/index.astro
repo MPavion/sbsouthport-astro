@@ -27,7 +27,7 @@ const jsonld = {
   ...(where && { address: { '@type': 'PostalAddress', streetAddress: d.address || undefined, postalCode: d.postcode || undefined, addressLocality: town, addressCountry: 'GB' } }),
 };
 ---
-<Base title={`${d.name}, ${town}`} description={desc.slice(0, 160)} jsonld={jsonld}>
+<Base title={`${d.name}, ${town}`} description={desc} jsonld={jsonld} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Community groups', href: '/community-groups/' }]}>
   <div class="wrap" data-pagefind-body>
     <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/community-groups/">Community groups</a></div>
     <h1 data-pagefind-meta="title">{d.name}</h1>

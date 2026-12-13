@@ -33,7 +33,7 @@ const jsonld = dates.slice(0, 6).map((date) => ({
   ...(d.website && { url: d.website }),
 }));
 ---
-<Base title={`${d.title}, ${town}`} description={desc.slice(0, 160)} noindex={dates.length === 0} jsonld={jsonld.length ? jsonld : undefined}>
+<Base title={`${d.title}, ${town}`} description={desc} noindex={dates.length === 0} jsonld={jsonld.length ? jsonld : undefined} breadcrumbs={[{ name: 'Home', href: '/' }, { name: "What's On", href: '/whats-on/' }]}>
   <div class="wrap" data-pagefind-body>
     <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/whats-on/">What's On</a></div>
     <h1 data-pagefind-meta="title">{d.title}</h1>

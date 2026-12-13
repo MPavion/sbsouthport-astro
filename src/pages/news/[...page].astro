@@ -11,10 +11,11 @@ export async function getStaticPaths({ paginate }) {
 const { page } = Astro.props;
 const sources = [...new Set((await allNews()).filter((i) => !i.internal).map((i) => i.source))].sort();
 ---
-<Base title={page.currentPage > 1 ? `${town} news, page ${page.currentPage}` : `${town} news`} description={`The latest ${town} news headlines from local news sites, with links to read each story at the source.`}>
+<Base title={page.currentPage > 1 ? `${town} news, page ${page.currentPage}` : `${town} news`} description={`The latest ${town} news headlines from local news sites, with links to read each story at the source.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap">
     <h1>{town} news</h1>
     <p class="muted news-intro">The latest headlines from {town}'s local news sites. Each one opens the full story on the site that published it.</p>
+    <h2 class="visually-hidden">Latest headlines</h2>
     <div class="news-grid news-grid--page">
       {page.data.map((item) => <NewsCard item={item} size="small" />)}
     </div>
