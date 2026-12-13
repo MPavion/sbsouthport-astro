@@ -11,10 +11,10 @@
   "lat": "53.6487593",
   "lng": "-3.0051761",
   "phone": "+44 1704 500060",
-  "email": "",
+  "email": "online@lakelandleather.co.uk",
   "website": "https://lakelandleather.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/lakelandleather/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lakeland-leather.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.lakelandleather.co.uk/pages/contact",
+  "extraPhones": "01539 439020",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

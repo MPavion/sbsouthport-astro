@@ -11,7 +11,7 @@
   "lat": "53.6474746",
   "lng": "-2.9895408",
   "phone": "+44 1704 544641",
-  "email": "",
+  "email": "tuningheadx@gmail.com",
   "website": "http://www.pgctuningsouthport.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pgc-tuning.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.pgctuningsouthport.co.uk/contact.htm",
+  "mobile": "07899 911660",
+  "extraPhones": "01704 991660",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6425464",
   "lng": "-2.9677502",
   "phone": "+44 345 600 5005",
-  "email": "",
+  "email": "sales@instanta.com",
   "website": "http://www.instanta.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/instantaCateringEquipment/",
+  "instagram": "https://www.instagram.com/instanta_ltd/",
+  "twitter": "https://twitter.com/InstantaLTD",
+  "linkedin": "https://www.linkedin.com/company/instanta-limited",
+  "youtube": "https://www.youtube.com/channel/UCa2fmqOxz7Q9SyNwe491NoQ",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "instanta.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.instanta.com/contact-instanta",
+  "extraPhones": "01704 501114, 01704 501115",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

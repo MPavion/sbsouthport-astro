@@ -28,11 +28,17 @@
     "Sunday": "10:00 AM - 10:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11561325",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "riffraff-clothing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Janette Pamela Griffiths",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Janette Pamela Griffiths",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

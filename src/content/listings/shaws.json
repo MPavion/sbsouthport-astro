@@ -14,7 +14,7 @@
   "email": "",
   "website": "http://shawsfashion.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/shaws.of.hillside/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,17 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "shaws.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://shawsfashion.co.uk/",
+  "newsFeedUrl": "https://shawsfashion.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Hello world!",
+      "url": "https://shawsfashion.co.uk/hello-world/",
+      "date": "2026-10-21"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

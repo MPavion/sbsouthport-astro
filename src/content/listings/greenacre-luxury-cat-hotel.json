@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "greenacre-luxury-cat-hotel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://greenacreluxurycathotel.co.uk/",
+  "newsFeedUrl": "https://greenacreluxurycathotel.co.uk/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

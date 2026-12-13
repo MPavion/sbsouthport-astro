@@ -1,6 +1,6 @@
 {
   "name": "Home First Community Shop",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12994067",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "home-first-community-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "cic",
+  "enrichedAt": "2026-12-13"
 }

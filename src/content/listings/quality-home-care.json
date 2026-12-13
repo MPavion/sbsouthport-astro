@@ -11,9 +11,9 @@
   "lat": "53.6345564",
   "lng": "-3.0150734",
   "phone": "+44 1704 834433",
-  "email": "",
+  "email": "info@pinewoodshomecare.co.uk",
   "website": "https://pinewoodshomecare.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "quality-home-care.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://pinewoodshomecare.co.uk/contact/",
+  "newsFeedUrl": "https://pinewoodshomecare.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

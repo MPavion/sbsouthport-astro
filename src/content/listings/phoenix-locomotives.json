@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05006545",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "phoenix-locomotives.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Keith Alexander Mcdonald",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Keith Alexander Mcdonald",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6396736",
   "lng": "-2.997291",
   "phone": "+44 1704 543522",
-  "email": "",
+  "email": "lucylockets@btconnect.com",
   "website": "http://www.lucylocketsnursery.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lucy-lockets.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03451 400845, 01519 344013, 01519 343555",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

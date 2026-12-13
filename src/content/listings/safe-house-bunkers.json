@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14426363",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "safe-house-bunkers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "David Paul Jackson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Paul Jackson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

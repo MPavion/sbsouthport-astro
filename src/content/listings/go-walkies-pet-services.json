@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10006506",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "go-walkies-pet-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Laura Jayne Baxter",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Laura Jayne Baxter, Michael William Edwards",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

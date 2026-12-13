@@ -11,13 +11,13 @@
   "lat": "53.6503454",
   "lng": "-2.9991071",
   "phone": "+44 300 365 4500",
-  "email": "",
+  "email": "hi@greenpastures.co.uk",
   "website": "http://www.greenpastures.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/greenpasturesuk",
+  "instagram": "https://www.instagram.com/greenpasturesuk/",
+  "twitter": "https://x.com/greenpastures_",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@greenpasturesuk",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "green-pastures.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.greenpastures.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

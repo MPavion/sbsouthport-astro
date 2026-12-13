@@ -11,12 +11,12 @@
   "lat": "53.6532088",
   "lng": "-2.9962363",
   "phone": "+44 1704 536003",
-  "email": "",
+  "email": "info@rodericksdentalpartners.co.uk",
   "website": "http://www.hyslopdental.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/rodericks-limited/",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 05:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hyslop-dental-and-implant-clinic.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://rodericksdentalpartners.co.uk/our-practices/hyslop-dental-and-implant-clinic/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

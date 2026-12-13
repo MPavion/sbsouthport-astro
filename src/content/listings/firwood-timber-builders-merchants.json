@@ -11,7 +11,7 @@
   "lat": "53.637165",
   "lng": "-2.9955718",
   "phone": "+44 1704 548111",
-  "email": "",
+  "email": "civils@firwoodtimber.com",
   "website": "http://www.firwoodtimber.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "firwood-timber-builders-merchants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://firwoodtimber.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 894969",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

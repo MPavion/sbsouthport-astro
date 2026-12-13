@@ -11,12 +11,12 @@
   "lat": "53.6410037",
   "lng": "-3.0087045",
   "phone": "+44 1704 543833",
-  "email": "",
+  "email": "info@alasu.co.uk",
   "website": "http://www.cornelius-cocoalasu.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Alasu-House-193113147369659",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/cornelius-coco-alasu-0409a042/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cornelius-cocoalasu.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.alasu.co.uk/about-cornelius-alasu/",
+  "newsFeedUrl": "https://www.alasu.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07764 744901",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

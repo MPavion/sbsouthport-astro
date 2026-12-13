@@ -11,7 +11,7 @@
   "lat": "53.6488965",
   "lng": "-2.9864129",
   "phone": "+44 7791 341550",
-  "email": "",
+  "email": "ross@hopgoodjoinery.com",
   "website": "http://www.hopgoodjoinery.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,28 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hopgood-joinery.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://hopgoodjoinery.com/feed/",
+  "latestNews": [
+    {
+      "title": "Spring Refresh: Why Your Garden Wood is Thirsty",
+      "url": "https://hopgoodjoinery.com/tips-and-tricks/spring-refresh-why-your-garden-wood-is-thirsty/",
+      "date": "2026-03-26"
+    },
+    {
+      "title": "Why Your Doors Stick in Winter",
+      "url": "https://hopgoodjoinery.com/tips-and-tricks/why-your-doors-stick-in-winter/",
+      "date": "2026-02-12"
+    },
+    {
+      "title": "Not All Wood is Created Equal",
+      "url": "https://hopgoodjoinery.com/tips-and-tricks/not-all-wood-is-created-equal/",
+      "date": "2026-02-12"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

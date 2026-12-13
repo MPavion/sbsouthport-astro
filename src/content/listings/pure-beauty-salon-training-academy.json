@@ -11,10 +11,10 @@
   "lat": "53.6475317",
   "lng": "-2.9723416",
   "phone": "+44 1704 620853",
-  "email": "",
+  "email": "purebeautysouthport@yahoo.com",
   "website": "http://www.purebeautysouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/purebeautysouthport",
+  "instagram": "https://instagram.com/purebeautysouthport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pure-beauty-salon-training-academy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.purebeautysouthport.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

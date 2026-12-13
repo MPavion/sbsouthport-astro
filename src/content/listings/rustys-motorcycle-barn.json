@@ -11,13 +11,13 @@
   "lat": "53.64404",
   "lng": "-3.0030247",
   "phone": "+44 1704 500029",
-  "email": "",
+  "email": "info@rustysmotorcyclebarn.com",
   "website": "https://rustysmotorcyclebarn.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Rustys-Motorcycle-Barn-103577228311145/",
+  "instagram": "https://www.instagram.com/rustysmotorcyclebarn/",
+  "twitter": "https://twitter.com/BarnRustys",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC-uL7UN6Qu6dvUQY1XlPlkQ",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rustys-motorcycle-barn.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.rustysmotorcyclebarn.com/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

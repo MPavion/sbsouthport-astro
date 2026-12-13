@@ -11,13 +11,13 @@
   "lat": "53.6541946",
   "lng": "-2.966291",
   "phone": "+44 1704 227041",
-  "email": "",
+  "email": "dataprotection@mydentist.co.uk",
   "website": "https://mydentist.co.uk",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ukmydentist",
+  "instagram": "https://www.instagram.com/mydentistuk/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://uk.linkedin.com/company/mydentistuk",
+  "youtube": "https://www.youtube.com/channel/UCRIefJ0d3bimrIsjWvL3DRg",
   "hours": {
     "Monday": "08:45 AM - 05:45 PM",
     "Tuesday": "08:45 AM - 05:45 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mydentist-roe-lane-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

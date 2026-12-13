@@ -1,6 +1,6 @@
 {
   "name": "Face Value Cosmetics",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04862649",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "face-value-cosmetics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6398911",
   "lng": "-2.9791792",
   "phone": "+44 7799 267176",
-  "email": "",
+  "email": "mbodyphysio@gmail.com",
   "website": "http://www.mbodyphysio.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mbody.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.mbodyphysio.co.uk/about",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

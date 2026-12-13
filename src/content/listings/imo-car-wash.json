@@ -13,10 +13,10 @@
   "phone": "+44 1704 549774",
   "email": "",
   "website": "https://imocarwash.com",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/IMOcarwash/",
+  "instagram": "https://www.instagram.com/official_imo_carwash/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/imo-car-wash-group-ltd-/jobs/",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 06:30 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "imo-car-wash.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.imocarwash.com/help-and-contact/",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

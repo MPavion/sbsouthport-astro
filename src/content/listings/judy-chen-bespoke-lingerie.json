@@ -11,10 +11,10 @@
   "lat": "53.6750796",
   "lng": "-2.9612391",
   "phone": "+44 7494 245283",
-  "email": "",
+  "email": "info@judychen.co.uk",
   "website": "http://www.judychen.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "http://www.facebook.com/judychenshop/",
+  "instagram": "http://instagram.com/judychen_lingerie/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "judy-chen-bespoke-lingerie.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

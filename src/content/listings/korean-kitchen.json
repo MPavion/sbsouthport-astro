@@ -13,7 +13,7 @@
   "phone": "+44 1704 808902",
   "email": "",
   "website": "https://facebook.com/koreankitchensouthport",
-  "facebook": "",
+  "facebook": "https://facebook.com/koreankitchensouthport",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,17 @@
     "Sunday": "12:00 PM - 09:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12631483",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "korean-kitchen.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Taeyeop Kim",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Taeyeop Kim, Lynne Jennifer Monks",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6430172",
   "lng": "-3.0194733",
   "phone": "+44 1704 490044",
-  "email": "",
+  "email": "bookings@penelopesbirkdale.com",
   "website": "http://www.penelopesbirkdale.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/penelopesbirkdale/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "penelopes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://penelopesbirkdale.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

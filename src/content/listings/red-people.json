@@ -1,6 +1,6 @@
 {
   "name": "Red People",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,9 +11,9 @@
   "lat": "53.5944559",
   "lng": "-3.0383004",
   "phone": "+44 7961 589017",
-  "email": "",
+  "email": "nigelsankey@redpeople.co.uk",
   "website": "https://redpeople.ueniweb.com/?utm_campaign=gmb",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/settings/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,16 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12899457",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "red-people.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

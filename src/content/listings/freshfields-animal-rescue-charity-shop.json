@@ -11,9 +11,9 @@
   "lat": "53.6405456",
   "lng": "-3.0024301",
   "phone": "+44 1704 535904",
-  "email": "",
+  "email": "admin@freshfields.org.uk",
   "website": "https://freshfields.org.uk/get-involved/visit-our-shops/",
-  "facebook": "",
+  "facebook": "https://facebook.com/285048157613",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,33 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "freshfields-animal-rescue-charity-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.freshfields.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "LUNA",
+      "url": "https://www.freshfields.org.uk/luna/",
+      "date": "2026-11-05"
+    },
+    {
+      "title": "PRECIOUS",
+      "url": "https://www.freshfields.org.uk/precious/",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "JOEY",
+      "url": "https://www.freshfields.org.uk/joey/",
+      "date": "2026-10-18"
+    }
+  ],
+  "contactName": "Richard Lee",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "mobile": "07724 353550",
+  "extraPhones": "01519 311604, 01286 880808, 01341 429585",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

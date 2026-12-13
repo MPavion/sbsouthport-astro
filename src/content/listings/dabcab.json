@@ -11,10 +11,10 @@
   "lat": "53.6436002",
   "lng": "-2.966243",
   "phone": "+44 1704 514554",
-  "email": "",
+  "email": "sales@dabcab.co.uk",
   "website": "https://dabcab.co.uk/contact-us",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/search/top/",
+  "instagram": "https://www.instagram.com/carole.brown_583/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dabcab.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.dabcab.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

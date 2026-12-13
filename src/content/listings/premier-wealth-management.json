@@ -11,12 +11,12 @@
   "lat": "53.6279067",
   "lng": "-2.98883",
   "phone": "+44 345 607 7300",
-  "email": "",
+  "email": "info.wp@titanwh.com",
   "website": "http://www.premierwealth.com/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/titanwealth.community/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/titan-wealth-holdings/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "premier-wealth-management.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.titanwh.com/en-GB/individual-investor/about",
+  "contactName": "Kelsall Steele Investment",
+  "contactRole": "principal",
+  "contactSource": "website",
+  "extraPhones": "08000 480150, 01423 534100",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

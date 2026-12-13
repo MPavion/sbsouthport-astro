@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04020161",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rigby-electrical.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Lisa Marie Jones",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Lisa Marie Jones, Darren John Middleton, Darren Charles Rigby",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10457781",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "compassion-acts.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Dympna Edwards",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Dympna Edwards, William Archie Harrison, Pamela Elizabeth James, Linden Robinson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

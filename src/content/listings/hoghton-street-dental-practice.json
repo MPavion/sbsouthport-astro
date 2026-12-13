@@ -11,10 +11,10 @@
   "lat": "53.648285",
   "lng": "-3.0011323",
   "phone": "+44 1704 532134",
-  "email": "",
+  "email": "reception@hsdp.co.uk",
   "website": "http://hsdp.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/hoghtonstreetdental/",
+  "instagram": "https://www.instagram.com/hoghtonstreetdental/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hoghton-street-dental-practice.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://hsdp.co.uk/contact/",
+  "newsFeedUrl": "https://hsdp.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,10 +13,10 @@
   "phone": "+44 1704 331210",
   "email": "",
   "website": "https://mha.org.uk/care-homes/residential-care/connell-court/?utm_source=business.google.com",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/MethodistHomes/",
+  "instagram": "https://www.instagram.com/mhacharity/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/methodist-homes-mha/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mha-connell-court-residential-care-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Amanda Weir",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

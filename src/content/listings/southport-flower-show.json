@@ -28,11 +28,18 @@
     "Sunday": "10:00 AM - 05:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "02103365",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-flower-show.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Stuart Anthony Barnes",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stuart Anthony Barnes, Peter Thomas Hampton, Wendy Louise Anita O'Neill, Alison Patricia Pope",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

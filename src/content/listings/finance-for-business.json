@@ -11,7 +11,7 @@
   "lat": "53.6501058",
   "lng": "-2.9985679",
   "phone": "+44 1704 533871",
-  "email": "",
+  "email": "office@ffbuk.com",
   "website": "http://www.ffbuk.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "finance-for-business.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://ffbuk.com/who-we-are/",
+  "newsFeedUrl": "https://ffbuk.com/feed/",
+  "latestNews": [],
+  "mobile": "07795 662245",
+  "extraPhones": "07773 028660, 07496 441215",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

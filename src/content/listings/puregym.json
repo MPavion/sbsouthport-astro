@@ -11,13 +11,13 @@
   "lat": "53.6358744",
   "lng": "-2.9687421",
   "phone": "+44 344 477 0005",
-  "email": "",
+  "email": "info.southport@puregym.com",
   "website": "https://puregym.com/gyms/southport/?utm_source=local",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/puregym/",
+  "instagram": "https://www.instagram.com/puregymofficial/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://uk.linkedin.com/company/pure-gym",
+  "youtube": "https://www.youtube.com/channel/UCBbB-PR9CsGcMnswP04TbhQ",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "puregym.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Paige Moran Assistant",
+  "contactRole": "manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "obit-funeral-video-streaming.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://obit.video/feed/",
+  "latestNews": [
+    {
+      "title": "Peter Scully",
+      "url": "https://obit.video/peter-scully/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Martin Thomas",
+      "url": "https://obit.video/martin-thomas/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Ifeanyi Uzokwe",
+      "url": "https://obit.video/ifeanyi-uzokwe/",
+      "date": "2026-12-01"
+    }
+  ],
+  "mobile": "07973 223394",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12877366",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rad-motors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Alexander Hasan Smith",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Alexander Hasan Smith",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

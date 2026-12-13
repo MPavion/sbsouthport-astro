@@ -28,11 +28,20 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14871516",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rb-clinical.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.randbclinical.com/blog-feed.xml",
+  "latestNews": [],
+  "contactName": "Sujoy Biswas",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Sujoy Biswas, Robert Caudwell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

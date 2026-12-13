@@ -28,11 +28,17 @@
     "Sunday": "11:00 AM - 03:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07810952",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-festival.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Norrie Jean Beswick-Calvert",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Norrie Jean Beswick-Calvert, Robert Edward Uffendell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

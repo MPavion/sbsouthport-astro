@@ -11,11 +11,11 @@
   "lat": "53.6757192",
   "lng": "-2.9321966",
   "phone": "+44 7779 802183",
-  "email": "",
+  "email": "jdpaving@yahoo.co.uk",
   "website": "http://www.jdpavingspecialist.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/jd_paving_specialist_southport",
+  "twitter": "https://x.com/johndoran113",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jd-paving-specialist.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.jdpavingspecialist.co.uk/index.html",
+  "extraPhones": "01704 220743",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

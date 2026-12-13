@@ -11,12 +11,12 @@
   "lat": "53.6461367",
   "lng": "-3.0082535",
   "phone": "+44 1704 533882",
-  "email": "",
+  "email": "info@retirementsecurity.co.uk",
   "website": "https://retirementsecurity.co.uk/forum-court/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/people/Retirement-Security-Limited/100063805232391/",
+  "instagram": "https://www.instagram.com/retirementsecurity/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/retirement-security/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,32 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "forum-court.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://retirementsecurity.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Retirement Security are pleased to offer subletting",
+      "url": "https://retirementsecurity.co.uk/2026/04/09/retirement-security-are-pleased-to-offer-subletting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=retirement-security-are-pleased-to-offer-subletting",
+      "date": "2026-04-09"
+    },
+    {
+      "title": "Adding the Fun to Fundraising",
+      "url": "https://retirementsecurity.co.uk/2026/01/23/adding-the-fun-to-fundraising/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=adding-the-fun-to-fundraising",
+      "date": "2026-01-23"
+    },
+    {
+      "title": "Oaktree Court's Dog Show",
+      "url": "https://retirementsecurity.co.uk/2026/01/23/oaktree-courts-dog-show/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=oaktree-courts-dog-show",
+      "date": "2026-01-23"
+    }
+  ],
+  "contactName": "Bob Bessell",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "extraPhones": "08003 899384, 01789 292952",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

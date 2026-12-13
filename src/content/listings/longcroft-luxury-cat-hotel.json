@@ -11,13 +11,13 @@
   "lat": "53.6217554",
   "lng": "-3.0105155",
   "phone": "+44 1704 621802",
-  "email": "",
+  "email": "kenley@longcroftcathotel.co.uk",
   "website": "http://www.longcroftcathotel.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/longcroftluxurycathotel",
+  "instagram": "https://www.instagram.com/longcroft_luxury_cat_hotel/",
+  "twitter": "https://twitter.com/thecathotel",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCFNbsmwFp9byFcj2GS8p6FQ",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,31 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "longcroft-luxury-cat-hotel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.longcroftcathotel.co.uk/about/",
+  "newsFeedUrl": "https://www.longcroftcathotel.co.uk/feed/rss/",
+  "latestNews": [
+    {
+      "title": "Maine Coons at Longcroft: Big Cats, Bigger Hearts",
+      "url": "https://www.longcroftcathotel.co.uk/maine-coons-at-longcroft-big-cats-bigger-hearts/",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Longcroft’s Annual Pumpkin Competition is BACK for 2026!",
+      "url": "https://www.longcroftcathotel.co.uk/longcrofts-annual-pumpkin-competition-is-back-for-2026/",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "New Hotel Receives a Warm Welcome in Scotland",
+      "url": "https://www.longcroftcathotel.co.uk/new-hotel-receives-a-warm-welcome-in-scotland/",
+      "date": "2026-09-16"
+    }
+  ],
+  "mobile": "07347 260496",
+  "extraPhones": "01707 832000, 020 3887 2443, 01420 617015",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

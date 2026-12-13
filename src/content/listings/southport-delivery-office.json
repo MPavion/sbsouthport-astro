@@ -13,10 +13,10 @@
   "phone": "+44 345 774 0740",
   "email": "",
   "website": "https://royalmail.com/services-near-you/delivery-office/southport-delivery-office-pr8-4zz",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/RoyalMail",
+  "instagram": "https://www.instagram.com/royalmailofficial/",
+  "twitter": "https://www.twitter.com/royalmail",
+  "linkedin": "https://www.linkedin.com/company/5263",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 02:00 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-delivery-office.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

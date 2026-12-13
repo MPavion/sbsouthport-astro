@@ -11,12 +11,12 @@
   "lat": "53.652359",
   "lng": "-2.9974441",
   "phone": "+44 1704 535216",
-  "email": "",
+  "email": "info@cookandtalbot.co.uk",
   "website": "https://cookandtalbotsolicitors.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Cookandtalbotsolicitors/",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/cook-and-talbot-solicitors/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cook-and-talbot-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.cookandtalbotsolicitors.co.uk/contact/",
+  "newsFeedUrl": "https://www.cookandtalbotsolicitors.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 546915",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

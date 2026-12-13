@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-badminton-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportbadmintonclub.co.uk/about-2/",
+  "newsFeedUrl": "https://southportbadmintonclub.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 546748",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

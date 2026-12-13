@@ -13,10 +13,10 @@
   "phone": "+44 1704 537676",
   "email": "",
   "website": "http://mawdsleys-solicitors-southport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Plesk",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/Plesk",
+  "linkedin": "https://www.linkedin.com/company/plesk",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mawdsleys-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

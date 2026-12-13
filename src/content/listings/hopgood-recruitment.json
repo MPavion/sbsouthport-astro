@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03833258",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hopgood-recruitment.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Bernard Michael Geraghty",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Bernard Michael Geraghty",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

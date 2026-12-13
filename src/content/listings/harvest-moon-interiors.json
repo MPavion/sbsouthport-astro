@@ -11,10 +11,10 @@
   "lat": "53.6451432",
   "lng": "-3.0092957",
   "phone": "+44 1704 548176",
-  "email": "",
+  "email": "hello@harvestmoon.co.uk",
   "website": "http://www.harvestmoon.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/harvestmooninteriors",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "harvest-moon-interiors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://harvestmoon.co.uk/contact-us/",
+  "mobile": "07836 565958",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

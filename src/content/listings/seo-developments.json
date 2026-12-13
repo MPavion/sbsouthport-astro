@@ -11,7 +11,7 @@
   "lat": "53.6302053",
   "lng": "-2.9739009",
   "phone": "+44 808 196 2821",
-  "email": "",
+  "email": "info@seodevelopments.co.uk",
   "website": "https://seodevelopments.co.uk/contact-us",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "seo-developments.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.seodevelopments.co.uk/contact-us/",
+  "extraPhones": "03301 343283",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

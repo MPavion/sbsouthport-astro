@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "p-c-communications.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://p-ccomms.com/contact-us/",
+  "newsFeedUrl": "https://p-ccomms.com/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

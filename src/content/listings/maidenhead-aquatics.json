@@ -13,11 +13,11 @@
   "phone": "+44 1704 569701",
   "email": "",
   "website": "http://www.fishkeeper.co.uk/storefinder/southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/1852903561658710/",
+  "instagram": "https://www.instagram.com/the_fishkeeper",
+  "twitter": "https://twitter.com/the_fishkeeper",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/MaidenheadAquatics",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "maidenhead-aquatics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.fishkeeper.co.uk/contact",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

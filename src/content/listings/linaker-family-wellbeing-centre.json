@@ -2,9 +2,10 @@
   "name": "Linaker Family Wellbeing Centre",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Free family support and advice from Sefton Council.",
   "categories": [
-    "community-centre"
+    "community-centre",
+    "mental-health-service"
   ],
   "address": "Linaker St, Southport PR8 5DQ",
   "postcode": "PR8 5DQ",
@@ -12,7 +13,7 @@
   "lng": "-3.0033421",
   "phone": "+44 151 288 6765",
   "email": "",
-  "website": "",
+  "website": "https://www.sefton.gov.uk/childrens-services/early-help/family-wellbeing-hubs",
   "facebook": "",
   "instagram": "",
   "twitter": "",
@@ -34,5 +35,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "linaker-family-wellbeing-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

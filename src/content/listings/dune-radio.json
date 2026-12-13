@@ -13,9 +13,9 @@
   "phone": "+44 1704 536283",
   "email": "",
   "website": "http://www.duneradio.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/duneradioofficial",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/duneradioDAB",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dune-radio.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.duneradio.co.uk/about/contact-us/",
+  "contactName": "Andy Hilbert",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

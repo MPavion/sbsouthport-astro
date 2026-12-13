@@ -1,6 +1,6 @@
 {
   "name": "Pebbles Bar and Grill",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "02:00 PM - 10:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14446822",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pebbles-bar-and-grill.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

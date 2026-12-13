@@ -11,9 +11,9 @@
   "lat": "53.658678",
   "lng": "-2.964262",
   "phone": "+44 7986 728844",
-  "email": "",
+  "email": "paula@paulacookcounselling.co.uk",
   "website": "http://www.paulacookcounselling.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/paulacookcounsellor/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "paula-cook-counselling.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://paulacookcounselling.co.uk/home?format=rss",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

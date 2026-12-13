@@ -11,7 +11,7 @@
   "lat": "53.6427981",
   "lng": "-3.0042043",
   "phone": "+44 1704 512372",
-  "email": "",
+  "email": "admin@dsmithaccounts.co.uk",
   "website": "http://dsmithaccounts.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,21 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08468997",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "d-smith-associates.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.dsmithaccounts.co.uk/contact/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Deborah Smith",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Deborah Smith",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

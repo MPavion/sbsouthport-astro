@@ -11,10 +11,10 @@
   "lat": "53.6344476",
   "lng": "-3.0142874",
   "phone": "",
-  "email": "",
+  "email": "rebelsouthport@gmail.com",
   "website": "http://www.rebelmartialarts.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/people/Rebel-Martial-Arts/100086137610851/",
+  "instagram": "https://www.instagram.com/rebel_martial_arts",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rebel-martial-arts.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://rebelmartialarts.co.uk/about/",
+  "newsFeedUrl": "https://rebelmartialarts.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,11 +13,11 @@
   "phone": "+44 330 010 1757",
   "email": "",
   "website": "https://ospreycharging.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/OspreyChargingNetwork",
+  "instagram": "https://www.instagram.com/ospreyevcharging/",
+  "twitter": "https://twitter.com/OspreyCharging",
+  "linkedin": "https://www.linkedin.com/company/ospreycharging",
+  "youtube": "https://www.youtube.com/channel/UCOrSWJbmaJP7qdFUfyOxm8w",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "osprey-charging-station.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ospreycharging.co.uk/contact-us",
+  "mobile": "07356 124940",
+  "extraPhones": "08000 588400",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

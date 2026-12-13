@@ -1,6 +1,6 @@
 {
   "name": "Istanbul Barber Shop",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "10:00 AM - 05:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10217794",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "istanbul-barber-shop-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

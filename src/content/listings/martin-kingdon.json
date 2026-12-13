@@ -11,7 +11,7 @@
   "lat": "53.6446236",
   "lng": "-2.9638151",
   "phone": "+44 800 037 0740",
-  "email": "",
+  "email": "info@martinkingdon.co.uk",
   "website": "http://martinkingdon.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "martin-kingdon.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://martinkingdon.co.uk/contact-us.html",
+  "mobile": "07775 598428",
+  "extraPhones": "01704 550468",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

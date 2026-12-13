@@ -11,7 +11,7 @@
   "lat": "53.64117",
   "lng": "-2.9675937",
   "phone": "+44 1704 532936",
-  "email": "",
+  "email": "info@shaneprescott.org.uk",
   "website": "http://www.shaneprescott.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "prescott-building-contractors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

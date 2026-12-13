@@ -11,10 +11,10 @@
   "lat": "53.6491779",
   "lng": "-2.9991394",
   "phone": "+44 7772 438346",
-  "email": "",
+  "email": "rachel@serenesprings.co.uk",
   "website": "https://serenesprings.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/serenespringscounselling",
+  "instagram": "https://www.instagram.com/serene_springs_counselling/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "serene-springs-counselling.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://serenesprings.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

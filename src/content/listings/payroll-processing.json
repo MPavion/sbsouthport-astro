@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03843176",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "payroll-processing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Andrew Robert Chong",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew Robert Chong",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

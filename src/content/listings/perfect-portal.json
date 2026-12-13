@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "perfect-portal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.perfectportal.co.uk/",
+  "newsFeedUrl": "https://www.perfectportal.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "A better way to manage referrals: Introducing the new Referrer Portal.",
+      "url": "https://www.perfectportal.co.uk/blog/a-better-way-to-manage-referrals-introducing-the-new-referrer-portal/",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Referral relationships are valuable. Is the way you manage them keeping pace?",
+      "url": "https://www.perfectportal.co.uk/blog/referral-relationships-are-valuable-is-the-way-you-manage-them-keeping-pace/",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "The Perfect Portal Perspective: Home Buying &#038; Selling Reform Series &#124; Part 3: Professionalising Property Agents",
+      "url": "https://www.perfectportal.co.uk/blog/the-perfect-portal-perspective-home-buying-selling-reform-series-part-3-professionalising-property-agents/",
+      "date": "2026-11-17"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

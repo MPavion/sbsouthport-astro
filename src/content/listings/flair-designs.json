@@ -11,10 +11,10 @@
   "lat": "53.6333137",
   "lng": "-3.01101",
   "phone": "+44 7801 274981",
-  "email": "",
+  "email": "info@flairdesigns.co.uk",
   "website": "https://flairdesigns.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/169182809760612",
+  "instagram": "https://www.instagram.com/flairwrap/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "flair-designs.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://flairdesigns.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

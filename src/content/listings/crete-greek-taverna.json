@@ -28,11 +28,18 @@
     "Sunday": "05:00 PM - 10:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "17264283",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "crete-greek-taverna.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Catalin Pascal",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Catalin Pascal, Mihaela Pascal",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,11 +13,11 @@
   "phone": "+44 1704 526318",
   "email": "",
   "website": "https://roycastle.org/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/roycastlelungcancer",
+  "instagram": "https://www.instagram.com/roycastlelungcancer/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/the-roy-castle-lung-cancer-foundation/",
+  "youtube": "https://www.youtube.com/@RoycastleLungcancer/",
   "hours": {
     "Monday": "10:00 AM - 05:00 PM",
     "Tuesday": "10:00 AM - 05:00 PM",
@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "roy-castle-lung-cancer-foundation-southport-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://roycastle.org/feed/",
+  "latestNews": [
+    {
+      "title": "A smoke-free generation must not leave today's smokers behind.",
+      "url": "https://roycastle.org/a-smoke-free-generation-must-not-leave-todays-smokers-behind/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "More than one in three UK adults say they have less sympathy for people with lung cancer.",
+      "url": "https://roycastle.org/more-than-one-in-three-uk-adults-say-they-have-less-sympathy-for-people-with-lung-cancer/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "New report calls for national action to improve diagnosis and care for people living with breathlessness",
+      "url": "https://roycastle.org/adult-breathlessness-pathway/",
+      "date": "2026-11-09"
+    }
+  ],
+  "extraPhones": "03333 237200, 08003 587200",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

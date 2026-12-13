@@ -1,98 +1,158 @@
 ---
-// Mental health signposting: urgent help first, then local services, then directory listings.
-// The words and services come from src/data/mental-health.json (admin: Pages → Mental health support page).
+// Mental health signposting: urgent help first, then one list of every local service (our own
+// verified list plus directory listings in mental health categories), filterable by what you need.
+// Words and services: src/data/mental-health.json (admin: Pages → Mental health support page).
 import Base from '../../layouts/Base.astro';
-import ListingCard from '../../components/ListingCard.astro';
-import { liveListings, categoriesWithCounts, categoryMap, telHref } from '../../lib/data';
+import { liveListings, categoryMap, telHref, displayAddress } from '../../lib/data';
 import page from '../../data/mental-health.json';
+import { town } from '../../lib/site';
 
-type Service = { name: string; phone?: string; email?: string; logo?: string; text?: string; url?: string; address?: string; hours?: string; note?: string };
+type Service = {
+  name: string; keywords?: string[]; who?: string; access?: string; cost?: string;
+  phone?: string; text?: string; email?: string; url?: string; address?: string; hours?: string; note?: string; logo?: string;
+  listing?: string; // the service's listing slug, so the owner can claim and update it
+};
 const urgent = (page.urgent ?? []) as Service[];
-const local = (page.local ?? []) as Service[];
-const show = new Set(page.showCategories ?? []);
-const listings = (await liveListings()).filter((l) => l.data.categories.some((c) => c && show.has(c)));
+const ours = (page.local ?? []) as Service[];
+const linked = new Set(ours.map((s) => s.listing).filter(Boolean));
+
+// Directory listings join the same list, tagged by their category.
+const catKw = new Map((page.categoryKeywords ?? []).map((c) => [c.category, c.keywords]));
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
-const counts = new Map((await categoriesWithCounts()).map((c) => [c.id, c]));
-const links = (page.linkCategories ?? []).map((id) => counts.get(id)).filter(Boolean) as { id: string; name: string; count: number }[];
+const ourNames = new Set(ours.map((s) => s.name.toLowerCase()));
+const fromDirectory: Service[] = (await liveListings())
+  .filter((l) => l.data.categories.some((c) => c && catKw.has(c)) && !linked.has(l.id) && !ourNames.has(l.data.name.toLowerCase()))
+  .map((l) => {
+    const cats = l.data.categories.filter((c): c is string => !!c && catKw.has(c));
+    const kws = [...new Set(cats.flatMap((c) => catKw.get(c) ?? []))];
+    const counselling = cats.some((c) => !c.startsWith('mental-health'));
+    return {
+      name: l.data.name, keywords: kws, note: cats.map((c) => catNames.get(c) ?? c).join(', '),
+      cost: counselling ? 'Private: ask about fees' : '', phone: l.data.phone ?? '', email: '',
+      url: l.data.website ?? '', address: displayAddress(l.data) ?? '', listing: l.id,
+    };
+  });
+// Our checked services first, then directory entries A to Z.
+const services = [...ours, ...fromDirectory.sort((a, b) => a.name.localeCompare(b.name))];
+
+const used = new Set(services.flatMap((s) => s.keywords ?? []));
+const keywordList = (page.keywordList ?? []).filter((k) => used.has(k));
+const count = (k: string) => services.filter((s) => s.keywords?.includes(k)).length;
 const checked = page.lastChecked ? new Date(page.lastChecked).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+// The organisation's own logo if we have one; otherwise the icon its own website publishes.
+const logoFor = (s: Service) => s.logo || (s.url && hostOf(s.url) && !/nhs\.uk$|gov\.uk$|charitycommission/.test(hostOf(s.url)) ? `https://icons.duckduckgo.com/ip3/${hostOf(s.url)}.ico` : '');
+const initials = (n: string) => n.replace(/\(.*?\)/g, '').split(/\s+/).filter((w) => /^[A-Z0-9]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
+const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 ---
 <Base title={page.title} description={page.intro}>
   <div class="wrap mh">
     <h1>{page.title}</h1>
     {page.intro && <p class="lead">{page.intro}</p>}
+    <p class="mh-ask" id="need-h">What do you need help with?</p>
+      <div class="mh-filters" role="group" aria-labelledby="need-h">
+        <button type="button" class="chip" aria-pressed="true" data-kw="">All ({services.length})</button>
+        {keywordList.map((k) => <button type="button" class="chip" aria-pressed="false" data-kw={slug(k)}>{k} ({count(k)})</button>)}
+      </div>
 
     <section class="mh-urgent" aria-labelledby="urgent-h">
       <h2 id="urgent-h">Need help now?</h2>
-      <ul class="mh-list">
+      <ul class="mh-urgent-list">
         {urgent.map((s) => (
-          <li class="mh-item">
-            {s.logo && <img class="mh-logo" src={s.logo} alt="" loading="lazy" />}
-            <h3>{s.name}</h3>
-            {s.note && <p>{s.note}</p>}
-            <p class="mh-contact">
-              {s.phone && <a class="mh-call" href={telHref(s.phone)}>Call {s.phone}</a>}
-              {s.text && <span class="mh-text">{s.text}</span>}
-              {s.hours && <span class="mh-hours">{s.hours}</span>}
-            </p>
-            {s.email && <p class="mh-meta"><a href={`mailto:${s.email}`}>{s.email}</a></p>}
-            {s.address && <p class="mh-meta">{s.address}</p>}
-            {s.url && <p class="mh-meta"><a href={s.url} rel="noopener">{hostOf(s.url)}</a></p>}
+          <li>
+            <strong>{s.name}</strong>
+            {s.phone && <a class="mh-call" href={telHref(s.phone)}>Call {s.phone}</a>}
+            {s.text && <span class="mh-text">{s.text}</span>}
+            <span class="mh-meta">{[s.hours, s.address].filter(Boolean).join(' · ')}</span>
+            {s.note && <span class="mh-note">{s.note}</span>}
           </li>
         ))}
       </ul>
     </section>
 
-    {local.length > 0 && (
-    <section aria-labelledby="local-h">
-      <h2 id="local-h">Local support</h2>
+    <section aria-labelledby="all-h">
+      <h2 id="all-h">Support in {town}</h2>
+      <p class="mh-shown" aria-live="polite"></p>
       <ul class="mh-list">
-        {local.map((s) => (
-          <li class="mh-item">
-            {s.logo && <img class="mh-logo" src={s.logo} alt="" loading="lazy" />}
-            <h3>{s.name}</h3>
+        {services.map((s) => {
+          const logo = logoFor(s);
+          return (
+          <li class="mh-item" data-kws={(s.keywords ?? []).map(slug).join(' ')}>
+            <div class="mh-head">
+              <span class="mh-logo" data-initials={initials(s.name)}>
+                {logo && <img src={logo} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
+              </span>
+              <h3>{s.listing ? <a href={`/listing/${s.listing}/`}>{s.name}</a> : s.name}</h3>
+            </div>
             {s.note && <p>{s.note}</p>}
+            <dl class="mh-facts">
+              {s.who && <><dt>For</dt><dd>{s.who}</dd></>}
+              {s.access && <><dt>How</dt><dd>{s.access}</dd></>}
+              {s.cost && <><dt>Cost</dt><dd>{s.cost}</dd></>}
+              {s.hours && <><dt>Open</dt><dd>{s.hours}</dd></>}
+              {s.address && <><dt>Where</dt><dd>{s.address}</dd></>}
+            </dl>
             <p class="mh-contact">
               {s.phone && <a href={telHref(s.phone)}>{s.phone}</a>}
               {s.text && <span class="mh-text">{s.text}</span>}
-              {s.hours && <span class="mh-hours">{s.hours}</span>}
+              {s.email && <a href={`mailto:${s.email}`}>{s.email}</a>}
+              {s.url && <a href={s.url} rel="noopener">{hostOf(s.url) || 'Website'}</a>}
             </p>
-            {s.email && <p class="mh-meta"><a href={`mailto:${s.email}`}>{s.email}</a></p>}
-            {s.address && <p class="mh-meta">{s.address}</p>}
-            {s.url && <p class="mh-meta"><a href={s.url} rel="noopener">{hostOf(s.url)}</a></p>}
+            {(s.keywords?.length ?? 0) > 0 && <p class="mh-tags">{s.keywords!.join(' · ')}</p>}
+            {s.listing && <p class="mh-claim"><a href={`/claim/${s.listing}/`}>Run this service? Update its details</a></p>}
           </li>
-        ))}
+          );
+        })}
       </ul>
     </section>
-    )}
 
-    {(listings.length > 0 || links.length > 0) && (
-    <section aria-labelledby="dir-h">
-      <h2 id="dir-h">In our directory</h2>
-      {listings.length > 0 && <div class="grid">{listings.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>}
-      {links.length > 0 && (
-        <p class="mh-cats">Counselling and therapy: {links.map((c, i) => <>{i > 0 && ' · '}<a href={`/listing-category/${c.id}/`}>{c.name} ({c.count})</a></>)}</p>
-      )}
-      <p class="mh-meta">Directory listings are businesses, not NHS services. We don't check their qualifications; look for membership of a professional body such as the BACP or UKCP.</p>
-    </section>
-    )}
-
-    {(page.footnote || checked) && <p class="mh-foot">{page.footnote} <a href="/contact/">Contact us</a>. {checked && <>Last checked {checked}.</>}</p>}
+    {(page.footnote || checked) && <p class="mh-foot">{page.footnote} <a href="/contact/">Contact us</a>. Logos belong to each organisation. Directory listings are businesses, not NHS services; for private counselling, look for membership of a professional body such as the BACP or UKCP. {checked && <>Last checked {checked}.</>}</p>}
   </div>
 </Base>
+<script>
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.mh-filters .chip')];
+  const items = [...document.querySelectorAll<HTMLElement>('.mh-item')];
+  const shown = document.querySelector('.mh-shown')!;
+  function apply(kw: string) {
+    let n = 0;
+    for (const it of items) { const on = !kw || (it.dataset.kws ?? '').split(' ').includes(kw); it.hidden = !on; if (on) n++; }
+    chips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.kw ?? '') === kw)));
+    shown.textContent = kw ? `Showing ${n} of ${items.length}` : '';
+    const u = new URL(location.href); kw ? u.searchParams.set('need', kw) : u.searchParams.delete('need'); history.replaceState(null, '', u);
+  }
+  chips.forEach((c) => c.addEventListener('click', () => { apply(c.dataset.kw ?? ''); if (c.dataset.kw) document.getElementById('all-h')?.scrollIntoView({ behavior: 'smooth' }); }));
+  const start = new URL(location.href).searchParams.get('need');
+  if (start && chips.some((c) => c.dataset.kw === start)) apply(start);
+</script>
 <style>
   .mh { padding-bottom: 48px; }
   .mh .lead { font-size: 1.1rem; max-width: 720px; }
+  .mh-urgent { background: #fdf3e7; border-left: 4px solid var(--amber); border-radius: 10px; padding: 4px 16px 16px; margin: 24px 0 8px; }
+  .mh-urgent-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .mh-urgent-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; background: #fff; border-radius: 8px; padding: 10px 12px; }
+  .mh-urgent-list strong { flex-basis: 100%; }
+  .mh-note { flex-basis: 100%; font-size: 0.92rem; color: #444; }
+  .mh-call { display: inline-block; background: var(--teal); color: #fff; padding: 5px 12px; border-radius: 6px; font-weight: 700; text-decoration: none; }
+  .mh-text { font-weight: 700; }
+  .mh-meta, .mh-tags { color: #555; font-size: 0.9rem; }
+  .mh-ask { font-weight: 700; margin: 16px 0 0; }
+  .mh-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+  .chip { font: inherit; font-size: 0.92rem; padding: 6px 12px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line, #d9d2c3); background: #fff; color: var(--ink); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .mh-shown { min-height: 1.2em; margin: 4px 0 8px; color: #555; font-size: 0.9rem; }
   .mh-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
   .mh-item { background: #fff; border: 1px solid #e3dccd; border-radius: 10px; padding: 14px 16px; }
-  .mh-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
-  .mh-item p { margin: 4px 0; }
-  .mh-urgent { background: #fdf3e7; border-left: 4px solid var(--amber); border-radius: 10px; padding: 4px 16px 18px; margin: 24px 0 8px; }
-  .mh-contact { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
-  .mh-call { display: inline-block; background: var(--teal); color: #fff; padding: 6px 12px; border-radius: 6px; font-weight: 700; text-decoration: none; }
-  .mh-text { font-weight: 700; }
-  .mh-hours, .mh-meta { color: #555; font-size: 0.92rem; }
-  .mh-logo { float: right; max-width: 72px; max-height: 48px; margin: 0 0 6px 10px; object-fit: contain; }
-  .mh-cats { margin-top: 16px; }
-  .mh-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 720px; }
+  .mh-item[hidden] { display: none; }
+  .mh-item p { margin: 6px 0; }
+  .mh-head { display: flex; align-items: center; gap: 12px; }
+  .mh-head h3 { margin: 0; font-size: 1.05rem; }
+  .mh-logo { position: relative; flex: none; width: 48px; height: 48px; border-radius: 8px; background: var(--teal-light); display: grid; place-items: center; overflow: hidden; }
+  .mh-logo::before { content: attr(data-initials); font-weight: 800; color: var(--teal-dark); }
+  .mh-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 4px; }
+  .mh-facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 8px 0; font-size: 0.92rem; }
+  .mh-facts dt { font-weight: 700; color: #555; }
+  .mh-facts dd { margin: 0; }
+  .mh-contact { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .mh-claim { font-size: 0.85rem; margin-top: 8px !important; }
+  .mh-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 760px; }
 </style>

@@ -11,7 +11,7 @@
   "lat": "53.648289",
   "lng": "-3.0117903",
   "phone": "+44 1704 538001",
-  "email": "",
+  "email": "spmodrailvillage@aol.com",
   "website": "http://www.southportmodelrailwayvillage.co.uk/?utm_source=google",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-model-railway-village.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6428638",
   "lng": "-2.9849578",
   "phone": "+44 7903 117772",
-  "email": "",
+  "email": "info@ebhypnobirthing.co.uk",
   "website": "http://empoweredbumps.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/EmpoweredBumpsHypnobirthing/",
+  "instagram": "https://instagram.com/empoweredbumps",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "empowered-bumps.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://empoweredbumps.co.uk/",
+  "newsFeedUrl": "https://empoweredbumps.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

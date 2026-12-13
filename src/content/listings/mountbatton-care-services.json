@@ -11,13 +11,13 @@
   "lat": "53.6476171",
   "lng": "-3.0022661",
   "phone": "+44 1704 231231",
-  "email": "",
+  "email": "info@mountbattoncare.com",
   "website": "https://mountbattoncare.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/people/Mountbatton-Care-Services/61564608924242/",
+  "instagram": "https://www.instagram.com/mountbatton.care.services/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "http://linkedin.com/in/martin-james-croston-a4380b53",
+  "youtube": "https://www.youtube.com/channel/UCLHAALJpxqhMVXRDU4VA5LQ",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,33 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mountbatton-care-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://mountbattoncare.com/about-us/",
+  "newsFeedUrl": "https://mountbattoncare.com/feed/",
+  "latestNews": [
+    {
+      "title": "When is Home Care Better Than a Care Home? 5 Signs",
+      "url": "https://mountbattoncare.com/blog/when-is-home-care-better-than-a-care-home-5-signs/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "How Quickly Can Home Care Be Arranged?",
+      "url": "https://mountbattoncare.com/blog/how-quickly-can-home-care-be-arranged/",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "How to Get End-of-Life Care at Home: A Step-by-Step Guide",
+      "url": "https://mountbattoncare.com/blog/how-to-get-end-of-life-care-at-home-a-step-by-step-guide/",
+      "date": "2026-12-01"
+    }
+  ],
+  "contactName": "At Mountbatton Care",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "01519 205797",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

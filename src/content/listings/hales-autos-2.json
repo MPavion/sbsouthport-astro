@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15332457",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hales-autos-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Michael Hale",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Michael Hale, Jake Hilton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

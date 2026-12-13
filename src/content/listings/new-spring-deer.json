@@ -1,6 +1,6 @@
 {
   "name": "New Spring Deer",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.6448612",
   "lng": "-3.0021508",
   "phone": "",
-  "email": "",
+  "email": "admin@meals4u.net",
   "website": "https://newspringdeer.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,18 @@
     "Sunday": "04:30 AM - 11:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10188934",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "new-spring-deer.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.newspringdeer.co.uk/contact",
+  "extraPhones": "01704 546279",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

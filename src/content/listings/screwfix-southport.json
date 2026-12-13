@@ -11,13 +11,13 @@
   "lat": "53.6405224",
   "lng": "-2.9683204",
   "phone": "+44 333 011 2112",
-  "email": "",
+  "email": "online@screwfix.com",
   "website": "https://screwfix.com/stores/FA6/Southport?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Screwfix/",
+  "instagram": "https://www.instagram.com/screwfix_uk/",
+  "twitter": "https://twitter.com/screwfix/",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/screwfix/",
   "hours": {
     "Monday": "07:00 AM - 08:00 PM",
     "Tuesday": "07:00 AM - 08:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "screwfix-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.screwfix.com/help/helphome",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

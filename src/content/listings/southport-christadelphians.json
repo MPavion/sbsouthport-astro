@@ -13,11 +13,11 @@
   "phone": "+44 1704 778078",
   "email": "",
   "website": "http://www.bibleguideforlife.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/southportchristadelphians",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCjZkccqiAGkdZ6GS5Bw4brw",
   "hours": {
     "Monday": "24 hours open",
     "Tuesday": "24 hours open",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-christadelphians.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.bibleguideforlife.co.uk/request.html",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

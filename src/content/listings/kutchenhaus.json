@@ -11,12 +11,12 @@
   "lat": "53.6494092",
   "lng": "-3.0000548",
   "phone": "+44 1704 332211",
-  "email": "",
+  "email": "email@address.co.uk",
   "website": "http://www.kutchenhaus.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/KutchenhausKitchens",
+  "instagram": "https://www.instagram.com/kutchenhauskitchens/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/kutchenhaus-kitchens",
   "youtube": "",
   "hours": {
     "Monday": "10:00 AM - 06:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kutchenhaus.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01615 322131",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

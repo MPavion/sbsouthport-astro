@@ -11,9 +11,9 @@
   "lat": "53.6502064",
   "lng": "-2.9966584",
   "phone": "+44 1704 538560",
-  "email": "",
+  "email": "safeguardinghtsouthport@gmail.com",
   "website": "https://holytrinitysouthport.org.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,31 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "holy-trinity-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://holytrinitysouthport.org.uk/contact-us/",
+  "newsFeedUrl": "https://holytrinitysouthport.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Christmas 2026 at Holy Trinity",
+      "url": "https://holytrinitysouthport.org.uk/event/christmas-2026-at-holy-trinity/",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "Heritage Day",
+      "url": "https://holytrinitysouthport.org.uk/archived/heritage-day/",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "Autumn Term Music Sheet",
+      "url": "https://holytrinitysouthport.org.uk/music-sheets/autumn-term-music-list/",
+      "date": "2026-08-04"
+    }
+  ],
+  "mobile": "07519 372613",
+  "extraPhones": "01704 533333",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

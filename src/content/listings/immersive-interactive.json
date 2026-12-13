@@ -11,7 +11,7 @@
   "lat": "53.6452192",
   "lng": "-3.0066949",
   "phone": "+44 1704 548396",
-  "email": "",
+  "email": "info@immersive.co.uk",
   "website": "http://immersive.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,22 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "immersive-interactive.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://immersive.co.uk/contact/",
+  "newsFeedUrl": "https://immersive.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Version 2.60.0",
+      "url": "https://immersive.co.uk/version-2-60-0/",
+      "date": "2026-02-26"
+    }
+  ],
+  "contactName": "Professor Jo Davies",
+  "contactRole": "director",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

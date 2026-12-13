@@ -11,10 +11,10 @@
   "lat": "53.6476794",
   "lng": "-3.0174502",
   "phone": "",
-  "email": "",
+  "email": "hello@adventurecoastsouthport.co.uk",
   "website": "http://www.southportpleasureland.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Adventurecoastsouthport/",
+  "instagram": "https://www.instagram.com/adventurecoastsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-pleasureland.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Norman Wallis",
+  "contactRole": "proprietor",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

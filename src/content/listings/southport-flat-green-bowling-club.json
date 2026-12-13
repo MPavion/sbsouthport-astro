@@ -13,7 +13,7 @@
   "phone": "+44 1704 501388",
   "email": "",
   "website": "http://www.southportbowlingclub.com/",
-  "facebook": "",
+  "facebook": "https://facebook.com/facebook.com/Southport-Bowling-Club-Flat-Green-468223899983059",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-flat-green-bowling-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.southportbowlingclub.com/community/southport-bowling-club-13534/contact/",
+  "mobile": "07734 722487",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

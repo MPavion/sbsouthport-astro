@@ -11,12 +11,12 @@
   "lat": "53.6479921",
   "lng": "-3.0036249",
   "phone": "+44 1704 536313",
-  "email": "",
+  "email": "reportscam@skipton.co.uk",
   "website": "https://skipton.co.uk/branchfinder/Southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/skiptonbs",
+  "instagram": "https://www.instagram.com/skiptonbuildingsociety/",
+  "twitter": "https://x.com/skiptonbs",
+  "linkedin": "https://www.linkedin.com/company/skipton-building-society",
   "youtube": "",
   "hours": {
     "Monday": "09:30 AM - 04:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "skipton-building-society.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03456 080783, 03458 500469, 03001 232040",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,11 +13,11 @@
   "phone": "+44 1704 532613",
   "email": "",
   "website": "https://holyfamilysouthport.org.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/holyfamilysouthport/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/HolyFamilyRCSou",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC9yozOcvzagqTa1nOnzHKlA",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "holy-family-r-c-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://holyfamilysouthport.org.uk/index.php?format=feed&type=rss",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

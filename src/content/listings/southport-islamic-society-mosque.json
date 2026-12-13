@@ -11,13 +11,13 @@
   "lat": "53.6453426",
   "lng": "-2.9876734",
   "phone": "+44 1704 539859",
-  "email": "",
+  "email": "soyfulalam1981@hotmail.co.uk",
   "website": "http://www.southportmosque.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Southportmosque",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "http://www.youtube.com/user/SouthportMosque",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-islamic-society-mosque.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.southportmosque.com/",
+  "mobile": "07840 149342",
+  "extraPhones": "07947 273131",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

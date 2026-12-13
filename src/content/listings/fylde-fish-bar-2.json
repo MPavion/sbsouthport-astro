@@ -11,11 +11,11 @@
   "lat": "53.67186",
   "lng": "-2.9640542",
   "phone": "+44 1704 507506",
-  "email": "",
+  "email": "info@fyldefishandchips.co.uk",
   "website": "http://www.fyldefishandchips.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Fylde-fish-bar-293175650693",
+  "instagram": "https://www.instagram.com/fyldefishbar",
+  "twitter": "https://twitter.com/fyldefishbar",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fylde-fish-bar-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 565659",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,9 +11,9 @@
   "lat": "53.6437201",
   "lng": "-2.97807",
   "phone": "+44 1704 535760",
-  "email": "",
+  "email": "gears@me.com",
   "website": "http://www.gears.tv/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/apfgears/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gears.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://apfgears.com/get-in-touch/",
+  "newsFeedUrl": "https://apfgears.com/feed/",
+  "latestNews": [],
+  "mobile": "07850 797026",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

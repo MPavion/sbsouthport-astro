@@ -2,22 +2,23 @@
   "name": "Southport Crisis Café",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "A calm place to go instead of A&E when you are in distress. Adults 18 and over.",
   "categories": [
-    "charity"
+    "charity",
+    "mental-health-service"
   ],
   "address": "The Alchemy Building, 3 Mornington Rd, Southport PR9 0TS",
   "postcode": "PR9 0TS",
   "lat": "53.6475678",
   "lng": "-2.9972095",
   "phone": "+44 300 323 0197",
-  "email": "",
+  "email": "crisiscafe@seftoncvs.org.uk",
   "website": "https://seftoncvs.org.uk/project/southport-crisis-cafe/",
-  "facebook": "",
+  "facebook": "https://facebook.com/seftoncvs",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://twitter.com/seftoncvs",
+  "linkedin": "https://www.linkedin.com/company/sefton-cvs",
+  "youtube": "https://www.youtube.com/user/SeftonCVS",
   "hours": {
     "Monday": "24 hours open",
     "Tuesday": "24 hours open",
@@ -34,5 +35,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-crisis-cafe.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://seftoncvs.org.uk/about/",
+  "newsFeedUrl": "https://seftoncvs.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "White Ribbon Day 2026 &#038; 16 Days of Activism against Gender-Based Violence",
+      "url": "https://seftoncvs.org.uk/white-ribbon-day-2026-16-days-of-activism-against-gender-based-violence/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=white-ribbon-day-2026-16-days-of-activism-against-gender-based-violence",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Carbon Monoxide Awareness Week 2026",
+      "url": "https://seftoncvs.org.uk/carbon-monoxide-awareness-week-2026/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=carbon-monoxide-awareness-week-2026",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "Your Voice, Your Strategy with the LCR Race Equality Hub",
+      "url": "https://seftoncvs.org.uk/your-voice-your-strategy-with-the-lcr-race-equality-hub/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=your-voice-your-strategy-with-the-lcr-race-equality-hub",
+      "date": "2026-11-18"
+    }
+  ],
+  "extraPhones": "01704 517810",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

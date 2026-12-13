@@ -11,12 +11,12 @@
   "lat": "53.6478884",
   "lng": "-3.0020728",
   "phone": "+44 1704 829888",
-  "email": "",
+  "email": "enquiries@keymortgageadvice.co.uk",
   "website": "https://keymortgageadvice.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/keymortgageadvice/",
+  "instagram": "https://www.instagram.com/keymortgageadvice",
+  "twitter": "https://twitter.com/keymortgageadvi",
+  "linkedin": "https://www.linkedin.com/company/key-mortgage-advice/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "key-mortgage-advice.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://keymortgageadvice.co.uk/why-key-mortgage-advice/",
+  "newsFeedUrl": "https://keymortgageadvice.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "How Much Does Remortgaging Cost?",
+      "url": "https://keymortgageadvice.co.uk/remortgage-costs/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "What Is A Green Mortgage?",
+      "url": "https://keymortgageadvice.co.uk/green-mortgage/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "My Fixed Rate Mortgage Is Ending: What Should I Do?",
+      "url": "https://keymortgageadvice.co.uk/fixed-rate-mortgage-ending/",
+      "date": "2026-11-03"
+    }
+  ],
+  "extraPhones": "01772 620000, 01995 676211",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

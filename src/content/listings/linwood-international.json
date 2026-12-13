@@ -11,7 +11,7 @@
   "lat": "53.6231608",
   "lng": "-2.9512189",
   "phone": "+44 1704 880680",
-  "email": "",
+  "email": "adrian@linwoodinternational.com",
   "website": "http://linwoodinternational.com/",
   "facebook": "",
   "instagram": "",
@@ -28,9 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04053767",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://linwoodinternational.com/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Adrian Smith",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Adrian Smith, Tracey Smith",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

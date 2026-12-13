@@ -11,10 +11,10 @@
   "lat": "53.6498436",
   "lng": "-3.0013211",
   "phone": "+44 1704 635928",
-  "email": "",
+  "email": "help.gb@booksy.com",
   "website": "https://booksy.com/en-gb/119934_lauren-victoria-skin-aesthetics-and-white-lotus-acupuncture-holistic-health_aesthetic-medicine_749680_southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/booksypolska/",
+  "instagram": "https://www.instagram.com/louveaesthetics/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lauren-victoria-skin-aesthetics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

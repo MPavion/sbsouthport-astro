@@ -11,13 +11,13 @@
   "lat": "53.6481305",
   "lng": "-3.0029423",
   "phone": "+44 345 266 0755",
-  "email": "",
+  "email": "income.protection@landg.com",
   "website": "https://nationwide.co.uk/branches/southport/25/27-london-street?cmpid=listing_GMB",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/NationwideBuildingSociety",
+  "instagram": "https://www.instagram.com/nationwidebuildingsociety/",
+  "twitter": "https://twitter.com/AskNationwide",
+  "linkedin": "https://www.linkedin.com/company/nationwide-building-society/",
+  "youtube": "https://www.youtube.com/user/nationwidebsocietyuk",
   "hours": {
     "Monday": "09:00 AM - 04:30 PM",
     "Tuesday": "09:00 AM - 04:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "nationwide-building-society.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03452 661330, 08000 556622, 01793 656789",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

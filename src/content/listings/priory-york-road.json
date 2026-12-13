@@ -11,10 +11,10 @@
   "lat": "53.6339254",
   "lng": "-3.0169122",
   "phone": "+44 1704 567592",
-  "email": "",
+  "email": "info@priorygroup.com",
   "website": "https://priorygroup.com/locations/residential/york-road?utm_source=google_my_business",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/PrioryGroup/",
+  "instagram": "https://www.instagram.com/priorygroup/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "priory-york-road.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03300 566020, 01325 331255, 08001 388680",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

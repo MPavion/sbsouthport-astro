@@ -11,10 +11,10 @@
   "lat": "53.6224616",
   "lng": "-3.0126063",
   "phone": "+44 1704 550888",
-  "email": "",
+  "email": "reece.birkdale@hotmail.co.uk",
   "website": "https://reecebirkdale.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/reece.birkdale",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "reece-birkdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

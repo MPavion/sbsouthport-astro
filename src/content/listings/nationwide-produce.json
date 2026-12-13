@@ -13,10 +13,10 @@
   "phone": "+44 1704 540400",
   "email": "",
   "website": "https://nationwideproduce.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/Nationwide-Produce-404300393092115",
+  "instagram": "https://www.instagram.com/nationwideproduce/",
+  "twitter": "https://twitter.com/nationwideplc",
+  "linkedin": "https://www.linkedin.com/company/nationwide-produce-plc",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -28,11 +28,38 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01972264",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "nationwide-produce.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.nationwideproduce.com/contact-us/",
+  "newsFeedUrl": "https://www.nationwideproduce.com/feed/",
+  "latestNews": [
+    {
+      "title": "Win Liverpool v Arsenal Corporate Hospitality Tickets",
+      "url": "https://www.nationwideproduce.com/ambient-fruit-purees-customer-prize-draw/",
+      "date": "2026-08-12"
+    },
+    {
+      "title": "Les Vergers Boiron Ambient Purées Anfield Prize Draw Terms and Conditions",
+      "url": "https://www.nationwideproduce.com/anfield-prize-draw-terms-and-conditions/",
+      "date": "2026-08-11"
+    },
+    {
+      "title": "Heat, drought and shorter harvest windows put UK produce under pressure",
+      "url": "https://www.nationwideproduce.com/how-uk-heatwaves-affect-fruit-vegetable-crops/",
+      "date": "2026-07-21"
+    }
+  ],
+  "extraPhones": "01386 424800, 01775 667100, 01704 517777",
+  "contactName": "William Peter Clayton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "William Peter Clayton, Rebecca Fox, Scott Hollins, Philip Martin Johnson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

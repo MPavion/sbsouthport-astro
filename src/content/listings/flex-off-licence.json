@@ -28,11 +28,17 @@
     "Sunday": "08:00 AM - 01:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14940939",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "flex-off-licence.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Alan Alani",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Alan Alani",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07265949",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "solo-swim.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Kurt I'Anson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Kurt I'Anson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6401422",
   "lng": "-3.0030675",
   "phone": "+44 1704 365220",
-  "email": "",
+  "email": "info@simplyaccountsonline.co.uk",
   "website": "http://www.simplyaccountsonline.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SimplyAccountsOnline",
+  "instagram": "https://www.instagram.com/simplyaccountsonline/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCllR3QOa5iA2R_Hsr-gR0cg",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "henshaws-accountants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.simplyaccountsonline.co.uk/blog-feed.xml",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

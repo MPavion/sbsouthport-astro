@@ -11,7 +11,7 @@
   "lat": "53.6232022",
   "lng": "-3.0043322",
   "phone": "+44 7976 628698",
-  "email": "",
+  "email": "info@mikejames.eu",
   "website": "http://mikejames.eu/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mike-james-construction.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://mikejames.eu/contact.htm/index.htm",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

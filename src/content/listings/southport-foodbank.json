@@ -11,12 +11,12 @@
   "lat": "53.6427876",
   "lng": "-2.9762981",
   "phone": "+44 1704 264505",
-  "email": "",
+  "email": "enquiries@trussell.org.uk",
   "website": "https://trusselltrust.org/get-help/find-a-foodbank/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/trusselluk",
+  "instagram": "https://www.instagram.com/trusselluk",
+  "twitter": "https://twitter.com/trusselluk",
+  "linkedin": "https://www.linkedin.com/company/trusselluk",
   "youtube": "",
   "hours": {
     "Monday": "10:00 AM - 03:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-foodbank.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.trussell.org.uk/contact-us",
+  "extraPhones": "01722 580180",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

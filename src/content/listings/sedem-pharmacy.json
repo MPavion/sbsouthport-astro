@@ -11,7 +11,7 @@
   "lat": "53.6544274",
   "lng": "-2.9660698",
   "phone": "+44 151 245 4795",
-  "email": "",
+  "email": "superintendentpharmacist@sedempharmacy.com",
   "website": "http://sedempharmacy.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sedem-pharmacy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://sedempharmacy.com/about/",
+  "extraPhones": "01512 454800",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

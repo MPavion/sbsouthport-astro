@@ -11,7 +11,7 @@
   "lat": "53.6721655",
   "lng": "-2.9618012",
   "phone": "+44 1704 226070",
-  "email": "",
+  "email": "johnsonschurchtown@yahoo.co.uk",
   "website": "http://www.johnsonschurchtown.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "johnsons.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://johnsonschurchtown.co.uk/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

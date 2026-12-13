@@ -11,7 +11,7 @@
   "lat": "53.6203646",
   "lng": "-3.0151542",
   "phone": "+44 1704 562697",
-  "email": "",
+  "email": "hitasco@aol.com",
   "website": "http://birkdalemethodist.org.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "liverpool-road-methodist-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://birkdalemethodist.org.uk/feed/",
+  "latestNews": [],
+  "mobile": "07922 082334",
+  "extraPhones": "07910 095815, 01704 505569",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

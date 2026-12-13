@@ -11,7 +11,7 @@
   "lat": "53.6198327",
   "lng": "-3.0224392",
   "phone": "+44 1704 566404",
-  "email": "",
+  "email": "sales@discountbathrooms-northwest.co.uk",
   "website": "https://discountbathrooms-northwest.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "discount-bathrooms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.discountbathrooms-northwest.co.uk/our-story/",
+  "newsFeedUrl": "https://www.discountbathrooms-northwest.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Maximising Small Bathroom Space: Smart Ideas for Your En-suite or Cloakroom",
+      "url": "https://www.discountbathrooms-northwest.co.uk/maximising-small-bathroom-space-smart-ideas-for-your-en-suite-or-cloakroom/",
+      "date": "2026-08-21"
+    },
+    {
+      "title": "Bathroom Lighting Ideas: How to Create a Signature Warm Glow",
+      "url": "https://www.discountbathrooms-northwest.co.uk/bathroom-lighting-ideas-how-to-create-a-signature-warm-glow/",
+      "date": "2026-08-07"
+    },
+    {
+      "title": "Why Renovate Your Bathroom in the Summer?",
+      "url": "https://www.discountbathrooms-northwest.co.uk/why-renovate-your-bathroom-in-the-summer/",
+      "date": "2026-07-10"
+    }
+  ],
+  "extraPhones": "01772 722476",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

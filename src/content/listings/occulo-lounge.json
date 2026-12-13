@@ -11,12 +11,12 @@
   "lat": "53.6489035",
   "lng": "-3.0050252",
   "phone": "+44 1704 443279",
-  "email": "",
+  "email": "occulo@thelounges.co.uk",
   "website": "https://thelounges.co.uk/occulo",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/occulolounge",
+  "instagram": "https://www.instagram.com/occulolounge",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/lounge-caf-bars/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 11:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "occulo-lounge.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://thelounges.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

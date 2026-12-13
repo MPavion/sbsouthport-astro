@@ -11,7 +11,7 @@
   "lat": "53.6197351",
   "lng": "-3.0150926",
   "phone": "+44 1704 565333",
-  "email": "",
+  "email": "admin@meals4u.net",
   "website": "http://www.luckygardenonline.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lucky-garden-fish-chips.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.luckygardenonline.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

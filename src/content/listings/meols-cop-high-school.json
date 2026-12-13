@@ -11,12 +11,12 @@
   "lat": "53.6381643",
   "lng": "-2.973159",
   "phone": "+44 1704 531180",
-  "email": "",
+  "email": "enquiries@meolscop.co.uk",
   "website": "http://www.meolscophighschool.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/meolscophigh/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/meols-cop-high-school/",
   "youtube": "",
   "hours": {
     "Monday": "08:50 AM - 03:10 PM",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "meols-cop-high-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://meolscophighschool.co.uk/contact-us/",
+  "newsFeedUrl": "https://meolscophighschool.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

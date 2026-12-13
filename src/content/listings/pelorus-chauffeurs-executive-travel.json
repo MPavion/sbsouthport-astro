@@ -11,12 +11,12 @@
   "lat": "53.6438028",
   "lng": "-2.9801063",
   "phone": "+44 151 305 0369",
-  "email": "",
+  "email": "info@peloruschauffeurs.com",
   "website": "https://peloruschauffeurs.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/peloruschauffeurs",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/ecnw",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 06:00 PM",
@@ -34,5 +34,34 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pelorus-chauffeurs-executive-travel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://peloruschauffeurs.com/about-us/",
+  "newsFeedUrl": "https://peloruschauffeurs.com/feed/",
+  "latestNews": [
+    {
+      "title": "Christmas Abroad? Your Holiday Should Start the Moment You Leave Home With Executive Airport Transfers",
+      "url": "https://peloruschauffeurs.com/christmas-abroad-your-holiday-should-start-the-moment-you-leave-home-with-executive-airport-transfers/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "New Year’s Eve Plans Sorted? Make Sure the Journey Is Just as Memorable as the Celebration With Your Personal Chauffeur Service",
+      "url": "https://peloruschauffeurs.com/personal-chauffeur-services-for-new-years-eve-events-in-chester/",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Five-Star Hospitality Doesn’t Begin at Reception… It Begins the Moment Your Guest Arrives Via Chauffeur",
+      "url": "https://peloruschauffeurs.com/five-star-hospitality-doesnt-begin-at-reception-it-begins-the-moment-your-guest-arrives-via-chauffeur/",
+      "date": "2026-11-23"
+    }
+  ],
+  "contactName": "Michael Hughes",
+  "contactRole": "owner",
+  "contactSource": "website",
+  "mobile": "07809 156656",
+  "extraPhones": "01244 568619, 01704 338619",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

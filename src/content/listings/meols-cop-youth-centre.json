@@ -13,9 +13,9 @@
   "phone": "+44 1704 380149",
   "email": "",
   "website": "http://www.the-ycp.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/ycp.cic",
+  "instagram": "http://www.instagram.com/ycpcic",
+  "twitter": "https://twitter.com/cicycp",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "meols-cop-youth-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.the-ycp.co.uk/contact.html",
+  "mobile": "07855 296759",
+  "extraPhones": "07759 532963, 07772 957883",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6481836",
   "lng": "-2.9649873",
   "phone": "+44 1704 536648",
-  "email": "",
+  "email": "admin@southportmethodist.org.uk",
   "website": "https://southportmethodist.org.uk/russell-road-methodist-church/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/c/SouthportMethodistCircuit/videos",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,20 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "russell-road-methodist-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://southportmethodist.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Beyond the Digital Noise: The Mission of Southport and Area Schools Worker Trust.",
+      "url": "https://southportmethodist.org.uk/beyond-the-digital-noise-the-mission-of-southport-and-area-schools-worker-trust/",
+      "date": "2026-01-31"
+    }
+  ],
+  "mobile": "07922 082334",
+  "extraPhones": "01704 513128, 07831 591737, 07504 806760",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

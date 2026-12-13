@@ -13,11 +13,11 @@
   "phone": "+44 1704 533422",
   "email": "",
   "website": "http://southportfc.net/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/SouthportFootballClub/",
+  "instagram": "http://instagram.com/southportfootballclub/",
+  "twitter": "https://x.com/southport_fc",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/c/SouthportFCTV/videos",
   "hours": {
     "Monday": "09:30 AM - 03:00 PM",
     "Tuesday": "09:30 AM - 03:00 PM",
@@ -28,11 +28,37 @@
     "Sunday": "09:30 AM - 03:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01486711",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-football-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportfc.net/contact-us/",
+  "newsFeedUrl": "https://southportfc.net/feed/",
+  "latestNews": [
+    {
+      "title": "Carlisle United 2 Southport 1",
+      "url": "https://southportfc.net/carlisle-united-2-southport-1/",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Matchday",
+      "url": "https://southportfc.net/carlisle-away-saturday/",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Harry Perritt Departs",
+      "url": "https://southportfc.net/harry-perritt-departs/",
+      "date": "2026-12-11"
+    }
+  ],
+  "contactName": "David Michael Iain Cunningham",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Michael Iain Cunningham, Kieran Michael Malone, Steven Porter, Liam Watson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

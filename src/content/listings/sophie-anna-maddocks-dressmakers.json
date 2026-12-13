@@ -13,8 +13,8 @@
   "phone": "+44 1704 538507",
   "email": "",
   "website": "http://www.sophiemaddocks.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://m.facebook.com/sophieandannadressmakers",
+  "instagram": "https://www.instagram.com/sophieandannaofficial/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sophie-anna-maddocks-dressmakers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.sophiemaddocks.co.uk/contact.html",
+  "mobile": "07738 914963",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

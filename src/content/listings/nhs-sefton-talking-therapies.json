@@ -1,0 +1,26 @@
+{
+  "name": "NHS Sefton Talking Therapies",
+  "status": "live",
+  "tagline": "",
+  "description": "Free NHS help for anxiety, low mood and stress, for over 16s registered with a Sefton GP. You can refer yourself online at mhm.limbic.ai.",
+  "categories": [
+    "mental-health-service"
+  ],
+  "address": "Sefton",
+  "phone": "0300 303 2708",
+  "email": "tms.referrals@nhs.net",
+  "website": "https://www.mhm.org.uk/talking-therapies-sefton",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": null,
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "manual-2026-12",
+  "lastChecked": "2026-12-13",
+  "importedPhotoApproved": false
+}

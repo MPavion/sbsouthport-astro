@@ -28,11 +28,18 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08767817",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "r-d-wright-window-cleaning.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Garth Payne",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Garth Payne",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

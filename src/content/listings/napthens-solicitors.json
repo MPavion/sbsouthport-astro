@@ -11,13 +11,13 @@
   "lat": "53.6493281",
   "lng": "-2.999003",
   "phone": "+44 1704 333088",
-  "email": "",
+  "email": "rachel.atherton@napthens.co.uk",
   "website": "http://www.napthens.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/NapthensLLP/",
+  "instagram": "https://www.instagram.com/napthensllp/",
+  "twitter": "http://www.twitter.com/napthensonline",
+  "linkedin": "http://www.linkedin.com/company/napthens-llp",
+  "youtube": "https://www.youtube.com/channel/UCfSHCgl_1BHp4pI4T8KBgBQ",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
     "Tuesday": "08:30 AM - 05:00 PM",
@@ -34,5 +34,33 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "napthens-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.napthens.co.uk/news/robert-pattinson-james-bond-commercial-contracts/",
+  "newsFeedUrl": "https://www.napthens.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "What Can I Do if My Landlord is Demanding Money for Consent to Alter My Property?",
+      "url": "https://www.napthens.co.uk/insights/challenging-landlord-consent-for-alteration-fee/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Disputes over the legal ownership of art: who owns a disputed artwork?",
+      "url": "https://www.napthens.co.uk/insights/disputes-over-the-legal-ownership-of-art-guide/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Domestic abuse protection notices and orders: DAPNs and DAPOs explained",
+      "url": "https://www.napthens.co.uk/insights/domestic-abuse-protection-notices-orders/",
+      "date": "2026-12-04"
+    }
+  ],
+  "contactName": "Rachel Atherton",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "03453 074044, 01772 904252",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

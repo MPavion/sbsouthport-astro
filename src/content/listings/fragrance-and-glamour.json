@@ -11,10 +11,10 @@
   "lat": "53.6462156",
   "lng": "-3.0096621",
   "phone": "",
-  "email": "",
+  "email": "fragranceandglamour@hotmail.com",
   "website": "http://www.fragranceandglamour.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/fragranceglamour/",
+  "instagram": "https://www.instagram.com/fragranceglamour/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fragrance-and-glamour.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.fragranceandglamour.com/pages/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04989564",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "keith-dodd-accountants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Michala Jane Carney",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Michala Jane Carney, Keith Dodd, Stuart Mcbain",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

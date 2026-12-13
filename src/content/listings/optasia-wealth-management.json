@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06895826",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "optasia-wealth-management.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Munish Sharma",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Munish Sharma, Pradeep Sharma",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

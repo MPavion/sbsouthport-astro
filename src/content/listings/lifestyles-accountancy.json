@@ -11,7 +11,7 @@
   "lat": "53.621171",
   "lng": "-3.0203426",
   "phone": "+44 7792 613290",
-  "email": "",
+  "email": "info@lifestylesaccountancy.co.uk",
   "website": "http://www.lifestylesaccountancy.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,22 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08777094",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lifestyles-accountancy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.lifestylesaccountancy.co.uk/contact-us/",
+  "mobile": "07582 951500",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Daniel Styles",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Daniel Styles",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

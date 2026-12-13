@@ -11,10 +11,10 @@
   "lat": "53.6420829",
   "lng": "-2.9627387",
   "phone": "+44 1704 533037",
-  "email": "",
+  "email": "dataprotection@howdens.com",
   "website": "https://howdens.com/find-a-depot/southport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/howdensofficial/",
+  "instagram": "https://www.instagram.com/howdensjoinery/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "howdens.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

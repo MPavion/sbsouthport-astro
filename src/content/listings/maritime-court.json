@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05566433",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "maritime-court.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Susan Blair",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Susan Blair, Robert Edward Magee, Alan Roberts, Dean Rotheroe",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

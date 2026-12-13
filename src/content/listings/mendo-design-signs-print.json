@@ -11,10 +11,10 @@
   "lat": "53.644898",
   "lng": "-2.9937858",
   "phone": "+44 1704 540517",
-  "email": "",
+  "email": "contact@mendodesign.co.uk",
   "website": "https://mendodesign.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/mendodesign/",
+  "instagram": "https://www.instagram.com/mendodesignltd/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mendo-design-signs-print.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.mendodesign.co.uk/about-us/",
+  "newsFeedUrl": "https://www.mendodesign.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Land Registration Support",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.6518153",
   "lng": "-2.9944879",
   "phone": "+44 7535 716781",
-  "email": "",
+  "email": "info@landregistrationsupport.co.uk",
   "website": "http://landregistrationsupport.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,19 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14996440",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "land-registration-support.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://landregistrationsupport.co.uk/contact/",
+  "newsFeedUrl": "https://landregistrationsupport.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

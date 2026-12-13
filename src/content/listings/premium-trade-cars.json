@@ -13,11 +13,11 @@
   "phone": "+44 1704 503833",
   "email": "",
   "website": "https://premiumtradecars.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/HalliwellJonesBMW",
+  "instagram": "https://www.instagram.com/halliwelljones/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/halliwell-jones",
+  "youtube": "https://www.youtube.com/user/HalliwellJonesBMW",
   "hours": {
     "Monday": "08:30 AM - 06:30 PM",
     "Tuesday": "08:30 AM - 06:30 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "premium-trade-cars.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.halliwelljones.co.uk/get-in-touch",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

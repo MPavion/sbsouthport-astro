@@ -11,7 +11,7 @@
   "lat": "53.6481214",
   "lng": "-2.998702",
   "phone": "+44 1704 339870",
-  "email": "",
+  "email": "enquiries@southportlearningtrust.org",
   "website": "http://www.southportlearningtrust.org/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,39 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07790934",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-learning-trust.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportlearningtrust.org/contact-us/",
+  "newsFeedUrl": "https://southportlearningtrust.org/feed/",
+  "latestNews": [
+    {
+      "title": "CHRISTMAS CAROL CONCERT",
+      "url": "https://southportlearningtrust.org/christmas-carol-concert/",
+      "date": "2025-12-19"
+    },
+    {
+      "title": "CAREERS CHAMPIONS EVENT",
+      "url": "https://southportlearningtrust.org/careers-champions-event/",
+      "date": "2025-12-19"
+    },
+    {
+      "title": "ANTI BULLYING AMBASSADOR WORKSHOP",
+      "url": "https://southportlearningtrust.org/anti-bullying-ambassador-workshop/",
+      "date": "2025-12-19"
+    }
+  ],
+  "contactName": "John Baumber",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "John Baumber, Stuart Edward Bellerby, Kerry Ann Beswick, Claire Buck",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,11 +11,11 @@
   "lat": "53.653133",
   "lng": "-2.977187",
   "phone": "",
-  "email": "",
+  "email": "southbankltc@gmail.com",
   "website": "http://www.southbankltc.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/southbanktennisclub/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://x.com/SouthbankLTC",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southbank-lawn-tennis-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

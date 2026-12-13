@@ -11,7 +11,7 @@
   "lat": "53.6414539",
   "lng": "-2.9679603",
   "phone": "+44 1704 540623",
-  "email": "",
+  "email": "cwcontrolsltd@gmail.com",
   "website": "http://www.cwcontrols.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cw-controls.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.cwcontrols.co.uk/contact/",
+  "newsFeedUrl": "https://www.cwcontrols.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

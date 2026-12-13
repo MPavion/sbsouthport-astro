@@ -11,10 +11,10 @@
   "lat": "53.6446577",
   "lng": "-3.0044128",
   "phone": "+44 1704 544479",
-  "email": "",
+  "email": "puredental@aol.com",
   "website": "http://www.puredental.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/_puredental/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "puredental.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.puredental.co.uk/about-us/",
+  "extraPhones": "01517 220884, 01517 091317",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

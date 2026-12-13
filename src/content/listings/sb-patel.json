@@ -11,7 +11,7 @@
   "lat": "53.6623305",
   "lng": "-2.9665768",
   "phone": "+44 1704 506405",
-  "email": "",
+  "email": "babu@sbpatel.co.uk",
   "website": "http://www.sbpatel.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sb-patel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.sbpatel.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

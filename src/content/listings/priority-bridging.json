@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08317700",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "priority-bridging.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Albert Marcel Zachariah",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Albert Marcel Zachariah, Hannah Marie Zachariah",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

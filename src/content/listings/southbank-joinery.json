@@ -11,10 +11,10 @@
   "lat": "53.636308",
   "lng": "-2.9901837",
   "phone": "+44 1704 537145",
-  "email": "",
+  "email": "southbankjoinery@yahoo.co.uk",
   "website": "http://www.southbankjoinery.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "http://www.facebook.com/southbankjoinerymanufacturing",
+  "instagram": "http://www.instagram.com/southbankjoinery",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southbank-joinery.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07866 778310",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

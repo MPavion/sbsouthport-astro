@@ -1,6 +1,6 @@
 {
   "name": "Dora Travel",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.646559",
   "lng": "-3.0106646",
   "phone": "+44 1704 380882",
-  "email": "",
+  "email": "info@doratravel.co.uk",
   "website": "http://www.doratravel.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SouthportAirportTransferSpecialists/",
+  "instagram": "https://www.instagram.com/dora_travel247/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,31 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14072304",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dora-travel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.doratravel.co.uk/about/",
+  "newsFeedUrl": "https://www.doratravel.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "The Benefits of Choosing Professional Minibus Hire for Group Travel",
+      "url": "https://www.doratravel.co.uk/the-benefits-of-choosing-professional-minibus-hire-for-group-travel/",
+      "date": "2026-07-16"
+    },
+    {
+      "title": "Why Booking an Airport Transfer in Advance Saves You Time, Money and Stress",
+      "url": "https://www.doratravel.co.uk/why-booking-an-airport-transfer-in-advance-saves-you-time-money-and-stress/",
+      "date": "2026-07-16"
+    }
+  ],
+  "mobile": "07810 007516",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

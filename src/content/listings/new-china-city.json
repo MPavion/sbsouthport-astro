@@ -1,6 +1,6 @@
 {
   "name": "New China City",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,14 @@
     "Sunday": "12:00 PM - 10:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06761265",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "new-china-city.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

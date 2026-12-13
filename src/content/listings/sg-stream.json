@@ -17,7 +17,7 @@
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@sgstream",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sg-stream.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://sgstream.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Deborah and Matthew Marshall",
+      "url": "https://sgstream.co.uk/dm-marshall/",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Jenni Meikle and Josh Walton",
+      "url": "https://sgstream.co.uk/jenni-josh/",
+      "date": "2026-07-14"
+    },
+    {
+      "title": "Ray Barclay &#038; Susan Mellon",
+      "url": "https://sgstream.co.uk/barclay-mellon/",
+      "date": "2026-05-01"
+    }
+  ],
+  "mobile": "07973 223394",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

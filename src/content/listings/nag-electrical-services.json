@@ -11,7 +11,7 @@
   "lat": "53.6009375",
   "lng": "-3.0310062",
   "phone": "+44 7703 043198",
-  "email": "",
+  "email": "hello@nagelectrical.com",
   "website": "https://nagelectricalservices.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "nag-electrical-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.nagelectricalservices.com/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

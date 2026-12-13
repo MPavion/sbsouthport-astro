@@ -11,12 +11,12 @@
   "lat": "53.6404797",
   "lng": "-3.0026764",
   "phone": "+44 1704 547274",
-  "email": "",
+  "email": "info@southportfuneralcare.co.uk",
   "website": "http://www.southportfuneralcare.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Southportfuneralcare/",
+  "instagram": "https://www.instagram.com/Southportfuneralcareltd",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/southport-funeral-care-a37389211",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -28,11 +28,39 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13109665",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-funeral-care.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportfuneralcare.co.uk/about-us/",
+  "newsFeedUrl": "https://southportfuneralcare.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Planning Your Funeral In Advance – Why Many Families In Southport Are Choosing To Plan Ahead",
+      "url": "https://southportfuneralcare.co.uk/planning-your-funeral-in-advance-why-many-families-in-southport-are-choosing-to-plan-ahead/",
+      "date": "2026-03-11"
+    },
+    {
+      "title": "Direct Cremation vs Traditional Funeral – What’s the Difference?",
+      "url": "https://southportfuneralcare.co.uk/direct-cremation-vs-traditional-funeral-whats-the-difference/",
+      "date": "2026-03-11"
+    },
+    {
+      "title": "What To Do When Someone Dies – A Guide For Families In Southport",
+      "url": "https://southportfuneralcare.co.uk/what-to-do-when-someone-dies-a-guide-for-families-in-southport/",
+      "date": "2026-03-11"
+    }
+  ],
+  "contactName": "David Richard Jackson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "David Richard Jackson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,9 +11,9 @@
   "lat": "53.6613433",
   "lng": "-2.9664246",
   "phone": "+44 1704 213660",
-  "email": "",
+  "email": "therecoverylab.uk@gmail.com",
   "website": "http://therecoverylab.org/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/www.recoverylab.org",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "recovery-lab.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.therecoverylab.org/blog-feed.xml",
+  "latestNews": [],
+  "mobile": "07769 221866",
+  "extraPhones": "01704 213440",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

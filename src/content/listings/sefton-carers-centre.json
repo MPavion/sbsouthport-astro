@@ -1,0 +1,26 @@
+{
+  "name": "Sefton Carers Centre",
+  "status": "live",
+  "tagline": "",
+  "description": "Support for people looking after a family member or friend, including someone with a mental health condition.",
+  "categories": [
+    "mental-health-service"
+  ],
+  "address": "Sefton",
+  "phone": "0151 288 6060",
+  "email": "help@carers.sefton.gov.uk",
+  "website": "https://www.sefton-carers.org.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": null,
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "manual-2026-12",
+  "lastChecked": "2026-12-13",
+  "importedPhotoApproved": false
+}

@@ -11,13 +11,13 @@
   "lat": "53.6533873",
   "lng": "-3.0111615",
   "phone": "+44 1704 538855",
-  "email": "",
+  "email": "press@dunelm.com",
   "website": "https://dunelm.com/info/about/pausa-coffee-shops",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/DunelmUK/groups/",
+  "instagram": "https://www.instagram.com/dunelmuk/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/DunelmMillUK",
   "hours": {
     "Monday": "09:00 AM - 08:00 PM",
     "Tuesday": "09:00 AM - 08:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pausa-cafe.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03451 656565",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

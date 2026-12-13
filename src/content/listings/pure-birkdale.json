@@ -1,6 +1,6 @@
 {
   "name": "Pure Birkdale",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.6225094",
   "lng": "-3.0121158",
   "phone": "+44 1704 551169",
-  "email": "",
+  "email": "info@purebirkdale.co.uk",
   "website": "http://purebirkdale.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11586178",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pure-birkdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://purebirkdale.co.uk/pages/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

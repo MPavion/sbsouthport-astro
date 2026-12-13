@@ -11,7 +11,7 @@
   "lat": "53.6311507",
   "lng": "-3.0055877",
   "phone": "+44 7707 451920",
-  "email": "",
+  "email": "dwsmithandson@yahoo.co.uk",
   "website": "http://www.dwsmithandsons.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dw-smith-sons.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.dwsmithandsons.co.uk/contact.html",
+  "extraPhones": "01704 560312",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

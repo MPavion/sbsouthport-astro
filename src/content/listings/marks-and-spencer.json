@@ -13,9 +13,9 @@
   "phone": "+44 1704 542424",
   "email": "",
   "website": "https://marksandspencer.com",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/MarksandSpencer",
+  "instagram": "https://www.instagram.com/marksandspencer/",
+  "twitter": "https://www.twitter.com/marksandspencer",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "marks-and-spencer.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03330 148000",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 1704 550120",
   "email": "",
   "website": "http://croziersofbirkdale.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/croziersofbirkdale/",
+  "instagram": "https://www.instagram.com/croziers_ofbirkdale/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14558408",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "croziers-of-birkdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Angela Halliwell",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Angela Halliwell, Roger Halliwell, Rosanna Elizabeth Halliwell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

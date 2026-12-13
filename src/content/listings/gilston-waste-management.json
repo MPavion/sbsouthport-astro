@@ -28,11 +28,18 @@
     "Sunday": "08:00 AM - 02:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10373929",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gilston-waste-management.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Joel Rodwell",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Joel Rodwell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

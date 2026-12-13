@@ -11,13 +11,13 @@
   "lat": "53.6317761",
   "lng": "-2.9835498",
   "phone": "+44 1704 546800",
-  "email": "",
+  "email": "gp.n84617@nhs.net",
   "website": "http://www.kewsurgery-southport.nhs.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/SouthportandFormbyHealth",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/SAF_Health",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@southportandformbyhealth/",
   "hours": {
     "Monday": "08:00 AM - 06:30 PM",
     "Tuesday": "08:00 AM - 08:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kew-surgery-dental-practice.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }
