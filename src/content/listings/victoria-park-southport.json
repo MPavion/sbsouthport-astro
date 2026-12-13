@@ -35,5 +35,7 @@
   "lastChecked": "2026-12-13",
   "importedPhoto": "",
   "importedPhotoApproved": false,
-  "publicPlace": true
+  "publicPlace": true,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

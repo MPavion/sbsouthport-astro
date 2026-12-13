@@ -11,13 +11,13 @@
   "lat": "53.6401665",
   "lng": "-2.9698286",
   "phone": "+44 1704 331695",
-  "email": "",
+  "email": "enquiries@yesss.co.uk",
   "website": "https://yesss.co.uk/store/southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/YESSSElectrical/",
+  "instagram": "https://www.instagram.com/yesss_electrical/",
+  "twitter": "https://x.com/YESSSElectrical",
+  "linkedin": "https://www.linkedin.com/company/yesss-electrical",
+  "youtube": "https://www.youtube.com/@yessselectricaluk",
   "hours": {
     "Monday": "07:30 AM - 05:30 PM",
     "Tuesday": "07:30 AM - 05:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "yesss-electrical-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01924 227941, 01924 224541",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

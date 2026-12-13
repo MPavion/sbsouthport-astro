@@ -13,11 +13,11 @@
   "phone": "",
   "email": "",
   "website": "https://yourparkingspace.co.uk/locations/show/1030525169",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/YourParkingSpace",
+  "instagram": "https://www.instagram.com/YourParkingSpace",
+  "twitter": "https://x.com/@YPSUK",
+  "linkedin": "https://uk.linkedin.com/company/yourparkingspace-ltd",
+  "youtube": "https://www.youtube.com/c/YourParkingSpace",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "yourparkingspace.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

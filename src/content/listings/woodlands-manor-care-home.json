@@ -11,10 +11,10 @@
   "lat": "53.6406748",
   "lng": "-2.9900282",
   "phone": "+44 1704 544848",
-  "email": "",
+  "email": "mail@cedarscaregroup.co.uk",
   "website": "http://www.cedarscaregroup.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/CedarsCareGroup/",
+  "instagram": "https://www.instagram.com/cedarscare/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "woodlands-manor-care-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "020 3818 8700",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

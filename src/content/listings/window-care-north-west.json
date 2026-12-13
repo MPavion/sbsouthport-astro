@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05955406",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "window-care-north-west.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Mark Galley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Mark Galley",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }
