@@ -7,7 +7,7 @@ import { EVENT_CATEGORIES, categoryLabel, audienceLabels } from '../../lib/recur
 const groups = await liveGroups();
 const usedCats = EVENT_CATEGORIES.filter((c) => groups.some((g) => g.data.category === c.value));
 ---
-<Base title={`Community groups in ${town}`} description={`Clubs, societies, support groups and volunteers in ${town}: what they do, when they meet and how to get in touch.`}>
+<Base title={`Community groups in ${town}`} description={`Clubs, societies, support groups and volunteers in ${town}: what they do, when they meet and how to get in touch.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap">
     <div class="wo-head">
       <div>

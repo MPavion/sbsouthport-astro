@@ -8,7 +8,7 @@ type Fact = { title: string; art: string; text: string; source: string };
 const facts = (data.facts ?? []) as Fact[];
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '').replace(/^en\.wikipedia\.org$/, 'Wikipedia');
 ---
-<Base title={`Interesting ${town}: ${facts.length} things you might not know`} description={`${facts.length} surprising, checked facts about ${town}, from the pier and the sands to the people who made the town.`}>
+<Base title={`Interesting ${town}: ${facts.length} things you might not know`} description={`${facts.length} surprising, checked facts about ${town}, from the pier and the sands to the people who made the town.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap interesting">
     <h1 class="h1-art"><span set:html={art('kite')} />Interesting {town}</h1>
     <p class="lede">{facts.length} things you might not know about {town}. Every one is checked, and the source is linked under each fact.</p>

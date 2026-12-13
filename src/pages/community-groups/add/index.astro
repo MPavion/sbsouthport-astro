@@ -1,10 +1,10 @@
 ---
-import { town } from '../../../lib/site';
+import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import CommunityForm from '../../../components/CommunityForm.astro';
 import '../../../styles/whats-on.css';
 ---
-<Base title="List your community group">
+<Base title="List your community group" description={`Add your ${town} club, society, support group or volunteer group to ${site.siteName} for free, so local people can find you.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Community groups', href: '/community-groups/' }]}>
   <div class="wrap">
     <h1>List your community group</h1>
     <p class="muted" style="max-width:640px">Free for clubs, societies, charities, support groups and volunteers in {town}, whether or not you're a registered organisation. We check every entry before it goes live, usually within a couple of days. Got a regular session or a one-off event? <a href="/whats-on/submit/">Add it to What's On</a> instead and tick the box to list your group as well.</p>
