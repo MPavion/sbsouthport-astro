@@ -1,6 +1,7 @@
 ---
 import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
+import { plural } from '../../lib/plural';
 import { categoriesWithCounts } from '../../lib/data';
 const cats = (await categoriesWithCounts()).sort((a, b) => a.name.localeCompare(b.name));
 const groups = new Map<string, typeof cats>();
@@ -13,7 +14,7 @@ for (const c of cats) { const k = c.name[0].toUpperCase(); groups.set(k, [...(gr
     {[...groups].map(([letter, list]) => (
       <>
         <h2>{letter}</h2>
-        <div class="chips">{list.map((c) => <a class="chip" href={`/listing-category/${c.id}/`}>{c.name} <b>{c.count}</b></a>)}</div>
+        <div class="chips">{list.map((c) => <a class="chip" href={`/listing-category/${c.id}/`}>{plural(c.name, c.count)} <b>{c.count}</b></a>)}</div>
       </>
     ))}
   </div>

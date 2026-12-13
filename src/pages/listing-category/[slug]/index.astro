@@ -1,6 +1,7 @@
 ---
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
+import { plural } from '../../../lib/plural';
 import ListingCard from '../../../components/ListingCard.astro';
 import MessageBusinesses from '../../../components/MessageBusinesses.astro';
 import { canMessage, MAX_RECIPIENTS } from '../../../lib/messaging.mjs';
@@ -12,7 +13,7 @@ export async function getStaticPaths() {
   const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
   return cats.map((c) => ({
     params: { slug: c.id },
-    props: { name: c.name, intro: map.get(c.id)?.data.intro, items: listings.filter((l) => l.data.categories.includes(c.id)) },
+    props: { name: plural(c.name, c.count), intro: map.get(c.id)?.data.intro, items: listings.filter((l) => l.data.categories.includes(c.id)) },
   }));
 }
 const { name, intro, items } = Astro.props;
@@ -61,7 +62,7 @@ const showMsg = messageable > 0 && messageable < rows.length;
 const pinned = rows.filter((r) => r.attrs['data-lat']).length;
 const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg;
 ---
-<Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} businesses in ${town}, with phone numbers, addresses and opening hours.`}>
+<Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} in ${town}, with phone numbers, addresses and opening hours.`}>
   <Fragment slot="head">
     {pinned > 0 && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="" />}
   </Fragment>
