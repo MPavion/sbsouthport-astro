@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { site, town } from '../../lib/site';
 import categories from '../../data/search-categories.json';
-import { aiSettings, normaliseQuery, buildMessages, parseAnswer } from '../../lib/aiSearch.mjs';
+import { aiSettings, normaliseQuery, buildMessages, parseAnswer, PROMPT_VERSION } from '../../lib/aiSearch.mjs';
 
 export const prerender = false;
 
@@ -41,10 +41,10 @@ export const GET: APIRoute = async ({ request, locals }) => {
 
   // Same question asked before: answer from Cloudflare's cache, free.
   const cache = (globalThis as any).caches?.default as Cache | undefined;
-  const cacheKey = new Request(`https://ai-search.cache/${encodeURIComponent(cfg.model)}/${encodeURIComponent(q)}`);
+  const cacheKey = new Request(`https://ai-search.cache/v${PROMPT_VERSION}/${encodeURIComponent(cfg.model)}/${encodeURIComponent(q)}`);
   // (The Cache API does nothing on *.pages.dev, so answers are also kept in KV for 30 days.)
   const kv = env.SEARCH_CACHE ?? env.MESSAGE_LIMITS;
-  const kvKey = `ai:answer:${q}`;
+  const kvKey = `ai:answer:v${PROMPT_VERSION}:${cfg.model}:${q}`;
   const hit = (await cache?.match(cacheKey)) ?? null;
   if (hit) return json(await hit.json(), 86400);
   const kvHit = kv ? await kv.get(kvKey) : null;
@@ -64,7 +64,7 @@ export const GET: APIRoute = async ({ request, locals }) => {
 
   let text = '';
   try {
-    const r = await env.AI.run(cfg.model, { messages: buildMessages(q, names, town), max_tokens: 80, temperature: 0 });
+    const r = await env.AI.run(cfg.model, { messages: buildMessages(q, names, town), max_tokens: 120, temperature: 0 });
     text = String((r as any)?.response ?? '');
   } catch (e) {
     console.log('AI SEARCH: model call failed', String(e));

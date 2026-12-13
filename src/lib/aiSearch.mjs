@@ -30,6 +30,9 @@ export function normaliseQuery(raw) {
   return q;
 }
 
+// Bump when the prompt changes, so cached answers from the old prompt are not reused.
+export const PROMPT_VERSION = 2;
+
 export function buildMessages(query, categoryNames, town) {
   return [
     {
@@ -37,9 +40,14 @@ export function buildMessages(query, categoryNames, town) {
       content:
         `You help people use a directory of local businesses in ${town}, UK. ` +
         'You are given what someone typed into the search box and the list of business categories in the directory. ' +
-        'Choose the categories where a business could most likely do what the person wants, best first, at most 6. ' +
-        'Think about what the job really is: for example "aerial fitter" means TV aerial or satellite installation, so TV repair, electricians and handyman services can help. ' +
-        'Use only names copied exactly from the list. Reply with the names only, one per line, nothing else. If nothing fits, reply NONE.',
+        'Choose up to 6 categories, best first. ' +
+        'First work out what job or trade the person needs, then pick categories whose businesses do that job or closely related work. ' +
+        'Reply in this format and nothing else:\n' +
+        'Job: <a few words on the trade that does this>\n' +
+        '<category name copied exactly from the list>\n' +
+        '<category name>\n' +
+        'Example for "wedding cake": Job: baker who makes celebration cakes, then Bakery, Cake shop, Wedding service. ' +
+        'If nothing in the list fits, reply NONE.',
     },
     { role: 'user', content: `Categories:\n${categoryNames.join('\n')}\n\nSearch: ${query}` },
   ];
