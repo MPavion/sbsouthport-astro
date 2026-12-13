@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { slugify, EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../../lib/recurrence.mjs';
+import { leadWebhook } from '../../lib/leadWebhook';
 
 export const prerender = false;
 
@@ -66,7 +67,7 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   } : null;
 
   const env = (locals as any).runtime?.env ?? {};
-  const hook = env.LEAD_WEBHOOK_URL ?? import.meta.env.LEAD_WEBHOOK_URL;
+  const send = leadWebhook(env);
   const token = env.GITHUB_CONTENT_TOKEN ?? import.meta.env.GITHUB_CONTENT_TOKEN;
   const branch = env.GITHUB_CONTENT_BRANCH ?? import.meta.env.GITHUB_CONTENT_BRANCH ?? 'main';
 
@@ -83,9 +84,9 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   }
 
   const lead = { ...f, entries: { event, group }, savedToAdmin: saved, saveError };
-  if (hook) {
-    const res = await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) });
-    if (!res.ok && !saved.length) return new Response('Sorry, something went wrong. Please email us instead.', { status: 502 });
+  if (send) {
+    const res = await send(lead).catch(() => null);
+    if (!res?.ok && !saved.length) return new Response('Sorry, something went wrong. Please email us instead.', { status: 502 });
   } else if (!saved.length) {
     console.log('COMMUNITY SUBMISSION (no LEAD_WEBHOOK_URL or GITHUB_CONTENT_TOKEN set)', lead);
   }

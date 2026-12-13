@@ -66,6 +66,7 @@ npm run build      # static site + search index in dist/
 3. Environment variables:
    - `LEAD_WEBHOOK_URL`: where form submissions go.
    - `NEWS_FEED_URL`: an RSS feed of the town's news headlines (for Southport, the FreshRSS user query URL ending `&f=rss`). Read at build time only.
+   - `LEAD_WEBHOOK_SECRET`: sent in the `X-Webhook-Secret` header with every submission; make the webhook refuse requests without it (in n8n: Webhook node, Authentication: Header Auth).
    - `GITHUB_CONTENT_TOKEN` (optional): fine-grained token with Contents read/write on this repo. What's On events and community groups sent in through the site are then saved as "Waiting for approval" in Keystatic. Without it they only go to the webhook.
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.

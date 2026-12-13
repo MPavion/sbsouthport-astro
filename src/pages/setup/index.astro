@@ -28,7 +28,7 @@ const steps: Step[] = [
   {
     title: 'Where form submissions go',
     done: has('LEAD_WEBHOOK_URL'),
-    body: 'The Add your business, Claim, Contact, What\'s On and Community group forms are sent to a webhook address, for example an n8n, Make or Zapier webhook that emails you and adds a row to a sheet. Add it in Cloudflare as LEAD_WEBHOOK_URL.',
+    body: 'The Add your business, Claim, Contact, What\'s On and Community group forms are sent to a webhook address, for example an n8n, Make or Zapier webhook that emails you and adds a row to a sheet. Add it in Cloudflare as LEAD_WEBHOOK_URL. Also add LEAD_WEBHOOK_SECRET (a long random password): the site sends it in the X-Webhook-Secret header, so set the webhook to accept only requests that carry it.',
     links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
