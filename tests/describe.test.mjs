@@ -22,4 +22,5 @@ test('cleanLine drops unusable or salesy answers', () => {
   assert.equal(cleanLine('I cannot tell from the text what they do.'), '');
   assert.equal(cleanLine('Visit www.example.com for more.'), '');
   assert.equal(cleanLine('Plumber.'), '');
+  assert.equal(cleanLine('This business does not appear to be a painter, but rather a gaming website. NONE.'), '');
 });
