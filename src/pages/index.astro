@@ -69,7 +69,7 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 ? w.charAt(0
   )}
   <div class="wrap">
     <h2>Popular in {town}</h2>
-    <ul class="cat-tiles">
+    <ul class="cat-tiles pile">
       {cats.map((c) => (
         <li>
           <a href={`/listing-category/${c.id}/`}>
