@@ -10,7 +10,7 @@ import { canMessage } from '../../../lib/messaging.mjs';
 import { isPaid } from '../../../lib/paid.mjs';
 import registers from '../../../data/registers.json';
 import { abs, businessType } from '../../../lib/seo';
-import { areaFor } from '../../../lib/listing-filters.mjs';
+import { areaFor, unsureDays } from '../../../lib/listing-filters.mjs';
 import { guideCategory, guidePlace, tagLabel, nearbyFood, milesBetween } from '../../../lib/visitorGuide';
 export async function getStaticPaths() {
   const listings = await liveListings();
@@ -41,6 +41,10 @@ const walk = (mi: number) => { const min = Math.max(1, Math.round((mi * 1.3 * 60
 // Scraped opening hours are often wrong for seasonal and public places, so they are only shown
 // for guide places once the owner has claimed the listing (and so checked them), and never for public places.
 const hours = !d.publicPlace && (!guide || d.claimed) && d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
+// Days the 2024 import got wrong (see unsureDays) show "Ring to check" rather than "24 hours open".
+const unsure = new Set(hours ? unsureDays(hours) : []);
+const unsureText = d.phone ? 'Ring to check' : 'Not known';
+const checkedMonth = d.lastChecked ? new Date(d.lastChecked).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) : '';
 const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
 const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
 const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
@@ -161,9 +165,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
         </div>}
       </div>
       <aside class="card">
-        {d.publicPlace ? null : d.claimed
-          ? <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>
-          : <a class="btn" style="display:block;text-align:center;margin-bottom:14px" href={`/claim/${listing.id}/`} rel="nofollow" data-pagefind-ignore>Claim this listing</a>}
+        {!d.publicPlace && d.claimed && <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>}
         <dl class="info">
           {address && <><dt>Address</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener">Directions</a></>}</dd></>}
           {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
@@ -191,9 +193,11 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
         {hours && (
           <>
             <h2 class="aside-h">Opening hours</h2>
-            <table class="hours">{DAYS.map((day) => hours[day] && <tr><td>{day}</td><td>{hours[day]}</td></tr>)}</table>
+            <table class="hours">{DAYS.map((day) => hours[day] && <tr><td>{day}</td><td>{unsure.has(day) ? <span class="muted">{unsureText}</span> : hours[day]}</td></tr>)}</table>
           </>
         )}
+        {!d.publicPlace && checkedMonth && <p class="muted checked" data-pagefind-ignore>Details last checked {checkedMonth}</p>}
+        {!d.publicPlace && !d.claimed && <a class="btn btn-quiet" href={`/claim/${listing.id}/`} rel="nofollow" data-pagefind-ignore>Claim this listing</a>}
         <FoodHygiene slug={listing.id} name={d.name} />
       </aside>
     </div>
@@ -229,6 +233,9 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
   .eat-nearby .muted { display: block; font-size: 0.88rem; }
   .why-go { font-size: 1.1rem; max-width: 60ch; margin: 8px 0 0; }
   .chip-tag { background: color-mix(in srgb, var(--sun) 40%, #fff); }
+  .checked { font-size: 0.85rem; margin: 12px 0 0; }
+  .btn-quiet { display: block; text-align: center; margin-top: 14px; background: transparent; color: var(--teal-dark); border: 1px solid currentColor; }
+  .btn-quiet:hover { background: var(--teal-light); }
   .aside-h { margin: 18px 0 6px; font-size: 1rem; }
   .featured-tag { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); font-size: 0.8rem; font-weight: 700; }
 </style>

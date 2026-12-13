@@ -104,7 +104,7 @@ form.lead fieldset.extras legend { font-weight: 600; padding: 0 6px; }
 .pager { display: flex; justify-content: space-between; margin-top: 24px; }
 .prose { max-width: 720px; }
 .contact-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 40px; align-items: start; }
-.legal-draft { background: var(--sun); border-radius: var(--radius); padding: 10px 14px; font-size: 0.92rem; }
+
 .breadcrumb { font-size: 0.88rem; color: var(--muted); margin-bottom: 8px; }
 .breadcrumb a { color: var(--muted); }
 main:has(> .hero) { padding-top: 0; }
