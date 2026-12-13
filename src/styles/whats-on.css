@@ -34,3 +34,9 @@
 .wo-filters { margin: 8px 0 22px; display: grid; gap: 6px; }
 .wo-filters .wo-filter { margin: 0; align-items: center; }
 .wo-filters .lbl { font-size: .85rem; font-weight: 600; color: var(--muted); min-width: 92px; }
+
+.wo-roundup { margin: 0 0 18px; padding: 12px 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+.wo-yearly { margin-top: 36px; }
+.wo-yearly ul { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px 24px; }
+.wo-yearly li { display: grid; align-content: start; gap: 2px; padding: 10px 0; border-top: 1px solid var(--line); }
+.wo-yearly .when { font-size: .85rem; font-weight: 700; color: var(--teal-dark); text-transform: uppercase; letter-spacing: .03em; }

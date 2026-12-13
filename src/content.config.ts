@@ -32,6 +32,7 @@ const listings = defineCollection({
     claimedAt: opt,
     claimed: z.boolean().default(false),
     soleTrader: z.boolean().default(false),
+    publicPlace: z.boolean().default(false),
     messagesOptOut: z.boolean().optional().nullable(),
     paidUntil: opt,
     featured: z.boolean().default(false),

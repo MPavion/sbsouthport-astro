@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "24 Beach Priory Gardens, Southport PR8 1RT",
   "postcode": "PR8 1RT",
@@ -34,5 +34,6 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "waverly-park.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "publicPlace": true
 }

@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "51 Schwartzman Dr, Banks, Southport PR9 8BG",
   "postcode": "PR9 8BG",
@@ -36,5 +36,6 @@
   "importedPhoto": "banks-skatepark.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-11",
+  "publicPlace": true
 }
