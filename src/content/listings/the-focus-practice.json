@@ -11,7 +11,7 @@
   "lat": "53.630927",
   "lng": "-3.0290122",
   "phone": "+44 1704 551771",
-  "email": "",
+  "email": "graham@thefocuspractice.co.uk",
   "website": "http://thefocuspractice.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,22 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04348897",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-focus-practice.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07768 461176",
+  "extraPhones": "03031 231113, 01625 545745",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Graham Charles Potter",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Graham Charles Potter",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

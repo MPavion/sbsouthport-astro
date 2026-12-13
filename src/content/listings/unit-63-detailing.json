@@ -14,7 +14,7 @@
   "email": "",
   "website": "https://instagram.com/unit63detailing?igshid=YmMyMTA2M2Y=",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/unit63detailing",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "unit-63-detailing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

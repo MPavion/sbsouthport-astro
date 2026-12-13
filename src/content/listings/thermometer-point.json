@@ -11,7 +11,7 @@
   "lat": "53.6436321",
   "lng": "-3.0116989",
   "phone": "+44 1704 227157",
-  "email": "",
+  "email": "sales@thermometer-point.co.uk",
   "website": "http://www.thermometer-point.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "thermometer-point.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://thermometer-point.co.uk/contact-information/",
+  "extraPhones": "01704 330315",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,11 +11,11 @@
   "lat": "53.6442694",
   "lng": "-3.0132772",
   "phone": "+44 7716 519512",
-  "email": "",
+  "email": "info@theshelbourne.net",
   "website": "http://www.theshelbourne.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/shelbourne.southport",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/InfoShelbourne",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,9 +28,28 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10086655",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://theshelbourne.co.uk/contact/",
+  "newsFeedUrl": "https://theshelbourne.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Apts 5,8,9",
+      "url": "https://theshelbourne.co.uk/video-apts-589/",
+      "date": "2026-06-21"
+    }
+  ],
+  "extraPhones": "01704 535714",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "David Brian Clarke",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Brian Clarke, Melanie Clarke",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

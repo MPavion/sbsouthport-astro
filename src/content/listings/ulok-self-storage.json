@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ulok-self-storage.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.ulok.co.uk/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "How Much Does Self Storage Cost in Blackpool? (2026 Guide)",
+      "url": "https://www.ulok.co.uk/post/how-much-does-self-storage-cost-in-blackpool-2026-guide",
+      "date": "2026-06-22"
+    },
+    {
+      "title": "We’re Open This Bank Holiday – Storage That Works Around You",
+      "url": "https://www.ulok.co.uk/post/we-re-open-this-bank-holiday-storage-that-works-around-you",
+      "date": "2026-05-22"
+    },
+    {
+      "title": "Hello May – Self Storage in Blackpool, Fylde &#38; Wyre to Get You Summer Ready",
+      "url": "https://www.ulok.co.uk/post/hello-may-self-storage-in-blackpool-fylde-wyre-to-get-you-summer-ready",
+      "date": "2026-05-07"
+    }
+  ],
+  "mobile": "07599 044626",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

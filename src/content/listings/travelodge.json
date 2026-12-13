@@ -11,13 +11,13 @@
   "lat": "53.644872",
   "lng": "-3.01224",
   "phone": "+44 871 559 1862",
-  "email": "",
+  "email": "groupbookings@travelodge.co.uk",
   "website": "https://travelodge.co.uk/hotels/582/Southport-hotel?utm_source=google",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/TravelodgeUK/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/TravelodgeUK",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "travelodge.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08719 848484, 03300 412900",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

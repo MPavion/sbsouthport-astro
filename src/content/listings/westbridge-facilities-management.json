@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07904859",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "westbridge-facilities-management.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Ian David Crane",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Ian David Crane, Janet Claire Crane",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

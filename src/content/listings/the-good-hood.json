@@ -11,7 +11,7 @@
   "lat": "53.6514372",
   "lng": "-3.0153762",
   "phone": "+44 1704 617991",
-  "email": "",
+  "email": "info@guddesign.co.uk",
   "website": "https://thegoodhood.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-good-hood.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01519 098173",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

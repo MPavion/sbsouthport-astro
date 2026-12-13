@@ -11,7 +11,7 @@
   "lat": "53.6462744",
   "lng": "-3.0097785",
   "phone": "",
-  "email": "",
+  "email": "info@theoldwatchshop.com",
   "website": "http://www.theoldwatchshop.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-watch-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 549733",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

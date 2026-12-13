@@ -11,13 +11,13 @@
   "lat": "53.6692856",
   "lng": "-2.9746959",
   "phone": "+44 1704 228940",
-  "email": "",
+  "email": "enquiries@stanleyhigh.co.uk",
   "website": "https://stanleyhigh.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/shs_stanley52",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCF4A0Mo0rhoUmyXDYLstV-A",
   "hours": {
     "Monday": "08:30 AM - 03:30 PM",
     "Tuesday": "08:30 AM - 03:30 PM",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "stanley-high-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://stanleyhigh.co.uk/contact-us/",
+  "newsFeedUrl": "https://stanleyhigh.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Christmas by Candlelight",
+      "url": "https://stanleyhigh.co.uk/christmas-by-candlelight/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Year 7, Year 8 and Year 9 Assemblies – UK Parliament Week",
+      "url": "https://stanleyhigh.co.uk/year-7-year-8-and-year-9-assemblies-uk-parliament-week/",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Year 9 Challenge the Chat Workshops",
+      "url": "https://stanleyhigh.co.uk/year-9-challenge-the-chat-workshops/",
+      "date": "2026-11-30"
+    }
+  ],
+  "extraPhones": "01704 339870",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

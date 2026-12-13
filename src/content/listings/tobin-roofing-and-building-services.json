@@ -11,7 +11,7 @@
   "lat": "53.6045928",
   "lng": "-3.0507087",
   "phone": "",
-  "email": "",
+  "email": "info@mi6marketing.co.uk",
   "website": "https://merseysidebuilder.co.uk/builder-in-ainsdale/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,22 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09086689",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tobin-roofing-and-building-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.merseysidebuilder.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Christopher Patrick Tobin",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christopher Patrick Tobin",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

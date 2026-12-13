@@ -13,11 +13,11 @@
   "phone": "+44 345 677 9628",
   "email": "",
   "website": "https://tescomobile.com/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/tescomobile/",
+  "instagram": "https://www.instagram.com/tescomobile/",
+  "twitter": "https://x.com/tescomobile",
+  "linkedin": "https://uk.linkedin.com/company/tesco-mobile",
+  "youtube": "https://www.youtube.com/user/tescomobile",
   "hours": {
     "Monday": "09:00 AM - 07:00 PM",
     "Tuesday": "09:00 AM - 07:00 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tesco-mobile.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03456 012448, 03453 014455",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

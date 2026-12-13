@@ -13,8 +13,8 @@
   "phone": "+44 1704 562229",
   "email": "",
   "website": "https://thetearoomsbirkdale.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/tearoomsbirkdale",
+  "instagram": "https://www.instagram.com/tea_roomsbirkdale/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-tea-rooms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://thetearoomsbirkdale.co.uk/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06747769",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-buy-to-let-broker.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Jeremy Paul Gibson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jeremy Paul Gibson, James Hardwick, Matthew Rowne",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

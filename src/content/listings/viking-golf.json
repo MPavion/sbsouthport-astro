@@ -11,10 +11,10 @@
   "lat": "53.6475476",
   "lng": "-3.0161018",
   "phone": "",
-  "email": "",
+  "email": "info@viking-golf.com",
   "website": "https://viking-golf.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Viking-Golf-Southport-108034918666004",
+  "instagram": "https://www.instagram.com/vikinggolfsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "viking-golf.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

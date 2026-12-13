@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05102779",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "stubbs-parkin.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.stubbsparkin.co.uk/contact-tester/",
+  "newsFeedUrl": "https://www.stubbsparkin.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "David Alan Taylor",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Alan Taylor, Katharine Emma Thompson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

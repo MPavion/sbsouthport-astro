@@ -11,13 +11,13 @@
   "lat": "53.6485234",
   "lng": "-2.9999052",
   "phone": "+44 1704 533024",
-  "email": "",
+  "email": "coffee@macmillan.org.uk",
   "website": "https://macmillan.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/macmillancancer/",
+  "instagram": "http://instagram.com/macmillancancer/",
+  "twitter": "https://X.com/macmillancancer",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/macmillancancer",
   "hours": {
     "Monday": "10:00 AM - 04:00 PM",
     "Tuesday": "10:00 AM - 04:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-macmillan-information-support-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08088 080000, 03001 000200, 03301 027810",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

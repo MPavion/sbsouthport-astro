@@ -11,10 +11,10 @@
   "lat": "53.6588173",
   "lng": "-2.9641432",
   "phone": "+44 1704 507977",
-  "email": "",
+  "email": "info@churchtownwinebar.co.uk",
   "website": "http://www.churchtownwinebar.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheGrapevinerestaurantandwinebar",
+  "instagram": "https://www.instagram.com/thegrapevine.46/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-grapevine-restaurant.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://churchtownwinebar.co.uk/about-us/",
+  "newsFeedUrl": "http://churchtownwinebar.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

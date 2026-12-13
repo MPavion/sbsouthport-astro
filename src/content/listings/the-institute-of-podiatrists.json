@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "00555128",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-institute-of-podiatrists.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Martin Albert Harvey",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Martin Albert Harvey, William John Grantham Liggins, Caroline Lesley Mccartney, Somuz Miah",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

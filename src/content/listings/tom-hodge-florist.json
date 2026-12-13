@@ -11,10 +11,10 @@
   "lat": "53.6623262",
   "lng": "-2.9665807",
   "phone": "+44 1704 212219",
-  "email": "",
+  "email": "thfloristsouthport@gmail.com",
   "website": "http://www.tomhodgeflorist.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/100056483061260",
+  "instagram": "https://www.instagram.com/tomhodgeflorist",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tom-hodge-florist.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.tomhodgeflorist.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

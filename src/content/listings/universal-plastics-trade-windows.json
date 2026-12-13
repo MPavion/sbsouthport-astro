@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07314779",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "universal-plastics-trade-windows.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "David James Greensmith",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David James Greensmith, Paul Robinson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

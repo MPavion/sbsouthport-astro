@@ -11,9 +11,9 @@
   "lat": "53.6316519",
   "lng": "-3.0182332",
   "phone": "+44 7511 522850",
-  "email": "",
+  "email": "adrian@wedoelectric.co.uk",
   "website": "http://wedoelectric.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/wedoelectrics/posts/647314696103001",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "we-do-electrics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://wedoelectric.co.uk/contact-us/",
+  "newsFeedUrl": "https://wedoelectric.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

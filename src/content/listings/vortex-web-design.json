@@ -1,6 +1,6 @@
 {
   "name": "Vortex Web Design",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,11 +11,11 @@
   "lat": "53.6405246",
   "lng": "-2.9982726",
   "phone": "+44 1704 807844",
-  "email": "",
+  "email": "info@vortexwebdesign.co.uk",
   "website": "http://www.turbowebdesign.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/pages/Turbo-web-design-Ltd/457006617736750",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/TurbowebUK",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09358137",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vortex-web-design.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.vortexwebdesign.co.uk/website-quotes.php",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

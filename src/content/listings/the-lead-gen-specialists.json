@@ -11,12 +11,12 @@
   "lat": "53.6239453",
   "lng": "-3.0217823",
   "phone": "+44 333 240 0054",
-  "email": "",
+  "email": "enquiries@leadgenspecialists.co.uk",
   "website": "https://leadgenspecialists.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/theleadgenspecialists",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/the-lead-gen-specialists/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -28,11 +28,34 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13007487",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-lead-gen-specialists.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://leadgenspecialists.co.uk/contact-us/",
+  "newsFeedUrl": "https://leadgenspecialists.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "The UK MSP Growth Guide: Stop Competing on Price and Start Winning on Value",
+      "url": "https://leadgenspecialists.co.uk/uk-msps-value-not-price/",
+      "date": "2026-07-22"
+    },
+    {
+      "title": "Is Outbound Telemarketing Still Effective?",
+      "url": "https://leadgenspecialists.co.uk/is-outbound-telemarketing-still-effective/",
+      "date": "2026-03-05"
+    }
+  ],
+  "contactName": "Jason Francis Greasley",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Jason Francis Greasley",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

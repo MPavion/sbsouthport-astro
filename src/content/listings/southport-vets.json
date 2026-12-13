@@ -11,7 +11,7 @@
   "lat": "53.6323794",
   "lng": "-2.9679387",
   "phone": "+44 1704 796992",
-  "email": "",
+  "email": "legal@cvsvets.com",
   "website": "https://vetcollection.co.uk/north-west/southport-vets/?utm_source=google",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-vets.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01617 944999",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

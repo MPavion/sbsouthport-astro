@@ -12,13 +12,13 @@
   "lat": "53.6473159",
   "lng": "-3.0058423",
   "phone": "+44 1704 533333",
-  "email": "",
+  "email": "info@theatkinson.co.uk",
   "website": "http://www.theatkinson.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheAtkinsonSouthport/",
+  "instagram": "https://www.instagram.com/TheAtkinsonSouthport/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/AtkinsonThe",
   "hours": {
     "Monday": "10:00 AM - 04:00 PM",
     "Tuesday": "10:00 AM - 04:00 PM",
@@ -35,5 +35,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-atkinson.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Emma Harrison",
+  "contactRole": "principal",
+  "contactSource": "website",
+  "extraPhones": "01519 342118",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

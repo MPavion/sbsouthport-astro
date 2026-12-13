@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07415053",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "unite-professionals.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Joanna Ruth Evans",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Joanna Ruth Evans, Lee Jamieson Evans",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

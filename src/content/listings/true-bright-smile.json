@@ -13,7 +13,7 @@
   "phone": "+44 7710 163127",
   "email": "",
   "website": "https://facebook.com/TrueBrightSmile",
-  "facebook": "",
+  "facebook": "https://facebook.com/TrueBrightSmile",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "true-bright-smile.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

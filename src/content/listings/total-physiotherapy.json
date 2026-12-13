@@ -11,10 +11,10 @@
   "lat": "53.6613977",
   "lng": "-2.9656609",
   "phone": "+44 7878 221459",
-  "email": "",
+  "email": "atgray.physio@outlook.com",
   "website": "http://www.totalphysiotherapysouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/https://www.facebook.com/AdamGrayPhysio",
+  "instagram": "https://instagram.com/https://www.instagram.com/adamgrayphysio/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "total-physiotherapy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

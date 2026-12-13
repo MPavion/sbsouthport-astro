@@ -11,10 +11,10 @@
   "lat": "53.6400584",
   "lng": "-3.0020859",
   "phone": "+44 7725 854923",
-  "email": "",
+  "email": "teamelitesouthport@gmail.com",
   "website": "http://teamelitesouthport.wixsite.com/teamelite",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/teameliteuk/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "team-elite-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 1704 530707",
   "email": "",
   "website": "http://www.thewarwicksouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TheWarwickSouthport/",
+  "instagram": "http://www.instagram.com/warwick_southport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-warwick.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.thewarwicksouthport.co.uk/contact-us",
+  "newsFeedUrl": "http://www.thewarwicksouthport.co.uk/feed",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

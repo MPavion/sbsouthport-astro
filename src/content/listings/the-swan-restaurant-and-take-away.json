@@ -11,7 +11,7 @@
   "lat": "53.6512897",
   "lng": "-3.0015688",
   "phone": "+44 1704 530720",
-  "email": "",
+  "email": "defty.theswan@gmail.com",
   "website": "http://www.theswanrestaurant.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-swan-restaurant-and-take-away.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.theswanrestaurant.co.uk/contact.html",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

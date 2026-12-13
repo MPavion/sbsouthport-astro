@@ -11,7 +11,7 @@
   "lat": "53.6233529",
   "lng": "-3.0081965",
   "phone": "+44 1704 578196",
-  "email": "",
+  "email": "stn.secretary@yahoo.com",
   "website": "http://southporttalkingnewspaper.org.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,13 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.southporttalkingnewspaper.org.uk/?format=feed&type=rss",
+  "latestNews": [],
+  "mobile": "07999 496322",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

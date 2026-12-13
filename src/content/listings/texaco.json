@@ -11,12 +11,12 @@
   "lat": "53.6367448",
   "lng": "-2.9970783",
   "phone": "+44 1704 501087",
-  "email": "",
+  "email": "admin@groupcustomerservices.com",
   "website": "http://texaco.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/valero-energy-ltd-uk",
   "youtube": "",
   "hours": {
     "Monday": "06:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "texaco.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08002 346336, 020 7513 3737, 020 7513 3000",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

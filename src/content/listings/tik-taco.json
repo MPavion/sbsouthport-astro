@@ -11,10 +11,10 @@
   "lat": "53.6461532",
   "lng": "-3.0108778",
   "phone": "+44 1704 547548",
-  "email": "",
+  "email": "admin@tiktaco.co.uk",
   "website": "http://www.tiktaco.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/tiktacosouthport/",
+  "instagram": "https://www.instagram.com/tiktacosouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,34 @@
     "Sunday": "04:30 AM - 09:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13250276",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tik-taco.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://tiktaco.co.uk/contact/",
+  "newsFeedUrl": "https://tiktaco.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Tik Taco Kicks Off Festival Season at Aintree Grand National &#038; Beyond",
+      "url": "https://tiktaco.co.uk/tik-taco-kicks-off-festival-season-at-aintree-grand-national-beyond/",
+      "date": "2026-04-21"
+    },
+    {
+      "title": "Award-Winning Tik Taco Mexican Cantina Celebrates Five Years in Southport",
+      "url": "https://tiktaco.co.uk/award-winning-tik-taco-mexican-cantina-celebrates-five-successful-years-in-southport/",
+      "date": "2026-02-06"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Anthony Greenland",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Anthony Greenland",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

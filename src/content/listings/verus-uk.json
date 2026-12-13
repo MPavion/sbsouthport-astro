@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "OC327681",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "verus-uk.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "David John Walmsley",
+  "contactRole": "llp designated member",
+  "contactSource": "companies-house",
+  "officers": "David John Walmsley, Peter James Warburton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

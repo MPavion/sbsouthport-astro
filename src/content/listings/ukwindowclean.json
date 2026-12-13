@@ -11,13 +11,13 @@
   "lat": "53.6343533",
   "lng": "-3.0143716",
   "phone": "+44 113 271 7313",
-  "email": "",
+  "email": "southport@ukwindowclean.com",
   "website": "https://ukwindowclean.com/gutter-cleaning-southport.html?utm_source=google",
   "facebook": "",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC8e7sMH-xIDSzqlUHCZGPsA",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ukwindowclean.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://ukwindowclean.com/contact.html",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

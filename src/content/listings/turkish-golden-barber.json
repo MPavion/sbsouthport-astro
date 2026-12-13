@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14917719",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "turkish-golden-barber.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Peshawa Nasser",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Peshawa Nasser",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

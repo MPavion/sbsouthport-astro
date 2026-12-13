@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15504094",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-hideaway-beauty.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Rachael Eaton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Rachael Eaton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

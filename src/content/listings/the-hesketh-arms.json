@@ -11,7 +11,7 @@
   "lat": "53.6598399",
   "lng": "-2.9615915",
   "phone": "+44 1704 509548",
-  "email": "",
+  "email": "bun179647@mbplc.com",
   "website": "https://vintageinn.co.uk/restaurants/north-west/thehesketharmschurchtown?utm_source=google",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-hesketh-arms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

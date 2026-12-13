@@ -11,7 +11,7 @@
   "lat": "53.6518189",
   "lng": "-3.0027522",
   "phone": "+44 1704 543166",
-  "email": "",
+  "email": "info@traveleto.com",
   "website": "https://bayonagh.traveleto.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-bayona-guest-house.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

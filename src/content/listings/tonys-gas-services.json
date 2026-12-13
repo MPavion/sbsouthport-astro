@@ -13,7 +13,7 @@
   "phone": "+44 1704 507326",
   "email": "",
   "website": "http://tonysgasservices.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/tonysgasservices.co.uk",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "16258660",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tonys-gas-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Anthony Kenneth Drummond",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Anthony Kenneth Drummond",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

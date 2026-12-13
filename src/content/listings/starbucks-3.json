@@ -11,13 +11,13 @@
   "lat": "53.6529215",
   "lng": "-3.0133975",
   "phone": "",
-  "email": "",
+  "email": "yourstore@starbucks.com",
   "website": "https://starbucks.co.uk/store-locator?types=starbucks",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/starbucksuk",
+  "instagram": "https://www.instagram.com/starbucksuk/",
+  "twitter": "https://x.com/starbucksuk",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@starbucksuk2728",
   "hours": {
     "Monday": "06:30 AM - 09:00 PM",
     "Tuesday": "06:30 AM - 09:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "starbucks-3.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "020 3047 2656",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

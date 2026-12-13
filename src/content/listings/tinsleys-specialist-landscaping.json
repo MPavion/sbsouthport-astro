@@ -13,11 +13,11 @@
   "phone": "+44 1704 550757",
   "email": "",
   "website": "http://www.tinsleylandscapes.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/MyJobQuote",
+  "instagram": "https://www.instagram.com/myjobquote.co.uk/",
+  "twitter": "https://x.com/MyJobQuote",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCv1H0b-osxnHhsogLXNOXRw/videos",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tinsleys-specialist-landscaping.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://tinsleylandscapes.co.uk/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

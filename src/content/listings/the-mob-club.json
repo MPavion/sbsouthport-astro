@@ -1,6 +1,6 @@
 {
   "name": "The Mob Club",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.6429735",
   "lng": "-2.9996923",
   "phone": "+44 7527 429190",
-  "email": "",
+  "email": "thenorthernbarber@mail.com",
   "website": "http://www.themobclub.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/themobclubbarbers/",
+  "instagram": "http://instagram.com/themobclubbarbers",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12308582",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-mob-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

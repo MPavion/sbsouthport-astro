@@ -11,13 +11,13 @@
   "lat": "53.6390403",
   "lng": "-3.0055321",
   "phone": "+44 1704 535369",
-  "email": "",
+  "email": "info@lockandkeyworld.co.uk",
   "website": "http://www.lockandkeyworld.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/Lockandkeyworld/",
+  "instagram": "https://www.instagram.com/stanleysgroup/",
+  "twitter": "https://twitter.com/stanleysgroup",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCEzD3xwk7mahdhTVuEsZ7sQ/",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "stanleys-security.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07534 485437",
+  "extraPhones": "01704 501336",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6475888",
   "lng": "-2.997261",
   "phone": "+44 7547 246417",
-  "email": "",
+  "email": "explorersliverpool@gmail.com",
   "website": "http://thefrantastic.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-frantastic.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://thefrantastic.co.uk/contact/",
+  "newsFeedUrl": "https://thefrantastic.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07854 218146",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,17 @@
     "Sunday": "05:00 PM - 10:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09436942",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-shamraat.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Shah Suleman Ahmed",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Shah Suleman Ahmed, Jotir May Das, Krishna Das, Rajendra Kumar Das",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

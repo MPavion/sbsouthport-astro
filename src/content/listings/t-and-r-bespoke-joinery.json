@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12800839",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "t-and-r-bespoke-joinery.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Lee Michael Redmond",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Lee Michael Redmond, Daniel Andrew Tunstall",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

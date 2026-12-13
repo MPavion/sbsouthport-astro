@@ -11,13 +11,13 @@
   "lat": "53.6511113",
   "lng": "-3.0039377",
   "phone": "+44 1704 536521",
-  "email": "",
+  "email": "info@sunnysidesouthport.co.uk",
   "website": "http://www.sunnysidesouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SunnysideSouthport/",
+  "instagram": "https://www.instagram.com/sunnysideGUESTHOUSESOUTHPORT/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCobXdxFjEHB55C0zfmRl2aQ",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,29 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sunnyside.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://sunnysidesouthport.co.uk/contact/",
+  "newsFeedUrl": "https://sunnysidesouthport.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Getting to Sunnyside from Manchester and Liverpool Airports",
+      "url": "https://sunnysidesouthport.co.uk/getting-to-sunnyside-from-manchester-and-liverpool-airports/",
+      "date": "2026-07-01"
+    },
+    {
+      "title": "Top Five Places To Eat In Southport For An International Guest",
+      "url": "https://sunnysidesouthport.co.uk/top-five-places-to-eat-in-southport-for-an-international-guest/",
+      "date": "2026-06-08"
+    },
+    {
+      "title": "Swarm Collection from Southport Street",
+      "url": "https://sunnysidesouthport.co.uk/swarm-collection-from-southport-street/",
+      "date": "2026-05-21"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

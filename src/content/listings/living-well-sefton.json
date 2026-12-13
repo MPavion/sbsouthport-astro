@@ -22,5 +22,8 @@
   "featured": false,
   "source": "manual-2026-12",
   "lastChecked": "2026-12-13",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-13"
 }

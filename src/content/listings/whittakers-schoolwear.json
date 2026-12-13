@@ -11,12 +11,12 @@
   "lat": "53.6478844",
   "lng": "-3.0028063",
   "phone": "+44 1704 533394",
-  "email": "",
+  "email": "accrington-orders@whittakersschoolwear.co.uk",
   "website": "http://www.whittakersschoolwear.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/WhittakersSchoolwear/",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/WhittakersShop",
+  "linkedin": "https://www.linkedin.com/company/whittakers-schoolwear",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "whittakers-schoolwear.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.whittakersschoolwear.co.uk/contact/",
+  "newsFeedUrl": "https://www.whittakersschoolwear.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01254 871025, 01254 676047, 01253 403798",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

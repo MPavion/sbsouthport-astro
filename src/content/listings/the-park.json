@@ -11,12 +11,12 @@
   "lat": "53.6341807",
   "lng": "-3.0153126",
   "phone": "+44 1704 569941",
-  "email": "",
+  "email": "peopleinsights@greeneking.co.uk",
   "website": "https://greeneking.co.uk/pubs/merseyside/park-hotel?utm_source=g_places",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/GreeneKingBrewery/",
+  "instagram": "https://www.instagram.com/greeneking_pubs",
+  "twitter": "https://twitter.com/greeneking",
+  "linkedin": "https://www.linkedin.com/company/greeneking",
   "youtube": "",
   "hours": {
     "Monday": "12:00 PM - 11:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-park.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

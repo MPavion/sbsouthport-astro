@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15116124",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sp-luxury-nails-spa.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://spluxurynailspa.com/index.html",
+  "contactName": "Thi Thu Trang Nguyen",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Thi Thu Trang Nguyen",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

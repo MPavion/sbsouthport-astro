@@ -1,6 +1,6 @@
 {
   "name": "Southport Supermarket",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": "08:30 AM - 11:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09404013",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-supermarket.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

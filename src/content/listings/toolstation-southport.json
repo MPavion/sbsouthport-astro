@@ -11,13 +11,13 @@
   "lat": "53.6403439",
   "lng": "-2.9695982",
   "phone": "+44 330 333 3303",
-  "email": "",
+  "email": "icocasework@ico.org.uk",
   "website": "https://toolstation.com/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/pages/Toolstation-UK/142865649213549",
+  "instagram": "https://www.instagram.com/toolstation_uk",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/328232",
+  "youtube": "https://www.youtube.com/user/toolstationltd",
   "hours": {
     "Monday": "07:00 AM - 08:00 PM",
     "Tuesday": "07:00 AM - 08:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "toolstation-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }
