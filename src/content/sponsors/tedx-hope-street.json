@@ -1,10 +1,14 @@
 {
   "name": "TEDxHope Street",
-  "status": "live",
+  "status": "ended",
   "url": "https://tedxhopestreet.com/",
   "logo": "/images/sponsors/tedx-hope-street.svg",
   "headline": "TEDxHope Street",
   "subline": "Local speakers, big ideas. See what's coming up",
-  "pages": ["home", "news", "whats-on"],
+  "pages": [
+    "home",
+    "news",
+    "whats-on"
+  ],
   "plan": "house"
 }

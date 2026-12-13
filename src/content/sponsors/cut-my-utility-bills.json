@@ -1,10 +1,15 @@
 {
   "name": "Cut My Utility Bills",
-  "status": "live",
+  "status": "ended",
   "url": "https://cutmyutilitybills.com/",
   "logo": "/images/sponsors/cut-my-utility-bills.svg",
   "headline": "Cut My Utility Bills",
   "subline": "Independent help to lower business energy, broadband and phone bills",
-  "pages": ["home", "news", "whats-on", "categories"],
+  "pages": [
+    "home",
+    "news",
+    "whats-on",
+    "categories"
+  ],
   "plan": "house"
 }
