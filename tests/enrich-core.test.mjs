@@ -121,3 +121,15 @@ test('finds Cloudflare-hidden, schema.org and {at} emails, skips jobs@ and priva
   assert.deepEqual(likelyContactPages('https://a.co.uk/home'), ['https://a.co.uk/contact', 'https://a.co.uk/contact-us', 'https://a.co.uk/about', 'https://a.co.uk/about-us']);
   assert.deepEqual(contactLinks(`<a href="/about">About</a><a href="/contact-us">Get in touch</a>`, 'https://a.co.uk/'), ['https://a.co.uk/contact-us', 'https://a.co.uk/about']);
 });
+
+test('UK VAT numbers: check digits, both formulas, and picking them out of pages', async () => {
+  const { ukVatChecksumOk, vatNumbersFromHtml } = await import('../scripts/lib/enrich-core.mjs');
+  assert.equal(ukVatChecksumOk('123456782'), true); // 1234567: weighted sum 112 + 82 = 194 = 2 x 97
+  assert.equal(ukVatChecksumOk('123456727'), true); // newer 9755 rule: 112 + 55 + 27 = 194
+  assert.equal(ukVatChecksumOk('123456783'), false);
+  assert.equal(ukVatChecksumOk('000000000'), false);
+  assert.deepEqual(vatNumbersFromHtml('<footer>Registered in England 01234567. VAT No: GB 123 4567 82</footer>'), ['123456782']);
+  assert.deepEqual(vatNumbersFromHtml('<p>VAT Reg. 123456782</p><p>VAT registration number GB123456782</p>'), ['123456782']);
+  assert.deepEqual(vatNumbersFromHtml('<p>Call 01704 553557 81 or VAT number 123 4567 89</p>'), []); // bad check digits
+  assert.deepEqual(vatNumbersFromHtml('<p>Prices include VAT. Order 553557881.</p>'.replace('VAT. ', 'VAT. ' + 'x'.repeat(50))), []);
+});
