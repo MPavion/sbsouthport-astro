@@ -129,7 +129,10 @@ export const POST: APIRoute = async ({ request, locals }) => {
     consent_version: CONSENT_VERSION, marketing_consent: 'no', human_check: human === null ? 'not set up' : 'passed',
   };
   if (hook) {
-    await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).catch(() => {});
+    // Same shape as src/lib/leadWebhook.ts (PR 17): secret header + site name. Switch to that helper once both are merged.
+    const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+    if (env.LEAD_WEBHOOK_SECRET) headers['X-Webhook-Secret'] = env.LEAD_WEBHOOK_SECRET;
+    await fetch(hook, { method: 'POST', headers, body: JSON.stringify({ site: site.siteName, ...lead }) }).catch(() => {});
   } else {
     console.log('MESSAGE LEAD (no LEAD_WEBHOOK_URL set)', JSON.stringify({ ...lead, message: `[${data.message.length} chars]` }));
   }
