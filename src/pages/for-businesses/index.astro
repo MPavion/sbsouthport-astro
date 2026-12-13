@@ -14,7 +14,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
     <div class="plans">
       <section class="card">
         <h2>Free</h2>
-        <p class="who">For every business</p>
+        <p class="who">For small businesses (not VAT registered)</p>
         <ul>
           <li>Your listing, with contact details and opening hours</li>
           <li>Messages from visitors, sent straight to your inbox</li>
@@ -23,7 +23,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
       </section>
       <section class="card">
         <h2>{price}</h2>
-        <p class="who">Featured, if you want it</p>
+        <p class="who">Featured, open to any business</p>
         <ul>
           <li>Everything in the free listing</li>
           {plans.paidIncludes.map((x) => <li>{x}</li>)}
@@ -31,7 +31,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
       </section>
     </div>
 
-    <p class="muted">Every business can have a free listing. Featured is optional. We're not VAT registered, so no VAT is added to any price.</p>
+    <p class="muted">The free listing is for small businesses that aren't VAT registered. Any business can take Featured. No VAT is added to our prices.</p>
 
     <h2>No commission, no bidding</h2>
     <p>We don't charge for messages or take a cut of any work. Visitors write to you directly and you reply to them directly.</p>
