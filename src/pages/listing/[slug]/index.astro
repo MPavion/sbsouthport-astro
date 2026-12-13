@@ -11,6 +11,7 @@ import { isPaid } from '../../../lib/paid.mjs';
 import registers from '../../../data/registers.json';
 import { abs, businessType } from '../../../lib/seo';
 import { areaFor } from '../../../lib/listing-filters.mjs';
+import { guideCategory, guidePlace, tagLabel, nearbyFood, milesBetween } from '../../../lib/visitorGuide';
 export async function getStaticPaths() {
   const listings = await liveListings();
   // Chains (parcel lockers, supermarkets...) share a name, so their titles also name the street.
@@ -23,7 +24,23 @@ const d = listing.data;
 const cats = await categoryMap();
 const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map((c) => ({ id: c, name: cats.get(c)!.data.name }));
 const photo = listingPhoto(d);
-const hours = d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
+const guide = guidePlace(listing.id);
+// A free-licence photo from the visitor guide, used only when the place has no photo of its own.
+const guidePhoto = !photo && guide?.photo?.url ? guide.photo : null;
+// Places to visit get a short list of the nearest cafés and restaurants, so a day out also sends people to local businesses.
+const foodCats = new Set(nearbyFood.categories);
+const eatNearby = (guide || d.publicPlace) && Number(d.lat) && Number(d.lng) && foodCats.size
+  ? (await liveListings())
+      .filter((l) => l.id !== listing.id && Number(l.data.lat) && Number(l.data.lng) && l.data.categories.some((c) => c && foodCats.has(c)))
+      .map((l) => ({ l, mi: milesBetween(Number(d.lat), Number(d.lng), Number(l.data.lat), Number(l.data.lng)) }))
+      .filter((x) => x.mi <= nearbyFood.maxMiles)
+      .sort((a, b) => a.mi - b.mi)
+      .slice(0, nearbyFood.count)
+  : [];
+const walk = (mi: number) => { const min = Math.max(1, Math.round((mi * 1.3 * 60) / 3)); return `about ${min} min walk`; };
+// Scraped opening hours are often wrong for seasonal and public places, so they are only shown
+// for guide places once the owner has claimed the listing (and so checked them), and never for public places.
+const hours = !d.publicPlace && (!guide || d.claimed) && d.hours && Object.values(d.hours).some(Boolean) ? d.hours : null;
 const socials = (['facebook', 'instagram', 'twitter', 'linkedin', 'youtube'] as const).filter((k) => d[k]);
 const ownerNews = (d.ownerNews ?? []).filter((n) => n.title).sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
 const latestNews = (d.latestNews ?? []).filter((n) => n.title && n.url);
@@ -84,18 +101,36 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
     {d.soleTrader && <span class="sole-tag" title="The owner told us they are a sole trader">Sole trader</span>}
     <h1 data-pagefind-meta="title">{d.name}</h1>
     {d.tagline && <p class="muted">{d.tagline}</p>}
+    {guide?.why && !d.description && <p class="why-go">{guide.why}</p>}
     <div class="chips" style="margin:12px 0 20px">
       {catList.map((c) => <a class="chip" href={`/listing-category/${c.id}/`} data-pagefind-filter="category">{c.name}</a>)}
+      {(guide?.tags ?? []).map((t) => <a class="chip chip-tag" href={`/listing-category/${guideCategory}/?tag-${t}=1`}>{tagLabel(t)}</a>)}
     </div>
     <div class="detail">
       <div>
         {photo && <img src={photo} alt={`${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}`} style="border-radius:10px;margin-bottom:16px;max-width:100%;height:auto" loading="lazy" />}
+        {guidePhoto && (
+          <figure class="guide-photo">
+            <img src={guidePhoto.url} alt={`${d.name}, ${town}`} loading="lazy" decoding="async" />
+            <figcaption>Photo: {guidePhoto.source ? <a href={guidePhoto.source} rel="nofollow noopener" target="_blank">{guidePhoto.author || 'Wikimedia Commons'}</a> : guidePhoto.author}{guidePhoto.licence && <>, {guidePhoto.licenceUrl ? <a href={guidePhoto.licenceUrl} rel="license nofollow noopener" target="_blank">{guidePhoto.licence}</a> : guidePhoto.licence}</>}</figcaption>
+          </figure>
+        )}
         {d.description && <p>{d.description}</p>}
         {d.lat && d.lng && (
           <>
             <div id="map" class="map" data-lat={d.lat} data-lng={d.lng} data-name={d.name}></div>
             {directions && <p class="muted" style="font-size:.85rem"><a href={directions} target="_blank" rel="nofollow noopener">Get directions in Google Maps</a></p>}
           </>
+        )}
+        {eatNearby.length > 0 && (
+          <section class="eat-nearby" data-pagefind-ignore>
+            <h2>Places to eat nearby</h2>
+            <ul>
+              {eatNearby.map(({ l, mi }) => (
+                <li><a href={`/listing/${l.id}/`}>{l.data.name}</a> <span class="muted">{cats.get(l.data.categories.find((c) => c && foodCats.has(c))!)?.data.name}, {walk(mi)}</span></li>
+              ))}
+            </ul>
+          </section>
         )}
         <OfficialRegisters kind="listings" slug={listing.id} name={d.name} />
         {(ownerNews.length > 0 || latestNews.length > 0) && (
@@ -121,12 +156,12 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
             <ul style="padding-left:18px">{team.map((t) => <li><strong>{t.name}</strong>{t.role && `, ${t.role}`}</li>)}</ul>
           </section>
         )}
-        <div class="notice" style="margin-top:20px" data-pagefind-ignore>
+        {!d.publicPlace && <div class="notice" style="margin-top:20px" data-pagefind-ignore>
           <strong>Is this your business?</strong> <a href={`/claim/?listing=${encodeURIComponent(d.name)}`} rel="nofollow">Claim this free listing</a> to update your details, add a photo, opening hours, news and your team. <a href="/for-businesses/">More for businesses</a>.
-        </div>
+        </div>}
       </div>
       <aside class="card">
-        {d.claimed
+        {d.publicPlace ? null : d.claimed
           ? <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>
           : <a class="btn" style="display:block;text-align:center;margin-bottom:14px" href={`/claim/${listing.id}/`} rel="nofollow" data-pagefind-ignore>Claim this listing</a>}
         <dl class="info">
@@ -149,6 +184,9 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
               {taSearchUrl && <li><a href={taSearchUrl} rel="nofollow noopener" target="_blank">Find {d.name} on Tripadvisor</a></li>}
             </ul>
           </div>
+        )}
+        {guide && !hours && !d.publicPlace && d.website && !isCompaniesHouse && (
+          <p class="muted" style="font-size:.9rem;margin-top:14px" data-pagefind-ignore>Opening times change with the seasons, so check their website before you go.</p>
         )}
         {hours && (
           <>
@@ -181,6 +219,16 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
 </Base>
 
 <style>
+  .guide-photo { margin: 0 0 16px; }
+  .guide-photo img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 10px; }
+  .guide-photo figcaption { margin-top: 6px; font-size: 0.8rem; color: var(--muted); }
+  .eat-nearby { margin-top: 24px; }
+  .eat-nearby ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .eat-nearby li { line-height: 1.4; }
+  .eat-nearby a { font-weight: 600; }
+  .eat-nearby .muted { display: block; font-size: 0.88rem; }
+  .why-go { font-size: 1.1rem; max-width: 60ch; margin: 8px 0 0; }
+  .chip-tag { background: color-mix(in srgb, var(--sun) 40%, #fff); }
   .aside-h { margin: 18px 0 6px; font-size: 1rem; }
   .featured-tag { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); font-size: 0.8rem; font-weight: 700; }
 </style>

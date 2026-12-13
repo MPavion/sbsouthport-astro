@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "106 Warren Rd, Southport PR9 7QU",
   "postcode": "PR9 7QU",
@@ -36,5 +36,6 @@
   "importedPhoto": "devonshire-road-playing-fields.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

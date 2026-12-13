@@ -27,13 +27,13 @@ export const GET: APIRoute = async ({ props }) => {
     `UID:${e.id}@${host}`,
     `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
     start ? `DTSTART;TZID=${TIME_ZONE}:${date}T${start}` : `DTSTART;VALUE=DATE:${date}`,
-    start ? (end ? `DTEND;TZID=${TIME_ZONE}:${date}T${end}` : `DURATION:PT1H`) : `DTEND;VALUE=DATE:${addDays(d.date, 1).replaceAll('-', '')}`,
+    start ? (end ? `DTEND;TZID=${TIME_ZONE}:${date}T${end}` : `DURATION:PT1H`) : `DTEND;VALUE=DATE:${addDays(d.endDate && d.endDate > d.date ? d.endDate : d.date, 1).replaceAll('-', '')}`,
     `SUMMARY:${esc(d.title)}`,
     `DESCRIPTION:${esc([d.summary, d.description, org.name && `Run by ${org.name}`, `${site.siteUrl}/whats-on/${e.id}/`].filter(Boolean).join('\n\n'))}`,
     `LOCATION:${esc([d.venue, d.address, d.postcode, town].filter(Boolean).join(', '))}`,
     `URL:${site.siteUrl}/whats-on/${e.id}/`,
   ];
-  const r = rrule(d);
+  const r = start || !d.endDate ? rrule(d) : '';
   if (r) lines.push(`RRULE:${r}`);
   for (const s of d.skipDates ?? []) if (s) lines.push(start ? `EXDATE;TZID=${TIME_ZONE}:${s.replaceAll('-', '')}T${start}` : `EXDATE;VALUE=DATE:${s.replaceAll('-', '')}`);
   lines.push('END:VEVENT', 'END:VCALENDAR');

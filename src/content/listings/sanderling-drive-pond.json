@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Greaves Hall Ave, Banks, Southport PR9 8RY",
   "postcode": "PR9 8RY",
@@ -36,5 +36,6 @@
   "importedPhoto": "sanderling-drive-pond.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

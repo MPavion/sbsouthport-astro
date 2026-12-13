@@ -1,0 +1,93 @@
+---
+// "A day out" page for visitors. Words, plans and practical notes are edited in the admin
+// under "Visitor guide" (src/data/visitor-guide.json, dayOut). Places link to their listings.
+import Base from '../../layouts/Base.astro';
+import { town } from '../../lib/site';
+import { art } from '../../lib/categoryArt';
+import { liveListings } from '../../lib/data';
+import { listingPhoto } from '../../../scripts/lib/photos.mjs';
+import { guidePlace, guideCategory } from '../../lib/visitorGuide';
+import guide from '../../data/visitor-guide.json';
+
+type Plan = { title: string; text?: string; places?: string[] };
+type Note = { title: string; text?: string; link?: string; linkText?: string };
+const day = (guide as { dayOut?: { title?: string; intro?: string; plans?: Plan[]; practical?: Note[] } }).dayOut ?? {};
+const byId = new Map((await liveListings()).map((l) => [l.id, l]));
+const plans = (day.plans ?? []).map((p) => ({
+  ...p,
+  places: (p.places ?? []).filter((id) => byId.has(id)).map((id) => {
+    const l = byId.get(id)!;
+    return { id, name: l.data.name, why: guidePlace(id)?.why, photo: listingPhoto(l.data) ?? guidePlace(id)?.photo?.url };
+  }),
+})).filter((p) => p.title && p.places.length);
+const notes = (day.practical ?? []).filter((n) => n.title);
+const title = day.title || `A day out in ${town}`;
+const external = (u?: string) => !!u && /^https?:/.test(u);
+---
+<Base title={title} description={day.intro || `Ideas for a day out in ${town}: with children, on a rainy day, a grown-up day or out in nature, plus getting here and parking.`} breadcrumbs={[{ name: 'Home', href: '/' }]}>
+  <div class="wrap day-out">
+    <h1 class="h1-art"><span set:html={art('beachhut')} />{title}</h1>
+    {day.intro && <p class="lede">{day.intro}</p>}
+
+    {plans.map((p) => (
+      <section class="plan">
+        <h2>{p.title}</h2>
+        {p.text && <p class="plan-text">{p.text}</p>}
+        <ul class="plan-places">
+          {p.places.map((pl) => (
+            <li>
+              <a href={`/listing/${pl.id}/`} class="place">
+                {pl.photo ? <img src={pl.photo} alt="" loading="lazy" decoding="async" width="320" height="213" /> : <span class="no-photo" set:html={art('signpost')} />}
+                <span class="place-name">{pl.name}</span>
+              </a>
+              {pl.why && <span class="place-why">{pl.why}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <p class="all-link"><a href={`/listing-category/${guideCategory}/`}>See every place to visit, with filters</a></p>
+
+    {notes.length > 0 && (
+      <section class="good-to-know" aria-labelledby="gtk">
+        <h2 id="gtk">Good to know</h2>
+        <dl>
+          {notes.map((n) => (
+            <div>
+              <dt>{n.title}</dt>
+              <dd>
+                {n.text}
+                {n.link && <> <a href={n.link} {...(external(n.link) ? { target: '_blank', rel: 'noopener' } : {})}>{n.linkText || 'More'}</a></>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+    <p class="muted credit-note">Some photos are from Wikimedia Commons. <a href="/terms/#credits">Photo credits</a>.</p>
+  </div>
+</Base>
+
+<style>
+  .day-out .lede { font-size: 1.1rem; max-width: 62ch; }
+  .plan { margin-top: 36px; }
+  .plan-text { max-width: 62ch; margin: 4px 0 14px; }
+  .plan-places { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
+  .plan-places li { display: grid; gap: 4px; align-content: start; }
+  .place { display: grid; gap: 6px; color: var(--ink); text-decoration: none; }
+  .place img, .no-photo { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border: 1.5px solid var(--ink); border-radius: 4px; background: #fffdf7; }
+  .no-photo { display: grid; place-items: center; }
+  .no-photo :global(svg) { width: 56px; height: 56px; }
+  .place-name { font-weight: 700; text-decoration: underline; text-decoration-color: var(--teal); text-underline-offset: 3px; }
+  .place:hover .place-name, .place:focus-visible .place-name { color: var(--teal-dark); }
+  .place:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+  .place-why { font-size: 0.88rem; color: var(--muted); line-height: 1.4; }
+  .all-link { margin-top: 28px; font-weight: 600; }
+  .good-to-know { margin-top: 40px; }
+  .good-to-know dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0 28px; margin: 12px 0 0; }
+  .good-to-know dl > div { padding: 12px 0; border-top: 1px solid var(--line); }
+  .good-to-know dt { font-weight: 700; margin-bottom: 4px; }
+  .good-to-know dd { margin: 0; }
+  .credit-note { margin-top: 28px; font-size: 0.85rem; }
+</style>

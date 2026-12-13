@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "140 St George's Pl, Southport PR9 0AL",
   "postcode": "PR9 0AL",
@@ -36,5 +36,6 @@
   "importedPhoto": "lord-street-gardens.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

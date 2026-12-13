@@ -1,4 +1,5 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
+import visitorGuideData from './src/data/visitor-guide.json';
 import site from './site.config.json';
 import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from './src/lib/recurrence.mjs';
 
@@ -34,10 +35,10 @@ export default config({
     navigation: {
       Settings: ['settings'],
       Pages: ['about', 'mentalHealth'],
-      Directory: ['listings', 'categories'],
+      Directory: ['listings', 'categories', 'visitorGuide'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
-      Sponsors: ['sponsors'],
+      Advertisers: ['sponsors'],
     },
   },
   singletons: {
@@ -61,6 +62,59 @@ export default config({
           keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'Keywords', itemLabel: (p) => p.value }),
         }), { label: 'Directory categories to include', description: 'Listings in these categories join the list, tagged with these keywords', itemLabel: (p) => p.fields.category.value }),
         footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
+      },
+    }),
+    // The visitor guide: hand-picked places for day visitors, shown on the Attractions page with
+    // a "why go" line and tags visitors can filter by. Saved to src/data/visitor-guide.json.
+    visitorGuide: singleton({
+      label: 'Visitor guide (Attractions)',
+      path: 'src/data/visitor-guide',
+      format: { data: 'json' },
+      schema: {
+        category: fields.text({ label: 'Category page it shows on', description: 'Category id, usually attractions', defaultValue: 'attractions' }),
+        tags: fields.array(fields.object({
+          id: fields.text({ label: 'Tag id', description: 'Short, lower case, no spaces, e.g. rainy-day' }),
+          label: fields.text({ label: 'Button wording', description: 'e.g. Rainy day' }),
+        }), { label: 'Tags visitors can filter by', description: 'A tag only shows as a button once at least one place has it', itemLabel: (p) => p.fields.label.value }),
+        places: fields.array(fields.object({
+          listing: fields.relationship({ label: 'Place', collection: 'listings' }),
+          why: fields.text({ label: 'Why go (one sentence)', multiline: true }),
+          tags: fields.multiselect({ label: 'Good for', options: visitorGuideData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+          photo: fields.object({
+            url: fields.text({ label: 'Photo address', description: 'Only free-licence photos, e.g. from Wikimedia Commons. Shown when the place has no photo of its own.' }),
+            author: fields.text({ label: 'Photographer' }),
+            licence: fields.text({ label: 'Licence', description: 'e.g. CC BY-SA 2.0' }),
+            licenceUrl: fields.text({ label: 'Licence link' }),
+            source: fields.text({ label: 'Page the photo came from' }),
+          }, { label: 'Photo' }),
+        }), { label: 'Places', itemLabel: (p) => p.fields.listing.value ?? 'Pick a place' }),
+        nearbyFood: fields.object({
+          categories: fields.array(fields.text({ label: 'Category id' }), { label: 'Food categories', description: 'e.g. cafes, restaurants', itemLabel: (p) => p.value }),
+          maxMiles: fields.number({ label: 'Furthest distance (miles)', defaultValue: 0.6 }),
+          count: fields.integer({ label: 'How many to show', defaultValue: 4 }),
+        }, { label: '"Places to eat nearby" on attraction pages' }),
+        yearlyEvents: fields.array(fields.object({
+          name: fields.text({ label: 'Event' }),
+          when: fields.text({ label: 'When', description: 'e.g. Late August' }),
+          where: fields.text({ label: 'Where' }),
+          listing: fields.text({ label: 'Listing id to link to (optional)' }),
+          event: fields.text({ label: "What's On event id (optional)", description: 'Shows that event\'s exact dates and links to it, e.g. southport-flower-show-2027' }),
+        }), { label: "Big yearly events (What's On page)", itemLabel: (p) => p.fields.name.value }),
+        dayOut: fields.object({
+          title: fields.text({ label: 'Page heading' }),
+          intro: fields.text({ label: 'Opening words', multiline: true }),
+          plans: fields.array(fields.object({
+            title: fields.text({ label: 'Heading', description: 'e.g. With children' }),
+            text: fields.text({ label: 'A sentence or two', multiline: true }),
+            places: fields.array(fields.relationship({ label: 'Place', collection: 'listings' }), { label: 'Places', itemLabel: (p) => p.value ?? 'Pick a place' }),
+          }), { label: 'Day plans', itemLabel: (p) => p.fields.title.value }),
+          practical: fields.array(fields.object({
+            title: fields.text({ label: 'Heading' }),
+            text: fields.text({ label: 'Text', multiline: true }),
+            link: fields.text({ label: 'Link (optional)' }),
+            linkText: fields.text({ label: 'Link wording' }),
+          }), { label: 'Good to know', itemLabel: (p) => p.fields.title.value }),
+        }, { label: 'A day out page (/day-out/)' }),
       },
     }),
     // The About page. Edit the words here; the page is at /about/.
@@ -172,6 +226,11 @@ export default config({
             itemLabel: (p) => p.value || 'Category',
           }),
         }, { label: 'Tripadvisor link' }),
+        advertising: fields.object({
+          pricePerMonth: fields.number({ label: 'Price per month (£)', defaultValue: 29.99, step: 0.01 }),
+          minimumMonths: fields.integer({ label: 'Minimum months', defaultValue: 3 }),
+          currency: fields.text({ label: 'Currency code', defaultValue: 'gbp' }),
+        }, { label: 'Self-serve advertising (the Advertise with us page)', description: 'Changing the price affects new advertisers only. Existing subscriptions keep their price.' }),
       },
     }),
   },
@@ -203,6 +262,11 @@ export default config({
         registeredOfficeOnly: fields.checkbox({
           label: 'Address is only the registered office',
           description: 'Ticked for new companies from Companies House. The site then shows just the town and postcode district, because a registered office can be someone\'s home. Untick once you have the trading address.',
+          defaultValue: false,
+        }),
+        publicPlace: fields.checkbox({
+          label: 'Public place, not a business',
+          description: 'Tick for beaches, parks, gardens and memorials. Hides "Claim this listing", the message button and opening hours.',
           defaultValue: false,
         }),
         postcode: fields.text({ label: 'Postcode' }),
@@ -357,26 +421,44 @@ export default config({
         content: fields.markdoc({ label: 'Content' }),
       },
     }),
-    // Sponsor banners on the home, news, What's On and category pages. Each page shows one or two at a time
+    // Advertiser banners on the home, news, What's On and category pages. Each page shows one or two at a time
     // (home two, others one); when there are more, they take turns at random. Clicks are counted at /sponsor-stats/.
+    // Self-serve advertisers sign up and pay at /advertise/; their banner arrives here as "Paid, waiting for your approval".
     sponsors: collection({
-      label: 'Sponsor banners',
+      label: 'Advertisers',
       path: 'src/content/sponsors/*',
       format: { data: 'json' },
       slugField: 'name',
-      columns: ['name', 'active', 'endDate'],
+      columns: ['name', 'status', 'endDate'],
       schema: {
-        name: fields.slug({ name: { label: 'Sponsor name', description: 'For you, and the stats page. Not shown on the site.' } }),
-        active: fields.checkbox({ label: 'Showing', description: 'Untick to stop showing this banner without deleting it.', defaultValue: true }),
+        name: fields.slug({ name: { label: 'Advertiser name', description: 'For you, and the click stats page. Not shown on the site.' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Only "Showing" banners appear on the site. To approve a new self-serve advertiser, check their banner and link, then choose Showing and save.',
+          options: [
+            { label: 'Showing', value: 'live' },
+            { label: 'Paid, waiting for your approval', value: 'pending' },
+            { label: 'Signed up, payment not finished', value: 'unpaid' },
+            { label: 'Ended or paused', value: 'ended' },
+          ],
+          defaultValue: 'live',
+        }),
+        url: fields.url({ label: 'Link', description: 'Where the banner goes, with https://', validation: { isRequired: true } }),
         image: fields.image({
-          label: 'Banner image',
-          description: 'A wide picture, 1200 x 200 pixels (6 to 1). Anything else is cropped to that shape. JPG, PNG or WebP under 200 KB.',
+          label: 'Banner picture (optional)',
+          description: 'A wide picture, 1200 x 200 pixels (6 to 1). Anything else is cropped to that shape. JPG, PNG or WebP under 300 KB. Leave empty to build the banner from the logo and words below.',
           directory: 'public/images/sponsors',
           publicPath: '/images/sponsors/',
-          validation: { isRequired: true },
         }),
-        alt: fields.text({ label: 'Words on the banner', description: 'What the banner says, for people who can\'t see it, e.g. "Smith & Sons Plumbing: 10% off boiler servicing"', validation: { isRequired: true } }),
-        url: fields.url({ label: 'Link', description: 'Where the banner goes, with https://', validation: { isRequired: true } }),
+        logo: fields.image({
+          label: 'Logo (used when there is no banner picture)',
+          description: 'PNG, SVG or WebP, ideally on a transparent background.',
+          directory: 'public/images/sponsors',
+          publicPath: '/images/sponsors/',
+        }),
+        headline: fields.text({ label: 'Headline (used when there is no banner picture)', description: 'Short, e.g. "Lower business energy bills"' }),
+        subline: fields.text({ label: 'Second line (optional)', description: 'e.g. "Free, no-obligation comparison"' }),
+        alt: fields.text({ label: 'Words on the banner picture', description: 'Only needed with a banner picture: what it says, for people who can\'t see it.' }),
         pages: fields.multiselect({
           label: 'Show on',
           options: [
@@ -388,7 +470,14 @@ export default config({
           defaultValue: ['home', 'news', 'whats-on', 'categories'],
         }),
         startDate: fields.date({ label: 'Start showing on', description: 'Leave empty to start now' }),
-        endDate: fields.date({ label: 'Stop showing after', description: 'Leave empty to keep showing' }),
+        endDate: fields.date({ label: 'Stop showing after', description: 'Leave empty to keep showing. Set automatically when a paid advertiser cancels.' }),
+        plan: fields.select({
+          label: 'Type',
+          options: [{ label: 'Free (house advert)', value: 'house' }, { label: 'Paid (Stripe subscription)', value: 'paid' }],
+          defaultValue: 'house',
+        }),
+        stripeSubscription: fields.text({ label: 'Stripe subscription id', description: 'Filled in automatically. Leave it alone.' }),
+        submittedAt: fields.text({ label: 'Signed up at', description: 'Filled in automatically.' }),
       },
     }),
     events: collection({
@@ -416,6 +505,7 @@ export default config({
         summary: fields.text({ label: 'One-line summary', description: 'Shown in the calendar list' }),
         description: fields.text({ label: 'Description', multiline: true }),
         date: fields.date({ label: 'Date (or first date if it repeats)', validation: { isRequired: true } }),
+        endDate: fields.date({ label: 'Last day (optional)', description: 'For a one-off event over several days, e.g. a four-day show. Leave empty for a single day.' }),
         startTime: fields.text({ label: 'Start time', description: '24 hour, e.g. 19:30. Leave empty for all day.', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 19:30' } } }),
         endTime: fields.text({ label: 'End time', description: '24 hour, e.g. 21:00', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 21:00' } } }),
         repeat: fields.select({ label: 'Repeats', description: 'Monthly patterns are worked out from the first date', options: REPEAT_OPTIONS, defaultValue: 'none' }),

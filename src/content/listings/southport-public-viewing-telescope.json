@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "NCN 62, Southport PR8 1RX",
   "postcode": "PR8 1RX",
@@ -36,5 +36,6 @@
   "importedPhoto": "southport-public-viewing-telescope.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "publicPlace": true
 }

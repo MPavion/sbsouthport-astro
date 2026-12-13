@@ -3,7 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import '../../../styles/whats-on.css';
 import { liveEvents, groupMap, organiserOf, paragraphs } from '../../../lib/whatson';
-import { occurrences, todayLocal, addDays, longDate, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
+import { occurrences, todayLocal, addDays, longDate, spanLabel, timeRange, repeatLabel, categoryLabel, audienceLabels } from '../../../lib/recurrence.mjs';
 import { telHref, hostOf } from '../../../lib/data';
 export async function getStaticPaths() {
   return (await liveEvents()).map((e) => ({ params: { slug: e.id }, props: { event: e } }));
@@ -15,6 +15,7 @@ const org = organiserOf(event, groups);
 const today = todayLocal();
 const dates = occurrences(d, today, addDays(today, 366)).slice(0, 8);
 const rep = repeatLabel(d);
+const span = spanLabel(d);
 const time = timeRange(d.startTime, d.endTime);
 const where = [d.venue, d.address, d.postcode].filter(Boolean).join(', ');
 const desc = (d.summary || `${d.title}${where ? ` at ${d.venue || d.address}` : ''}, ${town}.`) + (rep ? ` ${rep}${time ? `, ${time}` : ''}.` : '');
@@ -24,7 +25,7 @@ const jsonld = dates.slice(0, 6).map((date) => ({
   '@type': 'Event',
   name: d.title,
   startDate: iso(date, d.startTime),
-  ...(d.endTime && d.startTime && { endDate: iso(date, d.endTime) }),
+  ...(span ? { endDate: iso(d.endDate, d.endTime) } : d.endTime && d.startTime && { endDate: iso(date, d.endTime) }),
   eventStatus: 'https://schema.org/EventScheduled',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   ...(d.description || d.summary ? { description: (d.summary || d.description || '').slice(0, 300) } : {}),
@@ -49,7 +50,7 @@ const jsonld = dates.slice(0, 6).map((date) => ({
         <h2>{dates.length ? (rep ? 'Next dates' : 'Date') : 'Dates'}</h2>
         {dates.length ? (
           <ul class="wo-dates">
-            {dates.map((date) => <li data-date={date}><strong>{longDate(date)}</strong>{time && <span class="muted">, {time}</span>}</li>)}
+            {span ? <li data-date={d.date}><strong>{span}</strong>{time && <span class="muted">, {time} each day</span>}</li> : dates.map((date) => <li data-date={date}><strong>{longDate(date)}</strong>{time && <span class="muted">, {time}</span>}</li>)}
           </ul>
         ) : <p class="notice">There are no more dates for this event. Check with the organiser for future ones.</p>}
         {dates.length > 0 && <p style="margin-top:14px"><a class="btn secondary" href={`/whats-on/${event.id}.ics`} download>Add to my calendar</a></p>}

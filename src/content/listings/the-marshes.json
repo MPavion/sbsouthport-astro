@@ -4,7 +4,7 @@
   "tagline": "",
   "description": "",
   "categories": [
-    "attractions"
+    "parks-and-open-spaces"
   ],
   "address": "Marshside, Southport PR9 9GN",
   "postcode": "PR9 9GN",
@@ -34,5 +34,6 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-marshes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "publicPlace": true
 }
