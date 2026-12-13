@@ -5,6 +5,9 @@ import FoodHygiene from '../../../components/FoodHygiene.astro';
 import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
 import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress } from '../../../lib/data';
 import OfficialRegisters from '../../../components/OfficialRegisters.astro';
+import MessageBusinesses from '../../../components/MessageBusinesses.astro';
+import { canMessage } from '../../../lib/messaging.mjs';
+import { isPaid } from '../../../lib/paid.mjs';
 import registers from '../../../data/registers.json';
 export async function getStaticPaths() {
   const listings = await liveListings();
@@ -49,6 +52,7 @@ const jsonld = {
       <a href="/">Home</a> ›
       {catList[0] ? <a href={`/listing-category/${catList[0].id}/`}>{catList[0].name}</a> : <a href="/categories/">Categories</a>}
     </div>
+    {isPaid(d) && <span class="featured-tag">Featured</span>}
     <h1 data-pagefind-meta="title">{d.name}</h1>
     {d.tagline && <p class="muted">{d.tagline}</p>}
     <div class="chips" style="margin:12px 0 20px">
@@ -89,7 +93,7 @@ const jsonld = {
           </section>
         )}
         <div class="notice" style="margin-top:20px" data-pagefind-ignore>
-          <strong>Is this your business?</strong> <a href={`/claim/?listing=${encodeURIComponent(d.name)}`}>Claim this free listing</a> to update your details, add a photo, opening hours, news and your team.
+          <strong>Is this your business?</strong> <a href={`/claim/?listing=${encodeURIComponent(d.name)}`}>Claim this free listing</a> to update your details, add a photo, opening hours, news and your team. <a href="/for-businesses/">More for businesses</a>.
         </div>
       </div>
       <aside class="card">
@@ -102,6 +106,9 @@ const jsonld = {
           {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
           {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
+        {canMessage(d) && (
+          <button type="button" class="btn" style="width:100%;margin-top:12px" data-message-one={listing.id} data-name={d.name} hidden data-pagefind-ignore>Send a message</button>
+        )}
         {(reviewLinks.length > 0 || taSearchUrl) && (
           <div class="reviews" data-pagefind-ignore>
             <h3 style="margin:18px 0 6px;font-size:1rem">Reviews</h3>
@@ -121,6 +128,7 @@ const jsonld = {
       </aside>
     </div>
   </div>
+  {canMessage(d) && <MessageBusinesses />}
   {d.lat && d.lng && (
     <Fragment slot="head">
       <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
@@ -137,3 +145,7 @@ const jsonld = {
     </Fragment>
   )}
 </Base>
+
+<style>
+  .featured-tag { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 999px; background: var(--teal-light); color: var(--teal-dark); font-size: 0.8rem; font-weight: 700; }
+</style>

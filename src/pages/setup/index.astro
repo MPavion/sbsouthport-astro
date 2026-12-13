@@ -32,6 +32,12 @@ const steps: Step[] = [
     links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
+    title: 'Visitor messages to businesses (Resend, free plan)',
+    done: has('RESEND_API_KEY') && has('MESSAGE_LIMITS') && has('TURNSTILE_SECRET_KEY') && has('PUBLIC_TURNSTILE_SITE_KEY'),
+    body: 'Lets visitors tick up to 10 businesses on a category page and send them one message. Until this is set up, visitors are shown phone numbers instead. 1) Sign up at Resend (free: 100 emails a day), add your domain and copy the DNS records it gives you into Cloudflare DNS. 2) Create an API key and add it in Cloudflare as RESEND_API_KEY (and optionally MESSAGE_FROM, for example "SB Southport &lt;messages@sbsouthport.com&gt;"). 3) Create a KV namespace called message-limits and bind it to the Pages project as MESSAGE_LIMITS (Settings → Bindings). It keeps the limit of 10 businesses per sender per day; without it nothing is sent. 4) Create a Turnstile widget for your domain and add PUBLIC_TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY. Then redeploy.',
+    links: [['Resend', 'https://resend.com/signup'], ['Turnstile', 'https://dash.cloudflare.com/?to=/:account/turnstile'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
     title: "What's On submissions straight into the admin (optional)",
     done: has('GITHUB_CONTENT_TOKEN'),
     body: "Events and community groups sent in through the site always go to your webhook. With this token they also appear in the admin as \"Waiting for approval\", so you only need to check them and set them to Live. Create a fine-grained GitHub token for this repository only, with Contents: Read and write, and add it in Cloudflare as GITHUB_CONTENT_TOKEN. Note: if the repository is public, waiting entries can be read on GitHub (never on the site). The submitter's own name and email are never saved there.",

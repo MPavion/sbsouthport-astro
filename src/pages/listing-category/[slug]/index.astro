@@ -2,6 +2,9 @@
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
+import MessageBusinesses from '../../../components/MessageBusinesses.astro';
+import { canMessage, MAX_RECIPIENTS } from '../../../lib/messaging.mjs';
+import { isPaid } from '../../../lib/paid.mjs';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 import { categoryArt } from '../../../lib/categoryArt';
@@ -17,11 +20,14 @@ const id = Astro.params.slug as string;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
 
-const rows = items.map((l) => {
+// Paid listings first (keeping A to Z within each group), then everyone else.
+const sorted = [...items].sort((a, b) => Number(isPaid(b.data)) - Number(isPaid(a.data)));
+const rows = sorted.map((l) => {
   const d = l.data;
   const hasPin = !!(Number(d.lat) && Number(d.lng));
   return {
     listing: l,
+    paid: isPaid(d),
     area: areaFor(d, areas),
     hours: compactHours(d.hours),
     attrs: {
@@ -31,6 +37,7 @@ const rows = items.map((l) => {
       'data-phone': d.phone ? '1' : '0',
       'data-web': d.website ? '1' : '0',
       'data-hours': compactHours(d.hours),
+      'data-msg': canMessage(d) ? '1' : '0',
       ...(hasPin ? { 'data-lat': String(d.lat), 'data-lng': String(d.lng), 'data-slug': l.id } : {}),
     } as Record<string, string>,
   };
@@ -49,8 +56,10 @@ const showPhone = mixed('data-phone');
 const showWeb = mixed('data-web');
 const showHours = rows.some((r) => r.hours);
 const showName = rows.length > 8;
+const messageable = rows.filter((r) => r.attrs['data-msg'] === '1').length;
+const showMsg = messageable > 0 && messageable < rows.length;
 const pinned = rows.filter((r) => r.attrs['data-lat']).length;
-const anyFilter = showArea || showPhone || showWeb || showHours || showName;
+const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg;
 ---
 <Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} businesses in ${town}, with phone numbers, addresses and opening hours.`}>
   <Fragment slot="head">
@@ -60,6 +69,14 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
     <h1 class="h1-art"><span set:html={categoryArt(id)} />{name} in {town}</h1>
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
+    {messageable > 0 && (
+      <p class="msg-intro">
+        <b>Ask {messageable === 1 ? 'this business' : `up to ${Math.min(MAX_RECIPIENTS, messageable)} businesses`} at once.</b>{' '}
+        Tick “Add to my message” on {messageable === 1 ? 'the business' : 'the ones'} you like, write one message, and each gets its own copy.
+        {messageable < rows.length && <> {messageable} of the {rows.length} here can take messages so far.</>}
+        {' '}<a href="/how-it-works/">How it works</a>
+      </p>
+    )}
 
     {pinned > 0 && (
       <div id="catmap" class="map catmap" role="region" aria-label={`Map of ${name.toLowerCase()} in ${town}`}
@@ -89,14 +106,16 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
           {showHours && <label class="check"><input type="checkbox" name="sun" value="1" /> Open Sundays</label>}
           {showPhone && <label class="check"><input type="checkbox" name="phone" value="1" /> Has a phone number</label>}
           {showWeb && <label class="check"><input type="checkbox" name="web" value="1" /> Has a website</label>}
+          {showMsg && <label class="check"><input type="checkbox" name="msg" value="1" /> Takes messages</label>}
         </div>
         <p class="f-count" aria-live="polite"><span id="fcount">{items.length}</span> of {items.length} shown <button type="button" class="linkbtn" id="freset" hidden>Clear filters</button></p>
       </form>
     )}
 
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
   </div>
+  {messageable > 0 && <MessageBusinesses />}
 </Base>
 
 <script>
@@ -126,7 +145,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
     const f = new FormData(form);
     const q = String(f.get('q') ?? '').trim().toLowerCase();
     const area = String(f.get('area') ?? '');
-    const open = f.has('open'), sun = f.has('sun'), phone = f.has('phone'), web = f.has('web');
+    const open = f.has('open'), sun = f.has('sun'), phone = f.has('phone'), web = f.has('web'), msg = f.has('msg');
     const now = open ? ukNow() : null;
     let shown = 0;
     for (const it of items) {
@@ -136,6 +155,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
         (!area || (area === '-' ? !d.area : d.area === area)) &&
         (!phone || d.phone === '1') &&
         (!web || d.web === '1') &&
+        (!msg || d.msg === '1') &&
         (!sun || !!d.hours && !!d.hours.split('|')[6]) &&
         (!now || isOpenAt(d.hours ?? '', now.day, now.minutes));
       it.el.hidden = !ok;
@@ -143,14 +163,14 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
     }
     document.getElementById('fcount')!.textContent = String(shown);
     document.getElementById('noresults')!.hidden = shown > 0;
-    const active = !!(q || area || open || sun || phone || web);
+    const active = !!(q || area || open || sun || phone || web || msg);
     document.getElementById('freset')!.hidden = !active;
 
     // Keep the filters in the address so a filtered page can be shared or bookmarked.
     const params = new URLSearchParams();
     if (q) params.set('q', q);
     if (area) params.set('area', area);
-    for (const k of ['open', 'sun', 'phone', 'web']) if (f.has(k)) params.set(k, '1');
+    for (const k of ['open', 'sun', 'phone', 'web', 'msg']) if (f.has(k)) params.set(k, '1');
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     refreshMap?.();
@@ -260,6 +280,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
   :global(.card .linkbtn) { margin-top: 8px; font-size: 0.88rem; min-height: 32px; }
   :global(.linkbtn:focus-visible), .filters :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
   #noresults { margin-top: 20px; }
+  .msg-intro { margin: 12px 0 0; padding: 12px 16px; background: color-mix(in srgb, var(--teal-light) 35%, #fff); border-radius: var(--radius); }
   /* Clusters in the site colours rather than the plugin's traffic-light defaults. */
   .catmap :global(.marker-cluster) { background: color-mix(in srgb, var(--teal) 30%, transparent); }
   .catmap :global(.marker-cluster div) { background: var(--teal); color: #fff; font-weight: 700; }
