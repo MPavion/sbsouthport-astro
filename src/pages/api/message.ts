@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { leadWebhook } from '../../lib/leadWebhook';
 import { site } from '../../lib/site';
 import recipients from '../../data/message-recipients.json';
 import { validateMessage, businessEmail, visitorEmail, consentText, CONSENT_VERSION, EMAIL_DAILY_LIMIT, remainingToday } from '../../lib/messaging.mjs';
@@ -120,7 +121,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
   }
 
   // Log the enquiry, like the other forms. No marketing consent is asked for or implied here.
-  const hook = env.LEAD_WEBHOOK_URL;
+  const send = leadWebhook(env);
   const lead = {
     kind: 'message', received, page: request.headers.get('referer') ?? '',
     name: data.name, email: data.email, phone: data.phone, postcode: data.postcode, message: data.message,
@@ -128,8 +129,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
     sent_count: sent.length, terms_consent: 'yes', terms_consent_at: received, terms_text: consentText(site.siteName),
     consent_version: CONSENT_VERSION, marketing_consent: 'no', human_check: human === null ? 'not set up' : 'passed',
   };
-  if (hook) {
-    await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).catch(() => {});
+  if (send) {
+    await send(lead).catch(() => {});
   } else {
     console.log('MESSAGE LEAD (no LEAD_WEBHOOK_URL set)', JSON.stringify({ ...lead, message: `[${data.message.length} chars]` }));
   }
