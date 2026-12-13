@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { occurrences, repeatLabel, rrule, niceTime, todayLocal } from '../src/lib/recurrence.mjs';
+import { occurrences, repeatLabel, spanLabel, rrule, niceTime, todayLocal } from '../src/lib/recurrence.mjs';
 
 test('one-off event only inside the window', () => {
   assert.deepEqual(occurrences({ date: '2026-12-20' }, '2026-12-01', '2026-12-31'), ['2026-12-20']);
@@ -56,4 +56,14 @@ test('audience labels skip unknown values', async () => {
   const { audienceLabels } = await import('../src/lib/recurrence.mjs');
   assert.deepEqual(audienceLabels(['men', 'older', 'nonsense']), ['Men', 'Older people (50+)']);
   assert.deepEqual(audienceLabels(undefined), []);
+});
+
+test('event over several days is listed once, on its first day in the window', () => {
+  const ev = { date: '2027-08-19', endDate: '2027-08-22' };
+  assert.deepEqual(occurrences(ev, '2027-08-01', '2027-08-31'), ['2027-08-19']);
+  assert.deepEqual(occurrences(ev, '2027-08-21', '2027-08-31'), ['2027-08-21']);
+  assert.deepEqual(occurrences(ev, '2027-08-23', '2027-08-31'), []);
+  assert.equal(spanLabel(ev), '19 to 22 August 2027');
+  assert.equal(spanLabel({ date: '2027-09-30', endDate: '2027-10-02' }), '30 September to 2 October 2027');
+  assert.equal(rrule(ev), 'FREQ=DAILY;UNTIL=20270822T235959Z');
 });

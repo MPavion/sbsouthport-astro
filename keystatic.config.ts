@@ -98,6 +98,7 @@ export default config({
           when: fields.text({ label: 'When', description: 'e.g. Late August' }),
           where: fields.text({ label: 'Where' }),
           listing: fields.text({ label: 'Listing id to link to (optional)' }),
+          event: fields.text({ label: "What's On event id (optional)", description: 'Shows that event\'s exact dates and links to it, e.g. southport-flower-show-2027' }),
         }), { label: "Big yearly events (What's On page)", itemLabel: (p) => p.fields.name.value }),
         dayOut: fields.object({
           title: fields.text({ label: 'Page heading' }),
@@ -498,6 +499,7 @@ export default config({
         summary: fields.text({ label: 'One-line summary', description: 'Shown in the calendar list' }),
         description: fields.text({ label: 'Description', multiline: true }),
         date: fields.date({ label: 'Date (or first date if it repeats)', validation: { isRequired: true } }),
+        endDate: fields.date({ label: 'Last day (optional)', description: 'For a one-off event over several days, e.g. a four-day show. Leave empty for a single day.' }),
         startTime: fields.text({ label: 'Start time', description: '24 hour, e.g. 19:30. Leave empty for all day.', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 19:30' } } }),
         endTime: fields.text({ label: 'End time', description: '24 hour, e.g. 21:00', validation: { pattern: { regex: /^$|^([01]?\d|2[0-3]):[0-5]\d$/, message: 'Use HH:MM, e.g. 21:00' } } }),
         repeat: fields.select({ label: 'Repeats', description: 'Monthly patterns are worked out from the first date', options: REPEAT_OPTIONS, defaultValue: 'none' }),

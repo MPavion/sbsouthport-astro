@@ -1,0 +1,29 @@
+{
+  "status": "live",
+  "group": null,
+  "organiser": "Sefton Council",
+  "startTime": null,
+  "endTime": null,
+  "endDate": null,
+  "repeat": "none",
+  "repeatUntil": null,
+  "skipDates": [],
+  "address": null,
+  "postcode": null,
+  "cost": "Free to watch",
+  "contactEmail": null,
+  "contactPhone": null,
+  "source": "admin",
+  "submittedAt": null,
+  "description": null,
+  "title": "Southport Air Show 2027",
+  "category": "outdoors",
+  "audience": [
+    "everyone",
+    "families"
+  ],
+  "summary": "Display teams and vintage aircraft fly over the beach. In 2027 it is a one-day show, held alongside National Armed Forces Day.",
+  "date": "2027-06-26",
+  "venue": "Southport beach and seafront",
+  "website": "https://www.visitsouthport.com/airshow"
+}
