@@ -13,11 +13,11 @@
   "phone": "+44 1704 538889",
   "email": "",
   "website": "https://stores.o2.co.uk/o2-store-southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/o2uk",
+  "instagram": "https://www.instagram.com/o2uk/",
+  "twitter": "https://www.x.com/o2",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/o2ukofficial",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "o2-shop-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

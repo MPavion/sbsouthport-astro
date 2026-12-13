@@ -11,10 +11,10 @@
   "lat": "53.6480283",
   "lng": "-3.0096984",
   "phone": "+44 7506 883919",
-  "email": "",
+  "email": "ryan@hollanddecorators.com",
   "website": "https://hollanddecorators.com/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/wix",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "holland-decorating-contractors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Ryan Holland",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

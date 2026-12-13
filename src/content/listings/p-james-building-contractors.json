@@ -28,11 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11583238",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "p-james-building-contractors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.merseysidebuilder.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Paul Reginald James",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul Reginald James",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

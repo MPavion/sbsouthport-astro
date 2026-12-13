@@ -11,7 +11,7 @@
   "lat": "53.6464948",
   "lng": "-3.0108651",
   "phone": "+44 7704 248274",
-  "email": "",
+  "email": "info@alexanderwedding.co.uk",
   "website": "http://www.gavinalexander.photography/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gavin-alexander-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 339580",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

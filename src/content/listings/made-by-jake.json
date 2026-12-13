@@ -11,12 +11,12 @@
   "lat": "53.67088",
   "lng": "-2.9474277",
   "phone": "+44 7542 249027",
-  "email": "",
+  "email": "hello@jakeholcroft.co.uk",
   "website": "https://jakeholcroft.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/jake.holcroft.1/",
+  "instagram": "https://www.instagram.com/jakeholcr/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/jake-holcroft/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "made-by-jake.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

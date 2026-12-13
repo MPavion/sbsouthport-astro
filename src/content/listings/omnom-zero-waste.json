@@ -13,8 +13,8 @@
   "phone": "+44 1704 512134",
   "email": "",
   "website": "http://www.omnomzerowaste.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/OmNomZW",
+  "instagram": "https://www.instagram.com/omnomzerowaste/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "omnom-zero-waste.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

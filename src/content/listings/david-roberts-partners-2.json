@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/gary-taylor-79338521/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "david-roberts-partners-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Digital Company",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

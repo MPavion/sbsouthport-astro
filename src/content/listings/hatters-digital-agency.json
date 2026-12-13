@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12778132",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hatters-digital-agency.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://hattersdigitalagency.com/",
+  "newsFeedUrl": "https://hattersdigitalagency.com/feed/",
+  "latestNews": [],
+  "contactName": "Sarah Alexis Jackson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Sarah Alexis Jackson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

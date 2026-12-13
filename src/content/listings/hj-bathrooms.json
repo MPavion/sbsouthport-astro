@@ -11,10 +11,10 @@
   "lat": "53.645841",
   "lng": "-3.0122797",
   "phone": "+44 1704 514216",
-  "email": "",
+  "email": "hjbathrooms@gmail.com",
   "website": "https://hjbathrooms.uk/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/HJ-Discount-Bathrooms-102839201896781/",
+  "instagram": "https://www.instagram.com/hj_bathrooms_southport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hj-bathrooms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07538 540584",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

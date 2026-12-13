@@ -11,7 +11,7 @@
   "lat": "53.649174",
   "lng": "-2.999296",
   "phone": "+44 1704 320160",
-  "email": "",
+  "email": "info@petersonsolicitors.co.uk",
   "website": "http://www.petersonsolicitors.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07959450",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "peterson-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Gail Margaret Peterson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Gail Margaret Peterson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

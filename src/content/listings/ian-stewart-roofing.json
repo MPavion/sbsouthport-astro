@@ -11,7 +11,7 @@
   "lat": "53.6174751",
   "lng": "-3.009822",
   "phone": "+44 7518 099855",
-  "email": "",
+  "email": "ians19168@gmail.com",
   "website": "https://ianstewartroofing.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ian-stewart-roofing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ianstewartroofing.co.uk/contact",
+  "extraPhones": "01704 469834",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hearing-first.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.hearingfirst.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Rexton Reach B-Li BTE Hearing Aids",
+      "url": "https://www.hearingfirst.co.uk/rexton-reach-b-li-bte-hearing-aids/",
+      "date": "2026-05-13"
+    },
+    {
+      "title": "Rexton inoX CIC Hearing Aids",
+      "url": "https://www.hearingfirst.co.uk/rexton-inox-cic-hearing-aids/",
+      "date": "2026-05-12"
+    },
+    {
+      "title": "Rexton Reach R-Li Hearing Aids",
+      "url": "https://www.hearingfirst.co.uk/rexton-reach-r-li-hearing-aids/",
+      "date": "2026-05-12"
+    }
+  ],
+  "contactName": "Mary Levy",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "020 3397 9787",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

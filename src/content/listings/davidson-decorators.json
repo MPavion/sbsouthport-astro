@@ -13,10 +13,10 @@
   "phone": "+44 7772 306730",
   "email": "",
   "website": "http://www.davidsondecorators.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/davidsonpropertymanagement/",
+  "instagram": "https://www.instagram.com/davidsonpropertymanagement/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/davidson-property-management-ltd/",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 05:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "davidson-decorators.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://davidsondecorators.co.uk/",
+  "newsFeedUrl": "https://davidsondecorators.co.uk/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

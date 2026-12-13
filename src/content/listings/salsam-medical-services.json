@@ -11,7 +11,7 @@
   "lat": "53.6482121",
   "lng": "-3.0013829",
   "phone": "+44 7469 771766",
-  "email": "",
+  "email": "info@salsammedical.co.uk",
   "website": "https://salsammedical.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "salsam-medical-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://salsammedical.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 512118",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.5988948",
   "lng": "-3.0481642",
   "phone": "+44 1704 576040",
-  "email": "",
+  "email": "shoresideoffice@remat.org.uk",
   "website": "https://shoresideprimary.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/shoreside1234/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "shoreside-county-primary-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.shoresideprimary.co.uk/feeds/pages.asp?pid=1&lang=en",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

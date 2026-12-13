@@ -11,7 +11,7 @@
   "lat": "53.645523",
   "lng": "-3.005419",
   "phone": "+44 1704 548187",
-  "email": "",
+  "email": "info@mayflowerthaispa.co.uk",
   "website": "http://www.mayflowerthaispa.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mayflower-thai-massage.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://mayflowerthaispa.co.uk/about-us/",
+  "newsFeedUrl": "https://mayflowerthaispa.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07519 398449",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6295411",
   "lng": "-2.9760918",
   "phone": "+44 1704 547758",
-  "email": "",
+  "email": "superintendent@southportmethodist.org.uk",
   "website": "http://stfrancis-online.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "church-of-st-francis-of-assisi.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://stfrancis-online.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07951 514515",
+  "extraPhones": "01704 513128, 01704 531943, 07753 996507",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

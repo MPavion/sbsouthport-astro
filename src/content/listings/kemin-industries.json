@@ -13,11 +13,11 @@
   "phone": "+44 1704 537702",
   "email": "",
   "website": "https://kemin.com/eu/en/home",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/KeminIndustries",
+  "instagram": "https://www.instagram.com/keminindustries/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/kemin-industries",
+  "youtube": "https://www.youtube.com/@keminindustries1961",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kemin-industries.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.kemin.com/eu/en/company/about-kemin",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,7 +13,7 @@
   "phone": "+44 1704 331188",
   "email": "",
   "website": "http://delimio.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,21 @@
     "Sunday": "09:00 AM - 12:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14306303",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "deli-mio.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://delimio.co.uk/",
+  "newsFeedUrl": "https://delimio.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Stefano Cardillo-Stagno",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Stefano Cardillo-Stagno",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

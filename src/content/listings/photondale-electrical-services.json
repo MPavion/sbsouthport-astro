@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03182873",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "photondale-electrical-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Julie Louise Mcgowan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Julie Louise Mcgowan, Steven John Mcgowan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

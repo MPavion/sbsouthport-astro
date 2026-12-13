@@ -11,13 +11,13 @@
   "lat": "53.6477398",
   "lng": "-3.0049757",
   "phone": "+44 1704 531756",
-  "email": "",
+  "email": "office@christchurchsouthport.org.uk",
   "website": "http://www.christchurchsouthport.org.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ChristChurchSouthport/",
+  "instagram": "https://www.instagram.com/christchurchsouthport/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCVM9juIWgrJfw5iUSqimflQ",
   "hours": {
     "Monday": "10:00 AM - 03:30 PM",
     "Tuesday": "10:00 AM - 03:30 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "christ-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://christchurchsouthport.org.uk/new-here/",
+  "newsFeedUrl": "https://christchurchsouthport.org.uk/feed/",
+  "latestNews": [],
+  "mobile": "07376 431466",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

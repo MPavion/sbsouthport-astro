@@ -11,13 +11,13 @@
   "lat": "53.6476605",
   "lng": "-3.0072968",
   "phone": "+44 1704 536664",
-  "email": "",
+  "email": "dataprivacyuk@signetjewelers.com",
   "website": "https://hsamuel.co.uk/store/HS4319-Southport?utm_source=ExtNet",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/HSamuelTheJeweller",
+  "instagram": "http://instagram.com/hsamueljeweller",
+  "twitter": "https://twitter.com/hsamueljeweller",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "http://www.youtube.com/user/HSamuelTheJewellers",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "h-samuel.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08004 581065",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,9 +13,9 @@
   "phone": "+44 345 140 0845",
   "email": "",
   "website": "http://visitsouthport.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/visitsouthport",
+  "instagram": "https://www.instagram.com/visitsouthport/",
+  "twitter": "https://twitter.com/visitsouthport",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "esplanade-car-park-southport-sefton-council.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

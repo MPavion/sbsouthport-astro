@@ -11,7 +11,7 @@
   "lat": "53.6504669",
   "lng": "-2.9869599",
   "phone": "+44 1704 549222",
-  "email": "",
+  "email": "david@massamandmarshall.co.uk",
   "website": "http://www.massamandmarshall.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "massam-and-marshall.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.massamandmarshall.co.uk/home?format=rss",
+  "latestNews": [],
+  "extraPhones": "01257 462222, 01704 321234",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

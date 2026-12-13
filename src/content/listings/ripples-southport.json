@@ -11,10 +11,10 @@
   "lat": "53.6432208",
   "lng": "-3.0026931",
   "phone": "+44 1704 651796",
-  "email": "",
+  "email": "southport@ripples.ltd.uk",
   "website": "https://ripplesbathrooms.com/southport-showroom",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/RipplesBathroom/",
+  "instagram": "https://www.instagram.com/ripplesbathrooms/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ripples-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

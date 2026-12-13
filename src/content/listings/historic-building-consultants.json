@@ -11,7 +11,7 @@
   "lat": "53.6590981",
   "lng": "-2.9714371",
   "phone": "+44 7795 614680",
-  "email": "",
+  "email": "info@heritagestatements.com",
   "website": "http://heritagestatements.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "historic-building-consultants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.heritagestatements.com/blog-feed.xml",
+  "latestNews": [],
+  "mobile": "07523 182049",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 151 734 6777",
   "email": "",
   "website": "https://rightclickfinance.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/RightClickFinance",
+  "instagram": "https://www.instagram.com/rightclickfinance/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "right-click-finance.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

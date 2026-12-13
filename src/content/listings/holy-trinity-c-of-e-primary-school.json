@@ -11,7 +11,7 @@
   "lat": "53.6497257",
   "lng": "-2.9967129",
   "phone": "+44 1704 538366",
-  "email": "",
+  "email": "holytrinity@ldst.org.uk",
   "website": "http://www.holytrinityprimary.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "holy-trinity-c-of-e-primary-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.holytrinityprimary.co.uk/feeds/pages.asp?pid=1&lang=en",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6309193",
   "lng": "-2.9705782",
   "phone": "+44 20 7247 4114",
-  "email": "",
+  "email": "press@pod-point.com",
   "website": "https://pod-point.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/poweredbypod",
+  "instagram": "https://www.instagram.com/poweredbypod",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/poweredbypod",
+  "youtube": "https://www.youtube.com/@poweredbypod",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "podpoint-charging-station-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://podenergy.com/about",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

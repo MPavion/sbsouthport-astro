@@ -15,7 +15,7 @@
   "website": "http://www.oatesphotography.co.uk/",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/oatesphoto",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "denis-oates-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

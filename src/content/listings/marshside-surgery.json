@@ -13,11 +13,11 @@
   "phone": "+44 1704 505555",
   "email": "",
   "website": "https://marshsidesurgery.nhs.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/SouthportandFormbyHealth",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/SAF_Health",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@southportandformbyhealth",
   "hours": {
     "Monday": "08:00 AM - 06:30 PM",
     "Tuesday": "08:00 AM - 06:30 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "marshside-surgery.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

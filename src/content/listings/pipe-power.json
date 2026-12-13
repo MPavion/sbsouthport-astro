@@ -11,7 +11,7 @@
   "lat": "53.645209",
   "lng": "-2.9931165",
   "phone": "+44 1704 546288",
-  "email": "",
+  "email": "info@pipepower.co.uk",
   "website": "http://pipepower.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pipe-power.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://pipepower.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

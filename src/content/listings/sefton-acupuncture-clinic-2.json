@@ -11,10 +11,10 @@
   "lat": "53.6451629",
   "lng": "-2.9791996",
   "phone": "+44 1704 873873",
-  "email": "",
+  "email": "info@seftonacupuncture.co.uk",
   "website": "http://www.seftonacupuncture.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SeftonAcupuncture",
+  "instagram": "https://www.instagram.com/seftonacupuncture/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sefton-acupuncture-clinic-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

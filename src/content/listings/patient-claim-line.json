@@ -11,7 +11,7 @@
   "lat": "53.6488853",
   "lng": "-2.9993418",
   "phone": "+44 330 008 0352",
-  "email": "",
+  "email": "info@patientclaimline.co.uk",
   "website": "https://patientclaimline.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "patient-claim-line.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

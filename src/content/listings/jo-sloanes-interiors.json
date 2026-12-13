@@ -13,11 +13,11 @@
   "phone": "+44 1704 562733",
   "email": "",
   "website": "http://www.josloanes.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Sloanesdesign",
+  "instagram": "https://www.instagram.com/sloanesdesign/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@sloanesdesign",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,17 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jo-sloanes-interiors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.sloanesdesign.co.uk/",
+  "newsFeedUrl": "https://www.sloanesdesign.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Garden Design Trends 2027: What Luxury Homeowners Are Asking For",
+      "url": "https://www.sloanesdesign.co.uk/blog/garden-design-trends-2027/",
+      "date": "2026-12-08"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

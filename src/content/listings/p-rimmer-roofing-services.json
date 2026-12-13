@@ -11,7 +11,7 @@
   "lat": "53.635751",
   "lng": "-3.002826",
   "phone": "+44 1704 542122",
-  "email": "",
+  "email": "paul@rimmerroofing.com",
   "website": "https://rimmerroofing.com/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,22 @@
     "Sunday": "08:30 AM - 01:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13028092",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "p-rimmer-roofing-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://rimmerroofing.com/contact",
+  "mobile": "07838 121592",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "contactName": "Paul Rimmer",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul Rimmer",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

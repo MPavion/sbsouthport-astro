@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04528868",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sikasso.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Ruth Hodges",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Ruth Hodges",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

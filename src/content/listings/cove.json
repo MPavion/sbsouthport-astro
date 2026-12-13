@@ -11,10 +11,10 @@
   "lat": "53.6338181",
   "lng": "-3.0125389",
   "phone": "+44 1704 631940",
-  "email": "",
+  "email": "happy@covebirkdale.co.uk",
   "website": "http://covebirkdale.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/covebirkdale/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "cove.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://covebirkdale.co.uk/about/",
+  "newsFeedUrl": "https://covebirkdale.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

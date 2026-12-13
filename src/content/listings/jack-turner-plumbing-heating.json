@@ -14,7 +14,7 @@
   "email": "",
   "website": "https://instagram.com/jackturnerheatingnplumbing?igsh=cjc5bXo4NDUzMGNq",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/jackturnerheatingnplumbing",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jack-turner-plumbing-heating.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

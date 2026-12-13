@@ -28,11 +28,18 @@
     "Sunday": "08:00 AM - 02:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13750504",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gromagine-engineering-solutions.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Jaroslaw Marek Kieruj",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jaroslaw Marek Kieruj",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6476891",
   "lng": "-3.022047",
   "phone": "+44 1704 501471",
-  "email": "",
+  "email": "info@southport-lifeboat.org.uk",
   "website": "http://www.southport-lifeboat.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/SouthportLifeboat",
+  "instagram": "https://www.instagram.com/southportlifeboat/",
+  "twitter": "https://twitter.com/southportrescue",
+  "linkedin": "https://www.linkedin.com/company/southport-offshore-rescue-trust",
+  "youtube": "https://www.youtube.com/channel/UCMz9C9RCHc2ECrenfTk0rEw",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-offshore-rescue-trust-southport-lifeboat.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.southport-lifeboat.org.uk/contact-3",
+  "newsFeedUrl": "https://www.southport-lifeboat.org.uk/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "Buddy the Reindeer becomes a Children's Book in aid of Southport Lifeboat",
+      "url": "https://www.southport-lifeboat.org.uk/post/buddy-the-reindeer-becomes-a-children-s-book-in-aid-of-southport-lifeboat",
+      "date": "2026-11-13"
+    },
+    {
+      "title": "Project Pheonix take on Born Survivor in aid of Southport Lifeboat",
+      "url": "https://www.southport-lifeboat.org.uk/post/project-pheonix-take-on-born-survivor-in-aid-of-southport-lifeboat",
+      "date": "2026-09-09"
+    },
+    {
+      "title": "Challenger 1 returns to Netherlands for refit",
+      "url": "https://www.southport-lifeboat.org.uk/post/challenger-1-returns-to-netherlands-for-refit",
+      "date": "2026-08-07"
+    }
+  ],
+  "extraPhones": "01704 616060, 01704 563272",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

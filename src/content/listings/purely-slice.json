@@ -11,10 +11,10 @@
   "lat": "53.6333323",
   "lng": "-3.0123738",
   "phone": "+44 1704 525626",
-  "email": "",
+  "email": "purelyslice@gmail.com",
   "website": "https://purelyslice.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/purely_slice/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "purely-slice.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://purelyslice.co.uk/",
+  "newsFeedUrl": "https://purelyslice.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

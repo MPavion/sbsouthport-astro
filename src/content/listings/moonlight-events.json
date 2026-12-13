@@ -11,13 +11,13 @@
   "lat": "53.6376609",
   "lng": "-3.0083169",
   "phone": "+44 1704 331201",
-  "email": "",
+  "email": "info@moonlight-events.co.uk",
   "website": "http://www.moonlight-events.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/MoonlightEventsLtd",
+  "instagram": "https://www.instagram.com/moonlighteventsltd/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC-0479AoRx_2VpxMy9_mVPA",
   "hours": {
     "Monday": "09:00 AM - 06:30 PM",
     "Tuesday": "09:00 AM - 06:30 PM",
@@ -28,11 +28,34 @@
     "Sunday": "09:00 AM - 12:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13472987",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "moonlight-events.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://moonlight-events.co.uk/contact/",
+  "newsFeedUrl": "https://moonlight-events.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Queenscourt Strictly",
+      "url": "https://moonlight-events.co.uk/queenscourt-strictly/",
+      "date": "2026-03-14"
+    },
+    {
+      "title": "New Content Creation &#038; Podcast Studio Launches in Southport",
+      "url": "https://moonlight-events.co.uk/podcast-studio/",
+      "date": "2026-03-14"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Scott Patrick Mackin",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Scott Patrick Mackin",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

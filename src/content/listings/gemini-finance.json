@@ -15,7 +15,7 @@
   "website": "http://www.geminifinance.com/",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/VelocityBr",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gemini-finance.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://velocitybridging.com/about/",
+  "extraPhones": "01704 339588",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

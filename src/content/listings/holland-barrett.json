@@ -11,10 +11,10 @@
   "lat": "53.6467838",
   "lng": "-3.0051086",
   "phone": "+44 330 058 2640",
-  "email": "",
+  "email": "gdpr@hollandandbarrett.com",
   "website": "https://hollandandbarrett.com/stores/southport-3330/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/hollandandbarrett",
+  "instagram": "https://www.instagram.com/hollandandbarrett/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "holland-barrett.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Holland Barrett",
+  "contactRole": "director",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

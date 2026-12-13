@@ -11,12 +11,12 @@
   "lat": "53.6696274",
   "lng": "-2.9635113",
   "phone": "+44 7813 172933",
-  "email": "",
+  "email": "corazoncounselling@gmail.com",
   "website": "http://www.corazon-counselling-southport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/debra-nolan-1a144a24/",
   "youtube": "",
   "hours": {
     "Monday": "24 hours open",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "corazon-counselling-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.corazon-counselling-southport.co.uk/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

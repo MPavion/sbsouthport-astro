@@ -13,8 +13,8 @@
   "phone": "+44 7930 920346",
   "email": "",
   "website": "https://pemfit.co.uk/pemfit-merseyside/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/pemfitmerseyside/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pemfit-merseyside.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://pemfit.co.uk/pemfit-merseyside/",
+  "newsFeedUrl": "https://pemfit.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "How to Protect Your Sleep, Energy and Recovery Through the Busiest Month of the Year",
+      "url": "https://pemfit.co.uk/blog/how-to-protect-your-sleep-energy-and-recovery-through-busy-periods/",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "How PEMF Supports the Nervous System: Why Calm Is a Performance Strategy",
+      "url": "https://pemfit.co.uk/blog/how-pemf-supports-the-nervous-system-why-calm-is-a-performance-strategy/",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "From the City to the Studio: How High-Stress Professionals Are Prioritising Recovery",
+      "url": "https://pemfit.co.uk/blog/how-high-stress-professionals-are-prioritising-recovery/",
+      "date": "2026-11-09"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

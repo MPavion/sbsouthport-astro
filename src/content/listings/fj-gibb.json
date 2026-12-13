@@ -11,13 +11,13 @@
   "lat": "53.635238",
   "lng": "-3.008525",
   "phone": "+44 1704 778114",
-  "email": "",
+  "email": "enquiries@jerseyoic.org",
   "website": "https://dignityfunerals.co.uk/funeral-directors/locations/england/merseyside/southport/6a-clarence-road?utm_source=google",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/DignityFuneralsUK/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/Dignity_UK",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCGZNSYZTCXo3Zdt5jfRzBnQ",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fj-gibb.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 551666, 08004 561047",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

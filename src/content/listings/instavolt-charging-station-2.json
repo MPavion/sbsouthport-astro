@@ -13,10 +13,10 @@
   "phone": "+44 1256 305900",
   "email": "",
   "website": "https://instavolt.co.uk/location-hub/electric-vehicle-charging-station-banks-southport-000415/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/InstaVoltUK",
+  "instagram": "https://www.instagram.com/instavoltuk/",
+  "twitter": "https://twitter.com/InstaVoltUK",
+  "linkedin": "https://www.linkedin.com/company/instavolt/",
   "youtube": "",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "instavolt-charging-station-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://instavolt.co.uk/contact/",
+  "extraPhones": "08082 814444, 023 8038 1932",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

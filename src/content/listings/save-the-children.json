@@ -13,11 +13,11 @@
   "phone": "+44 1704 547353",
   "email": "",
   "website": "https://savethechildren.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/savethechildrenuk",
+  "instagram": "https://www.instagram.com/savechildrenuk",
+  "twitter": "https://x.com/savechildrenuk",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/savethechildrenuk",
   "hours": {
     "Monday": "10:00 AM - 04:00 PM",
     "Tuesday": "10:00 AM - 04:00 PM",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "save-the-children.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.savethechildren.org.uk/about-us/who-we-work-with/corporate-partners/work-with-us",
+  "contactName": "Maireed King",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "020 7012 6400",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6517866",
   "lng": "-2.9998446",
   "phone": "+44 1704 537950",
-  "email": "",
+  "email": "southport@curlettjones.co.uk",
   "website": "https://curlettjones.co.uk/southport/?location=74",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/CurlettJones",
+  "instagram": "https://instagram.com/curlettjonesestates",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@alanjones3432",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -28,11 +28,40 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12746738",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "curlett-jones-estates.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://curlettjones.co.uk/about-us/",
+  "newsFeedUrl": "https://curlettjones.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Curlett Jones Celebrates Wins at the YM Liverpool Property Awards 2026",
+      "url": "https://curlettjones.co.uk/curlett-jones-ym-liverpool-property-awards-2026-winners/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "PRS Database 2027: A Landlord's Guide by Curlett Jones Estates in Liverpool, Southport, and Newcastle Upon Tyne",
+      "url": "https://curlettjones.co.uk/prs-database-2027-a-landlord-guide-liverpool-southport-newcastle-upon-tyne/",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "Autumn Property Market Update: A Positive Outlook for the Northwest",
+      "url": "https://curlettjones.co.uk/autumn-northwest-property-market-update/",
+      "date": "2026-09-29"
+    }
+  ],
+  "contactName": "Peter Curlett",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "extraPhones": "01516 731239, 01914 062899",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "officers": "Peter Curlett, Alan Robert Jones",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

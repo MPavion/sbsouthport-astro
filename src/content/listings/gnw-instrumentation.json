@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08089455",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gnw-instrumentation.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.gnw.co.uk/about/",
+  "contactName": "Russell Stuart Edwards",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Russell Stuart Edwards",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

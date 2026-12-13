@@ -11,10 +11,10 @@
   "lat": "53.6284141",
   "lng": "-2.962086",
   "phone": "+44 7595 221167",
-  "email": "",
+  "email": "kravmagajennie@gmail.com",
   "website": "https://combatfitnesswithjennie.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/combatfitnesswithjennie",
+  "instagram": "https://www.instagram.com/combatfitnesswithjennie/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "combat-fitness-with-jennie.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://combatfitnesswithjennie.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

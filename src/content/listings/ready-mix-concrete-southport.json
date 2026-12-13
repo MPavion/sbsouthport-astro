@@ -11,7 +11,7 @@
   "lat": "53.6465409",
   "lng": "-3.0108476",
   "phone": "+44 1704 360297",
-  "email": "",
+  "email": "info@readymixconcretesouthport.co.uk",
   "website": "https://readymixconcretesouthport.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ready-mix-concrete-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.readymixconcretesouthport.co.uk/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

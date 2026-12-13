@@ -11,10 +11,10 @@
   "lat": "53.6500656",
   "lng": "-3.0029977",
   "phone": "+44 1704 538263",
-  "email": "",
+  "email": "post@rohan.co.uk",
   "website": "https://rohan.co.uk",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Rohanclothing/",
+  "instagram": "https://www.instagram.com/rohanclothing",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rohan.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.rohan.co.uk/contact-us/",
+  "extraPhones": "08008 401411",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -1,6 +1,6 @@
 {
   "name": "Creative Crafts",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,7 +11,7 @@
   "lat": "53.648366",
   "lng": "-3.0009856",
   "phone": "+44 1704 530139",
-  "email": "",
+  "email": "andrew.cca@aol.co.uk",
   "website": "https://creativecrafts-online.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08264234",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "creative-crafts.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.creativecrafts-online.co.uk/contact-details/",
+  "mobile": "07966 499748",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

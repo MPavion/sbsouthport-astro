@@ -11,10 +11,10 @@
   "lat": "53.6225094",
   "lng": "-3.0121158",
   "phone": "+44 7449 525975",
-  "email": "",
+  "email": "info@emmatherapyservices.co.uk",
   "website": "http://emmatherapyservices.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/emmastherapyservicessouthport/",
+  "instagram": "https://instagram.com/emmastonecounselling",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "emmas-therapy-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.emmatherapyservices.co.uk/about-5",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

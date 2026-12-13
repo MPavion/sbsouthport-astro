@@ -13,8 +13,8 @@
   "phone": "+44 7539 312634",
   "email": "",
   "website": "https://grahamhulleyelectrical.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/grahamhulleyelectrical",
+  "instagram": "https://www.instagram.com/graham_hulley_electrical",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "graham-hulley.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.grahamhulleyelectrical.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.grahamhulleyelectrical.co.uk/feed/",
+  "latestNews": [],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

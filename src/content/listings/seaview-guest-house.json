@@ -11,9 +11,9 @@
   "lat": "53.6505136",
   "lng": "-3.0041438",
   "phone": "+44 1704 530874",
-  "email": "",
+  "email": "enquiries@seaviewsouthport.co.uk",
   "website": "https://seaviewsouthport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/people/Seaview-Guest-House-Southport/61589896627509/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.seaviewsouthport.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

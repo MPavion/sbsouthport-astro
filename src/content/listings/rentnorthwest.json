@@ -13,7 +13,7 @@
   "phone": "+44 333 404 2888",
   "email": "",
   "website": "https://rentnorthwest.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/rentnorth",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,22 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11868172",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "rentnorthwest.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://rentnorthwest.co.uk/contact/",
+  "newsFeedUrl": "https://rentnorthwest.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "08004 085500",
+  "contactName": "Laura Jane Doolan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Laura Jane Doolan, Michael Thomas Doolan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

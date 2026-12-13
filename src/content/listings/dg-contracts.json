@@ -11,12 +11,12 @@
   "lat": "53.6482585",
   "lng": "-3.0041059",
   "phone": "+44 1704 229125",
-  "email": "",
+  "email": "info@dgcontracts.co.uk",
   "website": "http://dgcontracts.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/dgcontracts1/",
+  "instagram": "https://www.instagram.com/dg_contracts/",
+  "twitter": "https://twitter.com/DGContracts",
+  "linkedin": "https://www.linkedin.com/company/dg-contracts/",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dg-contracts.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08000 806796",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6507946",
   "lng": "-3.0001843",
   "phone": "+44 1704 500324",
-  "email": "",
+  "email": "info@ludco.co.uk",
   "website": "http://www.ludco.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,19 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ludlow.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ludco.co.uk/contact/",
+  "newsFeedUrl": "https://www.ludco.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Lifestyle Magazine Issue 3",
+      "url": "https://www.ludco.co.uk/lifestyle-magazine-issue-3/",
+      "date": "2026-01-23"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

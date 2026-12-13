@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12099906",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "eventus-consulting-europe.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Gareth Andrew Howard Edwards",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Gareth Andrew Howard Edwards",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

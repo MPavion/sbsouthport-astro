@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04764360",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gmr-accountants.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Jonathan Paul Gerard Muller",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jonathan Paul Gerard Muller, Karl Roberts",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

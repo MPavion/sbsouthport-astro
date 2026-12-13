@@ -13,11 +13,11 @@
   "phone": "+44 1704 545657",
   "email": "",
   "website": "https://northwooduk.com/branches/southport-ormskirk-estate-agents",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/NorthwoodSouthportOrmskirk/",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://x.com/northwooduk",
+  "linkedin": "https://www.linkedin.com/company/northwooduk-com",
+  "youtube": "https://www.youtube.com/user/Northwoodlettings",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "northwood-lettings-and-estate-agents.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.northwooduk.com/estate-agents-and-letting-agents/branch/southport-and-ormskirk/contact-us/",
+  "newsFeedUrl": "https://www.northwooduk.com/feed/",
+  "latestNews": [
+    {
+      "title": "Inherited a property in York? A practical guide for executors",
+      "url": "https://www.northwooduk.com/guides/york/inherited-property-york-executor-guide/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Making Tax Digital in April 2027: what Wrexham landlords need to do",
+      "url": "https://www.northwooduk.com/guides/wrexham/wrexham-landlords-making-tax-digital-april-2027/",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "The £65 landlord registration scheme: a guide for BA11 to BA14",
+      "url": "https://www.northwooduk.com/guides/warminster/landlord-registration-warminster-ba11-ba14/",
+      "date": "2026-12-10"
+    }
+  ],
+  "contactName": "View Profile",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

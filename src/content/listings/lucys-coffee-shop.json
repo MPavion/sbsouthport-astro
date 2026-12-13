@@ -11,7 +11,7 @@
   "lat": "53.648212",
   "lng": "-3.0030382",
   "phone": "+44 1704 534772",
-  "email": "",
+  "email": "hello@lucyscoffeeshop.co.uk",
   "website": "http://www.lucyscoffeeshop.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lucys-coffee-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.lucyscoffeeshop.co.uk/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

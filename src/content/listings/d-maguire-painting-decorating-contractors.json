@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04349518",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "d-maguire-painting-decorating-contractors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Desmond Anthony Maguire",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Desmond Anthony Maguire, Jennifer Jane Maguire",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

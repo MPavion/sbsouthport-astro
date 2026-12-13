@@ -11,7 +11,7 @@
   "lat": "53.6377253",
   "lng": "-3.0146654",
   "phone": "+44 1704 551734",
-  "email": "",
+  "email": "lisa@lisaallaninteriordesign.co.uk",
   "website": "http://www.lisaallaninteriordesign.co.uk/about.htm",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lisa-allan-interior-design.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.lisaallaninteriordesign.co.uk/contact.htm",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

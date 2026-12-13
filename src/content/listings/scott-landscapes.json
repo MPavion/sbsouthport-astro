@@ -11,10 +11,10 @@
   "lat": "53.6238574",
   "lng": "-3.0030825",
   "phone": "+44 1704 201919",
-  "email": "",
+  "email": "scottmoonan@yahoo.com",
   "website": "http://www.scottlandscapes.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ScottLandscapes",
+  "instagram": "https://www.instagram.com/scottlandscapes/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "scott-landscapes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07740 529292",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

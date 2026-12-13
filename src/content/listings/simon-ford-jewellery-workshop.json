@@ -11,10 +11,10 @@
   "lat": "53.6612607",
   "lng": "-2.9661714",
   "phone": "+44 1704 651037",
-  "email": "",
+  "email": "contactus@simonfordjewellery.co.uk",
   "website": "https://simonfordjewellery.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com//profile.php",
+  "instagram": "https://www.instagram.com/simonfordjewellery",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "simon-ford-jewellery-workshop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

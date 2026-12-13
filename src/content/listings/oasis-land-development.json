@@ -11,13 +11,13 @@
   "lat": "53.6461663",
   "lng": "-2.9926318",
   "phone": "+44 1704 544438",
-  "email": "",
+  "email": "customercare@oasis-land.com",
   "website": "http://www.oasis-land.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/OasisLandDevelopmentLtd",
+  "instagram": "https://www.instagram.com/oasislanddevelopment/",
+  "twitter": "https://x.com/OasisLandDev",
+  "linkedin": "https://uk.linkedin.com/company/oasis-land-developments-ltd",
+  "youtube": "https://www.youtube.com/@CaymanLand",
   "hours": {
     "Monday": "08:30 AM - 10:00 PM",
     "Tuesday": "08:30 AM - 10:00 PM",
@@ -28,11 +28,39 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06629328",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "oasis-land-development.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://oasis-land.com/en-us/pages/contact-us",
+  "newsFeedUrl": "https://oasis-land.com/blogs/news.atom",
+  "latestNews": [
+    {
+      "title": "Building a House in the Cayman Islands: The Approval Steps",
+      "url": "https://oasis-land.com/blogs/news/building-a-house-in-the-cayman-islands-approval-steps",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Three Islands, Many Cultures, One Community",
+      "url": "https://oasis-land.com/blogs/news/three-islands-many-cultures-one-community",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Meet Vipin: Cayman Islands Facts, Hidden Gems & a Fun Team Challenge",
+      "url": "https://oasis-land.com/blogs/news/meet-vipin",
+      "date": "2026-11-30"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "John Maurice Sidney Ball",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "John Maurice Sidney Ball",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

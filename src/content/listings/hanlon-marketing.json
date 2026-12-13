@@ -1,6 +1,6 @@
 {
   "name": "Hanlon Marketing",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,12 +11,12 @@
   "lat": "53.6416837",
   "lng": "-2.9847749",
   "phone": "+44 7897 144593",
-  "email": "",
+  "email": "amanda@hanlon-marketing.co.uk",
   "website": "http://hanlon-marketing.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/hanlonmarketingltd",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/hanlon-marketing-ltd/",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 04:30 PM",
@@ -28,11 +28,16 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12680351",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hanlon-marketing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

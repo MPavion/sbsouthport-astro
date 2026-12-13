@@ -11,10 +11,10 @@
   "lat": "53.6660964",
   "lng": "-2.9588507",
   "phone": "+44 7395 004309",
-  "email": "",
+  "email": "jhowardgas@gmail.com",
   "website": "http://jhowardheating.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/pages/category/Water-Heater-Installation---Repair-Service/J-Howard-Heating-111553981198260/",
+  "instagram": "https://www.instagram.com/jhowardheating/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "j-howard-heating.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

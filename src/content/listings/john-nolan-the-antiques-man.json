@@ -13,9 +13,9 @@
   "phone": "+44 1704 540808",
   "email": "",
   "website": "http://www.theantiquesman.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Theantiquesman-1662537254044233/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/_theantiquesman",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "john-nolan-the-antiques-man.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.theantiquesman.com/about-us/",
+  "newsFeedUrl": "https://www.theantiquesman.com/feed/",
+  "latestNews": [],
+  "mobile": "07714 322252",
+  "extraPhones": "01704 538329",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09024052",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "prime-legal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Robert James Macleod",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Robert James Macleod",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

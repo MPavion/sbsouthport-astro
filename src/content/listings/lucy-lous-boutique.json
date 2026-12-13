@@ -28,11 +28,18 @@
     "Sunday": "11:00 AM - 03:30 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12134314",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lucy-lous-boutique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Gillian Harper",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Gillian Harper, Lucy Jade Harper",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

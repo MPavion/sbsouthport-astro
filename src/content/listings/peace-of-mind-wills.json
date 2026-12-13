@@ -11,12 +11,12 @@
   "lat": "53.661344",
   "lng": "-2.9574542",
   "phone": "+44 344 335 6584",
-  "email": "",
+  "email": "team@mendyandwatt.co.uk",
   "website": "https://peaceofmindwills.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/mendyandwattltd",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/mendy-watt-open-house/",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "peace-of-mind-wills.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.mendyandwatt.co.uk/contact-us/",
+  "newsFeedUrl": "https://www.mendyandwatt.co.uk/updates.atom",
+  "latestNews": [
+    {
+      "title": "Mendy & Watt - Wills, probate, trusts, business wills - Cheshire",
+      "url": "https://www.mendyandwatt.co.uk/",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "National Will Safe, Cheshire",
+      "url": "https://www.mendyandwatt.co.uk/what-we-do/national-will-safe/",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "Our Team - M&W - Wills, probate, trusts, business wills, Cheshire",
+      "url": "https://www.mendyandwatt.co.uk/our-team/",
+      "date": "2026-10-06"
+    }
+  ],
+  "extraPhones": "01477 518464, 01477 518375",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

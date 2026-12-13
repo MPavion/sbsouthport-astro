@@ -11,10 +11,10 @@
   "lat": "53.6459773",
   "lng": "-2.9954124",
   "phone": "+44 7515 467301",
-  "email": "",
+  "email": "barbaranorthcoastcounselling@gmail.com",
   "website": "https://northcoastcounselling.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/bnolan71/",
+  "instagram": "https://www.instagram.com/north_coast_counselling_/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,29 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-counselling-north-coast-counselling.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.northcoastcounselling.co.uk/contact",
+  "newsFeedUrl": "https://www.northcoastcounselling.co.uk/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "Welcome to my Blog",
+      "url": "https://www.northcoastcounselling.co.uk/post/welcome-to-my-blog",
+      "date": "2026-05-17"
+    },
+    {
+      "title": "What to Expect When You Begin Relationship Counselling",
+      "url": "https://www.northcoastcounselling.co.uk/post/what-to-expect-when-you-begin-relationship-counselling",
+      "date": "2026-05-17"
+    },
+    {
+      "title": "What to Expect During Your First Counselling Session",
+      "url": "https://www.northcoastcounselling.co.uk/post/what-to-expect-during-your-first-counselling-session",
+      "date": "2026-05-17"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

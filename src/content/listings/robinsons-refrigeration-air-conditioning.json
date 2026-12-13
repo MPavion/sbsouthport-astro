@@ -11,7 +11,7 @@
   "lat": "53.6570613",
   "lng": "-2.9948769",
   "phone": "+44 1704 549403",
-  "email": "",
+  "email": "robinsons1984@hotmail.com",
   "website": "http://robinsonsrefrigeration.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "robinsons-refrigeration-air-conditioning.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.robinsonsrefrigeration.co.uk/contact",
+  "mobile": "07801 617408",
+  "extraPhones": "07801 617407",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6485713",
   "lng": "-3.0057207",
   "phone": "+44 345 740 4404",
-  "email": "",
+  "email": "educationteam@hsbc.com",
   "website": "https://hsbc.co.uk",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/hsbcuk",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/HSBC_UK",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/hsbcuk",
   "hours": {
     "Monday": "09:30 AM - 04:30 PM",
     "Tuesday": "09:30 AM - 04:30 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hsbc.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

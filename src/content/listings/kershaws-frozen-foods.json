@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01174084",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kershaws-frozen-foods.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.kershawsfrozenfoods.com/",
+  "contactName": "Michael Nickson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Michael Nickson, Paul Sidebotham, David Wright",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

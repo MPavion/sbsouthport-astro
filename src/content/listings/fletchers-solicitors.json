@@ -13,10 +13,10 @@
   "phone": "+44 1704 546919",
   "email": "",
   "website": "https://fletcherssolicitors.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/FletchersGroup/",
+  "instagram": "https://www.instagram.com/fletchers_solicitors/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/fletcherssolicitors/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fletchers-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.fletcherssolicitors.co.uk/about-us/",
+  "newsFeedUrl": "https://www.fletcherssolicitors.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Caroline Morris",
+  "contactRole": "managing director",
+  "contactSource": "website",
+  "extraPhones": "03301 758740",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

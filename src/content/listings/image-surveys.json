@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15344902",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "image-surveys.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Christopher Mark Carr",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christopher Mark Carr",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

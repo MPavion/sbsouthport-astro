@@ -11,13 +11,13 @@
   "lat": "53.6409034",
   "lng": "-2.9685988",
   "phone": "+44 1704 538666",
-  "email": "",
+  "email": "cpssouthport@cityplumbing.co.uk",
   "website": "https://cityplumbing.co.uk/branch-locator/4140",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/cityplumbinguk/",
+  "instagram": "https://www.instagram.com/cityplumbinguk",
+  "twitter": "https://twitter.com/CityPlumbingUK",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCbsxzVuP2mrosFnuoMv8khA",
   "hours": {
     "Monday": "07:30 AM - 05:00 PM",
     "Tuesday": "07:30 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "city-plumbing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.cityplumbing.co.uk/content/contact-us",
+  "extraPhones": "03306 780267, 01704 514878",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

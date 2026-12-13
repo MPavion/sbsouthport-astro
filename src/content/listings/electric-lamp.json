@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "electric-lamp.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://www.elc-ltd.com/contact.php",
+  "extraPhones": "01704 889989",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

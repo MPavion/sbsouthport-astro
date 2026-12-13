@@ -14,9 +14,9 @@
   "email": "",
   "website": "http://www.gregmorrisphoto.co.uk/",
   "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "instagram": "https://instagram.com/GKOLHM",
+  "twitter": "https://twitter.com/GMphoto",
+  "linkedin": "https://uk.linkedin.com/in/greg-morris-a71a431",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -28,11 +28,36 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08366703",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "greg-morris-photography.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://gregmorrisphoto.co.uk/recent.rss",
+  "latestNews": [
+    {
+      "title": "A1 Printed backgrounds",
+      "url": "https://gregmorrisphoto.co.uk/p180227084",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Food & Restaurants",
+      "url": "https://gregmorrisphoto.co.uk/p1045294124",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Property lets and sales",
+      "url": "https://gregmorrisphoto.co.uk/p505886123",
+      "date": "2026-12-11"
+    }
+  ],
+  "contactName": "Gregory Robin Morris",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Gregory Robin Morris",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "matt-byrom.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://mattbyrom.com/contact",
+  "newsFeedUrl": "https://mattbyrom.com/feed",
+  "latestNews": [],
+  "contactName": "Will Critchlow",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 7762 309396",
   "email": "",
   "website": "https://kmaesthetics2020.wixsite.com/my-site",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/KM-Aesthetics-104497665066079",
+  "instagram": "https://www.instagram.com/km_aesthetics2020/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "km-aesthetics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://kmaesthetics2020.wixsite.com/my-site/contact",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

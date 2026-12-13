@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "clarins-boots-store.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.clarins.co.uk/customer-service-contact",
+  "extraPhones": "01279 967776",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

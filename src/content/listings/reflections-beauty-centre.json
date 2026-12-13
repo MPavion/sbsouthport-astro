@@ -13,7 +13,7 @@
   "phone": "+44 1704 534939",
   "email": "",
   "website": "http://www.reflectionssouthport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Reflections-Southport-253231128091676/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "reflections-beauty-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

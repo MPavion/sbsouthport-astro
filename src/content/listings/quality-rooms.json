@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09562542",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "quality-rooms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Aneta Izabela Wawro",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Aneta Izabela Wawro",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

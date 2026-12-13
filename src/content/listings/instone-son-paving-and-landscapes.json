@@ -11,7 +11,7 @@
   "lat": "53.5992558",
   "lng": "-3.0318164",
   "phone": "+44 7729 429814",
-  "email": "",
+  "email": "barryinstone@gmail.com",
   "website": "https://64b646c92ba35.site123.me/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "instone-son-paving-and-landscapes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://64b646c92ba35.site123.me/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

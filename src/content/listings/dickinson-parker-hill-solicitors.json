@@ -11,7 +11,7 @@
   "lat": "53.6464361",
   "lng": "-3.0074758",
   "phone": "+44 1704 504381",
-  "email": "",
+  "email": "info@dphlaw.co.uk",
   "website": "https://dphlaw.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "dickinson-parker-hill-solicitors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.dphlaw.co.uk/",
+  "contactName": "Professional Negligence",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "01695 574201, 01695 579986",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

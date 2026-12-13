@@ -13,11 +13,11 @@
   "phone": "+44 1704 578749",
   "email": "",
   "website": "http://www.peacocks.co.uk/store-finder/index/storeDetail/id/394/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/peacocksclothing",
+  "instagram": "https://www.instagram.com/peacocks_fashion/",
+  "twitter": "https://twitter.com/peacocks",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UC3GffS_jMPYqHGXNSUvQw9g",
   "hours": {
     "Monday": "08:00 AM - 08:00 PM",
     "Tuesday": "08:00 AM - 08:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "peacocks-ainsdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.peacocks.co.uk/contact.html",
+  "extraPhones": "03301 242184, 01234 567899",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

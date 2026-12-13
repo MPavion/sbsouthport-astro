@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "10245798",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "kensington-car-wash.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Alan Saeid Abdullah",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Alan Saeid Abdullah",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

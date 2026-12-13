@@ -11,7 +11,7 @@
   "lat": "53.6257087",
   "lng": "-3.0068883",
   "phone": "+44 1704 335000",
-  "email": "",
+  "email": "paul.hegney@sky.com",
   "website": "http://www.hegneyplumbingservices.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hegney-plumbing-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://hegneyplumbingservices.co.uk/contact-us/",
+  "newsFeedUrl": "https://hegneyplumbingservices.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07594 632024",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

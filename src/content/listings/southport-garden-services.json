@@ -11,7 +11,7 @@
   "lat": "53.6423062",
   "lng": "-2.9866429",
   "phone": "+44 7729 110426",
-  "email": "",
+  "email": "max@southportgardenservices.co.uk",
   "website": "http://www.southportgardenservices.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-garden-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 628325",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,10 +13,10 @@
   "phone": "+44 1704 828385",
   "email": "",
   "website": "https://jigsawfitness.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/JigsawFitnessLtd",
+  "instagram": "https://www.instagram.com/jigsawfitnessltd/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/jigsaw-fitness-ltd/",
   "youtube": "",
   "hours": {
     "Monday": "08:30 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "jigsaw-fitness.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://jigsawfitness.com/pages/contact",
+  "contactName": "Jack Marsh",
+  "contactRole": "director",
+  "contactSource": "website",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

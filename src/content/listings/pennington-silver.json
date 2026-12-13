@@ -28,11 +28,21 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06360558",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pennington-silver.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://penningtonsilver.co.uk/contact/",
+  "newsFeedUrl": "https://penningtonsilver.co.uk/feed/",
+  "latestNews": [],
+  "contactName": "Philip Edward Silver",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Philip Edward Silver",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

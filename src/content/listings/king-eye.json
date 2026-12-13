@@ -11,13 +11,13 @@
   "lat": "53.649191",
   "lng": "-2.983363",
   "phone": "",
-  "email": "",
+  "email": "hello@kingandeye.co.uk",
   "website": "http://www.kingandeye.shop/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/KingAndEye.co.uk",
+  "instagram": "https://www.instagram.com/kingandeye/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCb7c1ZYSA66GzORaRk1eSmw",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "king-eye.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

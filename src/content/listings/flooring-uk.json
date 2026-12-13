@@ -13,9 +13,9 @@
   "phone": "+44 1704 536404",
   "email": "",
   "website": "http://www.southportflooring.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://facebook.com/flooringuk",
+  "instagram": "https://instagram.com/flooringuk",
+  "twitter": "https://twitter.com/flooringuk1",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "flooring-uk.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

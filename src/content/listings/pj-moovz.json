@@ -13,7 +13,7 @@
   "phone": "+44 7790 755402",
   "email": "",
   "website": "https://facebook.com/PJMOOVZ/",
-  "facebook": "",
+  "facebook": "https://facebook.com/PJMOOVZ/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,17 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15578006",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pj-moovz.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Kara Jane Johnson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Kara Jane Johnson, Paul James Johnson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

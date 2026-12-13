@@ -11,10 +11,10 @@
   "lat": "53.6322912",
   "lng": "-2.9671336",
   "phone": "+44 330 190 1581",
-  "email": "",
+  "email": "enquiries@sofaclearanceoutlet.co.uk",
   "website": "http://www.sofaclearanceoutlet.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SofaClearanceOutlet",
+  "instagram": "https://www.instagram.com/SofaClearanceOutlet/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sofa-clearance-outlet.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://sofaclearanceoutlet.co.uk/pages/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

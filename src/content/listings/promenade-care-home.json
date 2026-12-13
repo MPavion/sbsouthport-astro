@@ -11,7 +11,7 @@
   "lat": "53.6476659",
   "lng": "-3.0097378",
   "phone": "+44 1704 538553",
-  "email": "",
+  "email": "info@promenadecarehome.co.uk",
   "website": "http://promenadecarehome.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "promenade-care-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 538250",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

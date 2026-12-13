@@ -11,13 +11,13 @@
   "lat": "53.6332302",
   "lng": "-2.9720786",
   "phone": "+44 1704 515050",
-  "email": "",
+  "email": "liverpooltoyota@group1auto.co.uk",
   "website": "https://toyota.co.uk/dealers/johnsonssouthport",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/toyotauk/",
+  "instagram": "https://www.instagram.com/toyotauk/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/toyotauktv",
   "hours": {
     "Monday": "08:30 AM - 06:00 PM",
     "Tuesday": "08:30 AM - 06:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "johnsons-toyota.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01518 326847",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

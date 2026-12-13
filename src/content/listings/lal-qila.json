@@ -13,10 +13,10 @@
   "phone": "+44 1704 213687",
   "email": "",
   "website": "http://www.lalqilasouthport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Plesk",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/Plesk",
+  "linkedin": "https://www.linkedin.com/company/plesk",
   "youtube": "",
   "hours": {
     "Monday": "04:30 AM - 10:30 PM",
@@ -34,5 +34,8 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lal-qila.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

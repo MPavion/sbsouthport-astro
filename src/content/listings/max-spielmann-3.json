@@ -13,11 +13,11 @@
   "phone": "+44 1704 531941",
   "email": "",
   "website": "https://maxphoto.co.uk/photo-store-locator/Southport-Asda",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/MaxSpielmannPhoto",
+  "instagram": "https://www.instagram.com/max_spielmann_photo/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/c/MaxphotoUk",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 06:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "max-spielmann-3.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.maxphoto.co.uk/contact-us",
+  "extraPhones": "01616 723124, 03316 302262",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

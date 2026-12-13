@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11459290",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "coco-beauty-clinic.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Aleksandra Calka",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Aleksandra Calka",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

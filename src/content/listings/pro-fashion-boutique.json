@@ -13,8 +13,8 @@
   "phone": "+44 1704 607604",
   "email": "",
   "website": "https://profashionboutique.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://instagram.com/profashionboutiquesouthport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pro-fashion-boutique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://profashionboutique.com/about-us/",
+  "newsFeedUrl": "https://profashionboutique.com/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 607736",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

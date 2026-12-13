@@ -11,13 +11,13 @@
   "lat": "53.641089",
   "lng": "-3.0246053",
   "phone": "+44 1704 565214",
-  "email": "",
+  "email": "enquiries@camc.com",
   "website": "https://caravanclub.co.uk/club-sites/england/north-west-england/merseyside/southport-caravan-club-site/?utm_source=localsearch",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/candmclub",
+  "instagram": "https://instagram.com/candmclub",
+  "twitter": "https://twitter.com/candmclub",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/CaravanandMotorhomeClub",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-caravan-and-motorhome-club-campsite.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01342 775020, 01342 779349, 01342 488060",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

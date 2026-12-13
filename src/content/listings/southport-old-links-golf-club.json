@@ -11,11 +11,11 @@
   "lat": "53.654035",
   "lng": "-2.961312",
   "phone": "+44 1704 228207",
-  "email": "",
+  "email": "office@southportoldlinksgolfclub.co.uk",
   "website": "http://www.southportoldlinksgolfclub.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/oldlinksgolf",
+  "instagram": "https://www.instagram.com/oldlinksgolf",
+  "twitter": "https://www.twitter.com/oldlinksgolf",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-old-links-golf-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.southportoldlinksgolfclub.co.uk/contact-info",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

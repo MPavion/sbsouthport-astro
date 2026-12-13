@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09667913",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hewitt-heating.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Richard Hewitt",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Richard Hewitt",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

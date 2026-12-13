@@ -13,10 +13,10 @@
   "phone": "+44 1704 531048",
   "email": "",
   "website": "https://diamondsdirectwholesale.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/diamondsdirect.wholesalers/",
+  "instagram": "https://www.instagram.com/diamondsdirectwholesalers/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/diamonds-direct-wholesalers/",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 04:00 PM",
@@ -34,5 +34,27 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "diamonds-direct-wholesalers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://diamondsdirectwholesale.co.uk/about/",
+  "newsFeedUrl": "https://diamondsdirectwholesale.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Effortless Elegance for Every Occasion",
+      "url": "https://diamondsdirectwholesale.co.uk/effortless-elegance-for-every-occasion/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=effortless-elegance-for-every-occasion",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "The Statement Diamond Tennis Necklace: Red Carpet Elegance for Southport's Special Moments",
+      "url": "https://diamondsdirectwholesale.co.uk/the-statement-diamond-tennis-necklace-red-carpet-elegance-for-southports-special-moments/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-statement-diamond-tennis-necklace-red-carpet-elegance-for-southports-special-moments",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "Smart Investing at Southport’s Diamond Specialist",
+      "url": "https://diamondsdirectwholesale.co.uk/smart-investing-at-southports-diamond-specialist/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=smart-investing-at-southports-diamond-specialist",
+      "date": "2026-09-16"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

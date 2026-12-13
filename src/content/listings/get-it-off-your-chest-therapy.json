@@ -11,11 +11,11 @@
   "lat": "53.6515833",
   "lng": "-2.9698798",
   "phone": "+44 7486 916933",
-  "email": "",
+  "email": "getitoffyourchestemail@gmail.com",
   "website": "http://www.getitoffyourchesttherapy.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/getitoffyourchesttherapy",
+  "instagram": "https://www.instagram.com/getitoffyourchesttherapy",
+  "twitter": "https://www.twitter.com/gioyctherapy",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "get-it-off-your-chest-therapy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.getitoffyourchesttherapy.co.uk/blog-feed.xml",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

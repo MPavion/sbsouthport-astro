@@ -11,10 +11,10 @@
   "lat": "53.6534096",
   "lng": "-3.0111167",
   "phone": "+44 1704 546803",
-  "email": "",
+  "email": "guelderrose.southport@marstons.co.uk",
   "website": "http://www.guelderrosepubsouthport.co.uk/?utm_source=gbp",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/361495883953302",
+  "instagram": "https://www.instagram.com/theguelderrose",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "guelder-rose.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

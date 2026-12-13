@@ -13,9 +13,9 @@
   "phone": "+44 1704 545113",
   "email": "",
   "website": "http://www.christophermaerevoet.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/christophermaerevoet",
+  "instagram": "https://www.instagram.com/christophermaerevoet/",
+  "twitter": "https://twitter.com/CMaerevoet",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06137418",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "christopher-maerevoet.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://christophermaerevoet.co.uk/contact/",
+  "contactName": "Christopher John Maerevoet",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christopher John Maerevoet",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

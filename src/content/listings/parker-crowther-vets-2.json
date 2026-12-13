@@ -11,10 +11,10 @@
   "lat": "53.6626491",
   "lng": "-2.9655011",
   "phone": "+44 1704 225105",
-  "email": "",
+  "email": "sara.creech@parkerandcrowther.co.uk",
   "website": "https://parkerandcrowther.co.uk/?utm_source=google",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/parkercrowthervets/",
+  "instagram": "https://www.instagram.com/parkerandcrowthervets/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "parker-crowther-vets-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Trish Tinsley",
+  "contactRole": "practice manager",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

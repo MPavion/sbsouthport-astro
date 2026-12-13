@@ -13,7 +13,7 @@
   "phone": "+44 7961 746212",
   "email": "",
   "website": "https://facebook.com/pudpiesouthport/",
-  "facebook": "",
+  "facebook": "https://facebook.com/pudpiesouthport/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pudding-pie.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

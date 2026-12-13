@@ -13,9 +13,9 @@
   "phone": "+44 330 058 6860",
   "email": "",
   "website": "https://mclresourcing.co.uk/contact-us/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/MCLResourcingUK/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/MCL_Resourcing",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mcl-resourcing-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.mclresourcing.co.uk/about-us/",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

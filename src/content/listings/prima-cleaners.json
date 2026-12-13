@@ -11,7 +11,7 @@
   "lat": "53.6033174",
   "lng": "-3.0337018",
   "phone": "+44 1704 576539",
-  "email": "",
+  "email": "info@primacleaners.co.uk",
   "website": "http://www.primacleaners.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "prima-cleaners.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://primacleaners.co.uk/about-launderettes/",
+  "extraPhones": "01695 579146, 01704 572102",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

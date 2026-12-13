@@ -11,13 +11,13 @@
   "lat": "53.6809965",
   "lng": "-2.9258377",
   "phone": "+44 1704 778443",
-  "email": "",
+  "email": "enquiries@jerseyoic.org",
   "website": "https://dignityfunerals.co.uk/funeral-directors/locations/england/merseyside/southport/147-roe-lane",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/DignityFuneralsUK/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/Dignity_UK",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCGZNSYZTCXo3Zdt5jfRzBnQ",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "h-johnson-sons-3.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 227067, 08004 561047",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

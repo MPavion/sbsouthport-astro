@@ -11,10 +11,10 @@
   "lat": "53.6494307",
   "lng": "-3.0076487",
   "phone": "+44 7866 505464",
-  "email": "",
+  "email": "david@hst125.com",
   "website": "http://www.shuttershots.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ShuttershotsUK",
+  "instagram": "https://www.instagram.com/shuttershots_studio/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "shuttershots.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://shuttershots.co.uk/about/",
+  "newsFeedUrl": "https://shuttershots.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

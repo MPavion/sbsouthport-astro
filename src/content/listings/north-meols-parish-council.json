@@ -11,7 +11,7 @@
   "lat": "53.6786546",
   "lng": "-2.9240835",
   "phone": "+44 7949 908741",
-  "email": "",
+  "email": "clerklk.nmpc@outlook.com",
   "website": "http://northmeolspc.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,28 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "north-meols-parish-council.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.northmeolspc.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Agenda Dec 2026",
+      "url": "https://www.northmeolspc.co.uk/agenda-dec-26/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Agenda Nov 2026",
+      "url": "https://www.northmeolspc.co.uk/agenda-nov-2026/",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "Agenda October 2026",
+      "url": "https://www.northmeolspc.co.uk/agenda-october-2026/",
+      "date": "2026-10-15"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

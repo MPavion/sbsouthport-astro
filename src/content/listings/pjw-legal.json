@@ -11,7 +11,7 @@
   "lat": "53.6398276",
   "lng": "-3.0030689",
   "phone": "",
-  "email": "",
+  "email": "info@pjwlegal.co.uk",
   "website": "http://www.pjwlegal.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "pjw-legal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.pjwlegal.co.uk/contact/",
+  "newsFeedUrl": "https://www.pjwlegal.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "08446 923160",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

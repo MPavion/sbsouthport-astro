@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05470951",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hunt-edwards.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Philip Hunt",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Philip Hunt",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

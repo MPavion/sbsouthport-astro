@@ -11,13 +11,13 @@
   "lat": "53.5966134",
   "lng": "-3.0340106",
   "phone": "+44 1704 607709",
-  "email": "",
+  "email": "info@creative-landscapes.co.uk",
   "website": "http://www.creative-landscapes.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/wix",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://www.twitter.com/Wix",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/Wix",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "creative-landscapes.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.creative-landscapes.co.uk/contact",
+  "newsFeedUrl": "https://www.creative-landscapes.co.uk/blog-feed.xml",
+  "latestNews": [],
+  "mobile": "07533 576414",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6492263",
   "lng": "-2.9669715",
   "phone": "+44 7802 751877",
-  "email": "",
+  "email": "enquiries@samanthagreenhillart.com",
   "website": "https://samanthagreenhillart.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Samantha-Greenhill-Art-194985034383320",
+  "instagram": "https://www.instagram.com/samanthagreenhill_/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,29 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "samantha-greenhill.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.samanthagreenhillart.com/contact/",
+  "newsFeedUrl": "https://www.samanthagreenhillart.com/feed/",
+  "latestNews": [
+    {
+      "title": "Art on Board: Supporting Local Schools at the Wingates Gallery Deck Auction",
+      "url": "https://www.samanthagreenhillart.com/2026/10/26/art-on-board-supporting-local-schools-at-the-wingates-gallery-deck-auction/",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "Proud to Join the UK Pet Portrait Artists Registry: Quality &#038; Assurance for Your Commission",
+      "url": "https://www.samanthagreenhillart.com/2026/10/06/proud-to-join-the-uk-pet-portrait-artists-registry-quality-assurance-for-your-commission/",
+      "date": "2026-10-06"
+    },
+    {
+      "title": "Introducing a brand new product of Original Charcoals on Canvas framed with a Matt black slim tray frame.",
+      "url": "https://www.samanthagreenhillart.com/2026/03/27/introducing-a-brand-new-product-of-original-charcoals-on-canvas-framed-with-a-matt-black-slim-tray-frame/",
+      "date": "2026-03-27"
+    }
+  ],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

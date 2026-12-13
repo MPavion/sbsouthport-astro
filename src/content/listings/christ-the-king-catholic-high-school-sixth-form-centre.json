@@ -11,10 +11,10 @@
   "lat": "53.6264921",
   "lng": "-3.0024827",
   "phone": "+44 1704 565121",
-  "email": "",
+  "email": "info@christtheking-school.com",
   "website": "http://www.christtheking-school.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/ctksouthport",
+  "instagram": "https://www.instagram.com/ctksouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "christ-the-king-catholic-high-school-sixth-form-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.christtheking-school.com/contact/",
+  "extraPhones": "01513 327000",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

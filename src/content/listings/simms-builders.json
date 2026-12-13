@@ -11,11 +11,11 @@
   "lat": "53.6511014",
   "lng": "-2.9737814",
   "phone": "+44 7738 083961",
-  "email": "",
+  "email": "info@simmsbuilders.co.uk",
   "website": "https://simmsbuilders.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/simmsbuilders/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/simmsbuilders",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -28,11 +28,21 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04953748",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "simms-builders.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.simmsbuilders.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "James Samuel Simms",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "James Samuel Simms",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

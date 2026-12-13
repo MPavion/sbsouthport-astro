@@ -28,11 +28,18 @@
     "Sunday": "12:00 AM - 12:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "12347380",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "just-boilers-plumbing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Simon John Nolan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Simon John Nolan, Stuart John Norbury",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

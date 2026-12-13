@@ -11,12 +11,12 @@
   "lat": "53.6366779",
   "lng": "-3.0136852",
   "phone": "+44 1704 566976",
-  "email": "",
+  "email": "info@fisherconsultingengineers.co.uk",
   "website": "http://www.fisherconsultingengineers.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "http://linkedin.com/company/fisher-consulting-engineers",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "fisher-consulting-engineers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.fisherconsultingengineers.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

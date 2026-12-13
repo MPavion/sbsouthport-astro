@@ -11,12 +11,12 @@
   "lat": "53.6485186",
   "lng": "-3.0017893",
   "phone": "+44 1704 443107",
-  "email": "",
+  "email": "hello@lloydte.co.uk",
   "website": "http://www.lloydte.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/lloydandcoTE/",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/69712485",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lloyd-co-trust-estates.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.lloydte.co.uk/contact/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

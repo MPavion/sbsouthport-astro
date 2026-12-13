@@ -11,11 +11,11 @@
   "lat": "53.6538009",
   "lng": "-2.9694622",
   "phone": "+44 1704 220450",
-  "email": "",
+  "email": "info@benridgecarehomes.co.uk",
   "website": "http://www.benridgecaregroup.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/benridgecaregroup",
+  "instagram": "http://www.instagram.com/benridgecaregroup",
+  "twitter": "http://www.x.com/benridgecare",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "good-companions-care-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.benridgecaregroup.co.uk/contact/",
+  "newsFeedUrl": "https://www.benridgecaregroup.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 530378, 01695 579548",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

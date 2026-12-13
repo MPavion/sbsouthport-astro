@@ -1,6 +1,6 @@
 {
   "name": "Level Up Lofts & Roofing",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,9 +11,9 @@
   "lat": "53.6362108",
   "lng": "-2.9989595",
   "phone": "+44 7585 647323",
-  "email": "",
+  "email": "leveluplofts@outlook.com",
   "website": "http://www.leveluploftsroofing.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,16 @@
     "Sunday": "08:00 AM - 05:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14620083",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "level-up-lofts-roofing.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

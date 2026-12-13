@@ -11,7 +11,7 @@
   "lat": "53.6539411",
   "lng": "-2.967666",
   "phone": "+44 7966 110729",
-  "email": "",
+  "email": "megan@diamondnotary.co.uk",
   "website": "http://www.diamondnotary.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "megan-diamond-notary-public.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.diamondnotary.co.uk/page-4",
+  "newsFeedUrl": "https://www.diamondnotary.co.uk/feed/rss2",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

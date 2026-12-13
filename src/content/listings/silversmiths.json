@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "OC332864",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "silversmiths.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Michael Grahame Halliwell",
+  "contactRole": "llp designated member",
+  "contactSource": "companies-house",
+  "officers": "Michael Grahame Halliwell, Rory Joseph Mccormack, Heather Angharad Toohey",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

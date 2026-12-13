@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "grey-rose-developments.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://greyrosedevelopments.co.uk/contact-us",
+  "extraPhones": "01704 607716",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

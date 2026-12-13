@@ -11,10 +11,10 @@
   "lat": "53.649802",
   "lng": "-2.9853821",
   "phone": "+44 7931 297789",
-  "email": "",
+  "email": "gabriellezanobinivocalcoach@mail.com",
   "website": "http://www.gabriellezanobinivocalcoach.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/gabriellezanobinivocalist",
+  "instagram": "http://www.instagram.com/gabriellezanobinivocalcoach",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "gabrielle-zanobini.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.gabriellezanobinivocalcoach.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

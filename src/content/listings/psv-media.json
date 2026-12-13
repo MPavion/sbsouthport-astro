@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "06063127",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "psv-media.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Paul Lyon",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul Lyon, Penelope Jane Lyon",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

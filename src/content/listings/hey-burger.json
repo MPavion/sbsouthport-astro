@@ -1,6 +1,6 @@
 {
   "name": "Hey Burger",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,14 @@
     "Sunday": "12:00 PM - 11:30 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13972177",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "hey-burger.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

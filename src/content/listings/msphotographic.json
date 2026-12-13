@@ -11,13 +11,13 @@
   "lat": "53.6418771",
   "lng": "-2.9912733",
   "phone": "+44 7887 763022",
-  "email": "",
+  "email": "info@msphotographic.co.uk",
   "website": "http://www.msphotographic.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "http://www.facebook.com/MSPhotographicUAS",
+  "instagram": "https://www.instagram.com/msphotographic_uas/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/in/mark-stansfield-874598200/",
+  "youtube": "https://www.youtube.com/user/MSPhotographic",
   "hours": {
     "Monday": "08:00 AM - 09:00 PM",
     "Tuesday": "08:00 AM - 09:00 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "msphotographic.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

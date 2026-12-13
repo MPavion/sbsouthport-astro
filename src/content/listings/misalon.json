@@ -11,9 +11,9 @@
   "lat": "53.6300031",
   "lng": "-3.0058907",
   "phone": "+44 7735 099968",
-  "email": "",
+  "email": "misalon31@aol.com",
   "website": "https://mi-salon.wixsite.com/welcome",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/MiSalon31",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "misalon.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "01704 621931",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

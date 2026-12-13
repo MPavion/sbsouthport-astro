@@ -11,10 +11,10 @@
   "lat": "53.6577877",
   "lng": "-2.9733857",
   "phone": "+44 7989 147050",
-  "email": "",
+  "email": "joy@homeopathy4all.co.uk",
   "website": "https://homeopathy4all.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/sacred.weave",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "joy-ellis-homeopath.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://homeopathy4all.co.uk/",
+  "extraPhones": "08454 506611",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

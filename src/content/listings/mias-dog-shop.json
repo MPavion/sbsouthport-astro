@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14721502",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "mias-dog-shop.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.miasdogshop.com/",
+  "contactName": "Dominique Fuentes",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Dominique Fuentes",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

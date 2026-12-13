@@ -11,7 +11,7 @@
   "lat": "53.6569876",
   "lng": "-3.0007192",
   "phone": "+44 1704 545054",
-  "email": "",
+  "email": "admin@newbloom.co.uk",
   "website": "http://newbloom.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "lakeside-view-nursing-home.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.newbloom.co.uk/speak-to-your-local-nursing-home",
+  "extraPhones": "03333 443884, 020 8202 3847, 01375 852020",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

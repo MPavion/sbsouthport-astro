@@ -11,11 +11,11 @@
   "lat": "53.59516",
   "lng": "-3.0447392",
   "phone": "+44 1704 572729",
-  "email": "",
+  "email": "enquiries@ianthompsonremovals.com",
   "website": "http://www.ianthompsonremovals.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/IT-Removals-storage-438512089630171/",
+  "instagram": "https://www.instagram.com/ian_thompson_removals/",
+  "twitter": "https://twitter.com/itommo82",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "ian-thompson-removals-storage.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.ianthompsonremovals.com/house-removals-contact/",
+  "newsFeedUrl": "https://www.ianthompsonremovals.com/feed/",
+  "latestNews": [],
+  "mobile": "07521 135937",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

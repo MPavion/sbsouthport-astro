@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "11973967",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "little-feet-boutique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Penelope Jane Lyon",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Penelope Jane Lyon",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

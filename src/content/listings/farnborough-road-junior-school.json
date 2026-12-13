@@ -11,7 +11,7 @@
   "lat": "53.6162022",
   "lng": "-3.0137967",
   "phone": "+44 1704 577625",
-  "email": "",
+  "email": "office@frjs.co.uk",
   "website": "https://farnboroughroadjuniors.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "farnborough-road-junior-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

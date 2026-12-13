@@ -11,7 +11,7 @@
   "lat": "53.6339283",
   "lng": "-3.0058601",
   "phone": "+44 7878 965398",
-  "email": "",
+  "email": "martin@southport-mechanic.co.uk",
   "website": "http://southport-mechanic.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "m-wiggins.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.southport-mechanic.co.uk/contact-us/",
+  "mobile": "07836 276180",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

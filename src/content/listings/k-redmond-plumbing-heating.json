@@ -11,11 +11,11 @@
   "lat": "53.652268",
   "lng": "-2.9733573",
   "phone": "+44 1704 227566",
-  "email": "",
+  "email": "info@kredmondplumbing.co.uk",
   "website": "https://kredmondplumbing.co.uk/",
-  "facebook": "",
+  "facebook": "http://www.facebook.com/K-Redmond-Plumbing-Heating-1934889783500388/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "http://twitter.com/KRedmondAndSons",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "k-redmond-plumbing-heating.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.kredmondplumbing.co.uk/contact/",
+  "newsFeedUrl": "https://www.kredmondplumbing.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07800 751827",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,11 +11,11 @@
   "lat": "53.6293429",
   "lng": "-3.0067915",
   "phone": "",
-  "email": "",
+  "email": "glowbirkdale@gmail.com",
   "website": "http://www.glowbirkdale.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "http://www.facebook.com/glowbirkdale",
+  "instagram": "https://instagram.com/glowbirkdale",
+  "twitter": "http://www.twitter.com/glowbirkdale",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "glow-birkdale.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.glowbirkdale.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

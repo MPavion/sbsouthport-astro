@@ -11,7 +11,7 @@
   "lat": "53.6812614",
   "lng": "-2.9332242",
   "phone": "+44 7912 485633",
-  "email": "",
+  "email": "laurelhousedwf@gmail.com",
   "website": "http://laurelhousedwf.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "laurel-house-dog-walking-field.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.laurelhousedwf.com/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

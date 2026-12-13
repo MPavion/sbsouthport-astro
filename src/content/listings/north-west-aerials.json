@@ -13,10 +13,10 @@
   "phone": "+44 1704 829339",
   "email": "",
   "website": "http://www.northwestaerials.co.uk/tv-aerials-southport/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "facebook": "https://www.facebook.com/NorthWestAerials/",
+  "instagram": "https://www.instagram.com/northwestaerial/",
+  "twitter": "https://twitter.com/NorthWestAerial",
+  "linkedin": "https://uk.linkedin.com/in/northwest-aerials-a010a891/",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 08:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "north-west-aerials.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.northwestaerials.co.uk/contact/",
+  "mobile": "07976 726656",
+  "extraPhones": "08001 955401, 01253 697114, 01253 978428",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,16 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "craig-cowan.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.thefitnessmentor.co.uk/blog-feed.xml",
+  "latestNews": [
+    {
+      "title": "Alex's Journey",
+      "url": "https://www.thefitnessmentor.co.uk/post/alex-s-journey",
+      "date": "2026-04-11"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

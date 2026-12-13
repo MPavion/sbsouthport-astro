@@ -11,13 +11,13 @@
   "lat": "53.6454045",
   "lng": "-2.9690677",
   "phone": "+44 7793 938105",
-  "email": "",
+  "email": "steven@stevenrooneyphotography.com",
   "website": "http://www.naturaltouchphotography.com/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/stevenrooneyphotography",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@stevenrooneyphotography",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "natural-touch-wedding-photography-manchester.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

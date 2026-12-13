@@ -11,7 +11,7 @@
   "lat": "53.653962",
   "lng": "-3.0048682",
   "phone": "+44 7909 964659",
-  "email": "",
+  "email": "nickshore37@gmail.com",
   "website": "https://southportrowingclub.org/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-rowing-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://southportrowingclub.org/feed",
+  "latestNews": [],
+  "mobile": "07947 772992",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

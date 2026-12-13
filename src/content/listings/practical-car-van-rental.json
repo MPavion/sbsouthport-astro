@@ -11,13 +11,13 @@
   "lat": "53.6463293",
   "lng": "-3.0003869",
   "phone": "+44 1704 542218",
-  "email": "",
+  "email": "info@practical.co.uk",
   "website": "https://practical.co.uk/locations/england/northwest/southport/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/PracticalHQ",
+  "instagram": "https://www.instagram.com/practical_rental",
+  "twitter": "https://x.com/practicalhq",
+  "linkedin": "https://www.linkedin.com/company/practical-car-&amp;-van-rental-ltd/",
+  "youtube": "https://www.youtube.com/user/practicalheadoffice",
   "hours": {
     "Monday": "08:30 AM - 06:00 PM",
     "Tuesday": "08:30 AM - 06:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "practical-car-van-rental.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.practical.co.uk/locations/southport/contact/?region=northwest",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

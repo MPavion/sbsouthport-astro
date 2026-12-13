@@ -1,6 +1,6 @@
 {
   "name": "Southport Physiotherapy",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,13 +11,13 @@
   "lat": "53.649482",
   "lng": "-3.002151",
   "phone": "+44 151 558 0077",
-  "email": "",
+  "email": "office@liverpoolphysio.co.uk",
   "website": "https://liverpoolphysio.co.uk/index.php",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/physiocouk/timeline",
+  "instagram": "https://www.instagram.com/physiocouk",
+  "twitter": "https://twitter.com/physiocouk",
+  "linkedin": "https://www.linkedin.com/company/physio-co-uk",
+  "youtube": "https://www.youtube.com/channel/UCEqI_oUoEPrOOSx1UeUHUgA",
   "hours": {
     "Monday": "",
     "Tuesday": "",
@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15909058",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-physiotherapy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.liverpoolphysio.co.uk/about-us/",
+  "extraPhones": "03300 887800",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

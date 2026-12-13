@@ -13,8 +13,8 @@
   "phone": "+44 1704 541000",
   "email": "",
   "website": "http://www.junetheflorist.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/June-the-Florist-465783090189813/",
+  "instagram": "https://www.instagram.com/junetheflorist1925/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "june-the-florist.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.junetheflorist.co.uk/",
+  "newsFeedUrl": "https://www.junetheflorist.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07789 541000",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

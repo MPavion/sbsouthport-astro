@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04501827",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sefton-advocacy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Susan Bell",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Susan Bell, Lionel Sydney Johnson, Ian Jones, Ian David Parker",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }
