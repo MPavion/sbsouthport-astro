@@ -5,7 +5,9 @@
 import guide from '../data/visitor-guide.json';
 
 export type VisitorTag = { id: string; label: string };
-export type GuidePlace = { listing: string; why?: string; tags?: string[] };
+// A photo from a free source such as Wikimedia Commons, shown with its credit as the licence requires.
+export type GuidePhoto = { url: string; author?: string; licence?: string; licenceUrl?: string; source?: string };
+export type GuidePlace = { listing: string; why?: string; tags?: string[]; photo?: GuidePhoto | null };
 
 export const guideCategory: string = (guide as { category?: string }).category ?? 'attractions';
 export const visitorTags: VisitorTag[] = (guide.tags ?? []) as VisitorTag[];
@@ -14,6 +16,7 @@ const bySlug = new Map(places.map((p) => [p.listing, p]));
 
 export const guideSlugs = (): string[] => places.map((p) => p.listing);
 export const guidePlace = (slug: string): GuidePlace | undefined => bySlug.get(slug);
+export const guidePhotos = () => places.filter((p) => p.photo?.url).map((p) => ({ listing: p.listing, photo: p.photo! }));
 export const tagLabel = (id: string) => visitorTags.find((t) => t.id === id)?.label ?? id;
 
 export type YearlyEvent = { name: string; when: string; where?: string; listing?: string };

@@ -80,7 +80,40 @@ export default config({
           listing: fields.relationship({ label: 'Place', collection: 'listings' }),
           why: fields.text({ label: 'Why go (one sentence)', multiline: true }),
           tags: fields.multiselect({ label: 'Good for', options: visitorGuideData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+          photo: fields.object({
+            url: fields.text({ label: 'Photo address', description: 'Only free-licence photos, e.g. from Wikimedia Commons. Shown when the place has no photo of its own.' }),
+            author: fields.text({ label: 'Photographer' }),
+            licence: fields.text({ label: 'Licence', description: 'e.g. CC BY-SA 2.0' }),
+            licenceUrl: fields.text({ label: 'Licence link' }),
+            source: fields.text({ label: 'Page the photo came from' }),
+          }, { label: 'Photo' }),
         }), { label: 'Places', itemLabel: (p) => p.fields.listing.value ?? 'Pick a place' }),
+        nearbyFood: fields.object({
+          categories: fields.array(fields.text({ label: 'Category id' }), { label: 'Food categories', description: 'e.g. cafes, restaurants', itemLabel: (p) => p.value }),
+          maxMiles: fields.number({ label: 'Furthest distance (miles)', defaultValue: 0.6 }),
+          count: fields.integer({ label: 'How many to show', defaultValue: 4 }),
+        }, { label: '"Places to eat nearby" on attraction pages' }),
+        yearlyEvents: fields.array(fields.object({
+          name: fields.text({ label: 'Event' }),
+          when: fields.text({ label: 'When', description: 'e.g. Late August' }),
+          where: fields.text({ label: 'Where' }),
+          listing: fields.text({ label: 'Listing id to link to (optional)' }),
+        }), { label: "Big yearly events (What's On page)", itemLabel: (p) => p.fields.name.value }),
+        dayOut: fields.object({
+          title: fields.text({ label: 'Page heading' }),
+          intro: fields.text({ label: 'Opening words', multiline: true }),
+          plans: fields.array(fields.object({
+            title: fields.text({ label: 'Heading', description: 'e.g. With children' }),
+            text: fields.text({ label: 'A sentence or two', multiline: true }),
+            places: fields.array(fields.relationship({ label: 'Place', collection: 'listings' }), { label: 'Places', itemLabel: (p) => p.value ?? 'Pick a place' }),
+          }), { label: 'Day plans', itemLabel: (p) => p.fields.title.value }),
+          practical: fields.array(fields.object({
+            title: fields.text({ label: 'Heading' }),
+            text: fields.text({ label: 'Text', multiline: true }),
+            link: fields.text({ label: 'Link (optional)' }),
+            linkText: fields.text({ label: 'Link wording' }),
+          }), { label: 'Good to know', itemLabel: (p) => p.fields.title.value }),
+        }, { label: 'A day out page (/day-out/)' }),
       },
     }),
     // The About page. Edit the words here; the page is at /about/.

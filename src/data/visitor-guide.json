@@ -39,7 +39,14 @@
         "outdoors",
         "free",
         "dogs"
-      ]
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ainsdale_Beach_and_Sand_Dunes_-_geograph.org.uk_-_71543.jpg",
+        "author": "David Crocker",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ainsdale_Beach_and_Sand_Dunes_-_geograph.org.uk_-_71543.jpg"
+      }
     },
     {
       "listing": "ainsdale-dunes",
@@ -47,7 +54,14 @@
       "tags": [
         "outdoors",
         "free"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg/960px-Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg",
+        "author": "Mike Pennington",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dunes_at_Ainsdale_-_geograph.org.uk_-_4884148.jpg"
+      }
     },
     {
       "listing": "ainsley-dale-sand-lizards-mural-by-paul-curtis",
@@ -73,7 +87,14 @@
       "tags": [
         "grown-ups",
         "rainy-day"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/British_Lawnmower_Museum%2C_Southport.jpg/960px-British_Lawnmower_Museum%2C_Southport.jpg",
+        "author": "Rept0n1x",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Lawnmower_Museum,_Southport.jpg"
+      }
     },
     {
       "listing": "hall-of-mirrors",
@@ -81,7 +102,14 @@
       "tags": [
         "family",
         "rainy-day"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Silcock%27s_Funland%2C_Southport_%282%29.JPG/960px-Silcock%27s_Funland%2C_Southport_%282%29.JPG",
+        "author": "Rept0n1x",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Silcock%27s_Funland,_Southport_(2).JPG"
+      }
     },
     {
       "listing": "hesketh-park",
@@ -91,7 +119,14 @@
         "outdoors",
         "free",
         "dogs"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hesketh_Park%2C_Southport_-_geograph.org.uk_-_7535787.jpg/960px-Hesketh_Park%2C_Southport_-_geograph.org.uk_-_7535787.jpg",
+        "author": "Ian S",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Hesketh_Park,_Southport_-_geograph.org.uk_-_7535787.jpg"
+      }
     },
     {
       "listing": "kings-gardens",
@@ -101,7 +136,14 @@
         "outdoors",
         "free",
         "dogs"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Play_park%2C_King%27s_Gardens%2C_Southport_-_geograph.org.uk_-_5727990.jpg/960px-Play_park%2C_King%27s_Gardens%2C_Southport_-_geograph.org.uk_-_5727990.jpg",
+        "author": "Graham Robson",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Play_park,_King%27s_Gardens,_Southport_-_geograph.org.uk_-_5727990.jpg"
+      }
     },
     {
       "listing": "lakeside-miniature-railway",
@@ -128,7 +170,14 @@
         "outdoors",
         "free",
         "dogs"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Numbers_163-177_With_Attached_Verandah%2C_Lord_St%2C_Southport.jpg/960px-Numbers_163-177_With_Attached_Verandah%2C_Lord_St%2C_Southport.jpg",
+        "author": "Marnanel",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Numbers_163-177_With_Attached_Verandah,_Lord_St,_Southport.jpg"
+      }
     },
     {
       "listing": "marine-lake",
@@ -138,7 +187,14 @@
         "outdoors",
         "free",
         "dogs"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Southport_Marine_Lake_2011-1.jpg/960px-Southport_Marine_Lake_2011-1.jpg",
+        "author": "Mike Peel",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Marine_Lake_2011-1.jpg"
+      }
     },
     {
       "listing": "masters-putting-course",
@@ -153,7 +209,14 @@
       "why": "Historic house in Churchtown, open on set days and for events through the year.",
       "tags": [
         "grown-ups"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Meols_Hall_2.jpg/960px-Meols_Hall_2.jpg",
+        "author": "Small-town hero",
+        "licence": "Public domain",
+        "licenceUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Meols_Hall_2.jpg"
+      }
     },
     {
       "listing": "playtown-southport",
@@ -179,7 +242,14 @@
       "tags": [
         "outdoors",
         "free"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Red_Rum_mural%2C_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg/960px-Red_Rum_mural%2C_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg",
+        "author": "Stephen Craven",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Rum_mural,_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg"
+      }
     },
     {
       "listing": "rspb-marshside",
@@ -188,7 +258,14 @@
         "outdoors",
         "free",
         "grown-ups"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg/960px-RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg",
+        "author": "Bill Boaden",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:RSPB_Marshside_-_geograph.org.uk_-_6396088.jpg"
+      }
     },
     {
       "listing": "southport-belle",
@@ -196,7 +273,14 @@
       "tags": [
         "family",
         "outdoors"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Southport_Belle%2C_Marine_Lake%2C_Southport_-_geograph.org.uk_-_5720634.jpg/960px-Southport_Belle%2C_Marine_Lake%2C_Southport_-_geograph.org.uk_-_5720634.jpg",
+        "author": "Graham Robson",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Belle,_Marine_Lake,_Southport_-_geograph.org.uk_-_5720634.jpg"
+      }
     },
     {
       "listing": "southport-cycle-hire",
@@ -211,7 +295,14 @@
       "tags": [
         "grown-ups",
         "rainy-day"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Little_Theatre%2C_Hoghton_Street%2C_Southport_-_geograph.org.uk_-_8341005.jpg/960px-The_Little_Theatre%2C_Hoghton_Street%2C_Southport_-_geograph.org.uk_-_8341005.jpg",
+        "author": "Stephen Craven",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Little_Theatre,_Hoghton_Street,_Southport_-_geograph.org.uk_-_8341005.jpg"
+      }
     },
     {
       "listing": "southport-flower-show",
@@ -228,7 +319,14 @@
       "tags": [
         "family",
         "outdoors"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Southport_Model_Railway_Village.jpg/960px-Southport_Model_Railway_Village.jpg",
+        "author": "Frombowen",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Southport_Model_Railway_Village.jpg"
+      }
     },
     {
       "listing": "southport-pleasureland",
@@ -245,7 +343,14 @@
         "outdoors",
         "free",
         "grown-ups"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg/960px-The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg",
+        "author": "Steve Daniels",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg"
+      }
     },
     {
       "listing": "southport-whisky-trail",
@@ -260,7 +365,14 @@
       "tags": [
         "family",
         "rainy-day"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg/960px-Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg",
+        "author": "Oliver Dixon",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg"
+      }
     },
     {
       "listing": "tenpin-southport",
@@ -278,7 +390,14 @@
         "grown-ups",
         "rainy-day",
         "free"
-      ]
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg/960px-Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg",
+        "author": "Stephen Craven",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fountain_outside_the_Atkinson_Building_in_Southport_-_geograph.org.uk_-_8160819.jpg"
+      }
     },
     {
       "listing": "viking-golf",
@@ -345,5 +464,85 @@
       "when": "December",
       "where": "Town centre"
     }
-  ]
+  ],
+  "dayOut": {
+    "title": "A day out in Southport",
+    "intro": "Some ideas for a day in Southport, whatever the weather and whoever you're with, plus the practical things worth knowing before you come.",
+    "plans": [
+      {
+        "title": "With children",
+        "text": "Start on the seafront. The Model Railway Village and crazy golf are in Kings Gardens, and Pleasureland and Splash World are a short walk along the Esplanade.",
+        "places": [
+          "southport-model-railway-village",
+          "kings-gardens",
+          "lakeside-miniature-railway",
+          "southport-pleasureland",
+          "splash-world"
+        ]
+      },
+      {
+        "title": "When it rains",
+        "text": "The Atkinson on Lord Street is free, and the glass verandas along Lord Street keep you mostly dry between the shops.",
+        "places": [
+          "the-atkinson",
+          "splash-world",
+          "british-lawnmower-museum",
+          "tenpin-southport",
+          "playtown-southport"
+        ]
+      },
+      {
+        "title": "A grown-up day",
+        "text": "Walk the length of Lord Street, call in at The Atkinson, then eat in town and catch a play at the Little Theatre.",
+        "places": [
+          "lord-street-gardens",
+          "the-atkinson",
+          "southport-whisky-trail",
+          "southport-dramatic-club",
+          "meols-hall-events"
+        ]
+      },
+      {
+        "title": "Out in nature",
+        "text": "Ainsdale's dunes and beach are one stop down the line on the train. The RSPB reserve at Marshside is north along the coast road.",
+        "places": [
+          "ainsdale-dunes",
+          "ainsdale-beach-southport",
+          "rspb-marshside",
+          "hesketh-park",
+          "botanic-gardens"
+        ]
+      }
+    ],
+    "practical": [
+      {
+        "title": "Getting here",
+        "text": "Merseyrail trains run from Liverpool Central about every 15 minutes in the daytime and take around 45 minutes. Northern trains come from Wigan and Manchester. Southport station is on Chapel Street, a minute from Lord Street."
+      },
+      {
+        "title": "Parking",
+        "text": "There are car parks all over the town centre and along the seafront.",
+        "link": "/listing-category/car-park/",
+        "linkText": "See car parks on the map"
+      },
+      {
+        "title": "The pier",
+        "text": "Southport Pier has been closed since December 2022 while it is repaired.",
+        "link": "https://www.sefton.gov.uk/SouthportPier",
+        "linkText": "News from Sefton Council"
+      },
+      {
+        "title": "The sea and the sands",
+        "text": "The tide goes out a very long way here and comes back in fast. Keep off the mud and soft sand far from the shore, and check the tide times before you walk out.",
+        "link": "https://easytide.admiralty.co.uk/",
+        "linkText": "Tide times (Admiralty EasyTide)"
+      },
+      {
+        "title": "What's on",
+        "text": "Festivals, shows and local events, plus the big events through the year.",
+        "link": "/whats-on/",
+        "linkText": "What's On in Southport"
+      }
+    ]
+  }
 }

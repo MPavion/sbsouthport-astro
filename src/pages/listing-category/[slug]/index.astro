@@ -10,6 +10,7 @@ import { isPaid } from '../../../lib/paid.mjs';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 import { categoryArt } from '../../../lib/categoryArt';
+import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
 import { guideCategory, guideSlugs, guidePlace, visitorTags } from '../../../lib/visitorGuide';
 export async function getStaticPaths() {
   const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
@@ -83,6 +84,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   <div class="wrap">
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
     <h1 class="h1-art"><span set:html={categoryArt(id)} />{name} in {town}</h1>
+    {visitor && <p class="dayout-link">Planning a visit? <a href="/day-out/">Ideas for a day out, with or without children</a></p>}
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
     {messageable > 0 && !visitor && (
       <p class="msg-intro">
@@ -157,7 +159,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     )}
 
     <h2 class="visually-hidden">{name} in {town}, A to Z</h2>
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} why={visitor ? guidePlace(r.listing.id)?.why : undefined} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} why={visitor ? guidePlace(r.listing.id)?.why : undefined} photo={visitor && !listingPhoto(r.listing.data) ? guidePlace(r.listing.id)?.photo?.url : undefined} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
     <SponsorBanners page="categories" />
   </div>
@@ -418,6 +420,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   .f-checks { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .filters .check { display: flex; align-items: center; gap: 8px; font-weight: 400; min-height: 44px; cursor: pointer; }
   .filters .check input { width: 20px; height: 20px; accent-color: var(--teal); }
+  .dayout-link { margin: 4px 0 0; font-weight: 600; }
   .f-tags { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; border: 0; }
   .f-tags legend { font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; padding: 0; }
   .tag-check { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink, #1d2b33); border-radius: 999px; background: #fff; font-weight: 600; cursor: pointer; }

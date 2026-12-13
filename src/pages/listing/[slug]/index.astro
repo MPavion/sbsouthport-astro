@@ -25,6 +25,8 @@ const cats = await categoryMap();
 const catList = d.categories.filter((c): c is string => !!c && cats.has(c)).map((c) => ({ id: c, name: cats.get(c)!.data.name }));
 const photo = listingPhoto(d);
 const guide = guidePlace(listing.id);
+// A free-licence photo from the visitor guide, used only when the place has no photo of its own.
+const guidePhoto = !photo && guide?.photo?.url ? guide.photo : null;
 // Places to visit get a short list of the nearest cafés and restaurants, so a day out also sends people to local businesses.
 const foodCats = new Set(nearbyFood.categories);
 const eatNearby = (guide || d.publicPlace) && Number(d.lat) && Number(d.lng) && foodCats.size
@@ -107,6 +109,12 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
     <div class="detail">
       <div>
         {photo && <img src={photo} alt={`${d.name}${catList[0] ? `, ${catList[0].name.toLowerCase()}` : ''} in ${town}`} style="border-radius:10px;margin-bottom:16px;max-width:100%;height:auto" loading="lazy" />}
+        {guidePhoto && (
+          <figure class="guide-photo">
+            <img src={guidePhoto.url} alt={`${d.name}, ${town}`} loading="lazy" decoding="async" />
+            <figcaption>Photo: {guidePhoto.source ? <a href={guidePhoto.source} rel="nofollow noopener" target="_blank">{guidePhoto.author || 'Wikimedia Commons'}</a> : guidePhoto.author}{guidePhoto.licence && <>, {guidePhoto.licenceUrl ? <a href={guidePhoto.licenceUrl} rel="license nofollow noopener" target="_blank">{guidePhoto.licence}</a> : guidePhoto.licence}</>}</figcaption>
+          </figure>
+        )}
         {d.description && <p>{d.description}</p>}
         {d.lat && d.lng && (
           <>
@@ -211,6 +219,9 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
 </Base>
 
 <style>
+  .guide-photo { margin: 0 0 16px; }
+  .guide-photo img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 10px; }
+  .guide-photo figcaption { margin-top: 6px; font-size: 0.8rem; color: var(--muted); }
   .eat-nearby { margin-top: 24px; }
   .eat-nearby ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   .eat-nearby li { line-height: 1.4; }
