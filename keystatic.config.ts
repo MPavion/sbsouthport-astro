@@ -9,6 +9,10 @@ const day = (label: string) =>
 // One support service on the mental health page. Only fill in what the service's own official page says.
 const service = () => fields.object({
   name: fields.text({ label: 'Name', validation: { isRequired: true } }),
+  keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'What it helps with', description: 'Use words from the keyword list, e.g. Bereavement', itemLabel: (p) => p.value }),
+  who: fields.text({ label: 'Who it is for' }),
+  access: fields.text({ label: 'How to get help', description: 'e.g. Refer yourself online' }),
+  cost: fields.text({ label: 'Cost', description: 'e.g. Free' }),
   phone: fields.text({ label: 'Phone number', description: 'Leave empty if none' }),
   email: fields.text({ label: 'Email' }),
   text: fields.text({ label: 'Text message line', description: 'e.g. Text SHOUT to 85258' }),
@@ -16,7 +20,7 @@ const service = () => fields.object({
   address: fields.text({ label: 'Address' }),
   hours: fields.text({ label: 'Opening hours' }),
   note: fields.text({ label: 'What it offers', multiline: true }),
-  logo: fields.image({ label: 'Logo', description: 'Only add once the service has agreed', directory: 'public/images/support', publicPath: '/images/support/' }),
+  logo: fields.text({ label: 'Logo', description: "Web address of the organisation's logo, or /images/support/name.png. Leave empty to show the icon from its website." }),
 });
 
 export default config({
@@ -49,8 +53,11 @@ export default config({
         lastChecked: fields.date({ label: 'Details last checked on', description: 'Shown on the page. Please re-check every number every few months.' }),
         urgent: fields.array(service(), { label: 'Urgent help (shown first)', itemLabel: (p) => p.fields.name.value }),
         local: fields.array(service(), { label: 'Local services', itemLabel: (p) => p.fields.name.value }),
-        showCategories: fields.array(fields.text({ label: 'Category id' }), { label: 'Directory categories to list in full', description: 'e.g. mental-health-service', itemLabel: (p) => p.value }),
-        linkCategories: fields.array(fields.text({ label: 'Category id' }), { label: 'Directory categories to link to', description: 'e.g. counsellor', itemLabel: (p) => p.value }),
+        keywordList: fields.array(fields.text({ label: 'Keyword' }), { label: 'Filter buttons', description: 'The "what do you need help with" buttons, in order', itemLabel: (p) => p.value }),
+        categoryKeywords: fields.array(fields.object({
+          category: fields.text({ label: 'Directory category id', description: 'e.g. counsellor' }),
+          keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'Keywords', itemLabel: (p) => p.value }),
+        }), { label: 'Directory categories to include', description: 'Listings in these categories join the list, tagged with these keywords', itemLabel: (p) => p.fields.category.value }),
         footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
       },
     }),
@@ -104,7 +111,7 @@ export default config({
         }, { label: 'Colours' }),
         heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
         heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
-        tagline: fields.text({ label: 'Tagline on the home page banner', description: 'Write {town} where the town name goes, e.g. SB {town} stands for Small Businesses in {town}.' }),
+        tagline: fields.text({ label: 'Tagline under the logo', description: 'Keep it short. Write {town} where the town name goes, e.g. Small Businesses in {town}' }),
         featuredCategories: fields.array(
           fields.object({
             id: fields.text({ label: 'Category id', description: 'As in the web address, e.g. restaurants' }),
