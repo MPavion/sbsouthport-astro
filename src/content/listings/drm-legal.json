@@ -36,7 +36,7 @@
   "importedPhoto": "drm-legal.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://drmlegal.co.uk/about-data-breach-solicitors/",
+  "contactFormUrl": "https://drmlegal.co.uk/contact-us/",
   "newsFeedUrl": "https://drmlegal.co.uk/feed/",
   "latestNews": [
     {
@@ -48,5 +48,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

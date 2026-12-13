@@ -36,7 +36,7 @@
   "importedPhoto": "oneplan-software.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://oneplansoftware.co.uk/oneplan/",
+  "contactFormUrl": "https://oneplansoftware.co.uk/contact-us/",
   "newsFeedUrl": "https://oneplansoftware.co.uk/feed/",
   "latestNews": [],
   "extraPhones": "01695 318312, 01695 660250, 01695 362009",
@@ -47,5 +47,8 @@
   "contactSource": "companies-house",
   "officers": "Dermot Clancy, Kieran Darnell, Daire Mccaughley, Neil Mcgough",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

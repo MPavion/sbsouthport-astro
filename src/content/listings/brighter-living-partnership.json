@@ -47,5 +47,8 @@
   "emailStatus": "domain-ok",
   "officers": "Nigel Edmund Bellamy, Stefan Martin Jankowski, Robert Morrice Jones, Andrew John Kitchen",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

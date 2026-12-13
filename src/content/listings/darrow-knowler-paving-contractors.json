@@ -36,7 +36,7 @@
   "importedPhoto": "darrow-knowler-paving-contractors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.pavingnorthwest.co.uk/about-us/",
+  "contactFormUrl": "https://www.pavingnorthwest.co.uk/contact/",
   "newsFeedUrl": "https://www.pavingnorthwest.co.uk/feed/",
   "latestNews": [],
   "mobile": "07917 164071",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

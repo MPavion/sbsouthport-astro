@@ -36,10 +36,13 @@
   "importedPhoto": "chews-noodle-bar.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.chewsnoodlebar.co.uk/about-us",
+  "contactFormUrl": "https://www.chewsnoodlebar.co.uk/contact",
   "extraPhones": "01519 202222",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

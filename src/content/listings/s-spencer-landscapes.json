@@ -11,7 +11,7 @@
   "lat": "53.6046378",
   "lng": "-3.0351967",
   "phone": "",
-  "email": "",
+  "email": "info@mi6marketing.co.uk",
   "website": "https://merseysidelandscaping.co.uk/garden-landscaping-in-ainsdale/",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,10 @@
   "newsFeedUrl": "https://merseysidelandscaping.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

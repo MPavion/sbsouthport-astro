@@ -11,7 +11,7 @@
   "lat": "53.6471782",
   "lng": "-3.0036118",
   "phone": "+44 1704 530542",
-  "email": "",
+  "email": "press.office@clarks.com",
   "website": "http://www.clarks.co.uk/?cm_mmc=Google-_-Maps-_-na-_-na",
   "facebook": "https://www.facebook.com/ClarksShoes",
   "instagram": "https://www.instagram.com/clarksshoes/",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "extraPhones": "03579 127444",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "129910363",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

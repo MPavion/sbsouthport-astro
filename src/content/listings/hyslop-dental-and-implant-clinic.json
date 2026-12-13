@@ -13,8 +13,8 @@
   "phone": "+44 1704 536003",
   "email": "info@rodericksdentalpartners.co.uk",
   "website": "http://www.hyslopdental.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/hyslopdental/",
+  "instagram": "https://www.instagram.com/hyslopdental/",
   "twitter": "",
   "linkedin": "https://www.linkedin.com/company/rodericks-limited/",
   "youtube": "",
@@ -40,5 +40,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

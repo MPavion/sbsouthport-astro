@@ -11,7 +11,7 @@
   "lat": "53.6719332",
   "lng": "-2.9640056",
   "phone": "+44 1704 506055",
-  "email": "gp.n84613@nhs.net",
+  "email": "nhswebsite.servicedesk@nhs.net",
   "website": "http://www.nhs.uk/Services/GP/Staff/DefaultView.aspx?id=44264",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

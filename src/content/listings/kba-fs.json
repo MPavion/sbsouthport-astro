@@ -36,7 +36,7 @@
   "importedPhoto": "kba-fs.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://kbafinancial.com/about-us/",
+  "contactFormUrl": "https://kbafinancial.com/contact/",
   "contactName": "Emma Bell",
   "contactRole": "director",
   "contactSource": "website",
@@ -44,5 +44,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

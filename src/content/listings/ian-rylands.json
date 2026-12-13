@@ -34,7 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "websiteStatus": "ok",
-  "contactFormUrl": "http://ianrylandsltd.co.uk/about/",
+  "contactFormUrl": "http://ianrylandsltd.co.uk/contact-us/",
   "newsFeedUrl": "http://ianrylandsltd.co.uk/feed/",
   "latestNews": [],
   "mobile": "07976 299850",
@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "Ian David Rylands",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

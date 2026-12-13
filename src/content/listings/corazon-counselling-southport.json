@@ -36,9 +36,12 @@
   "importedPhoto": "corazon-counselling-southport.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.corazon-counselling-southport.co.uk/",
+  "contactFormUrl": "https://www.corazon-counselling-southport.co.uk/contact",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

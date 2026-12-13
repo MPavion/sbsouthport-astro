@@ -11,7 +11,7 @@
   "lat": "53.6405456",
   "lng": "-3.0024301",
   "phone": "+44 1704 535904",
-  "email": "admin@freshfields.org.uk",
+  "email": "reception@freshfields.org.uk",
   "website": "https://freshfields.org.uk/get-involved/visit-our-shops/",
   "facebook": "https://facebook.com/285048157613",
   "instagram": "",
@@ -62,5 +62,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

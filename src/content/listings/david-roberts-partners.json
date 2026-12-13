@@ -11,7 +11,7 @@
   "lat": "53.6743382",
   "lng": "-2.9628762",
   "phone": "+44 1704 508400",
-  "email": "complaints@drpinsurance.com",
+  "email": "cpritchard@drpinsurance.com",
   "website": "http://www.drpinsurance.com/",
   "facebook": "",
   "instagram": "",
@@ -36,9 +36,12 @@
   "importedPhoto": "david-roberts-partners.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://drpinsurance.com/about-us/",
+  "contactFormUrl": "https://drpinsurance.com/contact-us/",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

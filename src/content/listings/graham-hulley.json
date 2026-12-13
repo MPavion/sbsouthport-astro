@@ -11,7 +11,7 @@
   "lat": "53.5997878",
   "lng": "-3.0312709",
   "phone": "+44 7539 312634",
-  "email": "",
+  "email": "g.hulley.electrical@hotmail.com",
   "website": "https://grahamhulleyelectrical.co.uk/",
   "facebook": "https://www.facebook.com/grahamhulleyelectrical",
   "instagram": "https://www.instagram.com/graham_hulley_electrical",
@@ -40,5 +40,10 @@
   "newsFeedUrl": "https://www.grahamhulleyelectrical.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

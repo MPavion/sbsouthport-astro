@@ -36,7 +36,7 @@
   "importedPhoto": "claridges.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.claridgesonline.com/about-us/",
+  "contactFormUrl": "https://www.claridgesonline.com/contact/",
   "newsFeedUrl": "https://www.claridgesonline.com/feed/",
   "latestNews": [],
   "contactName": "Francine Wendy Campbell",
@@ -47,5 +47,8 @@
   "emailStatus": "domain-ok",
   "officers": "Francine Wendy Campbell, John Andrew Campbell",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

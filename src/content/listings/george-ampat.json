@@ -36,7 +36,7 @@
   "importedPhoto": "george-ampat.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://ampat.co.uk/dr-george-ampat/",
+  "contactFormUrl": "https://ampat.co.uk/clinic-locations/",
   "newsFeedUrl": "https://ampat.co.uk/feed/",
   "latestNews": [
     {
@@ -53,5 +53,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

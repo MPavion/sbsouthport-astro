@@ -36,10 +36,13 @@
   "importedPhoto": "barking-mad.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.barkingmad.uk.com/cookies/",
+  "contactFormUrl": "https://www.barkingmad.uk.com/contact-us/",
   "mobile": "07802 443467",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

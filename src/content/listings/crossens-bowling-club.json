@@ -36,7 +36,7 @@
   "importedPhoto": "crossens-bowling-club.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "http://www.crossensbowlingclub.co.uk/about/",
+  "contactFormUrl": "http://www.crossensbowlingclub.co.uk/join-contact/",
   "newsFeedUrl": "http://www.crossensbowlingclub.co.uk/feed/",
   "latestNews": [
     {
@@ -58,5 +58,10 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "mobile": "07581 058838",
+  "extraPhones": "07922 096976, 07521 546336, 07729 321415",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

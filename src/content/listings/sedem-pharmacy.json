@@ -36,10 +36,13 @@
   "importedPhoto": "sedem-pharmacy.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://sedempharmacy.com/about/",
+  "contactFormUrl": "https://sedempharmacy.com/contact-us/",
   "extraPhones": "01512 454800",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,7 +36,7 @@
   "importedPhoto": "queenscourt-hospice-enterprises.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.queenscourt.org.uk/about-us/virtual-tour/",
+  "contactFormUrl": "https://www.queenscourt.org.uk/contact-us/",
   "extraPhones": "01704 544645, 08003 160645",
   "emailSource": "website",
   "emailStatus": "domain-ok",
@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "David Paul Robinson, David Mark Wilson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6178396",
   "lng": "-3.015815",
   "phone": "+44 1704 563548",
-  "email": "",
+  "email": "info@northwaydental.co.uk",
   "website": "https://toothtalk.uk/southport/about-us/",
   "facebook": "https://www.facebook.com/policies/cookies",
   "instagram": "https://www.instagram.com/bennisondental_boltonbrite/",
@@ -42,5 +42,10 @@
   "contactSource": "website",
   "extraPhones": "01204 491946, 01519 289400, 01761 413663",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -36,7 +36,7 @@
   "importedPhoto": "knowsley-mutual-credit-union.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://knowsleymutualcu.co.uk/borrow/",
+  "contactFormUrl": "https://knowsleymutualcu.co.uk/contact-us/",
   "newsFeedUrl": "https://knowsleymutualcu.co.uk/feed/",
   "latestNews": [
     {
@@ -56,5 +56,8 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -61,5 +61,8 @@
   "contactSource": "companies-house",
   "officers": "William Peter Clayton, Rebecca Fox, Scott Hollins, Philip Martin Johnson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -39,6 +39,11 @@
   "newsFeedUrl": "https://obit.video/feed/",
   "latestNews": [
     {
+      "title": "Stuart Whittle",
+      "url": "https://obit.video/stuart-whittle/",
+      "date": "2026-12-13"
+    },
+    {
       "title": "Peter Scully",
       "url": "https://obit.video/peter-scully/",
       "date": "2026-12-09"
@@ -47,14 +52,12 @@
       "title": "Martin Thomas",
       "url": "https://obit.video/martin-thomas/",
       "date": "2026-12-03"
-    },
-    {
-      "title": "Ifeanyi Uzokwe",
-      "url": "https://obit.video/ifeanyi-uzokwe/",
-      "date": "2026-12-01"
     }
   ],
   "mobile": "07973 223394",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

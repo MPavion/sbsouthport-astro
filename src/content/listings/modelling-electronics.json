@@ -11,7 +11,7 @@
   "lat": "53.6482515",
   "lng": "-2.989051",
   "phone": "+44 800 009 6656",
-  "email": "support@modellingelectronics.co.uk",
+  "email": "sales@modellingelectronics.co.uk",
   "website": "https://modellingelectronics.co.uk/",
   "facebook": "https://www.facebook.com/modellingelectronics/",
   "instagram": "",
@@ -43,5 +43,9 @@
   "contactSource": "companies-house",
   "officers": "Stuart Gregory",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://modellingelectronics.co.uk/contact/",
+  "vatNumber": "464592071",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

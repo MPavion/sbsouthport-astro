@@ -36,7 +36,7 @@
   "importedPhoto": "andora-guest-house.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://andoraguesthouse.co.uk/",
+  "contactFormUrl": "https://andoraguesthouse.co.uk/our-location/",
   "newsFeedUrl": "https://andoraguesthouse.co.uk/feed/",
   "latestNews": [
     {
@@ -52,5 +52,8 @@
   "contactSource": "companies-house",
   "officers": "Barbara Dickinson, Rory Mullins",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6455219",
   "lng": "-3.0039736",
   "phone": "+44 1704 540024",
-  "email": "",
+  "email": "andersonswatchrepairs@gmail.com",
   "website": "http://andersonswatchrepairs.com/",
   "facebook": "https://www.facebook.com/andersonswatchrepairs/",
   "instagram": "https://www.instagram.com/andersonswatchrepairs/",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

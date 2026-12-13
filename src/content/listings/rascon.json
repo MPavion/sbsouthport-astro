@@ -36,7 +36,7 @@
   "importedPhoto": "rascon.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://rascon-erp.co.uk/about/",
+  "contactFormUrl": "https://rascon-erp.co.uk/contact-us/",
   "newsFeedUrl": "https://rascon-erp.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
@@ -46,5 +46,8 @@
   "contactSource": "companies-house",
   "officers": "Raymond Diamond, Paul Dilworth, Christine Adele Sinclair",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

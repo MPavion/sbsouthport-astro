@@ -36,11 +36,14 @@
   "importedPhoto": "chinese-medical-centre.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.chinesemedicalcentre.co.uk/about-us/",
+  "contactFormUrl": "https://www.chinesemedicalcentre.co.uk/contact-us/",
   "mobile": "07515 488361",
   "extraPhones": "01204 399116, 01925 571333, 01942 323222",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

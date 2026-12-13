@@ -36,10 +36,13 @@
   "importedPhoto": "lavender-house.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://lavender.house/search_results.php?q=about",
+  "contactFormUrl": "https://lavender.house/contact",
   "contactName": "Cert Ed Teaching",
   "contactRole": "manager",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

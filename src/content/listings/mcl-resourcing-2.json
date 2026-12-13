@@ -36,7 +36,13 @@
   "importedPhoto": "mcl-resourcing-2.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.mclresourcing.co.uk/about-us/",
+  "contactFormUrl": "https://www.mclresourcing.co.uk/contact-us/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Liza Korneliussen",
+  "contactRole": "director",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

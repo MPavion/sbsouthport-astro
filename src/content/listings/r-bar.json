@@ -11,7 +11,7 @@
   "lat": "53.6573134",
   "lng": "-2.9684123",
   "phone": "+44 1704 211634",
-  "email": "",
+  "email": "mail@rbar.uk",
   "website": "https://rbar.uk/",
   "facebook": "",
   "instagram": "",
@@ -42,5 +42,10 @@
   "mobile": "07938 797288",
   "extraPhones": "01942 571911, 07967 729991, 07957 457118",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

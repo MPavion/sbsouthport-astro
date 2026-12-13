@@ -11,7 +11,7 @@
   "lat": "53.6380019",
   "lng": "-3.0055693",
   "phone": "+44 7898 071475",
-  "email": "",
+  "email": "epbspecialists@gmail.com",
   "website": "http://www.epbspecialists.co.uk/",
   "facebook": "https://www.facebook.com/Epb-specialists-100507998490767/",
   "instagram": "",
@@ -41,5 +41,10 @@
   "latestNews": [],
   "extraPhones": "01000 597002",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

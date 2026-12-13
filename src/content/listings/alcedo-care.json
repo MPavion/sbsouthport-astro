@@ -55,7 +55,7 @@
       "date": "2026-10-21"
     }
   ],
-  "extraPhones": "03003 735871",
+  "extraPhones": "03003 735871, 08009 800501, 01869 341075",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "contactName": "Andrew Thomas Boardman",
@@ -63,5 +63,9 @@
   "contactSource": "companies-house",
   "officers": "Andrew Thomas Boardman, Joanne Boardman",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "mobile": "07784 701283",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

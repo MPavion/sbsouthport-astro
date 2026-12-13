@@ -40,5 +40,8 @@
   "mobile": "07976 726656",
   "extraPhones": "08001 955401, 01253 697114, 01253 978428",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

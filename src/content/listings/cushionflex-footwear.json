@@ -11,7 +11,7 @@
   "lat": "53.6496368",
   "lng": "-3.0035701",
   "phone": "",
-  "email": "",
+  "email": "store@outdoor-revolution-store.co.uk",
   "website": "https://cushionflex.com/",
   "facebook": "",
   "instagram": "",
@@ -35,7 +35,13 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "cushionflex-footwear.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01924 455313",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

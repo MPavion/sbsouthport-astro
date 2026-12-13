@@ -36,10 +36,13 @@
   "importedPhoto": "hampton-court-care-centre.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.bloomcare.co.uk/our-homes/hampton-court-care-home",
+  "contactFormUrl": "https://www.bloomcare.co.uk/contact",
   "extraPhones": "03301 755801",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

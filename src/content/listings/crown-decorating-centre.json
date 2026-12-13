@@ -11,7 +11,7 @@
   "lat": "53.6447446",
   "lng": "-2.9933982",
   "phone": "+44 1704 548274",
-  "email": "privacy@crownpaints.co.uk",
+  "email": "info@crownpaints.co.uk",
   "website": "https://crowndecoratingcentres.co.uk/stores/0853/crown-decorating-centre",
   "facebook": "https://www.facebook.com/CrownDecoratingCentres/",
   "instagram": "",
@@ -41,5 +41,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "927345608",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

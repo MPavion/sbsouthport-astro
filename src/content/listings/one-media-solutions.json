@@ -36,7 +36,7 @@
   "importedPhoto": "one-media-solutions.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.onemediasolutions.com/",
+  "contactFormUrl": "https://www.onemediasolutions.com/contact/",
   "newsFeedUrl": "https://www.onemediasolutions.com/feed/",
   "latestNews": [],
   "contactName": "Andrew Ross Henry Mcgregor",
@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Andrew Ross Henry Mcgregor, Fiona Harriet Elisabeth Mcgregor",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

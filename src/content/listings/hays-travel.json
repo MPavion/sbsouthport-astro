@@ -11,7 +11,7 @@
   "lat": "53.6476983",
   "lng": "-3.0030862",
   "phone": "+44 1704 778695",
-  "email": "pressoffice@hays-travel.co.uk",
+  "email": "enquiries@haystravelfoundation.co.uk",
   "website": "https://haystravel.co.uk/southport-branch",
   "facebook": "https://www.facebook.com/HaysTravel/",
   "instagram": "https://www.instagram.com/haystravel/",
@@ -39,9 +39,12 @@
   "contactName": "Travel Industry Awards",
   "contactRole": "manager",
   "contactSource": "website",
-  "extraPhones": "08004 084048, 03330 339985",
+  "extraPhones": "08004 084048, 03330 339985, 01918 148094",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

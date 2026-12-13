@@ -42,5 +42,8 @@
   "contactSource": "companies-house",
   "officers": "Nicholas William Hankey, Phillip Harold Jones, Phillip Jones, Jonathan Paul Metcalfe",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "439243640",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

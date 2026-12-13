@@ -39,5 +39,8 @@
   "contactFormUrl": "https://www.linwar.com/cgi-bin/mf000001.pl?ACTION=SHOWFORM",
   "extraPhones": "01704 501753",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

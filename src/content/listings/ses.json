@@ -36,7 +36,7 @@
   "importedPhoto": "ses.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.ses.ltd.uk/",
+  "contactFormUrl": "https://www.ses.ltd.uk/contact/",
   "newsFeedUrl": "https://www.ses.ltd.uk/feed/",
   "latestNews": [],
   "contactName": "Stephen Michael Mawdsley",
@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Stephen Michael Mawdsley, David Christopher Quinn, Clare Shuker",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

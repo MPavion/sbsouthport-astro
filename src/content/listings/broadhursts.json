@@ -11,7 +11,7 @@
   "lat": "53.6462554",
   "lng": "-3.0074851",
   "phone": "+44 1704 532064",
-  "email": "",
+  "email": "contact@ckbroadhurst.co.uk",
   "website": "http://www.ckbroadhurst.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "extraPhones": "08088 020133",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

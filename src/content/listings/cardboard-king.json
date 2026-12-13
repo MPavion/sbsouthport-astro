@@ -36,7 +36,7 @@
   "importedPhoto": "cardboard-king.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://cardboard-king.com/services/",
+  "contactFormUrl": "https://cardboard-king.com/contact/",
   "newsFeedUrl": "https://cardboard-king.com/feed/",
   "latestNews": [
     {
@@ -46,5 +46,8 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

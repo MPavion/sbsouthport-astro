@@ -11,7 +11,7 @@
   "lat": "53.6195256",
   "lng": "-3.0156355",
   "phone": "+44 1704 564716",
-  "email": "",
+  "email": "massagetherapyroomsbyaimee@gmail.com",
   "website": "http://www.massagetherapyrooms.co.uk/",
   "facebook": "https://www.facebook.com/massagetherapyrooms",
   "instagram": "https://www.instagram.com/massage_therapy_rooms_by_aimee/",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "mobile": "07713 140705",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

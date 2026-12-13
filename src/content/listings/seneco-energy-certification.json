@@ -11,7 +11,7 @@
   "lat": "53.643914",
   "lng": "-2.9780915",
   "phone": "+44 7840 763866",
-  "email": "",
+  "email": "info@superrally2015england.com",
   "website": "http://www.seneco.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "extraPhones": "08088 020133",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

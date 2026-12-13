@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Stewart John Tavener, Adam John Watson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "270173424",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

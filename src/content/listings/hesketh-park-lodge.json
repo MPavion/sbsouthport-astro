@@ -36,9 +36,12 @@
   "importedPhoto": "hesketh-park-lodge.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.heskethparklodge.co.uk/about/",
+  "contactFormUrl": "https://www.heskethparklodge.co.uk/contact/",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "other:uk-establishment",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

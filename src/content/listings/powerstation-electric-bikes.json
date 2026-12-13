@@ -11,7 +11,7 @@
   "lat": "53.645841",
   "lng": "-3.0122797",
   "phone": "+44 1704 510850",
-  "email": "",
+  "email": "shaun@powerstation-ebikes.co.uk",
   "website": "http://www.powerstation-ebikes.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.powerstation-ebikes.co.uk/pages/contact/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

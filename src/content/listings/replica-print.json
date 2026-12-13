@@ -36,7 +36,7 @@
   "importedPhoto": "replica-print.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://replica-print.co.uk/about-us/",
+  "contactFormUrl": "https://replica-print.co.uk/contact-us/",
   "newsFeedUrl": "https://replica-print.co.uk/feed/",
   "latestNews": [
     {
@@ -62,5 +62,8 @@
   "emailStatus": "domain-ok",
   "officers": "Richard Mawdsley",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,11 +36,14 @@
   "importedPhoto": "cove.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://covebirkdale.co.uk/about/",
+  "contactFormUrl": "https://covebirkdale.co.uk/contact/",
   "newsFeedUrl": "https://covebirkdale.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

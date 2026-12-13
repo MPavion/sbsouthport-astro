@@ -36,11 +36,14 @@
   "importedPhoto": "absolutely-floorless.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.absolutelyfloors.com/",
+  "contactFormUrl": "https://www.absolutelyfloors.com/about/",
   "newsFeedUrl": "https://www.absolutelyfloors.com/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

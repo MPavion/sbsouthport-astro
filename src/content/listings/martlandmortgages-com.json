@@ -36,7 +36,7 @@
   "importedPhoto": "martlandmortgages-com.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.mortgage-find.me/mortgage-fact-finder/",
+  "contactFormUrl": "https://www.mortgage-find.me/contact/",
   "newsFeedUrl": "https://www.mortgage-find.me/feed/",
   "latestNews": [],
   "mobile": "07752 393572",
@@ -48,5 +48,8 @@
   "contactSource": "companies-house",
   "officers": "Graham Mccarthy",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

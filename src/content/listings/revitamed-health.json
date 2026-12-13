@@ -36,7 +36,7 @@
   "importedPhoto": "revitamed-health.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.revitamedhealth.co.uk/about-us/",
+  "contactFormUrl": "https://www.revitamedhealth.co.uk/contact-us/",
   "contactName": "Jennifer Mary Pieter Graham",
   "contactRole": "director",
   "contactSource": "companies-house",
@@ -44,5 +44,8 @@
   "emailStatus": "domain-ok",
   "officers": "Jennifer Mary Pieter Graham, Jennifer Smith",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

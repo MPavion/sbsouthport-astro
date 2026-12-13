@@ -53,5 +53,8 @@
   "contactSource": "companies-house",
   "officers": "Adam Jonathan Haughton, Richard William Haughton, Sheila Margaret Haughton, Stephen Haughton",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "757582389",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

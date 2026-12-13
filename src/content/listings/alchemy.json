@@ -36,7 +36,7 @@
   "importedPhoto": "alchemy.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://parenting2000.org.uk/about-us/our-team/",
+  "contactFormUrl": "https://parenting2000.org.uk/contact/",
   "newsFeedUrl": "https://parenting2000.org.uk/feed/",
   "latestNews": [
     {
@@ -54,5 +54,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

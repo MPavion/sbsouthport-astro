@@ -11,7 +11,7 @@
   "lat": "53.6619001",
   "lng": "-2.965606",
   "phone": "+44 1704 226674",
-  "email": "",
+  "email": "foxtrotxr@yandex.com",
   "website": "https://taroind.pw/cambridge-road-cafe-bar-evcnnza",
   "facebook": "",
   "instagram": "",
@@ -37,5 +37,10 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

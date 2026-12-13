@@ -13,11 +13,11 @@
   "phone": "+44 1704 500085",
   "email": "",
   "website": "https://diy.com/store/1101?utm_source=google",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/bandq",
+  "instagram": "https://www.instagram.com/bandq_uk/",
+  "twitter": "https://x.com/bandq",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/bandq",
   "hours": {
     "Monday": "07:00 AM - 08:00 PM",
     "Tuesday": "07:00 AM - 08:00 PM",
@@ -35,7 +35,10 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "b-q.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

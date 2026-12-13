@@ -36,11 +36,14 @@
   "importedPhoto": "las-plastering-and-building.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://lasplastering.com/about-luke/",
+  "contactFormUrl": "https://lasplastering.com/contact/",
   "newsFeedUrl": "https://lasplastering.com/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.6435194",
   "lng": "-3.0022478",
   "phone": "+44 1704 740886",
-  "email": "marketing@helpinghands.co.uk",
+  "email": "recruitmentlive-in@helpinghands.co.uk",
   "website": "https://helpinghandshomecare.co.uk/our-locations/southport/?utm_source=googlemaps",
   "facebook": "https://www.facebook.com/HelpingHandsHomeCareSouthport/",
   "instagram": "https://www.instagram.com/helpinghandshomecare/",
@@ -44,5 +44,9 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "mobile": "07425 921822",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

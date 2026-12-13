@@ -11,7 +11,7 @@
   "lat": "53.6199381",
   "lng": "-3.0234619",
   "phone": "+44 1704 563612",
-  "email": "",
+  "email": "sales@shawsfashion.co.uk",
   "website": "http://shawsfashion.co.uk/",
   "facebook": "",
   "instagram": "https://www.instagram.com/shaws.of.hillside/",
@@ -46,5 +46,10 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -36,11 +36,14 @@
   "importedPhoto": "farrington-law-solicitors.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.farringtonlaw.co.uk/about/",
+  "contactFormUrl": "https://www.farringtonlaw.co.uk/contact/",
   "newsFeedUrl": "https://www.farringtonlaw.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6514702",
   "lng": "-3.0162546",
   "phone": "+44 7930 920346",
-  "email": "",
+  "email": "caroline.gillam@pemfit.co.uk",
   "website": "https://pemfit.co.uk/pemfit-merseyside/",
   "facebook": "https://www.facebook.com/profile.php",
   "instagram": "https://www.instagram.com/pemfitmerseyside/",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "twitter": "https://www.x.com/PEMFiTUK",
+  "linkedin": "https://www.linkedin.com/company/pemfit/",
+  "youtube": "https://www.youtube.com/channel/UCzoPYCQVqt2tmXRHDg4D5jg",
   "hours": {
     "Monday": "09:00 AM - 06:00 PM",
     "Tuesday": "09:00 AM - 05:00 PM",
@@ -36,7 +36,7 @@
   "importedPhoto": "pemfit-merseyside.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://pemfit.co.uk/pemfit-merseyside/",
+  "contactFormUrl": "https://pemfit.co.uk/pemfit-head-office/",
   "newsFeedUrl": "https://pemfit.co.uk/feed/",
   "latestNews": [
     {
@@ -56,5 +56,10 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

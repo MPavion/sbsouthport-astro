@@ -38,5 +38,8 @@
   "websiteStatus": "ok",
   "extraPhones": "08001 114312, 08003 160977, 03456 005923",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

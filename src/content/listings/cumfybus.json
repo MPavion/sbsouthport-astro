@@ -11,7 +11,7 @@
   "lat": "53.6607305",
   "lng": "-2.9662731",
   "phone": "+44 1704 227321",
-  "email": "",
+  "email": "hello@cumfybus.co.uk",
   "website": "http://www.cumfybus.co.uk/",
   "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
@@ -42,5 +42,10 @@
   "contactSource": "companies-house",
   "officers": "Penelope Jane Lyon, Marshall Roche Vickers, Patricia Vickers",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

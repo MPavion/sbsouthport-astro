@@ -11,7 +11,7 @@
   "lat": "53.6710101",
   "lng": "-2.9508095",
   "phone": "+44 7710 403244",
-  "email": "",
+  "email": "info@rhinolandscapes.co.uk",
   "website": "https://rhinolandscapes.co.uk/",
   "facebook": "https://www.facebook.com/people/Rhino-landscaping/100063614197175/",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "mobile": "07817 281524",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

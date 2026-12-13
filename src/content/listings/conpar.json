@@ -37,5 +37,8 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "439188222",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

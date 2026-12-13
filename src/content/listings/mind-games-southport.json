@@ -36,12 +36,15 @@
   "importedPhoto": "mind-games-southport.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://mindgamessouthport.co.uk/about/",
+  "contactFormUrl": "https://mindgamessouthport.co.uk/contact-us/",
   "newsFeedUrl": "https://mindgamessouthport.co.uk/feed/",
   "latestNews": [],
   "mobile": "07469 312778",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

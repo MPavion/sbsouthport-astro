@@ -11,7 +11,7 @@
   "lat": "53.6469769",
   "lng": "-3.0085314",
   "phone": "+44 1704 501440",
-  "email": "",
+  "email": "supporter.services@cats.org.uk",
   "website": "https://cats.org.uk/",
   "facebook": "https://www.facebook.com/catsprotection",
   "instagram": "https://www.instagram.com/catsprotection/",
@@ -39,7 +39,13 @@
   "contactName": "About Cats Protection",
   "contactRole": "owner",
   "contactSource": "website",
-  "extraPhones": "03000 121212",
+  "extraPhones": "03000 121212, 08009 172287, 08007 312502",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.cats.org.uk/find-us/contact-us",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

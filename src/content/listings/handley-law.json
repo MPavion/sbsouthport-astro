@@ -36,7 +36,7 @@
   "importedPhoto": "handley-law.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://handleylaw.co.uk/about-us/",
+  "contactFormUrl": "https://handleylaw.co.uk/contact/",
   "extraPhones": "01514 275457, 01516 720462, 08456 769228",
   "emailSource": "website",
   "emailStatus": "domain-ok",
@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "Victoria Ruth Handley",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "985911865",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

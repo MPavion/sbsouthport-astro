@@ -36,7 +36,7 @@
   "importedPhoto": "garswood.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://cch-uk.com/about-us/",
+  "contactFormUrl": "https://cch-uk.com/accommodation-enquiries/",
   "newsFeedUrl": "https://cch-uk.com/feed/",
   "latestNews": [
     {
@@ -58,5 +58,8 @@
   "mobile": "07837 253238",
   "extraPhones": "024 7644 8383, 01202 553503, 01202 319003",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

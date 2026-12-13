@@ -36,9 +36,12 @@
   "importedPhoto": "instone-son-paving-and-landscapes.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://64b646c92ba35.site123.me/",
+  "contactFormUrl": "https://64b646c92ba35.site123.me/contact-us",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

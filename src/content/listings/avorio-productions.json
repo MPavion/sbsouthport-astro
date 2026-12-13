@@ -11,7 +11,7 @@
   "lat": "53.6573836",
   "lng": "-2.9820069",
   "phone": "+44 7955 769289",
-  "email": "",
+  "email": "enquiries@avorioproductions.com",
   "website": "https://avorioproductions.com/?utm_source=google",
   "facebook": "",
   "instagram": "",
@@ -41,5 +41,10 @@
   "contactSource": "companies-house",
   "officers": "Leonardo Soggiu",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

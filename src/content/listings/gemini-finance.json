@@ -11,7 +11,7 @@
   "lat": "53.6465114",
   "lng": "-3.0108876",
   "phone": "+44 1704 871818",
-  "email": "",
+  "email": "info@velocitybridging.com",
   "website": "http://www.geminifinance.com/",
   "facebook": "",
   "instagram": "",
@@ -36,8 +36,13 @@
   "importedPhoto": "gemini-finance.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://velocitybridging.com/about/",
+  "contactFormUrl": "https://velocitybridging.com/contact/",
   "extraPhones": "01704 339588",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

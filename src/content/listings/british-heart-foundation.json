@@ -11,7 +11,7 @@
   "lat": "53.6442117",
   "lng": "-3.0121069",
   "phone": "+44 844 248 9165",
-  "email": "",
+  "email": "heretohelp@bhf.org.uk",
   "website": "https://bhf.org.uk/",
   "facebook": "https://www.facebook.com/bhf",
   "instagram": "https://www.instagram.com/the_bhf/",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "extraPhones": "03003 303322, 08088 021234",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

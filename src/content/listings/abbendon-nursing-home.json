@@ -36,10 +36,13 @@
   "importedPhoto": "abbendon-nursing-home.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://abbendonhealthcare.co.uk/about-us/",
+  "contactFormUrl": "https://abbendonhealthcare.co.uk/contact-us/",
   "extraPhones": "01704 884110",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

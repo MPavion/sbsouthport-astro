@@ -11,7 +11,7 @@
   "lat": "53.6376362",
   "lng": "-3.0025043",
   "phone": "+44 1704 532343",
-  "email": "",
+  "email": "office@linaker.org.uk",
   "website": "http://www.linakerschool.co.uk/",
   "facebook": "https://www.facebook.com/p/Linaker-Primary-School-61573071994196/",
   "instagram": "https://www.instagram.com/linakerprimary/",
@@ -40,5 +40,11 @@
   "contactRole": "manager",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "http://www.linakerschool.co.uk/contact",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

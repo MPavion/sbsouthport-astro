@@ -36,12 +36,15 @@
   "importedPhoto": "cornelius-cocoalasu.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.alasu.co.uk/about-cornelius-alasu/",
+  "contactFormUrl": "https://www.alasu.co.uk/contact-us/",
   "newsFeedUrl": "https://www.alasu.co.uk/feed/",
   "latestNews": [],
   "mobile": "07764 744901",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

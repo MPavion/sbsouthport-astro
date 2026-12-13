@@ -41,5 +41,8 @@
   "latestNews": [],
   "extraPhones": "01704 651371, 01904 612277",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -36,7 +36,7 @@
   "importedPhoto": "galaxy-proclean.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://galaxyprocleanfm.com/about-us/",
+  "contactFormUrl": "https://galaxyprocleanfm.com/contact-us/",
   "newsFeedUrl": "https://galaxyprocleanfm.com/feed/",
   "latestNews": [],
   "contactName": "Andrew Westmoreland",
@@ -45,5 +45,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

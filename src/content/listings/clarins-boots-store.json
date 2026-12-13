@@ -39,5 +39,8 @@
   "contactFormUrl": "https://www.clarins.co.uk/customer-service-contact",
   "extraPhones": "01279 967776",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

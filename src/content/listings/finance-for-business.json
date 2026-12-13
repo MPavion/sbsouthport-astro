@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/in/jeff-rimmer-29417135",
   "youtube": "",
   "hours": {
     "Monday": "07:30 AM - 06:00 PM",
@@ -36,7 +36,7 @@
   "importedPhoto": "finance-for-business.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://ffbuk.com/who-we-are/",
+  "contactFormUrl": "https://ffbuk.com/contactus/",
   "newsFeedUrl": "https://ffbuk.com/feed/",
   "latestNews": [],
   "mobile": "07795 662245",
@@ -44,5 +44,11 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Jeff Rimmer",
+  "contactRole": "director",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

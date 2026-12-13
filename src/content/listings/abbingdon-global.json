@@ -11,7 +11,7 @@
   "lat": "53.6372408",
   "lng": "-2.9835976",
   "phone": "+44 1704 543858",
-  "email": "",
+  "email": "info@amr-audio.co.uk",
   "website": "https://amr-audio.co.uk/",
   "facebook": "https://www.facebook.com/AbbingdonMusicResearch",
   "instagram": "https://www.instagram.com/amr_audio/",
@@ -41,5 +41,10 @@
   "contactSource": "companies-house",
   "officers": "Vincent Man-Hang Luk",
   "organisationType": "company",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

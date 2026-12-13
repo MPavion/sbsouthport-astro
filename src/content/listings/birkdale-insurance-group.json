@@ -36,10 +36,13 @@
   "importedPhoto": "birkdale-insurance-group.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.birkdaleinsurancegroup.co.uk/about/",
-  "extraPhones": "03330 383858, 01704 795758, 01270 421200",
+  "contactFormUrl": "https://www.birkdaleinsurancegroup.co.uk/about/contact/",
+  "extraPhones": "03330 383858, 01704 795758, 01270 421200, 03330 155750",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

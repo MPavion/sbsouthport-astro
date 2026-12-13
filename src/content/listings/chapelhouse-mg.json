@@ -36,10 +36,14 @@
   "importedPhoto": "chapelhouse-mg.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.chapelhouse.co.uk/mg/our-locations/",
+  "contactFormUrl": "https://www.chapelhouse.co.uk/contact-us/",
   "contactName": "Full Service History",
   "contactRole": "owner",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01204 535000, 01704 338850",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

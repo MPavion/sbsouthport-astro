@@ -36,9 +36,12 @@
   "importedPhoto": "leeming-web-design.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://jalmedia.co.uk/",
+  "contactFormUrl": "https://jalmedia.co.uk/contact-2/",
   "newsFeedUrl": "https://jalmedia.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

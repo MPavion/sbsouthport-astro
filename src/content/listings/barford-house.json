@@ -34,12 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.barfordhouse.co.uk/about-us/",
+  "contactFormUrl": "https://www.barfordhouse.co.uk/contact-us/",
   "newsFeedUrl": "https://www.barfordhouse.co.uk/feed/",
   "latestNews": [],
   "mobile": "07535 755754",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

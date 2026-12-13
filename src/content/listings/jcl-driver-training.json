@@ -39,5 +39,8 @@
   "contactFormUrl": "http://www.jcldrivertraining.co.uk/contact",
   "extraPhones": "01704 505263",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

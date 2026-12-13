@@ -36,7 +36,10 @@
   "importedPhoto": "eros-care-service.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://eroshomecare.co.uk/",
+  "contactFormUrl": "https://eroshomecare.co.uk/contact/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

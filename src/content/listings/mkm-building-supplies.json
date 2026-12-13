@@ -43,5 +43,9 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "extraPhones": "01482 387300, 01482 387283",
+  "vatNumber": "721453461",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

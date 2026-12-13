@@ -11,7 +11,7 @@
   "lat": "53.6481432",
   "lng": "-3.0024024",
   "phone": "+44 1704 607007",
-  "email": "",
+  "email": "info@cheethamjackson.com",
   "website": "http://www.cheethamjackson.com/",
   "facebook": "",
   "instagram": "",
@@ -37,7 +37,12 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.cheethamjackson.com/get-in-touch/",
-  "extraPhones": "01257 239990, 01200 318003, 01457 600333",
+  "extraPhones": "01257 239990, 01200 318003, 01457 600333, 01246 205016",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

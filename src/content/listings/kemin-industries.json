@@ -36,7 +36,10 @@
   "importedPhoto": "kemin-industries.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.kemin.com/eu/en/company/about-kemin",
+  "contactFormUrl": "https://www.kemin.com/eu/en/company/contact",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

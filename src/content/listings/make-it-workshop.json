@@ -36,12 +36,15 @@
   "importedPhoto": "make-it-workshop.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://makeitworkshop.wordpress.com/more-about-us/",
+  "contactFormUrl": "https://makeitworkshop.wordpress.com/get-in-touch/",
   "newsFeedUrl": "https://makeitworkshop.wordpress.com/feed/",
   "latestNews": [],
   "extraPhones": "01512 920705",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -40,7 +40,10 @@
   "contactName": "Carl Davis",
   "contactRole": "managing director",
   "contactSource": "website",
-  "extraPhones": "08454 818801",
+  "extraPhones": "08454 818801, 03455 218450",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

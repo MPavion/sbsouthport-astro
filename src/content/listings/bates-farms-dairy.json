@@ -28,7 +28,7 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "00605246",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
@@ -40,6 +40,14 @@
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "invalid",
-  "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "http://batesdairy.co.uk/contact/",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "contactName": "Christopher Edward Bates",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christopher Edward Bates, Cyril Bates, Stevan Mark Bates"
 }

@@ -36,11 +36,14 @@
   "importedPhoto": "airlink-direct.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.airlinkdirect.co.uk/about-airlink-direct-airport-transfers/",
+  "contactFormUrl": "https://www.airlinkdirect.co.uk/contact-us/",
   "newsFeedUrl": "https://www.airlinkdirect.co.uk/feed/",
   "latestNews": [],
   "mobile": "07904 949318",
   "extraPhones": "01512 800350",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

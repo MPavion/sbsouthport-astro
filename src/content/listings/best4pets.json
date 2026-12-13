@@ -11,7 +11,7 @@
   "lat": "53.6432417",
   "lng": "-3.0020953",
   "phone": "+44 7523 290319",
-  "email": "",
+  "email": "m.medforestweek.org@gmail.com",
   "website": "http://www.best4pets.eu.com/",
   "facebook": "",
   "instagram": "",
@@ -55,5 +55,10 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -35,7 +35,12 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "pmc-painting-decorating.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "newsFeedUrl": "https://www.merseysidedecorator.co.uk/feed/",
+  "latestNews": [],
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

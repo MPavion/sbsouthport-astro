@@ -11,7 +11,7 @@
   "lat": "53.6436783",
   "lng": "-3.0101348",
   "phone": "+44 7984 947166",
-  "email": "",
+  "email": "sales@card-io.com",
   "website": "http://www.card-io.com/",
   "facebook": "https://www.facebook.com/CardioCrafts",
   "instagram": "",
@@ -38,5 +38,10 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.card-io.com/cgi-bin/mf000001.pl?ACTION=SHOWFORM",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "844360529",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -36,7 +36,7 @@
   "importedPhoto": "diamonds-direct-wholesalers.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://diamondsdirectwholesale.co.uk/about/",
+  "contactFormUrl": "https://diamondsdirectwholesale.co.uk/contact-2/",
   "newsFeedUrl": "https://diamondsdirectwholesale.co.uk/feed/",
   "latestNews": [
     {
@@ -56,5 +56,8 @@
     }
   ],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

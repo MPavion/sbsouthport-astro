@@ -11,7 +11,7 @@
   "lat": "53.6023882",
   "lng": "-3.0384244",
   "phone": "+44 1704 577376",
-  "email": "pharmacy.fw378@nhs.net",
+  "email": "nhswebsite.servicedesk@nhs.net",
   "website": "https://nhs.uk/services/pharmacy/hirshman-s-chemist/FW378",
   "facebook": "",
   "instagram": "",
@@ -39,5 +39,8 @@
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

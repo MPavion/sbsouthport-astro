@@ -11,7 +11,7 @@
   "lat": "53.6391579",
   "lng": "-3.0058018",
   "phone": "+44 7747 060809",
-  "email": "",
+  "email": "support@abbeyphotography.com",
   "website": "http://www.abbeyphotography.com/",
   "facebook": "",
   "instagram": "",
@@ -35,7 +35,12 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "abbey-photography.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }

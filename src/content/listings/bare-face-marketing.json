@@ -34,12 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "websiteStatus": "ok",
-  "contactFormUrl": "https://barefacemarketing-co-uk.stackstaging.com/about-us/",
+  "contactFormUrl": "https://barefacemarketing-co-uk.stackstaging.com/contact-us/",
   "newsFeedUrl": "https://barefacemarketing-co-uk.stackstaging.com/feed/",
   "latestNews": [],
   "extraPhones": "01612 860165, 03031 231113",
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "987608753",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

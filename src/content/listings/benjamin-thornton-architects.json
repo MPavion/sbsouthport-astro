@@ -36,11 +36,14 @@
   "importedPhoto": "benjamin-thornton-architects.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://bt-arch.com/about/",
+  "contactFormUrl": "https://bt-arch.com/contact/",
   "newsFeedUrl": "https://bt-arch.com/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-11"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

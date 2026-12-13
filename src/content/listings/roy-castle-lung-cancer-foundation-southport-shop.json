@@ -56,5 +56,9 @@
   ],
   "extraPhones": "03333 237200, 08003 587200",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://roycastle.org/contact/",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

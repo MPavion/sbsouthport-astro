@@ -11,7 +11,7 @@
   "lat": "53.631433",
   "lng": "-2.9691325",
   "phone": "+44 330 010 1757",
-  "email": "",
+  "email": "support@ospreycharging.co.uk",
   "website": "https://ospreycharging.co.uk/",
   "facebook": "https://www.facebook.com/OspreyChargingNetwork",
   "instagram": "https://www.instagram.com/ospreyevcharging/",
@@ -40,5 +40,10 @@
   "mobile": "07356 124940",
   "extraPhones": "08000 588400",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

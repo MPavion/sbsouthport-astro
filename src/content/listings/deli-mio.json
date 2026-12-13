@@ -11,7 +11,7 @@
   "lat": "53.6021537",
   "lng": "-3.0407792",
   "phone": "+44 1704 331188",
-  "email": "",
+  "email": "info@delimio.co.uk",
   "website": "http://delimio.co.uk/",
   "facebook": "https://www.facebook.com/profile.php",
   "instagram": "",
@@ -36,7 +36,7 @@
   "importedPhoto": "deli-mio.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://delimio.co.uk/",
+  "contactFormUrl": "https://delimio.co.uk/contact-us/",
   "newsFeedUrl": "https://delimio.co.uk/feed/",
   "latestNews": [],
   "contactName": "Stefano Cardillo-Stagno",
@@ -44,5 +44,10 @@
   "contactSource": "companies-house",
   "officers": "Stefano Cardillo-Stagno",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }
