@@ -40,12 +40,43 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           <a href="/whats-on/">What's On</a>
           <a href="/news/">News</a>
           {supportPage.showLink && <a href="/mental-health-support/">{supportPage.linkLabel}</a>}
-          <a href="/search/">Search</a>
+          <a href="/search/" data-search-open>Search</a>
           <a href="/add-business/" class="cta">Add your business</a>
         </nav>
       </div>
     </header>
     <main><slot /></main>
+    <dialog id="search-dialog" class="search-dialog" aria-label="Search businesses">
+      <div class="search-dialog-head">
+        <h2>Search {town}</h2>
+        <button type="button" class="search-close" aria-label="Close search" data-search-close>×</button>
+      </div>
+      <div id="search-pop"></div>
+    </dialog>
+    <script is:inline>
+      // Search opens in a pop-up. Pagefind loads only on first use; /search/ stays as the no-JS fallback.
+      (() => {
+        const dlg = document.getElementById('search-dialog');
+        if (!dlg || !dlg.showModal) return;
+        let ui;
+        const load = () => new Promise((ok) => {
+          if (window.PagefindUI) return ok();
+          const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/pagefind/pagefind-ui.css'; document.head.append(css);
+          const js = document.createElement('script'); js.src = '/pagefind/pagefind-ui.js'; js.onload = () => ok(); document.head.append(js);
+        });
+        const open = async (q) => {
+          dlg.showModal();
+          await load();
+          if (!ui) ui = new PagefindUI({ element: '#search-pop', showSubResults: false, showImages: false, resetStyles: false, autofocus: true });
+          if (q) ui.triggerSearch(q);
+          dlg.querySelector('input')?.focus();
+        };
+        document.querySelectorAll('[data-search-open]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(); }));
+        document.querySelectorAll('form[action="/search/"]').forEach((f) => f.addEventListener('submit', (e) => { e.preventDefault(); open(new FormData(f).get('q') || ''); }));
+        dlg.querySelector('[data-search-close]').addEventListener('click', () => dlg.close());
+        dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      })();
+    </script>
     <footer class="site">
       <div class="wrap cols">
         <div>
