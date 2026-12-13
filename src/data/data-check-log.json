@@ -2,6 +2,86 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "listing": "658-fitness",
+      "name": "658 Fitness",
+      "field": "description",
+      "before": "",
+      "after": "A fully equipped gym with cardio and resistance machines, free weights, and functional training areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "8a-west-street-car-park-southport",
+      "name": "8A West Street Car Park, Southport",
+      "field": "description",
+      "before": "",
+      "after": "Provides a car park for parking in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a-b-gardeners",
+      "name": "A & B Gardeners",
+      "field": "description",
+      "before": "",
+      "after": "They offer lawn cutting and garden maintenance services, as well as hedge maintenance and pressure washing.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a1-alarms",
+      "name": "A1 Alarms",
+      "field": "description",
+      "before": "",
+      "after": "Installations of wireless burglar alarms, CCTV systems, and other types of intruder alarm systems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a-green-son-plumbing-and-heating",
+      "name": "A Green & Son Plumbing and Heating",
+      "field": "description",
+      "before": "",
+      "after": "Install, service, and repair boilers in Southport and Formby.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a1-appliance-repairs",
+      "name": "A1 Appliance Repairs",
+      "field": "description",
+      "before": "",
+      "after": "Repairs and supplies spare parts for various appliances in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a-j-shaw",
+      "name": "A.J. Shaw",
+      "field": "description",
+      "before": "",
+      "after": "This business does not appear to be a painter, but rather a gaming website. NONE.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "a1-all-clear",
+      "name": "A1 All Clear",
+      "field": "description",
+      "before": "",
+      "after": "A1 All Clear provides 24-hour emergency drainage services, including unblocking and repair of domestic and commercial drainage systems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
       "listing": "a-booth-oasis-dental",
       "name": "A Booth – Oasis Dental",
       "field": "categories",
