@@ -5,11 +5,20 @@ import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../lib/data';
 import { allNews, pickForHome } from '../lib/news';
 import NewsCard from '../components/NewsCard.astro';
-import { categoryIcon } from '../lib/categoryIcons';
+import { art, categoryArt } from '../lib/categoryArt';
 const listings = await liveListings();
 const allCats = await categoriesWithCounts();
+// Visitor favourites from site.config.json, shown over the bottom of the banner. A tile
+// only shows when its category has live listings.
+type FeatureCfg = { id: string; label: string; art?: string };
+const countOf = new Map(allCats.map((c) => [c.id, c.count]));
+const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCategories) ?? [])
+  .filter((f) => countOf.get(f.id))
+  .slice(0, 5)
+  .map((f) => ({ ...f, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
+const featureIds = new Set(features.map((f) => f.id));
 // 23 tiles plus the "all categories" tile fills rows of 2, 3, 4 and 6 evenly.
-const cats = allCats.slice(0, 23);
+const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23);
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
 const news = pickForHome(await allNews(), 6);
@@ -22,7 +31,7 @@ const n = (x: number) => x.toLocaleString('en-GB');
 const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9&]+$/.test(w) ? w : w.toLowerCase())).join(' ');
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`}>
-  <section class={heroImage ? "hero hero--photo" : "hero"} style={heroStyle}>
+  <section class:list={[heroImage ? "hero hero--photo" : "hero", features.length > 0 && "hero--tiles"]} style={heroStyle}>
     <svg class="sun" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="13" /><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6" /></svg>
     <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
     <div class="wrap">
@@ -35,13 +44,28 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
     </div>
     <svg class="shore" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 30c120-18 240-18 360 0s240 18 360 0 240-18 360 0 240 18 360 0v18H0z" /></svg>
   </section>
+  {features.length > 0 && (
+    <nav class="feature-row" aria-label={`Visitor favourites in ${town}`}>
+      <ul class="wrap feature-tiles">
+        {features.map((f) => (
+          <li>
+            <a href={`/listing-category/${f.id}/`}>
+              <span class="feature-art" set:html={f.art} />
+              <span class="feature-name">{f.label}</span>
+              <span class="feature-count">{n(f.count)} {f.count === 1 ? 'place' : 'places'}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
   <div class="wrap">
     <h2>Popular in {town}</h2>
     <ul class="cat-tiles">
       {cats.map((c) => (
         <li>
           <a href={`/listing-category/${c.id}/`}>
-            <span class="cat-icon" set:html={categoryIcon(c.id)} />
+            <span class="cat-icon" set:html={categoryArt(c.id)} />
             <span class="cat-name">{sentence(c.name)}</span>
             <span class="cat-count">{n(c.count)} {c.count === 1 ? 'listing' : 'listings'}</span>
           </a>

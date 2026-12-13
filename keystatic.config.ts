@@ -72,6 +72,18 @@ export default config({
         }, { label: 'Colours' }),
         heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
         heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
+        featuredCategories: fields.array(
+          fields.object({
+            id: fields.text({ label: 'Category id', description: 'As in the web address, e.g. restaurants' }),
+            label: fields.text({ label: 'Name on the tile', description: 'e.g. Cafés' }),
+            art: fields.text({ label: 'Drawing (optional)', description: 'Leave empty to use the category\'s own drawing. Or name one, e.g. pier, plate, pint, teacup, hotel, portico, beachhut, icecream, fish, bunting.' }),
+          }),
+          {
+            label: 'Featured tiles on the home page banner',
+            description: 'Up to 5 visitor favourites shown over the bottom of the banner photo.',
+            itemLabel: (p) => p.fields.label.value || p.fields.id.value || 'Tile',
+          }
+        ),
         operator: fields.object({
           name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy, terms and footer' }),
           companyNumber: fields.text({ label: 'Company number', description: 'Companies House number, shown in the footer and legal pages. Leave empty if not a company.' }),

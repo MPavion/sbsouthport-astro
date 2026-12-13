@@ -4,6 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
+import { categoryArt } from '../../../lib/categoryArt';
 export async function getStaticPaths() {
   const [listings, cats, map] = await Promise.all([liveListings(), categoriesWithCounts(), categoryMap()]);
   return cats.map((c) => ({
@@ -12,6 +13,7 @@ export async function getStaticPaths() {
   }));
 }
 const { name, intro, items } = Astro.props;
+const id = Astro.params.slug as string;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
 
@@ -56,7 +58,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName;
   </Fragment>
   <div class="wrap">
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
-    <h1>{name} in {town}</h1>
+    <h1 class="h1-art"><span set:html={categoryArt(id)} />{name} in {town}</h1>
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
 
     {pinned > 0 && (
