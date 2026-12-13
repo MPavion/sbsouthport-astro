@@ -26,10 +26,24 @@ export function compactDay(value) {
   return a == null || b == null ? '' : `${a}-${b}`;
 }
 
-/** Seven compact days, Monday first, joined with "|". Empty string when no hours at all. */
+/**
+ * Days whose hours can't be trusted. The 2024 import wrote "24 hours open" for days a
+ * business was really closed (or the hours were missing), so a "24 hours" day next to
+ * days with normal opening times is almost always wrong. A place open 24 hours every
+ * listed day (a hospital, a cash machine) is left alone.
+ */
+export function unsureDays(hours) {
+  if (!hours) return [];
+  const allDay = DAYS.filter((d) => /24 hours/i.test(String(hours[d] ?? '')));
+  const timed = DAYS.filter((d) => { const c = compactDay(hours[d]); return c && c !== '0-1440'; });
+  return allDay.length && timed.length ? allDay : [];
+}
+
+/** Seven compact days, Monday first, joined with "|". Empty string when no hours at all. Unsure days count as unknown. */
 export function compactHours(hours) {
   if (!hours) return '';
-  const days = DAYS.map((d) => compactDay(hours[d]));
+  const unsure = new Set(unsureDays(hours));
+  const days = DAYS.map((d) => (unsure.has(d) ? '' : compactDay(hours[d])));
   return days.some(Boolean) ? days.join('|') : '';
 }
 

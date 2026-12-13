@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { compactDay, compactHours, isOpenAt, areaFor } from '../src/lib/listing-filters.mjs';
+import { compactDay, compactHours, isOpenAt, areaFor, unsureDays } from '../src/lib/listing-filters.mjs';
 
 test('reads the opening-hours formats in the data', () => {
   assert.equal(compactDay('09:30 AM - 08:30 PM'), '570-1230');
@@ -36,4 +36,14 @@ test('places a listing in an area', () => {
   assert.equal(areaFor({ address: '2 Station Rd, Southport', lat: '53.603', lng: '-3.036' }, areas), 'Ainsdale');
   assert.equal(areaFor({ address: 'Far away', lat: '53.9', lng: '-2.5' }, areas), '');
   assert.equal(areaFor({ postcode: 'pr9 0aa' }, []), 'PR9');
+});
+
+test('a lone "24 hours open" day next to normal hours is treated as unknown', () => {
+  const shop = { Monday: '09:00 AM - 05:00 PM', Saturday: '09:00 AM - 01:00 PM', Sunday: '24 hours open' };
+  assert.deepEqual(unsureDays(shop), ['Sunday']);
+  assert.equal(compactHours(shop), '540-1020|||||540-780|');
+  assert.equal(isOpenAt(compactHours(shop), 6, 600), false);
+  const allWeek = Object.fromEntries(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d) => [d, '24 hours open']));
+  assert.deepEqual(unsureDays(allWeek), []);
+  assert.equal(isOpenAt(compactHours(allWeek), 6, 600), true);
 });
