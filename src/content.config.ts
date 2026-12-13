@@ -28,6 +28,8 @@ const listings = defineCollection({
     importedPhoto: opt,
     importedPhotoApproved: z.boolean().default(false),
     companyNumber: opt,
+    claimVerifiedBy: opt,
+    claimedAt: opt,
     claimed: z.boolean().default(false),
     messagesOptOut: z.boolean().optional().nullable(),
     paidUntil: opt,

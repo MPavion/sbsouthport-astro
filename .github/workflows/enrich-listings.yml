@@ -7,6 +7,10 @@ on:
       limit:
         description: How many listings to check this run
         default: '800'
+      recheck:
+        description: Only look again at listings that have a website but no email yet
+        type: boolean
+        default: false
 permissions:
   contents: write
   pull-requests: write
@@ -26,6 +30,7 @@ jobs:
         timeout-minutes: 45
         env:
           ENRICH_LIMIT: ${{ inputs.limit || '800' }}
+          ENRICH_RECHECK_NO_EMAIL: ${{ inputs.recheck && '1' || '' }}
           COMPANIES_HOUSE_API_KEY: ${{ secrets.COMPANIES_HOUSE_API_KEY || secrets.COMPANIES_HOUSE_API }}
           REOON_API_KEY: ${{ secrets.REOON_API_KEY }}
           ZEROBOUNCE_API_KEY: ${{ secrets.ZEROBOUNCE_API_KEY }}

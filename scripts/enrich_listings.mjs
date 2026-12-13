@@ -10,12 +10,13 @@
 //
 // Env: COMPANIES_HOUSE_API_KEY (optional but recommended), REOON_API_KEY or ZEROBOUNCE_API_KEY (optional),
 //      ENRICH_LIMIT (default 800 listings per run), ENRICH_MAX_AGE_DAYS (default 90),
-//      ENRICH_LISTING_TIMEOUT_SECONDS (default 120), ENRICH_DEADLINE_MINUTES (default 35).
+//      ENRICH_LISTING_TIMEOUT_SECONDS (default 120), ENRICH_DEADLINE_MINUTES (default 35),
+//      ENRICH_RECHECK_NO_EMAIL=1 (look again at listings with a website but no email, however recently checked).
 import fs from 'node:fs';
 import path from 'node:path';
 import dns from 'node:dns/promises';
 import {
-  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, feedLink, headlinesFromFeed, normaliseName, organisationTypeFor,
+  emailsFromHtml, bestEmail, socialsFromHtml, contactLinks, likelyContactPages, legalLinks, hasContactForm, phonesFromHtml, normaliseUkPhone, isMobile, activeOfficers, ownerFromHtml, feedLink, headlinesFromFeed, normaliseName, organisationTypeFor,
   isOwnSite, isPublicHttpUrl, PARKED,
 } from './lib/enrich-core.mjs';
 import { site, localPostcode } from './lib/site.mjs';
@@ -28,12 +29,23 @@ const MAX_AGE = Number(process.env.ENRICH_MAX_AGE_DAYS ?? 90) * 864e5;
 const LISTING_TIMEOUT_MS = Number(process.env.ENRICH_LISTING_TIMEOUT_SECONDS ?? 120) * 1000;
 // and after this long no new listings are started; the run finishes with what it has.
 const DEADLINE = Date.now() + Number(process.env.ENRICH_DEADLINE_MINUTES ?? 35) * 60_000;
+const RECHECK = process.env.ENRICH_RECHECK_NO_EMAIL === '1' || process.env.ENRICH_RECHECK_NO_EMAIL === 'true';
 const CH_KEY = process.env.COMPANIES_HOUSE_API_KEY;
 const today = new Date().toISOString().slice(0, 10);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const UA = `Mozilla/5.0 (compatible; ${site.siteName.replace(/\W/g, '')}Bot/1.0; +${site.siteUrl}/about/)`;
 
+// Many small sites have a broken or missing https certificate: try plain http before giving up.
 async function fetchPage(url) {
+  const r = await fetchOnce(url);
+  if (!r.ok && /^https:/i.test(url) && /CERT|TLS|SSL|ECONNREFUSED|ECONNRESET|EPROTO/i.test(String(r.status))) {
+    const plain = await fetchOnce(url.replace(/^https:/i, 'http:'));
+    if (plain.ok) return plain;
+  }
+  return r;
+}
+
+async function fetchOnce(url) {
   if (!isPublicHttpUrl(url)) return { ok: false, status: 'blocked' };
   try {
     const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html' }, redirect: 'follow', signal: AbortSignal.timeout(15000) });
@@ -143,9 +155,10 @@ async function enrich(d) {
       d.websiteStatus = 'ok';
       let html = home.html;
       const pages = [];
-      for (const link of contactLinks(home.html, home.finalUrl)) {
+      const linked = contactLinks(home.html, home.finalUrl);
+      for (const link of linked.length ? linked : likelyContactPages(home.finalUrl)) {
         const p = await fetchPage(link);
-        if (p.ok) { html += p.html; pages.push({ url: p.finalUrl, html: p.html }); }
+        if (p.ok && p.html) { html += p.html; pages.push({ url: p.finalUrl, html: p.html }); }
       }
       pages.push({ url: home.finalUrl, html: home.html });
       // A contact form, for possible later use: contact pages first, then the homepage.
@@ -207,7 +220,9 @@ async function enrich(d) {
 
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json'))
   .map((f) => ({ f, d: JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
-  .filter(({ d }) => d.status === 'live' && (!d.enrichedAt || Date.now() - Date.parse(d.enrichedAt) > MAX_AGE))
+  .filter(({ d }) => d.status === 'live' && (RECHECK
+    ? d.website && isOwnSite(d.website) && !d.email && d.websiteStatus !== 'parked'
+    : !d.enrichedAt || Date.now() - Date.parse(d.enrichedAt) > MAX_AGE))
   .sort((a, b) => (a.d.enrichedAt ?? '').localeCompare(b.d.enrichedAt ?? ''))
   .slice(0, LIMIT);
 

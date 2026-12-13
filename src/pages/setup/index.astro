@@ -80,6 +80,12 @@ const steps: Step[] = [
     links: [['Open Enrich listings', `${repo}/actions/workflows/enrich-listings.yml`]],
   },
   {
+    title: 'Claim checks by emailed code (Resend, free plan)',
+    done: has('RESEND_API_KEY') && (has('CLAIMS') || has('MESSAGE_LIMITS')),
+    body: 'When someone claims a listing, we email a 6-digit code to the address we hold for the business, or to an address at its own website, so only the business can claim it. 1) In Resend, add and verify your domain (DNS records go in Cloudflare DNS), create an API key and add it in Cloudflare as RESEND_API_KEY. Optionally set CLAIM_FROM, for example "SB Southport &lt;verify@sbsouthport.com&gt;". 2) Create a KV namespace (for example "claims") and bind it to the Pages project as CLAIMS (Settings → Bindings). If visitor messages are set up, their MESSAGE_LIMITS binding works too. 3) With GITHUB_CONTENT_TOKEN set, a confirmed claim ticks "Claimed by owner" on the listing by itself. Until this is done, claims arrive by the form and you check them by hand.',
+    links: [['Resend', 'https://resend.com/signup'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
     title: 'Your domain',
     done: Astro.url.host === new URL(site.siteUrl).host,
     body: `In Cloudflare Pages → your project → Custom domains, add ${new URL(site.siteUrl).host}.`,

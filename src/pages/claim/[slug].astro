@@ -1,0 +1,123 @@
+---
+// /claim/<listing>/: a claim page for one listing, so outreach emails can link straight to it.
+// Step 1 checks the claimant belongs to the business (a code emailed to the listing's address or to
+// an address at the business's own website). Step 2 is the usual claim form, marked as verified.
+// Anyone who can't get a code can still send the form; it is then checked by hand.
+import Base from '../../layouts/Base.astro';
+import LeadForm from '../../components/LeadForm.astro';
+import { liveListings, displayAddress } from '../../lib/data';
+import { isOwnSite } from '../../../scripts/lib/enrich-core.mjs';
+import { maskEmail, claimDomain, isEmail } from '../../../scripts/lib/claim.mjs';
+
+export async function getStaticPaths() {
+  const listings = await liveListings();
+  return listings.map((l) => ({ params: { slug: l.id }, props: { listing: l } }));
+}
+const { listing } = Astro.props;
+const d = listing.data;
+const masked = isEmail(d.email) && d.emailStatus !== 'invalid' ? maskEmail(d.email!.trim().toLowerCase()) : '';
+const domain = claimDomain(d.website ?? '', (u: string) => !isOwnSite(u));
+const address = displayAddress(d);
+---
+<Base title={`Claim ${d.name}`} noindex>
+  <div class="wrap claim" data-slug={listing.id}>
+    <p class="breadcrumb"><a href={`/listing/${listing.id}/`}>← Back to {d.name}</a></p>
+    <h1>Claim {d.name}</h1>
+    {address && <p class="muted">{address}</p>}
+    {d.claimed ? (
+      <div class="notice"><strong>This listing has already been claimed.</strong> If that wasn't you, or you need to change something, <a href="/contact/">contact us</a>.</div>
+    ) : (
+      <>
+        <p>Claiming is free. Once we know you're from the business, you can correct your details and add a photo, opening hours, news and your team.</p>
+
+        <section class="card step" id="step-check">
+          <h2>1. Show us you're from the business</h2>
+          {(masked || domain) ? (
+            <>
+              <p class="muted">We'll email you a 6-digit code. It only takes a minute.</p>
+              <form id="code-start" class="lead code-form">
+                <input type="text" name="company_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+                <label>Your name<input name="name" required autocomplete="name" /></label>
+                {masked && (
+                  <label class="check"><input type="radio" name="method" value="listing-email" checked />
+                    <span>Send the code to the email we have for {d.name}: <strong>{masked}</strong></span></label>
+                )}
+                {domain && (
+                  <label class="check"><input type="radio" name="method" value="domain-email" checked={!masked} />
+                    <span>Send it to my work email at <strong>@{domain}</strong></span></label>
+                )}
+                {domain && (
+                  <label class="domain-email" hidden={!!masked}>Your email at {domain}
+                    <input type="email" name="email" placeholder={`you@${domain}`} autocomplete="email" /></label>
+                )}
+                <button class="btn" type="submit">Email me a code</button>
+              </form>
+              <form id="code-verify" class="lead code-form" hidden>
+                <p>We've sent a code to <strong class="sent-to"></strong>. It works for 30 minutes.</p>
+                <label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required /></label>
+                <button class="btn" type="submit">Check code</button>
+              </form>
+              <p class="error" role="alert" hidden></p>
+              <p class="muted" style="font-size:.9rem"><a href="#step-details" class="skip">I can't use either email</a>: send the form below and we'll check by hand, for example by calling the number on the listing.</p>
+            </>
+          ) : (
+            <p class="muted">We don't hold an email or website for {d.name}, so we'll check by hand: fill in the form below and we'll call the number on the listing or ask for a document that shows the business name and address.</p>
+          )}
+        </section>
+
+        <section class="card step" id="step-details">
+          <h2>2. Your details and changes</h2>
+          <p class="verified-note notice" hidden><strong>Thanks, you're confirmed.</strong> We've marked the listing as claimed. Tell us anything to change below.</p>
+          <LeadForm kind="claim" listing={d.name} listingSlug={listing.id} />
+        </section>
+      </>
+    )}
+  </div>
+  <script>
+    const root = document.querySelector<HTMLElement>('.claim')!;
+    const start = document.querySelector<HTMLFormElement>('#code-start');
+    const verify = document.querySelector<HTMLFormElement>('#code-verify');
+    const err = document.querySelector<HTMLElement>('.claim .error');
+    let id = '';
+    const show = (msg: string) => { if (err) { err.textContent = msg; err.hidden = !msg; } };
+    const post = async (body: object) => {
+      const r = await fetch('/api/claim/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      return { ok: r.ok, status: r.status, data: await r.json().catch(() => ({})) };
+    };
+    start?.querySelectorAll<HTMLInputElement>('input[name=method]').forEach((r) => r.addEventListener('change', () => {
+      const box = start.querySelector<HTMLElement>('.domain-email');
+      if (box) box.hidden = start.method.value !== 'domain-email';
+    }));
+    start?.addEventListener('submit', async (e) => {
+      e.preventDefault(); show('');
+      const f = new FormData(start);
+      const btn = start.querySelector('button')!; btn.disabled = true;
+      const r = await post({ action: 'start', slug: root.dataset.slug, method: f.get('method'), email: f.get('email'), name: f.get('name'), company_website: f.get('company_website') });
+      btn.disabled = false;
+      if (r.status === 503) { show('Email codes are not switched on yet, so please send the form below and we will check by hand.'); return; }
+      if (!r.ok) { show(r.data.error ?? 'Something went wrong. Please try again.'); return; }
+      id = r.data.id;
+      verify!.querySelector('.sent-to')!.textContent = r.data.sentTo;
+      const nameBox = document.querySelector<HTMLInputElement>('#step-details form.lead input[name=name]');
+      if (nameBox && !nameBox.value) nameBox.value = String(f.get('name') ?? '');
+      start.hidden = true; verify!.hidden = false;
+    });
+    verify?.addEventListener('submit', async (e) => {
+      e.preventDefault(); show('');
+      const r = await post({ action: 'verify', id, code: new FormData(verify).get('code') });
+      if (!r.ok) { show(r.data.error ?? 'Something went wrong. Please try again.'); return; }
+      document.querySelector<HTMLInputElement>('#step-details form.lead input[name=claim_id]')!.value = id;
+      verify.hidden = true;
+      document.querySelector<HTMLElement>('.verified-note')!.hidden = false;
+      document.querySelector('#step-details')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</Base>
+
+<style>
+  .claim .step { margin: 20px 0; }
+  .claim .step h2 { margin-top: 0; font-size: 1.2rem; }
+  .claim .code-form { max-width: 520px; }
+  .claim [hidden] { display: none !important; }
+  .claim .error { color: #b3261e; font-weight: 600; }
+</style>

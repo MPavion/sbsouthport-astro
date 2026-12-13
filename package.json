@@ -9,6 +9,8 @@
     "preview": "astro preview",
     "test": "node --test tests/*.test.mjs",
     "enrich": "node scripts/enrich_listings.mjs",
+    "prebuild": "node scripts/build_claim_index.mjs",
+    "predev": "node scripts/build_claim_index.mjs",
     "export:outreach": "node scripts/export_outreach.mjs"
   },
   "dependencies": {
