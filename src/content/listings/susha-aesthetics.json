@@ -11,10 +11,10 @@
   "lat": "53.6611244",
   "lng": "-2.9667842",
   "phone": "+44 7746 391042",
-  "email": "",
+  "email": "mfh@fhfunnrfgurgvpf.pb.hx",
   "website": "http://www.sushaaesthetics.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/SushaSouthport",
+  "instagram": "https://www.instagram.com/zsuszelle/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "susha-aesthetics.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.sushaaesthetics.co.uk/contact/",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

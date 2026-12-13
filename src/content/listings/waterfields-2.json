@@ -11,10 +11,10 @@
   "lat": "53.6479643",
   "lng": "-3.0029908",
   "phone": "+44 1704 532250",
-  "email": "",
+  "email": "cakes@waterfields.co.uk",
   "website": "http://www.waterfields-bakers.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/waterfieldsbakers/",
+  "instagram": "https://www.instagram.com/waterfieldsbakers/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "waterfields-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.waterfields-bakers.co.uk/pages/contact",
+  "extraPhones": "01942 740000, 01942 740245",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

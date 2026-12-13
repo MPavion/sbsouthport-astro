@@ -11,9 +11,9 @@
   "lat": "53.6434538",
   "lng": "-2.9971232",
   "phone": "+44 7956 766808",
-  "email": "",
+  "email": "spotonsouthport@gmail.com",
   "website": "https://cleanerssouthport.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/Spot-on-cleaning-services-100140645610937/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "spot-on-cleaning-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://cleanerssouthport.co.uk/contact/",
+  "newsFeedUrl": "https://cleanerssouthport.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

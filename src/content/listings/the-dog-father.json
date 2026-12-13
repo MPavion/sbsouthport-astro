@@ -11,7 +11,7 @@
   "lat": "53.6789039",
   "lng": "-2.9179702",
   "phone": "+44 1704 469076",
-  "email": "",
+  "email": "kool.1@live.co.uk",
   "website": "http://www.the-dog-father.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-dog-father.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07710 410613",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

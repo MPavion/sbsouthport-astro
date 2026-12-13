@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01972122",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "t-a-hall-and-sons.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Jonathan Hall",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jonathan Hall",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

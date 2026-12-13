@@ -11,7 +11,7 @@
   "lat": "53.6463619",
   "lng": "-3.0185158",
   "phone": "+44 1704 822522",
-  "email": "",
+  "email": "sayhello@usic.group",
   "website": "https://usic.group/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "usicgroup.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.usic.group/contact/",
+  "newsFeedUrl": "https://www.usic.group/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 822566",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

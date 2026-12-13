@@ -11,7 +11,7 @@
   "lat": "53.6443981",
   "lng": "-2.9855038",
   "phone": "+44 1704 549291",
-  "email": "",
+  "email": "info@t-d-i.co.uk",
   "website": "http://www.t-d-i.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "01529709",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "thermal-developments-international.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Christine Horrocks Macbeth",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Christine Horrocks Macbeth",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 7704 902114",
   "email": "",
   "website": "https://thewareingbrothers.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/p/The-Wareing-Brothers-61555503093644",
+  "instagram": "https://www.instagram.com/thewareingbrothers/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,18 @@
     "Sunday": "08:00 AM - 02:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14750940",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-wareing-brothers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "George Anthony Wareing",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "George Anthony Wareing, Thomas James Wareing",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

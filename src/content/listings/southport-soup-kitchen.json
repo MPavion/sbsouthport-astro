@@ -13,7 +13,7 @@
   "phone": "",
   "email": "",
   "website": "http://www.southportsoupkitchen.net/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/southportsoupkitchen",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,22 @@
     "Sunday": "01:00 PM - 02:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "07178907",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-soup-kitchen.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://southportsoupkitchen.net/contact-us/",
+  "newsFeedUrl": "https://southportsoupkitchen.net/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 547741",
+  "contactName": "Marie Christine Buchanan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Marie Christine Buchanan, Stephen John Dorricott, Stella Marie Morgan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

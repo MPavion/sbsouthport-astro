@@ -11,12 +11,12 @@
   "lat": "53.6485883",
   "lng": "-3.0026634",
   "phone": "",
-  "email": "",
+  "email": "enquiries@vclaw.co.uk",
   "website": "http://www.vclaw.co.uk/",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
-  "linkedin": "",
+  "twitter": "https://twitter.com/law_vc",
+  "linkedin": "http://linkedin.com/company/vc-law-uk",
   "youtube": "",
   "hours": {
     "Monday": "09:00 AM - 05:00 PM",
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vc-law.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://vclaw.co.uk/contact-us/",
+  "newsFeedUrl": "https://vclaw.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01513 187500, 01704 617101, 01704 617100",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

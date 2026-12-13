@@ -11,10 +11,10 @@
   "lat": "53.6506306",
   "lng": "-2.9749035",
   "phone": "+44 7545 961212",
-  "email": "",
+  "email": "martincwhite@hotmail.com",
   "website": "http://whitenoisestudio.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/martin.white.58555941",
+  "instagram": "https://www.instagram.com/white.noise.southport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "white-noise-studio.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

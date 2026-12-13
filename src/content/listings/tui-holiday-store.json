@@ -11,13 +11,13 @@
   "lat": "53.6474647",
   "lng": "-3.002857",
   "phone": "+44 1704 548548",
-  "email": "",
+  "email": "cruiseexcursions@tui.co.uk",
   "website": "https://tui.co.uk/shop-finder/tui-holiday-store-66-chapel-street-southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/100086139660582",
+  "instagram": "https://www.instagram.com/tuiuk/",
+  "twitter": "https://www.twitter.com/tuiuk",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCV-7eBqxFgPJBcwYnvRamTg",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tui-holiday-store.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "020 3451 2688, 08001 456920, 020 3830 3111",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

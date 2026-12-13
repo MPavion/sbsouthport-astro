@@ -8,13 +8,13 @@
   ],
   "address": "Sefton",
   "phone": "0300 303 2708",
-  "email": "tms.referrals@nhs.net",
+  "email": "info@mhm.org.uk",
   "website": "https://www.mhm.org.uk/talking-therapies-sefton",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/profile.php",
+  "instagram": "https://www.instagram.com/mentalhealthmatterscharity/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://www.linkedin.com/company/mental-health-matters",
+  "youtube": "https://www.youtube.com/@MentalHealthMattersCharity",
   "hours": null,
   "image": null,
   "companyNumber": "",
@@ -22,5 +22,32 @@
   "featured": false,
   "source": "manual-2026-12",
   "lastChecked": "2026-12-13",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://www.mhm.org.uk/handlers/rss.ashx?feed=1",
+  "latestNews": [
+    {
+      "title": "Leave a gift in your will",
+      "url": "https://www.mhm.org.uk/leave-a-gift-in-your-will",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Donate in memory",
+      "url": "https://www.mhm.org.uk/donate-in-memory",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "South Yorkshire Crisis Support",
+      "url": "https://www.mhm.org.uk/southyorkshire",
+      "date": "2026-12-04"
+    }
+  ],
+  "contactName": "Kevin Davis",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "01915 163500",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

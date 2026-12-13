@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08488738",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vanity-hair.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Michelle Parkinson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Michelle Parkinson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

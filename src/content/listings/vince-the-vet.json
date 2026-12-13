@@ -11,11 +11,11 @@
   "lat": "53.6494185",
   "lng": "-3.0040727",
   "phone": "+44 800 689 3859",
-  "email": "",
+  "email": "info@vincethevet.co.uk",
   "website": "http://vincethevet.co.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/VinceTheVet/",
+  "instagram": "https://www.instagram.com/vincethevet/",
+  "twitter": "https://twitter.com/VinceTheVet",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,14 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vince-the-vet.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.vincethevet.co.uk/contact-us",
+  "contactName": "Refund Policy",
+  "contactRole": "founder",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "walmayne-motors.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "David Menzies",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "David Menzies",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

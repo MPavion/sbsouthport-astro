@@ -11,13 +11,13 @@
   "lat": "53.6443536",
   "lng": "-2.9638051",
   "phone": "+44 1704 333120",
-  "email": "",
+  "email": "info@sprayed-concrete.co.uk",
   "website": "http://sprayed-concrete.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/sprayedconcsol/",
+  "instagram": "https://www.instagram.com/sprayedconcrete/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://uk.linkedin.com/company/sprayedconcretesolutions/",
+  "youtube": "https://www.youtube.com/@SprayedConcrete",
   "hours": {
     "Monday": "08:00 AM - 05:00 PM",
     "Tuesday": "08:00 AM - 05:00 PM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sprayed-concrete-solutions.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.sprayed-concrete.co.uk/contact-us/",
+  "extraPhones": "08085 310518",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

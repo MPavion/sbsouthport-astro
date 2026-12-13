@@ -11,10 +11,10 @@
   "lat": "53.6586588",
   "lng": "-2.964299",
   "phone": "+44 1704 538507",
-  "email": "",
+  "email": "thebridalstudiosouthport@gmail.com",
   "website": "http://www.thebridalstudiosouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Thebridalstudiosouthport/",
+  "instagram": "https://www.instagram.com/bridalstudio/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-bridal-studio-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.thebridalstudiosouthport.co.uk/contact.html",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

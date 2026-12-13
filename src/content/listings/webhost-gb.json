@@ -11,7 +11,7 @@
   "lat": "53.6035695",
   "lng": "-3.051527",
   "phone": "+44 7514 722141",
-  "email": "",
+  "email": "hello@webhostgb.com",
   "website": "https://webhostgb.com/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "webhost-gb.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://webhostgb.com/contact/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

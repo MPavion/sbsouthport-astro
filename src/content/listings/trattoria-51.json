@@ -11,12 +11,12 @@
   "lat": "53.6518329",
   "lng": "-3.0051591",
   "phone": "+44 1704 510051",
-  "email": "",
+  "email": "liverpool@trattoria51.com",
   "website": "http://www.trattoria51.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/51italian",
+  "instagram": "https://www.instagram.com/trattoria51/",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/51-italian",
   "youtube": "",
   "hours": {
     "Monday": "",
@@ -34,5 +34,20 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "trattoria-51.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://trattoria51.com/contact-us/",
+  "newsFeedUrl": "https://trattoria51.com/feed/",
+  "latestNews": [
+    {
+      "title": "A Slice of History: The Evolution of the Pizza",
+      "url": "https://trattoria51.com/a-slice-of-history-the-evolution-of-the-pizza/",
+      "date": "2026-02-02"
+    }
+  ],
+  "extraPhones": "01512 364739",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

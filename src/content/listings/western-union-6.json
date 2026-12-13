@@ -11,13 +11,13 @@
   "lat": "53.6464964",
   "lng": "-3.0050363",
   "phone": "+44 800 026 5756",
-  "email": "",
+  "email": "enquiries@financialombudsman.ie",
   "website": "https://westernunion.com",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/westernunion",
+  "instagram": "https://www.instagram.com/westernunion",
+  "twitter": "https://twitter.com/WesternUnion",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/c/westernunion",
   "hours": {
     "Monday": "09:00 AM - 05:30 PM",
     "Tuesday": "09:00 AM - 05:30 PM",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "western-union-6.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "04077943",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vehicle-assessment-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Andrew Neil Hudson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew Neil Hudson, Carl James Sherratt, Neil Christopher Walsh",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,9 +11,9 @@
   "lat": "53.6506453",
   "lng": "-3.0047966",
   "phone": "+44 1704 544991",
-  "email": "",
+  "email": "info@tajmahalsouthport.com",
   "website": "https://tajmahalsouthport.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/tajmahalsouthpr",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "taj-mahal.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://tajmahalsouthport.com/feed/",
+  "mobile": "07866 330260",
+  "extraPhones": "01704 545070",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,8 +13,8 @@
   "phone": "+44 1704 532191",
   "email": "",
   "website": "https://weldonsjewelry.com/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/218888044975119",
+  "instagram": "https://www.instagram.com/https://www.instagram.com/weldonsjewelrysarasota",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "weldons-jewellery-antiques.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://weldonsjewelry.com/contact-us",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

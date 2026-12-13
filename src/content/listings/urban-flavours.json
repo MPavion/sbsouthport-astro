@@ -13,7 +13,7 @@
   "phone": "+44 1704 540760",
   "email": "",
   "website": "https://urbanflavours.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/pages/category/Restaurant/Urban-Flavours-106602831397269/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,9 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "urban-flavours.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://urbanflavours.co.uk/feed/",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

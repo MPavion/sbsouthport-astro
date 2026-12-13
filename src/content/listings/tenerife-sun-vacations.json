@@ -11,9 +11,9 @@
   "lat": "53.6026808",
   "lng": "-3.0357233",
   "phone": "+44 1704 574146",
-  "email": "",
+  "email": "ray@tenerifesunvacations.co.uk",
   "website": "http://www.tenerifesunvacations.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/TenerifeSunVacations/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tenerife-sun-vacations.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.tenerifesunvacations.co.uk/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

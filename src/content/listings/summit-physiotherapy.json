@@ -11,10 +11,10 @@
   "lat": "53.651423",
   "lng": "-3.015956",
   "phone": "+44 800 731 2738",
-  "email": "",
+  "email": "getmebetter@summitphysio.co.uk",
   "website": "http://www.summitphysio.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/summitphysio",
+  "instagram": "https://www.instagram.com/summitphysio",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,32 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "summit-physiotherapy.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://summitphysio.co.uk/contact/",
+  "newsFeedUrl": "https://summitphysio.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Sports massage and what you can expect",
+      "url": "https://summitphysio.co.uk/what-is-sports-massage/",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Knee pain when running and planning your return",
+      "url": "https://summitphysio.co.uk/knee-pain-in-runners/",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Lower back pain and finding a way forward",
+      "url": "https://summitphysio.co.uk/lower-back-pain/",
+      "date": "2026-11-12"
+    }
+  ],
+  "contactName": "Andy Hosgood",
+  "contactRole": "co-founder",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

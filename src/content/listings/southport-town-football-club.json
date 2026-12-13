@@ -11,7 +11,7 @@
   "lat": "53.6347901",
   "lng": "-2.974017",
   "phone": "",
-  "email": "",
+  "email": "info@southporttownfc.co.uk",
   "website": "http://southporttownfc.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,11 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://southporttownfc.co.uk/contact-southport-town-fc.php",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

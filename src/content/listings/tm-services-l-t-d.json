@@ -13,9 +13,9 @@
   "phone": "+44 800 043 0210",
   "email": "",
   "website": "http://quotingyouhappywithcleaning.co.uk/",
-  "facebook": "",
+  "facebook": "http://www.facebook.com/pages/TM-Services-Ltd/510487198975665",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/TM_SERVICES",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tm-services-l-t-d.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://quotingyouhappywithcleaning.co.uk/contact.php",
+  "mobile": "07706 778182",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

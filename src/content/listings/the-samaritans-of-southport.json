@@ -12,13 +12,13 @@
   "lat": "53.6502626",
   "lng": "-2.9989359",
   "phone": "+44 330 094 5717",
-  "email": "",
+  "email": "admin@samaritans.org",
   "website": "http://www.samaritans.org/southport",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/samaritanscharity/",
+  "instagram": "https://www.instagram.com/samaritanscharity/",
+  "twitter": "https://twitter.com/samaritans",
+  "linkedin": "https://www.linkedin.com/company/samaritans",
+  "youtube": "https://www.youtube.com/user/samaritans",
   "hours": {
     "Monday": "09:00 AM - 09:00 PM",
     "Tuesday": "07:00 AM - 09:00 PM",
@@ -35,5 +35,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-samaritans-of-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "08081 640123, 08457 909090, 020 8394 8300",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

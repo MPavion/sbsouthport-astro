@@ -11,10 +11,10 @@
   "lat": "53.61783",
   "lng": "-3.0158035",
   "phone": "+44 1704 563548",
-  "email": "",
+  "email": "info@northwaydental.co.uk",
   "website": "https://toothtalk.uk/southport/contact-us/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/CrownDentalSouthport",
+  "instagram": "https://www.instagram.com/southportsmilescrowndental/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tooth-talk.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.toothtalk.uk/bolton/contact-us/",
+  "extraPhones": "01204 491946, 01519 289400, 01761 413663",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

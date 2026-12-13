@@ -28,11 +28,18 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09765869",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-tiles.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Laura Ann Hughes",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Laura Ann Hughes, Daniel George Whitehead, Tracy Ann Whitehead",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

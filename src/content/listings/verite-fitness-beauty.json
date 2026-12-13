@@ -11,10 +11,10 @@
   "lat": "53.6482472",
   "lng": "-3.0021897",
   "phone": "+44 1704 620992",
-  "email": "",
+  "email": "fit@veritefitness.co.uk",
   "website": "https://veritefitnessandbeauty.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/veritefitnessandbeauty",
+  "instagram": "https://www.instagram.com/veritefitnessandbeauty",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "verite-fitness-beauty.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.veritefitnessandbeauty.co.uk/contact-fitness/",
+  "newsFeedUrl": "https://www.veritefitnessandbeauty.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

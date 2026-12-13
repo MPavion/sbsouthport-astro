@@ -13,11 +13,11 @@
   "phone": "+44 1704 383198",
   "email": "liferooms@merseycare.nhs.uk",
   "website": "http://www.liferooms.org/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/TheLifeRoomsMerseyCare/",
+  "instagram": "https://www.instagram.com/liferooms_mc",
+  "twitter": "https://twitter.com/LifeRooms_MC",
+  "linkedin": "https://www.linkedin.com/company/the-life-rooms/",
+  "youtube": "https://www.youtube.com/channel/UCPzFTZ0EarEipiWjTncI-SA/videos",
   "hours": {
     "Monday": "09:15 AM - 04:45 PM",
     "Tuesday": "09:15 AM - 04:45 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-life-rooms.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "mobile": "07884 546886",
+  "extraPhones": "01514 786556, 01514 724099, 01514 730303",
+  "organisationType": "not-found",
+  "emailStatus": "domain-ok",
+  "enrichedAt": "2026-12-13"
 }

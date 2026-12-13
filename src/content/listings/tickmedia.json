@@ -11,10 +11,10 @@
   "lat": "53.6281923",
   "lng": "-2.9806858",
   "phone": "+44 7716 372491",
-  "email": "",
+  "email": "hello@tickmedia.co.uk",
   "website": "https://tickmedia.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/PayMonthlyMobiles/",
+  "instagram": "https://www.instagram.com/mobilephonesoffersbytickmedia/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tickmedia.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.tickmedia.co.uk/contact/",
+  "newsFeedUrl": "https://www.tickmedia.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

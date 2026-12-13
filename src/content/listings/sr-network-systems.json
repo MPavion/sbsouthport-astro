@@ -11,7 +11,7 @@
   "lat": "53.6717223",
   "lng": "-2.9485886",
   "phone": "+44 333 577 1321",
-  "email": "",
+  "email": "info@srnetworksys.co.uk",
   "website": "http://www.srnetworksys.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sr-network-systems.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://srnetworksys.co.uk/contact-us/",
+  "newsFeedUrl": "https://srnetworksys.co.uk/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

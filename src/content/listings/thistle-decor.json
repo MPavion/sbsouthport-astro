@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14811284",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "thistle-decor.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Steven Thistleton",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Steven Thistleton",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

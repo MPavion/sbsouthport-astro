@@ -28,11 +28,19 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14272703",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "u1st-health-fitness.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://u1st.carrd.co/",
+  "contactName": "Katie Ruby Eileen Fraser-Massam",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Katie Ruby Eileen Fraser-Massam, Cassidy Holland-Vaissiere",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

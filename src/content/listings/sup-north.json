@@ -1,6 +1,6 @@
 {
   "name": "SUP North",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,9 +11,9 @@
   "lat": "53.6594568",
   "lng": "-3.0009594",
   "phone": "+44 7941 263711",
-  "email": "",
+  "email": "supnorthuk@gmail.com",
   "website": "http://www.supnorth.co/",
-  "facebook": "",
+  "facebook": "http://www.facebook.com/SUPnorth",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,19 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08477726",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sup-north.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.supnorth.co/",
+  "newsFeedUrl": "https://www.supnorth.co/feed/atom/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

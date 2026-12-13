@@ -11,7 +11,7 @@
   "lat": "53.6487351",
   "lng": "-3.0023955",
   "phone": "+44 1704 542846",
-  "email": "",
+  "email": "thaimassage789@yahoo.com",
   "website": "https://thaihousespamassage.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -32,5 +32,21 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://thaihousespamassage.co.uk/contact/",
+  "newsFeedUrl": "https://thaihousespamassage.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "History of Thai massage",
+      "url": "https://thaihousespamassage.co.uk/history-of-thai-massage/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=history-of-thai-massage",
+      "date": "2026-04-17"
+    }
+  ],
+  "mobile": "07758 122147",
+  "extraPhones": "07897 402062, 07990 565698",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

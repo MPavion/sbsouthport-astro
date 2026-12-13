@@ -11,7 +11,7 @@
   "lat": "53.6323048",
   "lng": "-2.9707498",
   "phone": "+44 7478 723071",
-  "email": "",
+  "email": "info@wavesconsultancy.co.uk",
   "website": "https://wavescarwash.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "waves-hand-car-wash.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "020 8877 3884",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

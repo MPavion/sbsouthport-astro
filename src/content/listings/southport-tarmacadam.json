@@ -28,11 +28,17 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09336403",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-tarmacadam.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Paul Nolan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Paul Nolan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }
