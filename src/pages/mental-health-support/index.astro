@@ -45,7 +45,7 @@ const logoFor = (s: Service) => s.logo || (s.url && hostOf(s.url) && !/nhs\.uk$|
 const initials = (n: string) => n.replace(/\(.*?\)/g, '').split(/\s+/).filter((w) => /^[A-Z0-9]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
 const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 ---
-<Base title={page.title} description={page.intro}>
+<Base title={page.title} description={page.intro} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap mh">
     <h1>{page.title}</h1>
     {page.intro && <p class="lead">{page.intro}</p>}
@@ -73,37 +73,33 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     <section aria-labelledby="all-h">
       <h2 id="all-h">Support in {town}</h2>
       <p class="mh-shown" aria-live="polite"></p>
-      <ul class="mh-list">
+      <div class="grid mh-list">
         {services.map((s) => {
           const logo = logoFor(s);
+          const facts = [s.cost === 'Free' && 'Free', s.hours].filter(Boolean);
           return (
-          <li class="mh-item" data-kws={(s.keywords ?? []).map(slug).join(' ')}>
+          <article class="card listing-card mh-item" data-kws={(s.keywords ?? []).map(slug).join(' ')}>
             <div class="mh-head">
               <span class="mh-logo" data-initials={initials(s.name)}>
                 {logo && <img src={logo} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
               </span>
               <h3>{s.listing ? <a href={`/listing/${s.listing}/`}>{s.name}</a> : s.name}</h3>
             </div>
-            {s.note && <p>{s.note}</p>}
-            <dl class="mh-facts">
-              {s.who && <><dt>For</dt><dd>{s.who}</dd></>}
-              {s.access && <><dt>How</dt><dd>{s.access}</dd></>}
-              {s.cost && <><dt>Cost</dt><dd>{s.cost}</dd></>}
-              {s.hours && <><dt>Open</dt><dd>{s.hours}</dd></>}
-              {s.address && <><dt>Where</dt><dd>{s.address}</dd></>}
-            </dl>
-            <p class="mh-contact">
-              {s.phone && <a href={telHref(s.phone)}>{s.phone}</a>}
-              {s.text && <span class="mh-text">{s.text}</span>}
-              {s.email && <a href={`mailto:${s.email}`}>{s.email}</a>}
-              {s.url && <a href={s.url} rel="noopener">{hostOf(s.url) || 'Website'}</a>}
-            </p>
-            {(s.keywords?.length ?? 0) > 0 && <p class="mh-tags">{s.keywords!.join(' · ')}</p>}
-            {s.listing && <p class="mh-claim"><a href={`/claim/${s.listing}/`}>Run this service? Update its details</a></p>}
-          </li>
+            {(s.keywords?.length ?? 0) > 0 && <div class="meta mh-tags">{s.keywords!.join(' · ')}</div>}
+            {s.note && <div class="meta" title={[s.who && `For: ${s.who}`, s.access && `How: ${s.access}`].filter(Boolean).join('. ')}>{s.note}</div>}
+            {facts.length > 0 && <div class="meta">{facts.join(' · ')}</div>}
+            {s.address && <div class="meta">{s.address}</div>}
+            {s.phone && <div class="meta"><a href={telHref(s.phone)}>{s.phone}</a></div>}
+            {s.text && <div class="meta"><strong>{s.text}</strong></div>}
+            <div class="card-links">
+              {s.url && <a class="linkbtn" href={s.url} rel="noopener">Website</a>}
+              {s.email && <a class="linkbtn" href={`mailto:${s.email}`}>Email</a>}
+              {s.listing && <a class="linkbtn" href={`/claim/${s.listing}/`}>Update details</a>}
+            </div>
+          </article>
           );
         })}
-      </ul>
+      </div>
     </section>
 
     {(page.footnote || checked) && <p class="mh-foot">{page.footnote} <a href="/contact/">Contact us</a>. Logos belong to each organisation. Directory listings are businesses, not NHS services; for private counselling, look for membership of a professional body such as the BACP or UKCP. {checked && <>Last checked {checked}.</>}</p>}
@@ -140,19 +136,13 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   .chip { font: inherit; font-size: 0.92rem; padding: 6px 12px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line, #d9d2c3); background: #fff; color: var(--ink); cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
   .mh-shown { min-height: 1.2em; margin: 4px 0 8px; color: #555; font-size: 0.9rem; }
-  .mh-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-  .mh-item { background: #fff; border: 1px solid #e3dccd; border-radius: 10px; padding: 14px 16px; }
   .mh-item[hidden] { display: none; }
-  .mh-item p { margin: 6px 0; }
-  .mh-head { display: flex; align-items: center; gap: 12px; }
+  .mh-head { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+  .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }
   .mh-head h3 { margin: 0; font-size: 1.05rem; }
-  .mh-logo { position: relative; flex: none; width: 48px; height: 48px; border-radius: 8px; background: var(--teal-light); display: grid; place-items: center; overflow: hidden; }
+  .mh-logo { position: relative; flex: none; width: 40px; height: 40px; border-radius: 8px; background: var(--teal-light); display: grid; place-items: center; overflow: hidden; }
   .mh-logo::before { content: attr(data-initials); font-weight: 800; color: var(--teal-dark); }
   .mh-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 4px; }
-  .mh-facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 8px 0; font-size: 0.92rem; }
-  .mh-facts dt { font-weight: 700; color: #555; }
-  .mh-facts dd { margin: 0; }
-  .mh-contact { display: flex; flex-wrap: wrap; gap: 4px 14px; }
-  .mh-claim { font-size: 0.85rem; margin-top: 8px !important; }
   .mh-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 760px; }
 </style>

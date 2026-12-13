@@ -8,7 +8,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 ---
-<Base title={post.data.title} description={post.data.excerpt ?? undefined}>
+<Base title={post.data.title} description={post.data.excerpt ?? undefined} ogType="article" breadcrumbs={[{ name: "Home", href: "/" }, { name: "News", href: "/news/" }]}>
   <article class="wrap prose" data-pagefind-body>
     <div class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> › <a href="/news/">News</a></div>
     <h1>{post.data.title}</h1>

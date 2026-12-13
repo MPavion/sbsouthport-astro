@@ -8,7 +8,7 @@
 .wo-months { display: grid; gap: 18px; position: sticky; top: 12px; }
 @media (max-width: 860px) { .wo-months { position: static; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } }
 .wo-month { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
-.wo-month h3 { margin: 0 0 8px; font-size: 1rem; }
+.wo-month h2 { margin: 0 0 8px; font-size: 1rem; }
 .wo-month table { width: 100%; border-collapse: collapse; text-align: center; font-size: .85rem; }
 .wo-month th { color: var(--muted); font-weight: 600; padding: 2px 0; }
 .wo-month td { padding: 1px; }

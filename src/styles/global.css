@@ -238,6 +238,41 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 /* "Sole trader" badge: only for owners who told us (soleTrader in the listing), never guessed. */
 .sole-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--sun); color: var(--ink); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; transform: rotate(-1.5deg); }
 .detail-head .sole-tag, h1 + .sole-tag { margin-top: 8px; }
+
+/* Home "Popular in ..." as a rough pile of sticky notes (Martin chose this, Dec 2026).
+   Tilts and offsets come from nth-child so there is no JS; notes overlap only at their edges. */
+.cat-tiles.pile { display: flex; flex-wrap: wrap; justify-content: center; border: 0; padding: 24px 0 12px; }
+.pile li { --rot: 0deg; --dy: 0px; border: 0; margin: 2px 3px; transform: rotate(var(--rot)) translateY(var(--dy)); z-index: var(--z, 1); transition: transform 0.15s ease; }
+.pile li:hover, .pile li:focus-within { z-index: 20; transform: rotate(0deg) scale(1.05); }
+.pile a { position: relative; width: 158px; height: 158px; padding: 18px 16px 12px; color: var(--ink); background: var(--note, #fff0a3);
+  border-bottom-right-radius: 28px 6px; box-shadow: 0 10px 12px -8px rgba(27, 42, 56, 0.45), inset 0 -14px 18px -14px rgba(27, 42, 56, 0.22); }
+.pile .cat-icon { width: 46px; height: 46px; }
+.pile .cat-name { font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 100, 'WONK' 1; font-size: 1.08rem; line-height: 1.15; }
+.pile .cat-count { color: #3e4b57; }
+.pile li:nth-child(5n+1) { --note: #fff0a3; }
+.pile li:nth-child(5n+2) { --note: #ffd0c4; }
+.pile li:nth-child(5n+3) { --note: #c9ecf5; }
+.pile li:nth-child(5n+4) { --note: #d6efb8; }
+.pile li:nth-child(5n) { --note: #ffe1a6; }
+.pile li:nth-child(7n+1) { --rot: -5deg; --dy: 3px; --z: 3; }
+.pile li:nth-child(7n+2) { --rot: 3deg; --dy: -6px; }
+.pile li:nth-child(7n+3) { --rot: -2deg; --dy: 6px; --z: 4; }
+.pile li:nth-child(7n+4) { --rot: 6deg; --dy: -2px; --z: 2; }
+.pile li:nth-child(7n+5) { --rot: -4deg; --dy: -7px; --z: 5; }
+.pile li:nth-child(7n+6) { --rot: 4deg; --dy: 5px; --z: 2; }
+.pile li:nth-child(7n) { --rot: -7deg; --dy: -3px; --z: 3; }
+/* A red drawing pin on every fourth note */
+.pile li:nth-child(4n) a::after { content: ''; position: absolute; top: 6px; left: 50%; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f08a7a, #c8392b 60%, #7a1f16); box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.35); }
+.pile a:hover .cat-name { text-decoration: none; }
+.cat-tiles.pile a.cat-all { justify-content: flex-end; background: var(--teal); color: #fff; }
+.pile a.cat-all .cat-name, .pile a.cat-all .cat-count { color: #fff; }
+@media (max-width: 600px) {
+  .pile li { margin: 5px 4px; }
+  .pile a { width: 146px; height: 146px; padding: 16px 13px 10px; }
+  .pile .cat-name { font-size: 1rem; }
+}
+@media (max-width: 380px) { .pile li { margin: 5px 3px; } .pile a { width: 132px; height: 142px; padding: 14px 11px 10px; } .pile .cat-name { font-size: 0.95rem; } .pile .cat-icon { width: 40px; height: 40px; } }
+@media (prefers-reduced-motion: reduce) { .pile li { transition: none; } }
 .ai-suggest:not(:empty) { margin-top: 16px; padding: 12px 16px; border-left: 4px solid var(--teal); background: #fff; border-radius: 8px; }
 .ai-suggest p { margin: 0 0 8px; }
 .ai-suggest .chips { margin-bottom: 8px; }

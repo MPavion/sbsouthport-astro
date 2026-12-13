@@ -62,9 +62,11 @@ const messageable = rows.filter((r) => r.attrs['data-msg'] === '1').length;
 const showMsg = messageable > 0 && messageable < rows.length;
 const pinned = rows.filter((r) => r.attrs['data-lat']).length;
 const showNear = pinned > 1;
+// A few names for the meta description, featured listings first.
+const examples = sorted.slice(0, 3).map((l) => l.data.name).join(', ');
 const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg || showNear;
 ---
-<Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} in ${town}, with phone numbers, addresses and opening hours.`}>
+<Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} in ${town}${examples ? `, including ${examples}` : ''}. Phone numbers, addresses, opening hours and a map.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Categories', href: '/categories/' }]}>
   <Fragment slot="head">
     {pinned > 0 && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="" />}
     {pinned > 0 && <script is:inline src="/js/locate.js" defer></script>}
@@ -139,6 +141,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
       </form>
     )}
 
+    <h2 class="visually-hidden">{name} in {town}, A to Z</h2>
     <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
     <SponsorBanners page="categories" />
