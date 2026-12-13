@@ -17,6 +17,7 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
   )}
   <h3><a href={`/listing/${listing.id}/`}>{d.name}</a></h3>
   {why ? <p class="why">{why}</p> : cats.length > 0 && <div class="meta">{cats.join(' · ')}</div>}
+  {!why && d.description && <p class="desc">{d.description}</p>}
   {address && <div class="meta">{address}</div>}
   {status && <div class="meta open-status" data-status hidden></div>}
   {d.phone && <div class="meta">{d.phone}</div>}
@@ -36,6 +37,7 @@ const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c
   .card-photo { display: block; width: calc(100% + 32px); max-width: none; margin: -16px -16px 12px; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border-bottom: 1.5px solid var(--ink); }
   .open-status { font-weight: 600; }
   .open-status.is-open { color: var(--teal-dark); }
+  .desc { margin: 4px 0 6px; font-size: 0.92rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .why { margin: 4px 0 6px; font-size: 0.95rem; line-height: 1.45; }
   .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
   .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }

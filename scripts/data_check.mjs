@@ -11,7 +11,7 @@ const root = new URL('../', import.meta.url).pathname;
 const dir = join(root, 'src/content/listings');
 const logPath = join(root, 'src/data/data-check-log.json');
 const today = new Date().toISOString().slice(0, 10);
-const MAX_LOG = 2000;
+const MAX_LOG = 4000;
 
 const listings = readdirSync(dir).filter((f) => f.endsWith('.json'))
   .map((f) => ({ id: f.slice(0, -5), file: join(dir, f), data: JSON.parse(readFileSync(join(dir, f), 'utf8')) }));
