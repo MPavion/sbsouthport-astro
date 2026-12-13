@@ -1,5 +1,16 @@
 {
   "version": 1,
-  "include": ["/api/*", "/keystatic", "/keystatic/*", "/setup", "/setup/*", "/go/*", "/sponsor-stats", "/sponsor-stats/*"],
+  "include": [
+    "/api/*",
+    "/keystatic",
+    "/keystatic/*",
+    "/setup",
+    "/setup/*",
+    "/go/*",
+    "/sponsor-stats",
+    "/sponsor-stats/*",
+    "/advertise",
+    "/advertise/*"
+  ],
   "exclude": []
 }

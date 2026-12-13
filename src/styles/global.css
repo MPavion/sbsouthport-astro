@@ -81,6 +81,10 @@ form.lead label { display: grid; gap: 4px; font-weight: 600; font-size: 0.92rem;
 form.lead input, form.lead textarea, form.lead select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-weight: 400; }
 form.lead .check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
 form.lead fieldset.extras { border: 1px solid #dde3e6; border-radius: 8px; padding: 12px 14px; display: grid; gap: 12px; }
+form.lead .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { form.lead .row2 { grid-template-columns: 1fr; } }
+form.lead .hint { font-weight: 400; font-size: .85rem; color: var(--muted); }
+form.lead .aud { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 12px; }
 form.lead fieldset.extras legend { font-weight: 600; padding: 0 6px; }
 .pager { display: flex; justify-content: space-between; margin-top: 24px; }
 .prose { max-width: 720px; }
@@ -210,8 +214,19 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .sponsors-label { margin: 0 0 6px; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .sponsors-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
 .sponsors-list.sponsors-two { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.sponsors-list a { display: block; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--card); }
-.sponsors-list img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 1; object-fit: cover; }
+.sponsors-list li { display: grid; }
+.sponsors-list li[hidden] { display: none; }
+.sponsors-list a { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--card); }
+.sponsors-list a > img { display: block; width: 100%; height: auto; aspect-ratio: 6 / 1; object-fit: cover; }
+.ad-made { box-sizing: border-box; height: 100%; position: relative; display: flex; align-items: center; gap: 16px; min-height: 96px; padding: 16px 20px 22px; background: var(--sky); color: var(--ink); }
+.ad-logo { display: block; flex: 0 0 auto; width: auto; height: auto; max-width: 160px; max-height: 64px; min-width: 48px; object-fit: contain; }
+.ad-words { display: grid; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.ad-head { font-family: 'Fraunces Variable', Georgia, serif; font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
+.ad-sub { font-size: .95rem; color: var(--muted); }
+.ad-go { flex: 0 0 auto; padding: 8px 14px; border-radius: 999px; background: var(--amber); color: #fff; font-weight: 600; font-size: .9rem; }
+.ad-wave { position: absolute; left: 0; right: 0; bottom: 6px; width: 100%; height: 10px; fill: none; stroke: var(--teal); stroke-width: 2; stroke-linecap: round; opacity: .5; }
+.sponsors-list a:hover .ad-go { text-decoration: underline; }
+@media (max-width: 480px) { .ad-made { flex-wrap: wrap; gap: 10px; } .ad-go { display: none; } .ad-logo { max-width: 120px; max-height: 44px; } }
 .sponsors-list a:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
 
 /* "Show my location" map button (public/js/locate.js) */

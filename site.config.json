@@ -209,5 +209,10 @@
     ],
     "maxAgeDays": 45,
     "maxItems": 120
+  },
+  "advertising": {
+    "pricePerMonth": 29.99,
+    "minimumMonths": 3,
+    "currency": "gbp"
   }
 }

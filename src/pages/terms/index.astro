@@ -3,6 +3,9 @@ import { site, town, operator, operatorLine, operatorWhere } from '../../lib/sit
 import Base from '../../layouts/Base.astro';
 // Change this date whenever the terms change.
 const updated = '13 December 2026';
+const ad = (site as any).advertising ?? {};
+const price = Number(ad.pricePerMonth ?? 29.99).toFixed(2);
+const months = Number(ad.minimumMonths ?? 3);
 ---
 <Base title="Terms of use" description={`The terms for using ${site.siteName}: how listings work, what you can and can't do with the site, and who runs it.`}>
   <div class="wrap prose">
@@ -30,6 +33,17 @@ const updated = '13 December 2026';
 
     <h2>Sponsored banners</h2>
     <p>Some pages show banners marked "Sponsored". These are paid for by the business shown. A banner is not a recommendation, and we count how many times each one is clicked (not who clicked it) so we can tell the sponsor.</p>
+
+    <h2 id="advertising">Advertising with us</h2>
+    <p>Banner adverts cost £{price} a month, paid by card through Stripe. The first payment is taken when you sign up and then every month on the same date.</p>
+    <ul>
+      <li>There is a minimum term of {months} months. You can cancel at any time; if you cancel in the first {months} months, the payments and your banner carry on to the end of that period and then stop.</li>
+      <li>After that, cancelling stops the next payment, and your banner stays up until the end of the month you've paid for. We don't refund part months.</li>
+      <li>We check every banner before it goes up. We don't accept adverts that are misleading, unlawful, offensive, for gambling, payday loans, adult services, or that copy someone else's brand. If we can't accept yours, we refund everything you've paid.</li>
+      <li>You must own, or have permission to use, everything in your banner. We may take a banner down if it breaks these rules or the law, and refund any month not yet shown.</li>
+      <li>Banners take turns when there are more advertisers than spaces, so we can't promise a set number of views. We tell you how many clicks your banner gets if you ask.</li>
+      <li>If you don't pay, your banner comes down. We may change the price for new advertisers; if we change it for you, we'll tell you at least 30 days before and you can cancel.</li>
+    </ul>
 
     <h2 id="credits">Data sources and credits</h2>
     <p>Maps and map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, available under the Open Database Licence.</p>

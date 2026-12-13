@@ -37,7 +37,7 @@ export default config({
       Directory: ['listings', 'categories'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
-      Sponsors: ['sponsors'],
+      Advertisers: ['sponsors'],
     },
   },
   singletons: {
@@ -166,6 +166,11 @@ export default config({
             itemLabel: (p) => p.value || 'Category',
           }),
         }, { label: 'Tripadvisor link' }),
+        advertising: fields.object({
+          pricePerMonth: fields.number({ label: 'Price per month (£)', defaultValue: 29.99, step: 0.01 }),
+          minimumMonths: fields.integer({ label: 'Minimum months', defaultValue: 3 }),
+          currency: fields.text({ label: 'Currency code', defaultValue: 'gbp' }),
+        }, { label: 'Self-serve advertising (the Advertise with us page)', description: 'Changing the price affects new advertisers only. Existing subscriptions keep their price.' }),
       },
     }),
   },
@@ -351,26 +356,44 @@ export default config({
         content: fields.markdoc({ label: 'Content' }),
       },
     }),
-    // Sponsor banners on the home, news, What's On and category pages. Each page shows one or two at a time
+    // Advertiser banners on the home, news, What's On and category pages. Each page shows one or two at a time
     // (home two, others one); when there are more, they take turns at random. Clicks are counted at /sponsor-stats/.
+    // Self-serve advertisers sign up and pay at /advertise/; their banner arrives here as "Paid, waiting for your approval".
     sponsors: collection({
-      label: 'Sponsor banners',
+      label: 'Advertisers',
       path: 'src/content/sponsors/*',
       format: { data: 'json' },
       slugField: 'name',
-      columns: ['name', 'active', 'endDate'],
+      columns: ['name', 'status', 'endDate'],
       schema: {
-        name: fields.slug({ name: { label: 'Sponsor name', description: 'For you, and the stats page. Not shown on the site.' } }),
-        active: fields.checkbox({ label: 'Showing', description: 'Untick to stop showing this banner without deleting it.', defaultValue: true }),
+        name: fields.slug({ name: { label: 'Advertiser name', description: 'For you, and the click stats page. Not shown on the site.' } }),
+        status: fields.select({
+          label: 'Status',
+          description: 'Only "Showing" banners appear on the site. To approve a new self-serve advertiser, check their banner and link, then choose Showing and save.',
+          options: [
+            { label: 'Showing', value: 'live' },
+            { label: 'Paid, waiting for your approval', value: 'pending' },
+            { label: 'Signed up, payment not finished', value: 'unpaid' },
+            { label: 'Ended or paused', value: 'ended' },
+          ],
+          defaultValue: 'live',
+        }),
+        url: fields.url({ label: 'Link', description: 'Where the banner goes, with https://', validation: { isRequired: true } }),
         image: fields.image({
-          label: 'Banner image',
-          description: 'A wide picture, 1200 x 200 pixels (6 to 1). Anything else is cropped to that shape. JPG, PNG or WebP under 200 KB.',
+          label: 'Banner picture (optional)',
+          description: 'A wide picture, 1200 x 200 pixels (6 to 1). Anything else is cropped to that shape. JPG, PNG or WebP under 300 KB. Leave empty to build the banner from the logo and words below.',
           directory: 'public/images/sponsors',
           publicPath: '/images/sponsors/',
-          validation: { isRequired: true },
         }),
-        alt: fields.text({ label: 'Words on the banner', description: 'What the banner says, for people who can\'t see it, e.g. "Smith & Sons Plumbing: 10% off boiler servicing"', validation: { isRequired: true } }),
-        url: fields.url({ label: 'Link', description: 'Where the banner goes, with https://', validation: { isRequired: true } }),
+        logo: fields.image({
+          label: 'Logo (used when there is no banner picture)',
+          description: 'PNG, SVG or WebP, ideally on a transparent background.',
+          directory: 'public/images/sponsors',
+          publicPath: '/images/sponsors/',
+        }),
+        headline: fields.text({ label: 'Headline (used when there is no banner picture)', description: 'Short, e.g. "Lower business energy bills"' }),
+        subline: fields.text({ label: 'Second line (optional)', description: 'e.g. "Free, no-obligation comparison"' }),
+        alt: fields.text({ label: 'Words on the banner picture', description: 'Only needed with a banner picture: what it says, for people who can\'t see it.' }),
         pages: fields.multiselect({
           label: 'Show on',
           options: [
@@ -382,7 +405,14 @@ export default config({
           defaultValue: ['home', 'news', 'whats-on', 'categories'],
         }),
         startDate: fields.date({ label: 'Start showing on', description: 'Leave empty to start now' }),
-        endDate: fields.date({ label: 'Stop showing after', description: 'Leave empty to keep showing' }),
+        endDate: fields.date({ label: 'Stop showing after', description: 'Leave empty to keep showing. Set automatically when a paid advertiser cancels.' }),
+        plan: fields.select({
+          label: 'Type',
+          options: [{ label: 'Free (house advert)', value: 'house' }, { label: 'Paid (Stripe subscription)', value: 'paid' }],
+          defaultValue: 'house',
+        }),
+        stripeSubscription: fields.text({ label: 'Stripe subscription id', description: 'Filled in automatically. Leave it alone.' }),
+        submittedAt: fields.text({ label: 'Signed up at', description: 'Filled in automatically.' }),
       },
     }),
     events: collection({
