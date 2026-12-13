@@ -79,18 +79,48 @@ export function tidy(items, cfg = {}, now = Date.now()) {
   return [...out.values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, cfg.maxItems ?? 120);
 }
 
-/** A short, varied pick for the home page: newest first, no more than `perSource` from one source. */
-export function pickForHome(items, count = 6, perSource = 2) {
+/** Most of the list any one source may fill (Martin, Dec 2026: about 60/40). */
+export const MAX_SHARE = 0.6;
+
+/**
+ * Reorder newest-first headlines so that, from the top down, no source fills more than `share`
+ * of the list so far (while other sources still have stories to offer). Every page of /news/
+ * is then a mix, and nothing is dropped: the busiest source's extra stories move further down.
+ */
+export function balance(items, share = MAX_SHARE) {
+  const left = [...items];
+  const out = [];
+  const count = new Map();
+  while (left.length) {
+    const n = out.length + 1;
+    let i = left.findIndex((x) => ((count.get(x.source) ?? 0) + 1) / n <= share);
+    if (i < 0) i = 0; // only one source left (or the first item): take the newest
+    const [x] = left.splice(i, 1);
+    count.set(x.source, (count.get(x.source) ?? 0) + 1);
+    out.push(x);
+  }
+  return out;
+}
+
+/**
+ * The home page row: stories with a picture first, but no source fills more than `share` of the
+ * row. The rest comes from other sources (with the plain placeholder card when they have no
+ * picture). Newest first.
+ */
+export function pickForHome(items, count = 6, share = MAX_SHARE) {
+  const cap = Math.max(1, Math.round(count * share));
   const seen = new Map();
   const out = [];
-  for (const i of items) {
-    const n = seen.get(i.source) ?? 0;
-    if (n >= perSource) continue;
-    seen.set(i.source, n + 1);
-    out.push(i);
-    if (out.length === count) break;
-  }
-  // Too few sources to fill the row: top up with the next newest.
-  for (const i of items) { if (out.length >= count) break; if (!out.includes(i)) out.push(i); }
+  const take = (pool) => {
+    for (const i of pool) {
+      if (out.length >= count) return;
+      if (out.includes(i) || (seen.get(i.source) ?? 0) >= cap) continue;
+      seen.set(i.source, (seen.get(i.source) ?? 0) + 1);
+      out.push(i);
+    }
+  };
+  take(items.filter((i) => i.image)); // pictures first
+  take(items); // then the newest from other sources
+  for (const i of items) { if (out.length >= count) break; if (!out.includes(i)) out.push(i); } // too few sources
   return out.sort((a, b) => b.date.localeCompare(a.date));
 }

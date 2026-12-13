@@ -12,7 +12,7 @@ import site from '../../site.config.json';
 import snapshot from '../data/news-snapshot.json';
 import { publishedPosts } from './data';
 import { parseFeed, tidy } from './newsFeed.mjs';
-export { pickForHome } from './newsFeed.mjs';
+export { pickForHome, balance } from './newsFeed.mjs';
 
 export interface NewsItem {
   title: string;
