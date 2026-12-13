@@ -5,7 +5,7 @@ import { leadWebhook } from '../../lib/leadWebhook';
 
 export const prerender = false;
 
-const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'reviews', 'publish_consent', 'publish_text', 'photo_consent', 'photo_text', 'claim_id', 'listing_slug'];
+const FIELDS = ['kind', 'business', 'name', 'email', 'phone', 'address', 'website', 'category', 'message', 'terms_consent', 'terms_text', 'marketing_consent', 'marketing_text', 'consent_version', 'news', 'team', 'socials', 'reviews', 'publish_consent', 'publish_text', 'photo_consent', 'photo_text', 'claim_id', 'listing_slug', 'business_type'];
 
 // Receives the Add / Claim / Contact forms and forwards them as JSON to
 // LEAD_WEBHOOK_URL (for example an n8n webhook that emails you and logs to a sheet).

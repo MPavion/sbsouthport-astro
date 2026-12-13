@@ -1,4 +1,5 @@
 ---
+import SponsorBanners from '../../components/SponsorBanners.astro';
 import { town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import '../../styles/whats-on.css';
@@ -115,6 +116,7 @@ const months = [0, 1, 2].map((i) => {
         <p class="muted" style="margin-top:24px">Something wrong or cancelled? <a href="/contact/">Tell us</a> and we'll update it.</p>
       </div>
     </div>
+    <SponsorBanners page="whats-on" />
   </div>
 
   <script is:inline>

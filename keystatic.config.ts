@@ -37,6 +37,7 @@ export default config({
       Directory: ['listings', 'categories'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
+      Sponsors: ['sponsors'],
     },
   },
   singletons: {
@@ -249,6 +250,11 @@ export default config({
         }),
         claimedAt: fields.date({ label: 'Claimed on' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
+        soleTrader: fields.checkbox({
+          label: 'Sole trader (shows a badge)',
+          defaultValue: false,
+          description: 'Tick only when the owner told us they are a sole trader (the claim or add-business form asks "How is the business set up?") or you checked yourself. Never tick it just because Companies House has no match.',
+        }),
         paidUntil: fields.date({
           label: 'Paid listing until',
           description: 'For VAT-registered businesses that pay. Until this date the listing is shown first in its categories with a Featured label. Leave empty for a free listing.',
@@ -342,6 +348,40 @@ export default config({
         sourceUrl: url('Original source (if republished)'),
         draft: fields.checkbox({ label: 'Draft (hide from site)', defaultValue: false }),
         content: fields.markdoc({ label: 'Content' }),
+      },
+    }),
+    // Sponsor banners on the home, news, What's On and category pages. Each page shows one or two at a time
+    // (home two, others one); when there are more, they take turns at random. Clicks are counted at /sponsor-stats/.
+    sponsors: collection({
+      label: 'Sponsor banners',
+      path: 'src/content/sponsors/*',
+      format: { data: 'json' },
+      slugField: 'name',
+      columns: ['name', 'active', 'endDate'],
+      schema: {
+        name: fields.slug({ name: { label: 'Sponsor name', description: 'For you, and the stats page. Not shown on the site.' } }),
+        active: fields.checkbox({ label: 'Showing', description: 'Untick to stop showing this banner without deleting it.', defaultValue: true }),
+        image: fields.image({
+          label: 'Banner image',
+          description: 'A wide picture, 1200 x 200 pixels (6 to 1). Anything else is cropped to that shape. JPG, PNG or WebP under 200 KB.',
+          directory: 'public/images/sponsors',
+          publicPath: '/images/sponsors/',
+          validation: { isRequired: true },
+        }),
+        alt: fields.text({ label: 'Words on the banner', description: 'What the banner says, for people who can\'t see it, e.g. "Smith & Sons Plumbing: 10% off boiler servicing"', validation: { isRequired: true } }),
+        url: fields.url({ label: 'Link', description: 'Where the banner goes, with https://', validation: { isRequired: true } }),
+        pages: fields.multiselect({
+          label: 'Show on',
+          options: [
+            { label: 'Home page', value: 'home' },
+            { label: 'News', value: 'news' },
+            { label: "What's On", value: 'whats-on' },
+            { label: 'Category pages', value: 'categories' },
+          ],
+          defaultValue: ['home', 'news', 'whats-on', 'categories'],
+        }),
+        startDate: fields.date({ label: 'Start showing on', description: 'Leave empty to start now' }),
+        endDate: fields.date({ label: 'Stop showing after', description: 'Leave empty to keep showing' }),
       },
     }),
     events: collection({

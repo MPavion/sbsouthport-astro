@@ -1,4 +1,5 @@
 ---
+import SponsorBanners from '../../components/SponsorBanners.astro';
 import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import NewsCard from '../../components/NewsCard.astro';
@@ -21,6 +22,7 @@ const sources = [...new Set((await allNews()).filter((i) => !i.internal).map((i)
       {page.url.prev ? <a href={page.url.prev}>← Newer</a> : <span />}
       {page.url.next ? <a href={page.url.next}>Older →</a> : <span />}
     </div>
+    <SponsorBanners page="news" />
     {sources.length > 0 && <p class="muted news-sources">Headlines from {sources.join(', ')}. Headlines, pictures and stories belong to their publishers. If you publish one of these and would like it removed, <a href="/contact/">contact us</a>.</p>}
   </div>
 </Base>

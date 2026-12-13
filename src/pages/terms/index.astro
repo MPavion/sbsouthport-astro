@@ -2,7 +2,7 @@
 import { site, town, operator, operatorLine, operatorWhere } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 // Change this date whenever the terms change.
-const updated = '12 December 2026';
+const updated = '13 December 2026';
 ---
 <Base title="Terms of use" description={`The terms for using ${site.siteName}.`}>
   <div class="wrap prose">
@@ -27,6 +27,13 @@ const updated = '12 December 2026';
     <h2>Town news and links to other sites</h2>
     <p>Our news pages show headlines from other local news websites, each linking to the full story on the publisher's own site. The headlines, pictures and stories belong to their publishers; we show only the headline, date, source and, where the publisher's own feed supplies one, its picture, credited to the publisher. If you publish one of these and would like it changed or removed, <a href="/contact/">contact us</a> and we'll do it promptly.</p>
     <p>We aren't responsible for the content of other websites we link to.</p>
+
+    <h2>Sponsored banners</h2>
+    <p>Some pages show banners marked "Sponsored". These are paid for by the business shown. A banner is not a recommendation, and we count how many times each one is clicked (not who clicked it) so we can tell the sponsor.</p>
+
+    <h2 id="credits">Data sources and credits</h2>
+    <p>Maps and map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, available under the Open Database Licence.</p>
+    <p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (Companies House, Care Quality Commission, Ofsted, Charity Commission, Food Standards Agency).</p>
 
     <h2>Our content</h2>
     <p>The design, text and arrangement of the directory belong to us. You're welcome to link to any page. Please don't copy the directory in bulk or scrape it. Some listing details are public sector information used under the Open Government Licence, and map data is &copy; OpenStreetMap contributors.</p>
