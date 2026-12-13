@@ -2,3 +2,7 @@ name = "sbsouthport"  # change for a new town
 pages_build_output_dir = "./dist"
 compatibility_date = "2025-09-01"
 compatibility_flags = ["nodejs_compat"]
+
+# Workers AI for the search help (/api/suggest). Free plan: 10,000 neurons a day.
+[ai]
+binding = "AI"

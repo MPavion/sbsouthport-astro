@@ -15,7 +15,7 @@ import Base from '../../layouts/Base.astro';
     addEventListener('DOMContentLoaded', () => {
       const ui = new PagefindUI({ element: '#search', showSubResults: false, showImages: false, resetStyles: false });
       const q = new URLSearchParams(location.search).get('q');
-      if (q) ui.triggerSearch(q);
+      if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search'), q); }
     });
   </script>
 </Base>
