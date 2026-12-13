@@ -5,7 +5,7 @@ import '@fontsource-variable/fraunces/full.css';
 import '../styles/global.css';
 import supportPage from '../data/mental-health.json';
 import interesting from '../data/interesting.json';
-import { aiSettings } from '../lib/aiSearch.mjs';
+import { aiSettings, PROMPT_VERSION } from '../lib/aiSearch.mjs';
 const ai = aiSettings(site);
 const hasFacts = (interesting.facts ?? []).length > 0;
 const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
@@ -17,7 +17,7 @@ const c = site.colours as typeof site.colours & { background?: string; sky?: str
 const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
-<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined}>
+<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined} data-ai-v={PROMPT_VERSION}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

@@ -30,7 +30,7 @@
       if (seen.get(root) !== q) return;
       if (found >= MIN) { b.innerHTML = ''; return; }
       b.innerHTML = '<p class="ai-suggest-note">Looking for other kinds of business that could help…</p>';
-      var r = await fetch('/api/suggest?q=' + encodeURIComponent(q));
+      var r = await fetch('/api/suggest?v=' + (document.documentElement.dataset.aiV || 1) + '&q=' + encodeURIComponent(q));
       var data = r.ok ? await r.json() : { suggestions: [] };
       if (seen.get(root) !== q) return;
       var s = data.suggestions || [];
