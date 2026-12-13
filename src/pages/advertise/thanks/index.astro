@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+export const prerender = false;
+const later = Astro.url.searchParams.get('pay') === 'later';
+---
+<Base title="Thank you" noindex>
+  <div class="wrap prose">
+    <h1>Thanks, we've got your advert</h1>
+    {later
+      ? <p>We'll check it and email you a link to pay within a working day. Nothing has been charged yet.</p>
+      : <p>Your payment has gone through. We'll check your banner and put it up, usually within a working day, and email you when it's live.</p>}
+    <p><a href="/">Back to the directory</a></p>
+  </div>
+</Base>

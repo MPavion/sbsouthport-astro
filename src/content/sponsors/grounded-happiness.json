@@ -1,0 +1,10 @@
+{
+  "name": "Grounded Happiness",
+  "status": "pending",
+  "url": "",
+  "logo": "/images/sponsors/grounded-happiness.svg",
+  "headline": "Grounded Happiness",
+  "subline": "A wellbeing community for Southport and Liverpool",
+  "pages": ["home", "news", "whats-on"],
+  "plan": "house"
+}

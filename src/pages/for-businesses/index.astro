@@ -34,6 +34,9 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
     <h2>No commission, no bidding</h2>
     <p>We don't charge for messages or take a cut of any work. Visitors write to you directly and you reply to them directly.</p>
 
+    <h2>Advertising</h2>
+    <p>Want more people to see you? <a href="/advertise/">Put a banner on the site</a> from £{Number((site as any).advertising?.pricePerMonth ?? 29.99).toFixed(2)} a month.</p>
+
     <h2>Getting started</h2>
     <p>Find your business and use “Claim this free listing”, or <a href="/claim/">claim it here</a>. If you're not listed yet, <a href="/add-business/">add your business</a>. We check every claim before changing a listing.</p>
     <p>Don't want messages from visitors? Tell us through the <a href="/contact/">contact page</a> and we'll switch them off.</p>

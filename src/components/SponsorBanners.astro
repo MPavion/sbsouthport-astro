@@ -1,5 +1,5 @@
 ---
-// "Sponsored" banners. Shows up to SLOTS[page] banners; when there are more, the browser picks at random on each visit.
+// "Sponsored" advertiser banners. Shows up to SLOTS[page] banners; when there are more, the browser picks at random on each visit.
 // Every link goes through /go/<id>/, which counts the click and sends the visitor on to the sponsor.
 import { sponsorsFor, SLOTS, type SponsorPage } from '../lib/sponsors';
 interface Props { page: SponsorPage }
@@ -14,7 +14,20 @@ const slots = SLOTS[page];
       {list.map((s, i) => (
         <li data-start={s.startDate ?? ''} data-end={s.endDate ?? ''} hidden={i >= slots}>
           <a href={`/go/${s.id}/`} rel="sponsored nofollow noopener" target="_blank">
-            <img src={s.image} alt={s.alt || s.name} loading="lazy" decoding="async" width="1200" height="200" />
+            {s.image ? (
+              <img src={s.image} alt={s.alt || s.name} loading="lazy" decoding="async" width="1200" height="200" />
+            ) : (
+              // No banner picture: build one from the advertiser's logo and words, in the site's own style.
+              <span class="ad-made">
+                {s.logo && <img class="ad-logo" src={s.logo} alt="" loading="lazy" decoding="async" />}
+                <span class="ad-words">
+                  <span class="ad-head">{s.headline || s.name}</span>
+                  {s.subline && <span class="ad-sub">{s.subline}</span>}
+                </span>
+                <span class="ad-go" aria-hidden="true">Visit</span>
+                <svg class="ad-wave" viewBox="0 0 600 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 7 C 40 1, 70 12, 110 6 S 180 1, 220 7 S 300 12, 340 6 S 420 1, 460 7 S 540 12, 600 5" /></svg>
+              </span>
+            )}
           </a>
         </li>
       ))}
