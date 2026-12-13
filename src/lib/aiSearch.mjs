@@ -3,8 +3,9 @@
 
 export const AI_DEFAULTS = {
   enabled: true,
-  // Cloudflare Workers AI model. Small and cheap: about 5,000 tokens in per question ≈ $0.0003.
-  model: '@cf/meta/llama-3.1-8b-instruct-fp8-fast',
+  // Cloudflare Workers AI model. About 5,000 tokens in per new question ≈ $0.0015 (≈135 neurons).
+  // The small 8B model was tried first and missed obvious trades (aerial → electricians) with a list this long.
+  model: '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
   // Ask the AI only when the normal search finds fewer results than this.
   minResults: 3,
   maxSuggestions: 6,
