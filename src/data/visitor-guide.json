@@ -324,19 +324,22 @@
     },
     {
       "name": "Southport Food and Drink Festival",
-      "when": "Late May",
-      "where": "Town centre"
+      "when": "Late spring",
+      "where": "Town centre",
+      "event": "southport-food-and-drink-festival-2027"
+    },
+    {
+      "name": "Southport Air Show",
+      "when": "Summer",
+      "where": "Over the beach and seafront",
+      "event": "southport-air-show-2027"
     },
     {
       "name": "Southport Flower Show",
       "when": "August, over four days",
       "where": "Victoria Park",
-      "listing": "southport-flower-show"
-    },
-    {
-      "name": "Southport Air Show",
-      "when": "Late August",
-      "where": "Over the beach and seafront"
+      "listing": "southport-flower-show",
+      "event": "southport-flower-show-2027"
     },
     {
       "name": "British Musical Fireworks Championship",
@@ -346,7 +349,8 @@
     {
       "name": "Southport Comedy Festival",
       "when": "October, for about two weeks",
-      "where": "Marquee in Victoria Park"
+      "where": "Marquee in Victoria Park",
+      "event": "southport-comedy-festival-2027"
     },
     {
       "name": "Christmas markets and Santa's grotto",

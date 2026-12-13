@@ -90,6 +90,7 @@ const events = defineCollection({
     summary: opt,
     description: opt,
     date: opt,
+    endDate: opt,
     startTime: opt,
     endTime: opt,
     repeat: z.string().default('none'),

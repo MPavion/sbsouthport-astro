@@ -19,7 +19,7 @@ export const guidePlace = (slug: string): GuidePlace | undefined => bySlug.get(s
 export const guidePhotos = () => places.filter((p) => p.photo?.url).map((p) => ({ listing: p.listing, photo: p.photo! }));
 export const tagLabel = (id: string) => visitorTags.find((t) => t.id === id)?.label ?? id;
 
-export type YearlyEvent = { name: string; when: string; where?: string; listing?: string };
+export type YearlyEvent = { name: string; when: string; where?: string; listing?: string; event?: string };
 export const yearlyEvents: YearlyEvent[] = ((guide as { yearlyEvents?: YearlyEvent[] }).yearlyEvents ?? []).filter((e) => e.name);
 
 type NearbyFood = { categories: string[]; maxMiles: number; count: number };
