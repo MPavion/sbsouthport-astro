@@ -2,6 +2,7 @@
 import { site, town } from '../lib/site';
 import Base from '../layouts/Base.astro';
 import { plural } from '../lib/plural';
+import mentalHealth from '../data/mental-health.json';
 import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../lib/data';
 import { allNews, pickForHome } from '../lib/news';
@@ -11,13 +12,16 @@ const listings = await liveListings();
 const allCats = await categoriesWithCounts();
 // Visitor favourites from site.config.json, shown over the bottom of the banner. A tile
 // only shows when its category has live listings.
-type FeatureCfg = { id: string; label: string; art?: string };
+type FeatureCfg = { id: string; label: string; art?: string; href?: string };
 const countOf = new Map(allCats.map((c) => [c.id, c.count]));
+// The mental health page lists helplines and local services that are not directory listings.
+const mh = mentalHealth as { urgent?: unknown[]; local?: unknown[] };
+countOf.set('mental-health-support', (mh.urgent?.length ?? 0) + (mh.local?.length ?? 0));
 const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCategories) ?? [])
   .filter((f) => countOf.get(f.id))
-  .slice(0, 5)
+  .slice(0, 6)
   .sort((a, b) => a.label.localeCompare(b.label, 'en-GB'))
-  .map((f) => ({ ...f, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
+  .map((f) => ({ ...f, href: f.href ?? `/listing-category/${f.id}/`, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const featureIds = new Set(features.map((f) => f.id));
 // 23 tiles plus the "all categories" tile fills rows of 2, 3, 4 and 6 evenly.
 const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23);
@@ -28,7 +32,6 @@ const news = pickForHome((await allNews()).filter((i) => i.image), 6);
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
-const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
 const n = (x: number) => x.toLocaleString('en-GB');
 // Category names come from mixed sources ("Estate Agent", "Beauty salon"). Show them in sentence case,
 // leaving acronyms such as MOT alone.
@@ -39,7 +42,6 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
     <svg class="sun" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="13" /><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6" /></svg>
     <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
     <div class="wrap">
-      {tagline && <p class="tagline">{tagline}</p>}
       <h1>Find a local business in {town}</h1>
       <p>{n(listings.length)} shops, trades, cafés and services across {town}. Each listing has a phone number, opening hours and a map.</p>
       <form class="searchbox" action="/search/" method="get">
@@ -54,10 +56,10 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
       <ul class="wrap feature-tiles">
         {features.map((f) => (
           <li>
-            <a href={`/listing-category/${f.id}/`}>
+            <a href={f.href}>
               <span class="feature-art" set:html={f.art} />
               <span class="feature-name">{f.label}</span>
-              <span class="feature-count">{n(f.count)} {f.count === 1 ? 'place' : 'places'}</span>
+              <span class="feature-count">{n(f.count)} {f.href.startsWith('/listing-category/') ? (f.count === 1 ? 'place' : 'places') : (f.count === 1 ? 'service' : 'services')}</span>
             </a>
           </li>
         ))}

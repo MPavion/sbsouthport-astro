@@ -113,7 +113,7 @@ export default config({
           }),
           {
             label: 'Featured tiles on the home page banner',
-            description: 'Up to 5 visitor favourites shown over the bottom of the banner photo.',
+            description: 'Up to 6 visitor favourites shown over the bottom of the banner photo.',
             itemLabel: (p) => p.fields.label.value || p.fields.id.value || 'Tile',
           }
         ),

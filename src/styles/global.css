@@ -109,7 +109,7 @@ h1, h2, h3, .logo { font-family: 'Bricolage Grotesque Variable', system-ui, sans
 .hero--tiles { padding-bottom: 120px; }
 @media (max-width: 700px) { .hero--tiles.hero--photo { padding-bottom: 104px; } }
 .feature-row { position: relative; z-index: 1; margin: -88px 0 40px; }
-.feature-tiles { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.feature-tiles { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 720px) { .feature-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } }
 .feature-tiles a { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; padding: 16px 8px; text-align: center; text-decoration: none; color: var(--ink); background: #fffdf8; border: 1px solid var(--line); border-bottom: 4px solid var(--teal); border-radius: var(--radius); box-shadow: 0 8px 20px rgba(13, 79, 114, 0.16); transition: border-color 150ms ease-out; }
 .feature-tiles a:hover { border-bottom-color: var(--amber); }
@@ -192,4 +192,7 @@ h1, h2 { font-family: 'Fraunces Variable', Georgia, serif; font-weight: 700; fon
 /* Home section headings: a hand-drawn wave underneath, in the town's sea colour */
 main:has(> .hero) h2::after { content: ''; display: block; width: 96px; height: 10px; margin-top: 6px; background: var(--teal); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 10'%3E%3Cpath d='M2 6q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 8-1' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 10'%3E%3Cpath d='M2 6q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 8-1' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
 main:has(> .hero) .owners h2::after { background: var(--amber); }
-.hero .tagline { margin: 0 0 12px; font-size: 1rem; font-weight: 600; color: var(--sun); max-width: 72ch; }
+.logo { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; line-height: 1.1; }
+.logo-main span { color: var(--teal-light); }
+.logo .logo-tag { color: #fff; opacity: 0.9; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.02em; }
+.logo .logo-main { color: #fff; }

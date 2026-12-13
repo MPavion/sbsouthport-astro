@@ -36,12 +36,13 @@
   },
   "heroImage": "/images/hero-southport.webp",
   "heroImageSmall": "/images/hero-southport-960.webp",
-  "tagline": "SB {town} stands for Small Businesses in {town}. We're here to help them get found.",
+  "tagline": "Small Businesses in {town}",
   "featuredCategories": [
     { "id": "attractions", "label": "Attractions", "art": "pier" },
     { "id": "bars", "label": "Bars", "art": "pint" },
     { "id": "cafes", "label": "Cafés", "art": "teacup" },
     { "id": "hotels", "label": "Hotels", "art": "hotel" },
+    { "id": "mental-health-support", "label": "Mental health support", "art": "lighthouse", "href": "/mental-health-support/" },
     { "id": "restaurants", "label": "Restaurants", "art": "plate" }
   ],
   "operator": {

@@ -353,6 +353,15 @@ const ART: Record<string, string> = {
     <path d="M4 14q28 28 56 0"/>
     <path class="red" d="M6 18.5l9 1.8-5 9Z"/><path class="sun" d="M18 25l9 1.5-4.5 9Z"/><path class="sky" d="M29.5 27.8h9l-4.5 9Z"/>
     <path class="red" d="M41.5 26l9-2.6-3 9.4Z"/><path class="sun" d="M52 20.4l7-3.6-1.4 9Z"/>`,
+  // A lighthouse shining over the sea: mental health support and helplines.
+  lighthouse: `
+    <path class="sun nl" d="M40 15l19-6v14ZM24 15 5 9v14Z"/>
+    <path class="sea" d="M4 56q7-4 14 0t14 0 14 0 14 0v6H4Z"/>
+    <path class="cream" d="M24 54l3-32h10l3 32Z"/>
+    <path class="red" d="M25.7 36h12.6l.8 9H24.9Z"/>
+    <path class="sun" d="M27 13h10v9H27Z"/>
+    <path class="red" d="M25 13l7-7 7 7Z"/>
+    <path d="M24 22h16"/>`,
   // A finger post: the picture for anything without a better match.
   signpost: `
     <path class="leaf" d="M18 55h28v4H18Z"/>
@@ -404,6 +413,7 @@ const BY_WORD: [RegExp, string][] = [
   [/hair|barber|wig/, 'scissors'],
   [/beauty|nail|spa$|salon|cosmetic|make-up|solarium|tanning|tattoo|piercing|perfume|whitening|aesthetic/, 'mirror'],
   [/pharm|chemist|drugstore|vitamin|supplement/, 'pill'],
+  [/mental-health|samaritan|crisis|helpline/, 'lighthouse'],
   [/counsel|therap|psych|hypno|life-coach|coaching|mediation|emdr|addiction|medium|wellbeing|wellness|advice/, 'chat'],
   [/school|tutor|college|education|training|learning|instructor|teacher|class|lessons|studies|university|academy|driving-school/, 'mortarboard'],
   [/doctor|medical|clinic|surgery|surgeon|health|physio|hospital|podiatr|chiropract|acupunct|dermatolog|rehabilitation|hospice|physician|homeopath|holistic|alternative-medicine|reflexolog|nutrition|weight-loss|hearing|massage|first-aid/, 'firstaid'],
