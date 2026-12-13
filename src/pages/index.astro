@@ -21,7 +21,8 @@ const featureIds = new Set(features.map((f) => f.id));
 const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23);
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
-const news = pickForHome(await allNews(), 6);
+// The home page only shows headlines that come with a picture; /news/ keeps them all.
+const news = pickForHome((await allNews()).filter((i) => i.image), 6);
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;

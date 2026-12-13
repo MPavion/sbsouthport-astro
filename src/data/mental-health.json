@@ -1,0 +1,265 @@
+{
+  "showLink": true,
+  "linkLabel": "Mental health support",
+  "title": "Mental health support in Southport",
+  "intro": "If you are struggling, you do not have to cope alone. These services are free and confidential. Most take calls from anyone; you do not need a referral.",
+  "lastChecked": "2026-12-13",
+  "urgent": [
+    {
+      "name": "Emergency: 999",
+      "phone": "999",
+      "text": "",
+      "email": "",
+      "url": "",
+      "address": "",
+      "hours": "",
+      "note": "If a life is in danger right now, or someone is seriously hurt, call 999 or go to A&E.",
+      "logo": ""
+    },
+    {
+      "name": "NHS 111, mental health option",
+      "phone": "111",
+      "text": "",
+      "email": "",
+      "url": "https://111.nhs.uk",
+      "address": "",
+      "hours": "24 hours, every day",
+      "note": "Call 111 and choose the mental health option to reach Mersey Care's urgent mental health team. For all ages in Sefton.",
+      "logo": ""
+    },
+    {
+      "name": "Samaritans",
+      "phone": "116 123",
+      "text": "",
+      "email": "",
+      "url": "https://www.samaritans.org",
+      "address": "",
+      "hours": "24 hours, every day",
+      "note": "Free to call. Someone to talk to about anything that is troubling you.",
+      "logo": ""
+    },
+    {
+      "name": "Shout",
+      "phone": "",
+      "text": "Text SHOUT to 85258",
+      "email": "",
+      "url": "https://giveusashout.org",
+      "address": "",
+      "hours": "24 hours, every day",
+      "note": "Free text support if you would rather not talk.",
+      "logo": ""
+    },
+    {
+      "name": "Southport Crisis Café (Sefton CVS)",
+      "phone": "0300 323 0197",
+      "text": "",
+      "email": "crisiscafe@seftoncvs.org.uk",
+      "url": "https://www.merseycare.nhs.uk/urgent-help",
+      "address": "Alchemy, 3 Mornington Road, Southport PR9 0TS",
+      "hours": "Friday to Sunday, 5pm to 11pm",
+      "note": "A calm place to go instead of A&E when you are in distress. Adults 18 and over.",
+      "logo": ""
+    },
+    {
+      "name": "CALM (Campaign Against Living Miserably)",
+      "phone": "0800 58 58 58",
+      "text": "",
+      "email": "",
+      "url": "https://www.thecalmzone.net",
+      "address": "",
+      "hours": "",
+      "note": "Suicide prevention helpline.",
+      "logo": ""
+    }
+  ],
+  "local": [
+    {
+      "name": "NHS Sefton Talking Therapies",
+      "phone": "0300 303 2708",
+      "text": "",
+      "email": "tms.referrals@nhs.net",
+      "url": "https://www.mhm.org.uk/talking-therapies-sefton",
+      "address": "",
+      "hours": "Monday to Thursday 8am to 7.30pm, Friday 8am to 4.30pm",
+      "note": "Free NHS help for anxiety, low mood and stress, for over 16s registered with a Sefton GP. You can refer yourself online at mhm.limbic.ai.",
+      "logo": ""
+    },
+    {
+      "name": "The Life Rooms Southport (Mersey Care)",
+      "phone": "01704 383 198",
+      "text": "",
+      "email": "liferooms@merseycare.nhs.uk",
+      "url": "https://www.liferooms.org",
+      "address": "23-35 Scarisbrick Avenue, Southport PR8 1NW",
+      "hours": "Monday to Friday, 9am to 5pm",
+      "note": "Free courses, groups and support for your wellbeing and recovery. Refer yourself.",
+      "logo": ""
+    },
+    {
+      "name": "Southport and District Samaritans",
+      "phone": "116 123",
+      "text": "",
+      "email": "",
+      "url": "https://www.samaritans.org/branches/southport/",
+      "address": "32 Union Street, Southport PR9 0QE",
+      "hours": "",
+      "note": "The local Samaritans branch. Call the free number at any time.",
+      "logo": ""
+    },
+    {
+      "name": "Parenting 2000",
+      "phone": "01704 380 047",
+      "text": "",
+      "email": "info@parenting2000.org.uk",
+      "url": "https://parenting2000.org.uk",
+      "address": "The Lodge, Mornington Road, Southport PR9 0TS",
+      "hours": "Monday to Friday, 9am to 5pm",
+      "note": "Counselling for children aged 6 and up, family and teen support, and adult peer mentoring.",
+      "logo": ""
+    },
+    {
+      "name": "Living Well Sefton (Sefton CVS)",
+      "phone": "0300 323 0181",
+      "text": "",
+      "email": "LWS@seftoncvs.org.uk",
+      "url": "",
+      "address": "",
+      "hours": "",
+      "note": "Free help for Sefton residents with health and wellbeing, including Community Connectors who help you find groups and build confidence.",
+      "logo": ""
+    },
+    {
+      "name": "Light for Life (ages 14 to 25)",
+      "phone": "01704 501 256",
+      "text": "",
+      "email": "",
+      "url": "",
+      "address": "68 Eastbank Street, Southport PR8 1ES",
+      "hours": "",
+      "note": "Southport charity for young people aged 14 to 25: drop-in advice, counselling, help with housing, benefits and life skills.",
+      "logo": ""
+    },
+    {
+      "name": "Sefton Carers Centre",
+      "phone": "0151 288 6060",
+      "text": "",
+      "email": "help@carers.sefton.gov.uk",
+      "url": "https://www.sefton-carers.org.uk",
+      "address": "",
+      "hours": "",
+      "note": "Support for people looking after a family member or friend, including someone with a mental health condition.",
+      "logo": ""
+    },
+    {
+      "name": "Sefton Advocacy",
+      "phone": "01704 500 500",
+      "text": "",
+      "email": "info@seftonadvocacy.org",
+      "url": "",
+      "address": "11 Hoghton Street, Southport PR9 0NS",
+      "hours": "",
+      "note": "Free advocacy for vulnerable Sefton residents: help to understand your options, speak up, or someone to speak for you.",
+      "logo": ""
+    },
+    {
+      "name": "Change Grow Live Sefton (Southport)",
+      "phone": "0151 203 9755",
+      "text": "",
+      "email": "",
+      "url": "https://www.changegrowlive.org/sefton-drug-and-alcohol/southport",
+      "address": "8 Church Street, Southport PR9 0QT",
+      "hours": "Mon, Wed, Thu 9am to 5pm; Tue and Fri 9am to 7pm",
+      "note": "Free, confidential drug and alcohol support, with groups for family and friends.",
+      "logo": ""
+    },
+    {
+      "name": "Beacon Counselling Trust",
+      "phone": "0151 226 0696",
+      "text": "",
+      "email": "support@beaconcounsellingtrust.co.uk",
+      "url": "https://beaconcounsellingtrust.co.uk/get-support/",
+      "address": "",
+      "hours": "",
+      "note": "Free counselling for anyone affected by gambling, and Paul's Place, free counselling across Merseyside for people bereaved by suicide.",
+      "logo": ""
+    },
+    {
+      "name": "Queenscourt Hospice",
+      "phone": "01704 544 645",
+      "text": "",
+      "email": "hospice@queenscourt.org.uk",
+      "url": "https://www.queenscourt.org.uk",
+      "address": "Town Lane, Southport PR8 6RE",
+      "hours": "",
+      "note": "Southport's hospice, with family, carer and bereavement support.",
+      "logo": ""
+    },
+    {
+      "name": "Home-Start Southport & Formby",
+      "phone": "01704 542 276",
+      "text": "",
+      "email": "",
+      "url": "",
+      "address": "Premier House, Wight Moss Way, Southport PR8 4HQ",
+      "hours": "",
+      "note": "Volunteers who support families with young children through tough times.",
+      "logo": ""
+    },
+    {
+      "name": "Brighter Living Partnership",
+      "phone": "01704 517 810",
+      "text": "",
+      "email": "",
+      "url": "https://brighterliving.org.uk",
+      "address": "Southport Community Centre, Norwood Road, Southport PR8 6HQ",
+      "hours": "",
+      "note": "Southport health charity promoting good health and wellbeing in Sefton.",
+      "logo": ""
+    },
+    {
+      "name": "Linaker Family Wellbeing Centre (Sefton Council)",
+      "phone": "",
+      "text": "",
+      "email": "",
+      "url": "https://www.sefton.gov.uk/childrens-services/early-help/family-wellbeing-hubs",
+      "address": "Linaker Street, Southport",
+      "hours": "Monday to Friday, 9am to 5pm",
+      "note": "Free family support and advice from Sefton Council.",
+      "logo": ""
+    },
+    {
+      "name": "Sefton In Mind",
+      "phone": "",
+      "text": "",
+      "email": "",
+      "url": "https://www.directory.seftoncvs.org.uk/sefton-in-mind",
+      "address": "",
+      "hours": "",
+      "note": "Sefton's guide to mental health support, from community activities to crisis help.",
+      "logo": ""
+    },
+    {
+      "name": "NHS Every Mind Matters",
+      "phone": "",
+      "text": "",
+      "email": "",
+      "url": "https://www.nhs.uk/every-mind-matters",
+      "address": "",
+      "hours": "",
+      "note": "Free NHS tips to help with stress, sleep, low mood and anxiety.",
+      "logo": ""
+    }
+  ],
+  "showCategories": [
+    "mental-health-service",
+    "mental-health-clinic"
+  ],
+  "linkCategories": [
+    "counsellor",
+    "psychotherapist",
+    "family-counsellor",
+    "psychologist",
+    "emdr-psychotherapist"
+  ],
+  "footnote": "We check these details against official sources, but services can change. If something here is wrong, please let us know."
+}

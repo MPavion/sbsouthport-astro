@@ -6,6 +6,19 @@ const url = (label: string) => fields.url({ label, validation: { isRequired: fal
 const day = (label: string) =>
   fields.text({ label, description: 'e.g. 09:00 AM - 05:00 PM, Closed, or 24 hours open' });
 
+// One support service on the mental health page. Only fill in what the service's own official page says.
+const service = () => fields.object({
+  name: fields.text({ label: 'Name', validation: { isRequired: true } }),
+  phone: fields.text({ label: 'Phone number', description: 'Leave empty if none' }),
+  email: fields.text({ label: 'Email' }),
+  text: fields.text({ label: 'Text message line', description: 'e.g. Text SHOUT to 85258' }),
+  url: fields.text({ label: 'Website', description: 'With https://' }),
+  address: fields.text({ label: 'Address' }),
+  hours: fields.text({ label: 'Opening hours' }),
+  note: fields.text({ label: 'What it offers', multiline: true }),
+  logo: fields.image({ label: 'Logo', description: 'Only add once the service has agreed', directory: 'public/images/support', publicPath: '/images/support/' }),
+});
+
 export default config({
   // Locally the admin edits files on disk; on the live site it saves to GitHub.
   storage: import.meta.env.PROD
@@ -15,13 +28,32 @@ export default config({
     brand: { name: site.siteName },
     navigation: {
       Settings: ['settings'],
-      Pages: ['about'],
+      Pages: ['about', 'mentalHealth'],
       Directory: ['listings', 'categories'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
     },
   },
   singletons: {
+    // The mental health signposting page at /mental-health-support/. Saved to src/data/mental-health.json.
+    // Each town's copy of the site keeps its own list, so a new town replaces these with its local services.
+    mentalHealth: singleton({
+      label: 'Mental health support page',
+      path: 'src/data/mental-health',
+      format: { data: 'json' },
+      schema: {
+        showLink: fields.checkbox({ label: 'Show the link in the top menu', defaultValue: true }),
+        linkLabel: fields.text({ label: 'Menu wording', defaultValue: 'Mental health support' }),
+        title: fields.text({ label: 'Page heading', validation: { isRequired: true } }),
+        intro: fields.text({ label: 'Opening words', multiline: true }),
+        lastChecked: fields.date({ label: 'Details last checked on', description: 'Shown on the page. Please re-check every number every few months.' }),
+        urgent: fields.array(service(), { label: 'Urgent help (shown first)', itemLabel: (p) => p.fields.name.value }),
+        local: fields.array(service(), { label: 'Local services', itemLabel: (p) => p.fields.name.value }),
+        showCategories: fields.array(fields.text({ label: 'Category id' }), { label: 'Directory categories to list in full', description: 'e.g. mental-health-service', itemLabel: (p) => p.value }),
+        linkCategories: fields.array(fields.text({ label: 'Category id' }), { label: 'Directory categories to link to', description: 'e.g. counsellor', itemLabel: (p) => p.value }),
+        footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
+      },
+    }),
     // The About page. Edit the words here; the page is at /about/.
     about: singleton({
       label: 'About page',
