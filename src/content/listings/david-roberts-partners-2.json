@@ -1,6 +1,6 @@
 {
   "name": "David Roberts & Partners",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -40,5 +40,6 @@
   "contactRole": "director",
   "contactSource": "website",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "david-roberts-partners"
 }

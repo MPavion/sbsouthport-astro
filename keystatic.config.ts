@@ -35,7 +35,7 @@ export default config({
     navigation: {
       Settings: ['settings'],
       Pages: ['about', 'mentalHealth'],
-      Directory: ['listings', 'categories', 'visitorGuide'],
+      Directory: ['listings', 'categories', 'visitorGuide', 'dataCheckLog'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
       Advertisers: ['sponsors'],
@@ -62,6 +62,33 @@ export default config({
           keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'Keywords', itemLabel: (p) => p.value }),
         }), { label: 'Directory categories to include', description: 'Listings in these categories join the list, tagged with these keywords', itemLabel: (p) => p.fields.category.value }),
         footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
+      },
+    }),
+    // Changes made by the weekly data check (scripts/data_check.mjs), newest first. Ticking Undo puts
+    // the old value back on the next run, and the check never makes that change again.
+    dataCheckLog: singleton({
+      label: 'Data check log',
+      path: 'src/data/data-check-log',
+      format: { data: 'json' },
+      schema: {
+        entries: fields.array(
+          fields.object({
+            undo: fields.checkbox({ label: 'Undo this change', description: 'The old value comes back at the next data check (Tuesdays), and this change is not made again.' }),
+            date: fields.text({ label: 'Date' }),
+            listing: fields.text({ label: 'Listing (file name)' }),
+            name: fields.text({ label: 'Business' }),
+            field: fields.text({ label: 'What changed' }),
+            before: fields.text({ label: 'Before' }),
+            after: fields.text({ label: 'After' }),
+            reason: fields.text({ label: 'Why' }),
+            undone: fields.text({ label: 'Undone on' }),
+          }),
+          {
+            label: 'Changes',
+            description: 'Every automatic fix, newest first. Open one and tick Undo to reverse it.',
+            itemLabel: (p) => `${p.fields.undone.value ? '↩ ' : p.fields.undo.value ? '⏳ ' : ''}${p.fields.date.value} ${p.fields.name.value}: ${p.fields.field.value} (${p.fields.reason.value})`,
+          },
+        ),
       },
     }),
     // The visitor guide: hand-picked places for day visitors, shown on the Attractions page with

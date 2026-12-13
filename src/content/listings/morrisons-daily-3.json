@@ -1,6 +1,6 @@
 {
   "name": "Morrisons Daily",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -37,5 +37,6 @@
   "importedPhotoApproved": false,
   "websiteStatus": "dead",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "morrisons-daily-2"
 }
