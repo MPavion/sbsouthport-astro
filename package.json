@@ -30,6 +30,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "pagefind": "^1.6.0",
     "turndown": "^7.2.5"
   }
