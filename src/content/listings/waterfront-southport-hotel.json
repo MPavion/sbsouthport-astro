@@ -37,5 +37,8 @@
   "newsFeedUrl": "https://www.waterfrontsouthporthotel.co.uk/blog-feed.xml",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

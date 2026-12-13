@@ -11,7 +11,7 @@
   "lat": "53.6347365",
   "lng": "-3.0091134",
   "phone": "+44 1704 564047",
-  "email": "",
+  "email": "support@dolphin.uk",
   "website": "http://www.southportcomputers.co.uk/",
   "facebook": "https://www.facebook.com/dolphinict/",
   "instagram": "",
@@ -36,7 +36,7 @@
   "importedPhoto": "southport-computers.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://www.dolphin.uk/about-us/",
+  "contactFormUrl": "https://www.dolphin.uk/contact/",
   "newsFeedUrl": "https://www.dolphin.uk/feed/",
   "latestNews": [
     {
@@ -57,5 +57,13 @@
   ],
   "extraPhones": "01302 638722",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactName": "Russell Till",
+  "contactRole": "director",
+  "contactSource": "website",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -47,5 +47,8 @@
   "emailStatus": "domain-ok",
   "officers": "Angela Amanda Pomfret",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "864772582",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

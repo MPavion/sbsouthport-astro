@@ -35,9 +35,12 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "david-vella-plumbing-and-heating-services.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "newsFeedUrl": "https://www.merseysidegasengineer.co.uk/feed/",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

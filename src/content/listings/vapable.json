@@ -45,5 +45,8 @@
   "contactSource": "companies-house",
   "officers": "Mark Stephen Halsall",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "192474191",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

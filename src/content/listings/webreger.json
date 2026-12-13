@@ -38,5 +38,8 @@
   "websiteStatus": "ok",
   "contactFormUrl": "https://www.webreger.com/contact/",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "513062044",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

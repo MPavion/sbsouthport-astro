@@ -11,13 +11,13 @@
   "lat": "53.6677733",
   "lng": "-2.9037868",
   "phone": "+44 1704 265266",
-  "email": "",
+  "email": "info@mmcpr.co.uk",
   "website": "https://willerby.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/willerbyltd/",
+  "instagram": "https://www.instagram.com/willerbyltd/",
+  "twitter": "https://twitter.com/Willerbyltd",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/channel/UCnLyuTfHjsufYrj9-uVfPWw",
   "hours": {
     "Monday": "10:00 AM - 05:00 PM",
     "Tuesday": "10:00 AM - 05:00 PM",
@@ -33,7 +33,31 @@
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "contactFormUrl": "https://www.willerby.com/contact",
+  "newsFeedUrl": "https://www.willerby.com/feed",
+  "latestNews": [
+    {
+      "title": "Can You Live in a Static Caravan or Holiday Home All Year Round?",
+      "url": "https://www.willerby.com/blog/homes/can-i-live-in-a-static-caravan-all-year-round",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "Willerby opens factory doors to students for Celebration of Manufacturing",
+      "url": "https://www.willerby.com/blog/corporate/our-business/willerby-opens-factory-doors-to-students-for-celebration-of-manufacturing",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "Meet Gary Neve, Production operative at Willerby",
+      "url": "https://www.willerby.com/blog/corporate/our-people/meet-gary-neve-production-operative-at-willerby",
+      "date": "2026-10-21"
+    }
+  ],
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

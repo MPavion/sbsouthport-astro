@@ -43,5 +43,8 @@
   "extraPhones": "07500 546102, 01704 569610, 07716 657577",
   "officers": "Michael John Dale, Edward Barron Fletcher, Gareth Andrew Lang, Enda Patrick Rylands",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

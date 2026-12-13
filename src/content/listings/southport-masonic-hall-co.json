@@ -36,11 +36,14 @@
   "importedPhoto": "southport-masonic-hall-co.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://thelodgesouthport.com/about-us/",
+  "contactFormUrl": "https://thelodgesouthport.com/contact-us/",
   "newsFeedUrl": "https://thelodgesouthport.com/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

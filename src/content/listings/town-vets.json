@@ -48,5 +48,8 @@
   "contactSource": "companies-house",
   "officers": "Christopher Andrew Molyneux, Elizabeth Margaret Macfarlane Molyneux, Morag Ann Molyneux",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

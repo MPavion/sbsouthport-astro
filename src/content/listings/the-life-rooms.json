@@ -40,5 +40,8 @@
   "extraPhones": "01514 786556, 01514 724099, 01514 730303",
   "organisationType": "not-found",
   "emailStatus": "domain-ok",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

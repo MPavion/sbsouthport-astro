@@ -44,5 +44,8 @@
   "contactSource": "companies-house",
   "officers": "Charles Thomas Benedict Mills",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "359722466",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.638506",
   "lng": "-2.9791728",
   "phone": "+44 1704 533422",
-  "email": "",
+  "email": "ctsecretary@southportfootballclub.co.uk",
   "website": "http://southportfc.net/",
   "facebook": "https://www.facebook.com/SouthportFootballClub/",
   "instagram": "http://instagram.com/southportfootballclub/",
@@ -40,6 +40,11 @@
   "newsFeedUrl": "https://southportfc.net/feed/",
   "latestNews": [
     {
+      "title": "Home v Fulwood Amateur Tuesday 7.45pm",
+      "url": "https://southportfc.net/home-v-fulwood-amateurs-tuesday-7-45pm/",
+      "date": "2026-12-13"
+    },
+    {
       "title": "Carlisle United 2 Southport 1",
       "url": "https://southportfc.net/carlisle-united-2-southport-1/",
       "date": "2026-12-12"
@@ -48,11 +53,6 @@
       "title": "Matchday",
       "url": "https://southportfc.net/carlisle-away-saturday/",
       "date": "2026-12-12"
-    },
-    {
-      "title": "Harry Perritt Departs",
-      "url": "https://southportfc.net/harry-perritt-departs/",
-      "date": "2026-12-11"
     }
   ],
   "contactName": "David Michael Iain Cunningham",
@@ -60,5 +60,10 @@
   "contactSource": "companies-house",
   "officers": "David Michael Iain Cunningham, Kieran Michael Malone, Steven Porter, Liam Watson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }
