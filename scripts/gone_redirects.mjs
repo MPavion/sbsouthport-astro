@@ -29,7 +29,9 @@ for (const f of readdirSync(listingsDir).filter((n) => n.endsWith('.json'))) {
   add(`/listing/${slug}/`, cat ? `/listing-category/${cat}/` : '/categories/');
 }
 for (const f of readdirSync(join(root, 'src/content/categories')).filter((n) => n.endsWith('.json'))) {
-  add(`/listing-category/${f.replace(/\.json$/, '')}/`, '/categories/');
+  const id = f.replace(/\.json$/, '');
+  const into = JSON.parse(readFileSync(join(root, 'src/content/categories', f), 'utf8')).mergedInto;
+  add(`/listing-category/${id}/`, into && has(`/listing-category/${into}/`) ? `/listing-category/${into}/` : '/categories/');
 }
 if (lines.length) appendFileSync(join(dist, '_redirects'), `\n# Closed listings and empty categories (added at build time by scripts/gone_redirects.mjs)\n${lines.join('\n')}\n`);
 // Cloudflare Pages only honours about the first 100 lines of _redirects in practice (seen live on

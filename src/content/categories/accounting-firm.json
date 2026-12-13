@@ -1,4 +1,5 @@
 {
   "name": "Accounting firm",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "accountant"
 }

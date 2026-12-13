@@ -1,4 +1,5 @@
 {
   "name": "Boxing gym",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "boxing-club"
 }

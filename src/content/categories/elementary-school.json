@@ -1,4 +1,5 @@
 {
   "name": "Elementary school",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "primary-school"
 }

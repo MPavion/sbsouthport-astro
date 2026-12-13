@@ -1,4 +1,5 @@
 {
   "name": "Hotel",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "hotels"
 }

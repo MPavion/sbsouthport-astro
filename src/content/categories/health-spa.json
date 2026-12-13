@@ -1,4 +1,5 @@
 {
   "name": "Health spa",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "spa"
 }

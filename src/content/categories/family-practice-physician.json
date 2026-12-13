@@ -1,4 +1,5 @@
 {
   "name": "Family practice physician",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "doctor"
 }

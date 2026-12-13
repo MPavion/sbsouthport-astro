@@ -1,4 +1,5 @@
 {
-  "name": "Photo Studio",
-  "intro": ""
+  "name": "Photo studio",
+  "intro": "",
+  "mergedInto": "photographer"
 }

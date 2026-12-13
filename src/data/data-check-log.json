@@ -2,6 +2,736 @@
   "entries": [
     {
       "date": "2026-12-13",
+      "listing": "a-booth-oasis-dental",
+      "name": "A Booth – Oasis Dental",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "abbey-photography",
+      "name": "Abbey Photography",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ainsdale-alterations",
+      "name": "Ainsdale Alterations",
+      "field": "categories",
+      "before": "tailor-shop",
+      "after": "tailor",
+      "reason": "Category merged: Tailor Shop into Tailor",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anderton-j",
+      "name": "Anderton J",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "anna-konopinska-portraits",
+      "name": "Anna Konopinska Portraits",
+      "field": "categories",
+      "before": "photo-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photo Studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "antha-studios",
+      "name": "Antha Studios",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "arriva-southport-bus-depot",
+      "name": "Arriva Southport Bus Depot",
+      "field": "categories",
+      "before": "bus-company",
+      "after": "bus-and-coach-company",
+      "reason": "Category merged: Bus company into Bus and coach company",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "birkdale-boutique-apartment",
+      "name": "Birkdale Boutique Apartment",
+      "field": "categories",
+      "before": "holiday-apartment",
+      "after": "holiday-apartment-rental",
+      "reason": "Category merged: Holiday apartment into Holiday apartment rental",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "boxed-self-storage",
+      "name": "Boxed Self Storage",
+      "field": "categories",
+      "before": "storage-facility",
+      "after": "self-storage-facility",
+      "reason": "Category merged: Storage facility into Self-storage facility",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "british-lawnmower-museum",
+      "name": "British Lawnmower Museum",
+      "field": "categories",
+      "before": "museum,museums",
+      "after": "museums",
+      "reason": "Category merged: Museum into Museums and galleries",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "brookfields-funeral-care",
+      "name": "Brookfields Funeral Care",
+      "field": "categories",
+      "before": "funeral-home",
+      "after": "funeral-director",
+      "reason": "Category merged: Funeral home into Funeral director",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "bupa-dental-care",
+      "name": "Bupa Dental Care",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chillos-boxing",
+      "name": "Chillos Boxing",
+      "field": "categories",
+      "before": "boxing-ring",
+      "after": "boxing-club",
+      "reason": "Category merged: Boxing ring into Boxing club",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "chores-uk",
+      "name": "Chores UK",
+      "field": "categories",
+      "before": "cleaners",
+      "after": "cleaning-service",
+      "reason": "Category merged: Cleaners into Cleaning service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "d-j-garmory-associates",
+      "name": "D J Garmory & Associates",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "damien-moore",
+      "name": "Damien Moore",
+      "field": "categories",
+      "before": "city-government-office",
+      "after": "council",
+      "reason": "Category merged: City government office into Council",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "downham-court",
+      "name": "Downham Court",
+      "field": "categories",
+      "before": "apartment-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Apartment complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "eastbank-studios",
+      "name": "Eastbank Studios",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "envious-skin-wellbeing-clinic",
+      "name": "Envious Skin Wellbeing Clinic",
+      "field": "categories",
+      "before": "health-spa",
+      "after": "spa",
+      "reason": "Category merged: Health spa into Spa",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "farrington-accountants",
+      "name": "Farrington Accountants.",
+      "field": "categories",
+      "before": "accounting-firm",
+      "after": "accountant",
+      "reason": "Category merged: Accounting firm into Accountant",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "fleet-removals",
+      "name": "Fleet Removals",
+      "field": "categories",
+      "before": "moving-company",
+      "after": "moving-and-storage-service",
+      "reason": "Category merged: Moving company into Moving and storage service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "formal-hire-southport",
+      "name": "Formal Hire Southport",
+      "field": "categories",
+      "before": "clothing",
+      "after": "clothing-shop",
+      "reason": "Category merged: Clothing into Clothing Shop",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "gb-man-and-van-removals",
+      "name": "GB Man and Van Removals",
+      "field": "categories",
+      "before": "moving-company",
+      "after": "moving-and-storage-service",
+      "reason": "Category merged: Moving company into Moving and storage service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "giggles-gym",
+      "name": "Giggles Gym",
+      "field": "categories",
+      "before": "childrens-playground",
+      "after": "playground",
+      "reason": "Category merged: Childrens Playground into Playground",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "grey-rose-developments",
+      "name": "Grey Rose Developments",
+      "field": "categories",
+      "before": "building-firm",
+      "after": "builder",
+      "reason": "Category merged: Building firm into Builder",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "jo-rutherford-photography",
+      "name": "Jo Rutherford Photography",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kew-woods-primary-school",
+      "name": "Kew Woods Primary School",
+      "field": "categories",
+      "before": "elementary-school",
+      "after": "primary-school",
+      "reason": "Category merged: Elementary school into Primary school",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "kinderhaus",
+      "name": "Kinderhaus",
+      "field": "categories",
+      "before": "kindergarten",
+      "after": "nursery-school",
+      "reason": "Category merged: Kindergarten into Nursery school",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "langford-miss",
+      "name": "Langford Miss",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "lizete",
+      "name": "Lizete",
+      "field": "categories",
+      "before": "apartment-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Apartment complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "martin-kingdon",
+      "name": "Martin Kingdon",
+      "field": "categories",
+      "before": "flooring",
+      "after": "flooring-shop",
+      "reason": "Category merged: Flooring into Flooring Shop",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mobile-welder",
+      "name": "Mobile Welder",
+      "field": "categories",
+      "before": "soldador",
+      "after": "welder",
+      "reason": "Category merged: Soldador into Welder",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "moisters-funeral-care-2",
+      "name": "Moisters Funeral Care",
+      "field": "categories",
+      "before": "funeral-home",
+      "after": "funeral-director",
+      "reason": "Category merged: Funeral home into Funeral director",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "moisters-funeral-care-3",
+      "name": "Moisters Funeral Care",
+      "field": "categories",
+      "before": "funeral-home",
+      "after": "funeral-director",
+      "reason": "Category merged: Funeral home into Funeral director",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "moisters-funeral-care",
+      "name": "Moisters Funeral Care",
+      "field": "categories",
+      "before": "funeral-home",
+      "after": "funeral-director",
+      "reason": "Category merged: Funeral home into Funeral director",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mrs-j-c-dunnings",
+      "name": "Mrs J C Dunnings",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "mydentist-roe-lane-southport",
+      "name": "mydentist, Roe Lane, Southport",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "ninas-cigars",
+      "name": "Ninas Cigars",
+      "field": "categories",
+      "before": "tobacconist",
+      "after": "tobacco-shop",
+      "reason": "Category merged: Tobacconist into Tobacco shop",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "njw-of-ainsdale",
+      "name": "NJW of Ainsdale",
+      "field": "categories",
+      "before": "building-firm",
+      "after": "builder",
+      "reason": "Category merged: Building firm into Builder",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "p-c-b-t-photography",
+      "name": "P C B T Photography",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "paradigm-accountancy",
+      "name": "Paradigm Accountancy",
+      "field": "categories",
+      "before": "accounting-firm",
+      "after": "accountant",
+      "reason": "Category merged: Accounting firm into Accountant",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "perfect-nails",
+      "name": "Perfect Nails",
+      "field": "categories",
+      "before": "salon-manicure-i-pedicure",
+      "after": "nail-salon",
+      "reason": "Category merged: Salon manicure i pedicure into Nail salon",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pkr-property-cleaning-services",
+      "name": "PKR Property Cleaning Services",
+      "field": "categories",
+      "before": "cleaners",
+      "after": "cleaning-service",
+      "reason": "Category merged: Cleaners into Cleaning service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "porters-funeral-care",
+      "name": "Porters Funeral Care",
+      "field": "categories",
+      "before": "funeral-home",
+      "after": "funeral-director",
+      "reason": "Category merged: Funeral home into Funeral director",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "portland-hall-spa",
+      "name": "Portland Hall Spa",
+      "field": "categories",
+      "before": "day-spa",
+      "after": "spa",
+      "reason": "Category merged: Day spa into Spa",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "providence-property",
+      "name": "Providence Property",
+      "field": "categories",
+      "before": "building-firm",
+      "after": "builder",
+      "reason": "Category merged: Building firm into Builder",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "pwr-box",
+      "name": "PWR Box",
+      "field": "categories",
+      "before": "boxing-gym",
+      "after": "boxing-club",
+      "reason": "Category merged: Boxing gym into Boxing club",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "quality-crash-repair",
+      "name": "Quality Crash Repair",
+      "field": "categories",
+      "before": "vehicle-bodywork-mechanic",
+      "after": "vehicle-body-shop",
+      "reason": "Category merged: Vehicle Bodywork Mechanic into Vehicle Body Shop",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "queens-hotel-court",
+      "name": "Queens Hotel Court",
+      "field": "categories",
+      "before": "condominium-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Condominium complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rachels-removals-storage",
+      "name": "Rachels Removals & Storage",
+      "field": "categories",
+      "before": "storage-facility",
+      "after": "self-storage-facility",
+      "reason": "Category merged: Storage facility into Self-storage facility",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rb-clinical",
+      "name": "R&B Clinical",
+      "field": "categories",
+      "before": "family-practice-physician",
+      "after": "doctor",
+      "reason": "Category merged: Family practice physician into Doctors",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "revitamed-health",
+      "name": "RevitaMed Health",
+      "field": "categories",
+      "before": "family-practice-physician",
+      "after": "doctor",
+      "reason": "Category merged: Family practice physician into Doctors",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rosefield-hall",
+      "name": "Rosefield Hall",
+      "field": "categories",
+      "before": "condominium-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Condominium complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "rycraft-studios",
+      "name": "Rycraft Studios",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "salfordian",
+      "name": "Salfordian",
+      "field": "categories",
+      "before": "hotel",
+      "after": "hotels",
+      "reason": "Category merged: Hotel into Hotels",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "shakespeare-apartments",
+      "name": "Shakespeare Apartments",
+      "field": "categories",
+      "before": "condominium-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Condominium complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "shaws-farm-caravan-park-and-storage",
+      "name": "Shaws Farm Caravan Park and Storage",
+      "field": "categories",
+      "before": "storage-facility",
+      "after": "self-storage-facility",
+      "reason": "Category merged: Storage facility into Self-storage facility",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "shuttershots",
+      "name": "Shuttershots",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "smokey-joes-tobacco-accessories",
+      "name": "Smokey Joes Tobacco Accessories",
+      "field": "categories",
+      "before": "tobacco-supplier",
+      "after": "tobacco-shop",
+      "reason": "Category merged: Tobacco supplier into Tobacco shop",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-portland-street-storage",
+      "name": "Southport Portland Street Storage",
+      "field": "categories",
+      "before": "storage-facility",
+      "after": "self-storage-facility",
+      "reason": "Category merged: Storage facility into Self-storage facility",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-residential-park",
+      "name": "Southport Residential Park",
+      "field": "categories",
+      "before": "condominium-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Condominium complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-star-amateur-boxing-club",
+      "name": "Southport Star Amateur Boxing Club",
+      "field": "categories",
+      "before": "boxing-gym",
+      "after": "boxing-club",
+      "reason": "Category merged: Boxing gym into Boxing club",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "southport-town-hall",
+      "name": "Southport Town Hall",
+      "field": "categories",
+      "before": "local-government-office",
+      "after": "council",
+      "reason": "Category merged: Local government office into Council",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "spot-on-cleaning-services",
+      "name": "Spot On Cleaning Services",
+      "field": "categories",
+      "before": "cleaners",
+      "after": "cleaning-service",
+      "reason": "Category merged: Cleaners into Cleaning service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "steve-thorp-photography",
+      "name": "Steve Thorp Photography",
+      "field": "categories",
+      "before": "photography-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photography studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tbl-cleaning",
+      "name": "TBL Cleaning",
+      "field": "categories",
+      "before": "cleaners",
+      "after": "cleaning-service",
+      "reason": "Category merged: Cleaners into Cleaning service",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-focus-practice",
+      "name": "The Focus Practice",
+      "field": "categories",
+      "before": "accounting-firm",
+      "after": "accountant",
+      "reason": "Category merged: Accounting firm into Accountant",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-old-warehouse",
+      "name": "The Old Warehouse",
+      "field": "categories",
+      "before": "apartment-complex",
+      "after": "apartment-building",
+      "reason": "Category merged: Apartment complex into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "the-village-dental-practice",
+      "name": "The Village Dental Practice",
+      "field": "categories",
+      "before": "dentist",
+      "after": "dental-clinic",
+      "reason": "Category merged: Dentist into Dental clinic",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "tree-top-towers",
+      "name": "Tree Top Towers",
+      "field": "categories",
+      "before": "childrens-playground",
+      "after": "playground",
+      "reason": "Category merged: Childrens Playground into Playground",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "westcliffe-apartments",
+      "name": "Westcliffe Apartments",
+      "field": "categories",
+      "before": "apartments",
+      "after": "apartment-building",
+      "reason": "Category merged: Apartments into Apartment building",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "yaffe-photography",
+      "name": "Yaffe Photography",
+      "field": "categories",
+      "before": "photo-studio",
+      "after": "photographer",
+      "reason": "Category merged: Photo Studio into Photographer",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
+      "listing": "zuzu-alterations",
+      "name": "Zuzu Alterations",
+      "field": "categories",
+      "before": "tailor-shop",
+      "after": "tailor",
+      "reason": "Category merged: Tailor Shop into Tailor",
+      "undo": false
+    },
+    {
+      "date": "2026-12-13",
       "listing": "costa-coffee-5",
       "name": "Costa Coffee",
       "field": "status",

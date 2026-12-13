@@ -1,4 +1,5 @@
 {
   "name": "Dentist",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "dental-clinic"
 }

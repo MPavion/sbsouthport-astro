@@ -1,4 +1,5 @@
 {
   "name": "Apartment complex",
-  "intro": ""
+  "intro": "",
+  "mergedInto": "apartment-building"
 }

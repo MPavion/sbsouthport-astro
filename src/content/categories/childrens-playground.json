@@ -1,4 +1,5 @@
 {
-  "name": "Childrens Playground",
-  "intro": ""
+  "name": "Children's playground",
+  "intro": "",
+  "mergedInto": "playground"
 }
