@@ -1,11 +1,15 @@
 // AI help for searches that match nothing, e.g. "aerial fitter" → TV repair, electricians.
+// Two cheap steps: a small model names the trades that do the job (short prompt, no category list),
+// then text embeddings match those trades to the site's own categories.
 // Pure helpers, shared by /api/suggest and the tests. Settings live in site.config.json → aiSearch.
 
 export const AI_DEFAULTS = {
   enabled: true,
-  // Cloudflare Workers AI model. About 5,000 tokens in per new question ≈ $0.0015 (≈135 neurons).
-  // The small 8B model was tried first and missed obvious trades (aerial → electricians) with a list this long.
-  model: '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
+  // Cloudflare Workers AI models. About 200 tokens per new question, far under $0.0001.
+  model: '@cf/meta/llama-3.1-8b-instruct-fp8-fast',
+  embeddingModel: '@cf/baai/bge-base-en-v1.5',
+  // How close (0 to 1) a trade must be to a category name to count as a match.
+  minSimilarity: 0.78,
   // Ask the AI only when the normal search finds fewer results than this.
   minResults: 3,
   maxSuggestions: 6,
@@ -32,37 +36,51 @@ export function normaliseQuery(raw) {
 }
 
 // Bump when the prompt changes, so cached answers from the old prompt are not reused.
-export const PROMPT_VERSION = 2;
+export const PROMPT_VERSION = 3;
 
-export function buildMessages(query, categoryNames, town) {
+export function buildMessages(query, town) {
   return [
     {
       role: 'system',
       content:
-        `You help people use a directory of local businesses in ${town}, UK. ` +
-        'You are given what someone typed into the search box and the list of business categories in the directory. ' +
-        'Choose up to 6 categories, best first. ' +
-        'First work out what job or trade the person needs, then pick categories whose businesses do that job or closely related work. ' +
-        'Reply in this format and nothing else:\n' +
-        'Job: <a few words on the trade that does this>\n' +
-        '<category name copied exactly from the list>\n' +
-        '<category name>\n' +
-        'Example for "wedding cake": Job: baker who makes celebration cakes, then Bakery, Cake shop, Wedding service. ' +
-        'If nothing in the list fits, reply NONE.',
+        `You help people search a directory of local businesses in ${town}, UK. ` +
+        'Given what someone typed, list the kinds of local business that could do it for them, most likely first. ' +
+        'Use short, common UK category names such as "Electrician", "Plumber", "Television repair service", "Bakery". ' +
+        'Give 3 to 6, one per line, nothing else. If it is not something a local business does, reply NONE.',
     },
-    { role: 'user', content: `Categories:\n${categoryNames.join('\n')}\n\nSearch: ${query}` },
+    { role: 'user', content: query },
   ];
 }
 
-/** Turn the model's reply into known category ids (case-insensitive name match, extra punctuation ignored). */
-export function parseAnswer(text, categories, max = AI_DEFAULTS.maxSuggestions) {
-  const key = (s) => String(s).toLowerCase().replace(/^[\s\d.)*•-]+/, '').replace(/[^\p{L}\p{N}&]+/gu, ' ').trim();
-  const byName = new Map(categories.map((c) => [key(c.name), c]));
+/** The model's lines → clean trade names (no numbering, no NONE, at most 6). */
+export function parseTrades(text) {
+  return String(text ?? '')
+    .split(/\n|,|;/)
+    .map((l) => l.replace(/^[\s\d.)*•-]+/, '').replace(/["']/g, '').trim())
+    .filter((l) => l && l.length <= 50 && !/^none\b/i.test(l))
+    .slice(0, 6);
+}
+
+export function cosine(a, b) {
+  let d = 0, x = 0, y = 0;
+  for (let i = 0; i < a.length; i++) { d += a[i] * b[i]; x += a[i] * a[i]; y += b[i] * b[i]; }
+  return d / (Math.sqrt(x * y) || 1);
+}
+
+/**
+ * For each trade (best first), the closest site category: an exact name match wins, otherwise
+ * the most similar embedding above minSimilarity. No repeats, at most max.
+ */
+export function matchCategories(trades, tradeVecs, categories, catVecs, { minSimilarity, maxSuggestions }) {
+  const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const out = [];
-  for (const line of String(text ?? '').split(/\n|,|;/)) {
-    const c = byName.get(key(line));
-    if (c && !out.includes(c)) out.push(c);
-    if (out.length >= max) break;
-  }
-  return out;
+  trades.forEach((t, i) => {
+    let best = categories.findIndex((c) => norm(c.name) === norm(t));
+    if (best < 0 && tradeVecs?.[i]) {
+      let top = minSimilarity;
+      catVecs.forEach((v, j) => { const s = cosine(tradeVecs[i], v); if (s >= top && !out.includes(categories[j])) { top = s; best = j; } });
+    }
+    if (best >= 0 && !out.includes(categories[best])) out.push(categories[best]);
+  });
+  return out.slice(0, maxSuggestions);
 }

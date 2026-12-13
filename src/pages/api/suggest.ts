@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { site, town } from '../../lib/site';
 import categories from '../../data/search-categories.json';
-import { aiSettings, normaliseQuery, buildMessages, parseAnswer, PROMPT_VERSION } from '../../lib/aiSearch.mjs';
+import { aiSettings, normaliseQuery, buildMessages, parseTrades, matchCategories, PROMPT_VERSION } from '../../lib/aiSearch.mjs';
 
 export const prerender = false;
 
@@ -20,6 +20,18 @@ export const prerender = false;
 type Cat = { id: string; name: string; count: number };
 const cats = categories as Cat[];
 const names = cats.map((c) => c.name);
+
+// Embeddings of the category names, made once per server instance (about 8 batched calls, a fraction of a penny).
+let catVecs: Promise<number[][]> | null = null;
+async function embed(ai: any, model: string, text: string[]) {
+  const out: number[][] = [];
+  for (let i = 0; i < text.length; i += 100) out.push(...((await ai.run(model, { text: text.slice(i, i + 100) })) as any).data);
+  return out;
+}
+function categoryVectors(ai: any, model: string) {
+  if (!catVecs) catVecs = embed(ai, model, names).catch((e) => { catVecs = null; throw e; });
+  return catVecs;
+}
 
 const json = (body: unknown, maxAge = 0) =>
   new Response(JSON.stringify(body), {
@@ -62,17 +74,20 @@ export const GET: APIRoute = async ({ request, locals }) => {
     await Promise.all([kv.put(kIp, String(Number(byIp ?? 0) + 1), ttl), kv.put(kAll, String(Number(all ?? 0) + 1), ttl)]);
   }
 
-  let text = '';
+  let body: { suggestions: { id: string; name: string; count: number }[]; trades: string[] };
   try {
-    const r = await env.AI.run(cfg.model, { messages: buildMessages(q, names, town), max_tokens: 120, temperature: 0 });
-    text = String((r as any)?.response ?? '');
+    const r = await env.AI.run(cfg.model, { messages: buildMessages(q, town), max_tokens: 60, temperature: 0 });
+    const trades = parseTrades((r as any)?.response);
+    let found: Cat[] = [];
+    if (trades.length) {
+      const [vecs, tradeVecs] = await Promise.all([categoryVectors(env.AI, cfg.embeddingModel), embed(env.AI, cfg.embeddingModel, trades)]);
+      found = matchCategories(trades, tradeVecs, cats, vecs, cfg);
+    }
+    body = { suggestions: found.map((c) => ({ id: c.id, name: c.name, count: c.count })), trades };
   } catch (e) {
     console.log('AI SEARCH: model call failed', String(e));
     return empty('error');
   }
-  const body = {
-    suggestions: parseAnswer(text, cats, cfg.maxSuggestions).map((c) => ({ id: c.id, name: c.name, count: c.count })),
-  };
   const saved = JSON.stringify(body);
   await Promise.all([
     cache?.put(cacheKey, new Response(saved, { headers: { 'Cache-Control': 'public, max-age=2592000' } })),
