@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { town } from './site';
+import { guideCategory, guideSlugs } from './visitorGuide';
 
 export type Listing = CollectionEntry<'listings'>;
 export type Category = CollectionEntry<'categories'>;
@@ -27,7 +28,14 @@ export async function categoryMap() {
 export async function categoriesWithCounts() {
   const [listings, cats] = await Promise.all([liveListings(), categoryMap()]);
   const counts = new Map<string, number>();
-  for (const l of listings) for (const c of l.data.categories) if (c) counts.set(c, (counts.get(c) ?? 0) + 1);
+  // Counts match what each category page lists: live listings filed there, plus, for the visitor
+  // guide's category (Attractions), every guide place wherever else it is filed.
+  const inGuide = new Set(guideSlugs());
+  for (const l of listings) {
+    const ids = new Set(l.data.categories.filter((c): c is string => !!c));
+    if (inGuide.has(l.id)) ids.add(guideCategory);
+    for (const c of ids) counts.set(c, (counts.get(c) ?? 0) + 1);
+  }
   return [...counts.entries()]
     .filter(([id]) => cats.has(id))
     .map(([id, count]) => ({ id, name: cats.get(id)!.data.name, count }))
