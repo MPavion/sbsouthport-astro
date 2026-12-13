@@ -2,16 +2,17 @@
   "name": "Sefton Advocacy",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Free advocacy for vulnerable Sefton residents: help to understand your options, speak up, or someone to speak for you.",
   "categories": [
-    "charity"
+    "charity",
+    "mental-health-service"
   ],
   "address": "11 Hoghton St, Southport PR9 0NS",
   "postcode": "PR9 0NS",
   "lat": "53.6482887",
   "lng": "-3.0019776",
   "phone": "+44 1704 500500",
-  "email": "",
+  "email": "info@seftonadvocacy.org",
   "website": "https://directory.seftoncvs.org.uk/organisation/904/sefton-advocacy",
   "facebook": "",
   "instagram": "",

@@ -2,9 +2,10 @@
   "name": "The Samaritans of Southport",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "The local Samaritans branch. Call the free number at any time.",
   "categories": [
-    "non-profit-organization"
+    "non-profit-organization",
+    "mental-health-service"
   ],
   "address": "32 Union St, Southport PR9 0QE",
   "postcode": "PR9 0QE",

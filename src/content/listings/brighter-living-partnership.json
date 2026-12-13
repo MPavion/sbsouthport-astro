@@ -2,9 +2,10 @@
   "name": "Brighter Living Partnership",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Southport health charity promoting good health and wellbeing in Sefton.",
   "categories": [
-    "community-centre"
+    "community-centre",
+    "mental-health-service"
   ],
   "address": "Community Centre, Norwood Rd, Southport PR8 6HQ",
   "postcode": "PR8 6HQ",

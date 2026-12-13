@@ -2,16 +2,17 @@
   "name": "Queenscourt Hospice",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Southport's hospice, with family, carer and bereavement support.",
   "categories": [
-    "hospice"
+    "hospice",
+    "mental-health-service"
   ],
   "address": "Town Ln., Southport PR8 6RE",
   "postcode": "PR8 6RE",
   "lat": "53.6336011",
   "lng": "-2.9746019",
   "phone": "+44 1704 544645",
-  "email": "",
+  "email": "hospice@queenscourt.org.uk",
   "website": "http://www.queenscourt.org.uk/",
   "facebook": "",
   "instagram": "",

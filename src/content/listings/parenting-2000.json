@@ -2,16 +2,17 @@
   "name": "Parenting 2000",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Counselling for children aged 6 and up, family and teen support, and adult peer mentoring.",
   "categories": [
-    "non-profit-organization"
+    "non-profit-organization",
+    "mental-health-service"
   ],
   "address": "The Lodge, Mornington Rd, Southport PR9 0TS",
   "postcode": "PR9 0TS",
   "lat": "53.6475129",
   "lng": "-2.9973593",
   "phone": "+44 1704 380047",
-  "email": "",
+  "email": "info@parenting2000.org.uk",
   "website": "http://www.parenting2000.org.uk/",
   "facebook": "",
   "instagram": "",

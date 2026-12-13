@@ -2,9 +2,10 @@
   "name": "Light for Life",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Southport charity for young people aged 14 to 25: drop-in advice, counselling, help with housing, benefits and life skills.",
   "categories": [
-    "housing-association"
+    "housing-association",
+    "mental-health-service"
   ],
   "address": "68A Eastbank St, Southport PR8 1ES",
   "postcode": "PR8 1ES",

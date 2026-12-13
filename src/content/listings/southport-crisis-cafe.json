@@ -2,16 +2,17 @@
   "name": "Southport Crisis Café",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "A calm place to go instead of A&E when you are in distress. Adults 18 and over.",
   "categories": [
-    "charity"
+    "charity",
+    "mental-health-service"
   ],
   "address": "The Alchemy Building, 3 Mornington Rd, Southport PR9 0TS",
   "postcode": "PR9 0TS",
   "lat": "53.6475678",
   "lng": "-2.9972095",
   "phone": "+44 300 323 0197",
-  "email": "",
+  "email": "crisiscafe@seftoncvs.org.uk",
   "website": "https://seftoncvs.org.uk/project/southport-crisis-cafe/",
   "facebook": "",
   "instagram": "",
