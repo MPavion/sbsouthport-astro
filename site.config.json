@@ -36,10 +36,19 @@
   },
   "heroImage": "/images/hero-southport.webp",
   "heroImageSmall": "/images/hero-southport-960.webp",
+  "featuredCategories": [
+    { "id": "attractions", "label": "Attractions", "art": "pier" },
+    { "id": "restaurants", "label": "Restaurants", "art": "plate" },
+    { "id": "bars", "label": "Bars", "art": "pint" },
+    { "id": "cafes", "label": "Cafés", "art": "teacup" },
+    { "id": "hotels", "label": "Hotels", "art": "hotel" }
+  ],
   "operator": {
-    "name": "[OPERATOR NAME]",
-    "address": "[ADDRESS]",
-    "email": "[EMAIL]"
+    "name": "Martins Little Empire Ltd",
+    "companyNumber": "11474773",
+    "address": "5 Brayford Square, London E1 0SG",
+    "operatesFrom": "Southport",
+    "email": "hello@sbsouthport.com"
   },
   "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.",
   "areas": [
@@ -162,5 +171,40 @@
       "camping-farm",
       "rv-park"
     ]
+  },
+  "news": {
+    "sources": [
+      {
+        "host": "southport.thelead.uk",
+        "name": "The Southport Lead"
+      },
+      {
+        "host": "standupforsouthport.com",
+        "name": "Stand Up For Southport"
+      },
+      {
+        "host": "southportbid.com",
+        "name": "Southport BID"
+      },
+      {
+        "host": "southportflowershow.co.uk",
+        "name": "Southport Flower Show"
+      },
+      {
+        "host": "liverpoolecho.co.uk",
+        "name": "Liverpool Echo"
+      },
+      {
+        "host": "southportvisiter.co.uk",
+        "name": "Southport Visiter"
+      }
+    ],
+    "hideSources": [
+      "懂球帝",
+      "DAZN",
+      "Google News"
+    ],
+    "maxAgeDays": 45,
+    "maxItems": 120
   }
 }

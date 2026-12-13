@@ -32,10 +32,12 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `foodHygiene.localAuthorities` | Council(s) whose Food Standards Agency hygiene ratings are matched to listings. Find the id in https://api.ratings.food.gov.uk/Authorities/basic (send header `x-api-version: 2`) | `[{"id":179,"name":"Liverpool"}]` |
 | `map` | Centre of the town and the zoom level | `{"lat":53.4084,"lng":-2.9916,"zoom":12}` |
 | `colours` | Brand colours | any hex colours |
-| `operator` | Who runs the site, for the privacy policy | the company that owns it |
+| `featuredCategories` | Up to 5 visitor favourites shown as big tiles over the bottom of the home page banner. `art` picks a drawing by name (see `src/lib/categoryArt.ts`), or leave it out to use the category's own drawing | `[{"id":"hotels","label":"Hotels","art":"hotel"}, ...]` |
+| `operator` | Who runs the site (name, company number, address, email), for the footer and legal pages | the company that owns it |
+| `news` | Names of the town's news websites, and any sources to leave out | `{"sources":[{"host":"liverpoolecho.co.uk","name":"Liverpool Echo"}]}` |
 | `marketingOptInText` | Wording of the optional marketing box on forms | as is, or your own |
 
-Also change `name` in `wrangler.toml` to the new site name.
+Also change `name` in `wrangler.toml` to the new site name, and rewrite the About page (`src/content/pages/about.mdoc`, or **Pages → About page** in the admin), which names the town. Replace `src/data/news-snapshot.json` with `[]` so the new town doesn't show Southport headlines before its feed is set.
 
 ## 3. Add the Companies House key and seed listings
 
@@ -49,7 +51,7 @@ Companies House only lists registered companies. Shops, trades and sole traders 
 
 ## 4. Put it live
 
-Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new domain, and set up the Keystatic GitHub sign-in for the new repo. Set `LEAD_WEBHOOK_URL` so the new town's forms reach you, and tag them with the town in n8n.
+Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new domain, and set up the Keystatic GitHub sign-in for the new repo. Set `LEAD_WEBHOOK_URL` so the new town's forms reach you, and tag them with the town in n8n. Set `NEWS_FEED_URL` to an RSS feed of the town's news (for example a FreshRSS user query for a category of local news feeds; see the README) so the home page and /news/ show local headlines.
 
 ## Keeping towns in step
 

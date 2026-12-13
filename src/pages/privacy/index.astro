@@ -1,28 +1,77 @@
 ---
-import { site, town } from '../../lib/site';
+import { site, town, operator, operatorLine, operatorWhere } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
+const host = new URL(site.siteUrl).host;
+const contact = operator.email ? `email ${operator.email} or use our contact page` : 'use our contact page';
+// Change this date whenever the policy changes.
+const updated = '12 December 2026';
 ---
-<Base title="Privacy policy">
+<Base title="Privacy policy" description={`How ${site.siteName} uses personal data.`}>
   <div class="wrap prose">
     <h1>Privacy policy</h1>
-    <p><em>Draft: have this checked before launch, and update the operator's name and contact details.</em></p>
+    <p class="legal-draft">Draft for review, not legal advice. Check this against how the site actually runs before launch.</p>
+    <p class="muted">Last updated {updated}</p>
+
     <h2>Who we are</h2>
-    <p>{site.siteName} ({new URL(site.siteUrl).host}) is operated by {site.operator.name}, {site.operator.address}. Contact: {site.operator.email}.</p>
+    <p>{site.siteName} ({host}) is run by {operatorLine}{operatorWhere && <>, {operatorWhere}</>}. We are the controller of the personal data described here. To ask about it, {operator.email ? <><a href={`mailto:${operator.email}`}>{operator.email}</a> or use our <a href="/contact/">contact page</a></> : <>use our <a href="/contact/">contact page</a></>}.</p>
+    <p>This policy covers people who visit the site, people who send us a form, and the people behind the businesses, events and groups we list. It is written for UK data protection law (the UK GDPR and the Data Protection Act 2018) and the Privacy and Electronic Communications Regulations (PECR).</p>
+
     <h2>Business listings</h2>
-    <p>We publish business contact details (name, address, phone, website, opening hours) taken from public sources such as Companies House and from business owners. Our lawful basis is legitimate interests: helping people find local businesses. Any business can ask us to correct or remove its listing through our <a href="/contact/">contact page</a>.</p>
-    <h2>Forms</h2>
-    <p>When you send a form we keep your name, email, phone and message to reply to you and update the directory. If you add or claim a listing, we email you about that listing (for example to check your details), as set out in our terms. Only if you tick the separate marketing box do we email you offers that could save your business money; you can unsubscribe from any email.</p>
-    <h2>What's On and community groups</h2>
-    <p>When you send us an event or a group, we publish the event and group details and any public contact email or phone you give us, after we have checked them. Your own name and email are not published: we use them to check the entry with you and to email you about it, as set out in our terms. You can ask us to change or remove an entry at any time.</p>
-    <h2>Emails to businesses</h2>
-    <p>We may email limited companies listed in the directory about their listing and related services. Every email says who we are and includes an unsubscribe link. Sole traders and partnerships only receive a single email asking them to check their free listing, with no offers, unless they have given consent to marketing.</p>
+    <p>We publish business details (name, address, phone, website, opening hours, and where they apply food hygiene ratings and official register details) taken from public sources such as Companies House, the Food Standards Agency and other public registers, the business's own website, and business owners themselves. For sole traders and partnerships, some of these details can identify a person.</p>
+    <p>Our lawful basis is legitimate interests: helping people in {town} find local businesses, and keeping the directory accurate. Any business can ask us to correct or remove its listing through our <a href="/contact/">contact page</a>.</p>
+
     <h2>Keeping listings up to date</h2>
-    <p>Once a month we check each business's own website and the Companies House register to keep listings accurate. From these public sources we may note the business's email address, phone numbers, contact form page, social media pages, the names of current directors or a named owner or manager, and the headlines from the business's own news feed. Director and owner names, mobile numbers and email addresses are used only to contact the business about its listing and, where the rules above allow, related services; they are not shown on the site. News headlines link back to the business's website. Team members are shown only when the business sends them to us and confirms those people have agreed.</p>
+    <p>Each month we check businesses' own websites and the Companies House register. From these public sources we may note the business's email address, phone numbers, contact form page, social media pages, the names of current directors or a named owner or manager, and the headlines from the business's own news feed. Director and owner names, mobile numbers and email addresses are used only to contact the business about its listing and, where the rules below allow, related services. They are not shown on the site. Team members are shown only when the business sends them to us and confirms those people have agreed.</p>
+
+    <h2>Forms you send us</h2>
+    <p>When you use the Add your business, Claim, Contact, What's On or Community group forms, we receive your name, email, any phone number and the details and message you type. We use them to reply to you, check and publish the listing, event or group, and email you about it.</p>
+    <ul>
+      <li><strong>Emails about your listing</strong>: when you add or claim a listing you agree to our <a href="/terms/">terms of use</a>, which include emails about that listing (for example to check your details are still right). These never contain offers.</li>
+      <li><strong>Marketing</strong>: only if you tick the separate, optional box do we email you offers that could save your business money, such as energy, phone and broadband deals. Our lawful basis is your consent, which you can withdraw at any time with the unsubscribe link in any email or by contacting us.</li>
+      <li><strong>Consent records</strong>: we record which boxes you ticked, the wording you saw and the time, so we can show what you agreed to.</li>
+    </ul>
+    <p>Events and groups are published with the public contact email or phone you choose to give for them. Your own name and email are not published.</p>
+
+    <h2>Messages you send to businesses</h2>
+    <p>When you use "Send a message" to contact one or more listed businesses, we pass your name, email, phone number (if you give one), postcode and message to the businesses you chose, so they can reply to you. We send these emails through Resend, our email provider. We keep a copy of each message for 12 months to stop the service being misused, then delete it. We never use these messages, or your details, for marketing. Our lawful basis is taking steps you have asked for and our legitimate interest in running the service safely. Once a business has your message, it handles your details under its own privacy policy.</p>
+
+    <h2>Emails to businesses</h2>
+    <p>We may email limited companies and other incorporated businesses listed in the directory about their listing and related services, under legitimate interests. Every email says who we are and has an unsubscribe link, and we stop when asked. Sole traders and partnerships are treated as individuals under PECR, so they only receive a single email asking them to check their free listing, with no offers, unless they have given consent to marketing.</p>
+
+    <h2>Town news</h2>
+    <p>Our news pages show headlines from other local news websites, linking to the story on the publisher's own site. Where a publisher supplies a picture in its news feed, the picture is loaded straight from the publisher's servers, so your browser connects to that publisher (which can see your IP address, as with any website). We ask browsers not to send them the page you came from. When you follow a headline you are on the publisher's site, under its own privacy policy.</p>
+
     <h2>Cookies and analytics</h2>
-    <p>We use privacy-friendly analytics that do not set cookies. Maps are provided by OpenStreetMap.</p>
-    <h2>Consent records</h2>
-    <p>When you send a form we record which boxes you ticked, the wording you agreed to and when, so we can show what you agreed to.</p>
+    <p>The public site does not use advertising or tracking cookies, so we don't show a cookie banner. Cloudflare, which hosts the site, may set a strictly necessary security cookie to tell people from bots. The site admin area, used only by us, uses a sign-in cookie.</p>
+    <p>We use Cloudflare Web Analytics to count visits and see which pages are popular. It does not use cookies or build a profile of you; it records things like the page, the referring site, and the browser and country, without identifying you.</p>
+    <p>Maps use map tiles from OpenStreetMap and a map script from unpkg.com, so your browser connects to those services when you view a map.</p>
+
+    <h2>Who we share data with</h2>
+    <p>We don't sell personal data. We use these services to run the site, each under its own data protection terms:</p>
+    <ul>
+      <li><strong>Cloudflare</strong> hosts the site and handles form submissions.</li>
+      <li><strong>GitHub</strong> stores the site's content, including listings and events waiting for approval (but not the name or email of the person who sent them).</li>
+      <li>Our <strong>form handling and email tools</strong> receive form submissions, store them and send our emails. Messages to businesses are sent through <strong>Resend</strong>.</li>
+      <li>Email checking services may be used to check that a business email address works.</li>
+    </ul>
+    <p>Some of these providers are based in, or use servers in, the United States. Where data leaves the UK, it is protected by the UK's adequacy rules (including the UK-US data bridge) or the UK's standard contract clauses.</p>
+    <p>We may also share data if the law requires it.</p>
+
+    <h2>How long we keep it</h2>
+    <ul>
+      <li>Form messages and consent records: for as long as the listing, event or group is on the site, then up to two years, so we can show what was agreed.</li>
+      <li>Marketing consent: until you withdraw it. We keep a note of anyone who unsubscribes so we don't email them again.</li>
+      <li>Business details from public sources: while the business is listed. When a business closes we mark the listing as closed and stop using the contact details we hold for it.</li>
+    </ul>
+
     <h2>Your rights</h2>
-    <p>You can ask for a copy of your data, or for it to be corrected or deleted, by contacting us. You can also complain to the Information Commissioner's Office (ico.org.uk).</p>
+    <p>You can ask for a copy of the personal data we hold about you, and ask us to correct it, delete it, or stop or limit using it. You can object to our use of it based on legitimate interests, and you can always object to marketing. To do any of these, {contact}. We will reply within one month.</p>
+    <p>If you're unhappy with how we've handled your data, please tell us first. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
+
+    <h2>Children</h2>
+    <p>The site is for adults and businesses. We don't knowingly collect data from children.</p>
+
+    <h2>Changes</h2>
+    <p>If we change this policy we will update the date at the top of this page.</p>
   </div>
 </Base>

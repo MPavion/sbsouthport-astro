@@ -1,0 +1,30 @@
+---
+// One headline. The picture is only ever the one the source put in its own feed, loaded from the
+// source's own address (never copied here) and credited. Otherwise a plain placeholder with the source's name.
+import type { NewsItem } from '../lib/news';
+interface Props { item: NewsItem; size?: 'large' | 'small' }
+const { item, size = 'large' } = Astro.props;
+const date = new Date(item.date);
+const fmt = date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: date.getFullYear() === new Date().getFullYear() ? undefined : 'numeric' });
+const external = !item.internal;
+// A light, steady tint per source so placeholders differ without looking random.
+const hue = [...item.source].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+---
+<article class={`news-card news-card--${size}`}>
+  <a class="news-thumb" href={item.url} tabindex="-1" aria-hidden="true" {...(external ? { rel: 'noopener', target: '_blank' } : {})}>
+    {item.image
+      ? <img src={item.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="400" height="225" />
+      : <span class="news-ph" style={`--ph-h:${hue}`}>
+          <svg class="news-ph-art" viewBox="0 0 320 180" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+            <path class="ph-sea" d="M0 118c40-8 80-8 120 0s80 8 120 0 60-6 80-4v66H0z" />
+            <path class="ph-sand" d="M0 150c60-10 140-12 200-4s90 6 120 2v32H0z" />
+            <path class="ph-gull" d="M228 52c6-7 12-7 16 0 4-7 10-7 16 0M196 74c4-5 8-5 11 0 3-5 7-5 11 0" />
+          </svg>
+          <span class="news-ph-name">{item.source}</span>
+        </span>}
+  </a>
+  <div class="news-body">
+    <h3><a href={item.url} {...(external ? { rel: 'noopener', target: '_blank' } : {})}>{item.title}{external && <span class="visually-hidden"> (opens {item.source} in a new tab)</span>}</a></h3>
+    <p class="news-meta"><span class="news-src">{item.source}</span> · <time datetime={item.date.slice(0, 10)}>{fmt}</time>{item.image && <span class="news-credit"> · Picture: {item.source}</span>}</p>
+  </div>
+</article>

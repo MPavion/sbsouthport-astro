@@ -1,0 +1,53 @@
+---
+// Plain offer page for business owners. Price and what paid listings include are in
+// src/data/business-listings.json, so they can change without touching this page.
+import { site, town } from '../../lib/site';
+import Base from '../../layouts/Base.astro';
+import plans from '../../data/business-listings.json';
+const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'Price coming soon';
+---
+<Base title="For businesses" description={`List your ${town} business on ${site.siteName}. Free for small businesses.`}>
+  <div class="wrap prose biz">
+    <h1>For businesses</h1>
+    <p class="lead">{site.siteName} is a guide to businesses in {town}. Most businesses are already listed. Claim yours to check your details and start getting messages from local people.</p>
+
+    <div class="plans">
+      <section class="card">
+        <h2>Free</h2>
+        <p class="who">For businesses that aren't VAT registered</p>
+        <ul>
+          <li>Your listing, with contact details and opening hours</li>
+          <li>Messages from visitors, sent straight to your inbox</li>
+          <li>Your own photo, news and team, if you want them</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>{price}</h2>
+        <p class="who">For VAT-registered businesses</p>
+        <ul>
+          <li>Everything in the free listing</li>
+          {plans.paidIncludes.map((x) => <li>{x}</li>)}
+        </ul>
+      </section>
+    </div>
+
+    <h2>No commission, no bidding</h2>
+    <p>We don't charge for messages or take a cut of any work. Visitors write to you directly and you reply to them directly.</p>
+
+    <h2>Getting started</h2>
+    <p>Find your business and use “Claim this free listing”, or <a href="/claim/">claim it here</a>. If you're not listed yet, <a href="/add-business/">add your business</a>. We check every claim before changing a listing.</p>
+    <p>Don't want messages from visitors? Tell us through the <a href="/contact/">contact page</a> and we'll switch them off.</p>
+    <p><a href="/how-it-works/">How the site works</a></p>
+  </div>
+</Base>
+
+<style>
+  .biz { max-width: 760px; }
+  .lead { font-size: 1.1rem; }
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 8px; }
+  @media (max-width: 640px) { .plans { grid-template-columns: 1fr; } }
+  .plans h2 { margin: 0; font-size: 1.4rem; }
+  .plans .who { margin: 4px 0 8px; color: var(--muted); }
+  .plans ul { margin: 0; padding-left: 20px; }
+  .plans li { margin: 4px 0; }
+</style>
