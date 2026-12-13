@@ -62,7 +62,7 @@ export function validateMessage(input, recipients) {
   if (countLinks(message) > MAX_LINKS) return { ok: false, error: 'Please take out the web links. Businesses are more likely to reply to a plain message.' };
   if (input.consent !== 'yes' && input.consent !== true) return { ok: false, error: 'Please tick the box so we can pass your message on.' };
   if (!slugs.length) return { ok: false, error: 'Please choose at least one business.' };
-  if (slugs.length > MAX_RECIPIENTS) return { ok: false, error: `You can message up to ${MAX_RECIPIENTS} businesses at once.` };
+  if (slugs.length > MAX_RECIPIENTS) return { ok: false, error: `You can send one message to up to ${MAX_RECIPIENTS} businesses at a time.` };
   const unknown = slugs.filter((s) => !recipients[s]);
   if (unknown.length === slugs.length) return { ok: false, error: 'Those businesses can no longer take messages through us. Please call them instead.' };
 

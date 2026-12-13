@@ -25,7 +25,7 @@ const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCateg
   .map((f) => ({ ...f, href: f.href ?? `/listing-category/${f.id}/`, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const featureIds = new Set(features.map((f) => f.id));
 // 23 tiles plus the "all categories" tile fills rows of 2, 3, 4 and 6 evenly.
-const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23);
+const cats = allCats.filter((c) => !featureIds.has(c.id)).slice(0, 23).sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
 // Headlines with a picture come first, but no one source fills more than 60% of the row.
@@ -36,7 +36,7 @@ const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: u
 const n = (x: number) => x.toLocaleString('en-GB');
 // Category names come from mixed sources ("Estate Agent", "Beauty salon"). Show them in sentence case,
 // leaving acronyms such as MOT alone.
-const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9&]+$/.test(w) ? w : w.toLowerCase())).join(' ');
+const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : /^[A-Z0-9&]+$/.test(w) ? w : w.toLowerCase())).join(' ');
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`}>
   <section class:list={[heroImage ? "hero hero--photo" : "hero", features.length > 0 && "hero--tiles"]} style={heroStyle}>

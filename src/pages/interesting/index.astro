@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import { town } from '../../lib/site';
+import { art } from '../../lib/categoryArt';
+import data from '../../data/interesting.json';
+
+type Fact = { title: string; art: string; text: string; source: string };
+const facts = (data.facts ?? []) as Fact[];
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '').replace(/^en\.wikipedia\.org$/, 'Wikipedia');
+---
+<Base title={`Interesting ${town}: ${facts.length} things you might not know`} description={`${facts.length} surprising, checked facts about ${town}, from the pier and the sands to the people who made the town.`}>
+  <div class="wrap interesting">
+    <h1 class="h1-art"><span set:html={art('kite')} />Interesting {town}</h1>
+    <p class="lede">{facts.length} things you might not know about {town}. Every one is checked, and the source is linked under each fact.</p>
+
+    {facts.length === 0 ? <p class="muted">Nothing here yet.</p> : (
+      <ol class="facts">
+        {facts.map((f, i) => (
+          <li class="fact">
+            <span class="fact-no" aria-hidden="true">{i + 1}</span>
+            <span class="fact-art" set:html={art(f.art) ?? art('signpost')} />
+            <h2>{f.title}</h2>
+            <p>{f.text}</p>
+            <a class="fact-src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}</a>
+          </li>
+        ))}
+      </ol>
+    )}
+
+    {facts.length > 0 && (
+      <p class="muted checked">Facts checked in {data.checked}. Spotted something wrong, or know a better one? <a href="/contact/">Tell us</a>.</p>
+    )}
+  </div>
+</Base>
+
+<style>
+  .interesting .lede { font-size: 1.1rem; max-width: 60ch; }
+  .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 24px; }
+  .fact { --tint: var(--sky); position: relative; display: flex; flex-direction: column; padding: 22px 20px 16px; background: #fffdf7; border: 1.5px solid var(--ink); border-radius: 4px; box-shadow: 5px 5px 0 var(--tint); transform: rotate(-0.6deg); }
+  .fact:nth-child(even) { transform: rotate(0.5deg); --tint: color-mix(in srgb, var(--amber) 30%, transparent); }
+  .fact:nth-child(3n) { --tint: var(--sun); }
+  .fact-no { position: absolute; top: -14px; left: 16px; min-width: 32px; height: 32px; padding: 0 8px; display: grid; place-items: center; background: var(--amber); color: #fff; border: 1.5px solid var(--ink); border-radius: 999px; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 0.95rem; }
+  .fact-art { display: block; width: 64px; height: 64px; margin-bottom: 6px; }
+  .fact-art :global(.ill) { width: 64px; height: 64px; }
+  .fact h2 { margin: 0 0 6px; font-size: 1.2rem; line-height: 1.25; }
+  .fact p { margin: 0 0 12px; }
+  .fact-src { margin-top: auto; font-size: 0.82rem; color: var(--muted); }
+  .checked { margin-top: 36px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fact { transition: transform 0.15s ease; }
+    .fact:hover { transform: rotate(0deg) translate(-2px, -2px); }
+  }
+</style>

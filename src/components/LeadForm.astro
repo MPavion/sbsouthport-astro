@@ -27,6 +27,19 @@ const CONSENT_VERSION = '2026-12-11';
     <label>Website<input type="url" name="website" placeholder="https://" /></label>
     <label>What does the business do?<input name="category" /></label>
   </>)}
+  {kind !== 'contact' && (
+    <label>How is the business set up? <span class="muted">(optional)</span>
+      <select name="business_type">
+        <option value="">Choose one</option>
+        <option value="sole-trader">Sole trader (self-employed, just me)</option>
+        <option value="partnership">Partnership</option>
+        <option value="limited-company">Limited company or LLP</option>
+        <option value="charity-or-group">Charity, CIC or community group</option>
+        <option value="other">Something else</option>
+      </select>
+      <span class="muted" style="font-weight:400;font-size:.85rem">Sole traders get a “Sole trader” badge on their listing, to help people find independent local traders.</span>
+    </label>
+  )}
   {kind !== 'contact' && (<>
     <fieldset class="extras">
       <legend>Optional: show more on your listing</legend>

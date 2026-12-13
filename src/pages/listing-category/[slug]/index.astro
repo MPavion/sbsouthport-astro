@@ -61,11 +61,13 @@ const showName = rows.length > 8;
 const messageable = rows.filter((r) => r.attrs['data-msg'] === '1').length;
 const showMsg = messageable > 0 && messageable < rows.length;
 const pinned = rows.filter((r) => r.attrs['data-lat']).length;
-const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg;
+const showNear = pinned > 1;
+const anyFilter = showArea || showPhone || showWeb || showHours || showName || showMsg || showNear;
 ---
 <Base title={`${name} in ${town}`} description={`${items.length} ${name.toLowerCase()} in ${town}, with phone numbers, addresses and opening hours.`}>
   <Fragment slot="head">
     {pinned > 0 && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="" />}
+    {pinned > 0 && <script is:inline src="/js/locate.js" defer></script>}
   </Fragment>
   <div class="wrap">
     <div class="breadcrumb"><a href="/">Home</a> › <a href="/categories/">Categories</a></div>
@@ -73,8 +75,9 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     <p class="muted">{intro ?? `${items.length} ${items.length === 1 ? 'business' : 'businesses'} listed.`}</p>
     {messageable > 0 && (
       <p class="msg-intro">
-        <b>Ask {messageable === 1 ? 'this business' : `up to ${Math.min(MAX_RECIPIENTS, messageable)} businesses`} at once.</b>{' '}
-        Tick “Add to my message” on {messageable === 1 ? 'the business' : 'the ones'} you like, write one message, and each gets its own copy.
+        {messageable === 1
+          ? <><b>You can message this business from here.</b>{' '}Tick “Add to my message” on its card, then write your message.</>
+          : <><b>Message up to {Math.min(MAX_RECIPIENTS, messageable)} of these businesses in one go.</b>{' '}Tick “Add to my message” on the ones you want, write your message once, and each business gets its own copy.</>}
         {messageable < rows.length && <> {messageable} of the {rows.length} here can take messages so far.</>}
         {' '}<a href="/how-it-works/">How it works</a>
       </p>
@@ -110,6 +113,28 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
           {showWeb && <label class="check"><input type="checkbox" name="web" value="1" /> Has a website</label>}
           {showMsg && <label class="check"><input type="checkbox" name="msg" value="1" /> Takes messages</label>}
         </div>
+        {showNear && (
+          <label>Sort
+            <select name="sort">
+              <option value="">A to Z</option>
+              <option value="near">Nearest first</option>
+            </select>
+          </label>
+        )}
+        {showNear && (
+          <div class="near" id="near" hidden>
+            <div class="near-row">
+              <button type="button" class="btn near-me" id="near-me">Use my location</button>
+              <span class="muted">or</span>
+              <label class="near-pc">Postcode or street
+                <input type="text" name="where" id="near-where" placeholder="e.g. PR8 1RH" autocomplete="postal-code" />
+              </label>
+              <button type="button" class="btn secondary" id="near-go">Find</button>
+            </div>
+            <p class="near-status" id="near-status" role="status"></p>
+            <p class="near-note">Your location stays on this device and we don't store it. A postcode is looked up with postcodes.io and a street with OpenStreetMap. Distances are in a straight line.</p>
+          </div>
+        )}
         <p class="f-count" aria-live="polite"><span id="fcount">{items.length}</span> of {items.length} shown <button type="button" class="linkbtn" id="freset" hidden>Clear filters</button></p>
       </form>
     )}
@@ -164,6 +189,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
       it.el.hidden = !ok;
       if (ok) shown++;
     }
+    sortList(String(f.get('sort') ?? ''));
     document.getElementById('fcount')!.textContent = String(shown);
     document.getElementById('noresults')!.hidden = shown > 0;
     const active = !!(q || area || open || sun || phone || web || msg);
@@ -178,6 +204,99 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     refreshMap?.();
   }
+
+  // ---- Nearest first. The visitor's position is only kept in this page's memory. ----
+  const results = document.getElementById('results');
+  const nearBox = document.getElementById('near');
+  const nearStatus = document.getElementById('near-status');
+  let origin: { lat: number; lng: number; label: string } | null = null;
+
+  function miles(a: { lat: number; lng: number }, lat: number, lng: number) {
+    const r = (x: number) => (x * Math.PI) / 180;
+    const h = Math.sin(r(lat - a.lat) / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(lat)) * Math.sin(r(lng - a.lng) / 2) ** 2;
+    return 3958.8 * 2 * Math.asin(Math.sqrt(h));
+  }
+  const fmt = (mi: number) => (mi < 0.1 ? 'Under 0.1 miles away' : `${mi < 10 ? mi.toFixed(1) : Math.round(mi)} ${mi >= 0.95 && mi < 1.05 ? 'mile' : 'miles'} away`);
+
+  function sortList(sort: string) {
+    if (!results) return;
+    const near = sort === 'near';
+    if (nearBox) nearBox.hidden = !near;
+    let order = items;
+    if (near && origin) {
+      const o = origin;
+      const dist = new Map(items.map((it) => {
+        const d = it.el.dataset;
+        return [it, d.lat && d.lng ? miles(o, Number(d.lat), Number(d.lng)) : Infinity];
+      }));
+      order = [...items].sort((a, b) => dist.get(a)! - dist.get(b)!);
+      for (const it of items) {
+        let tag = it.el.querySelector<HTMLElement>('.dist');
+        if (!tag) { tag = Object.assign(document.createElement('div'), { className: 'meta dist' }); it.el.querySelector('h3')?.after(tag); }
+        const mi = dist.get(it)!;
+        tag.textContent = Number.isFinite(mi) ? fmt(mi) : 'Distance unknown';
+      }
+    } else {
+      for (const tag of results.querySelectorAll('.dist')) tag.remove();
+    }
+    results.append(...order.map((it) => it.el));
+  }
+
+  function setOrigin(lat: number, lng: number, label: string) {
+    origin = { lat, lng, label };
+    if (nearStatus) nearStatus.textContent = `Showing the nearest to ${label} first.`;
+    const sel = form?.elements.namedItem('sort') as HTMLSelectElement | null;
+    if (sel) sel.value = 'near';
+    apply();
+  }
+
+  function useMyLocation() {
+    if (!navigator.geolocation) { if (nearStatus) nearStatus.textContent = 'This browser cannot share a location. Type a postcode instead.'; return; }
+    if (nearStatus) nearStatus.textContent = 'Finding you…';
+    navigator.geolocation.getCurrentPosition(
+      (p) => setOrigin(p.coords.latitude, p.coords.longitude, 'you'),
+      (e) => { if (nearStatus) nearStatus.textContent = e.code === 1 ? 'Location is turned off for this site. Type a postcode instead.' : 'Could not find your location just now. Type a postcode instead.'; },
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 }
+    );
+  }
+
+  const PC_FULL = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  const PC_OUT = /^[A-Z]{1,2}\d[A-Z\d]?$/i;
+  let lastLookup = 0;
+  async function lookUp() {
+    const input = document.getElementById('near-where') as HTMLInputElement | null;
+    const q = (input?.value ?? '').trim();
+    if (!q || !nearStatus) return;
+    // OpenStreetMap's free geocoder allows one request a second, so slow down repeat clicks.
+    if (Date.now() - lastLookup < 1500) return;
+    lastLookup = Date.now();
+    nearStatus.textContent = 'Looking that up…';
+    try {
+      if (PC_FULL.test(q) || PC_OUT.test(q)) {
+        const kind = PC_FULL.test(q) ? 'postcodes' : 'outcodes';
+        const r = await fetch(`https://api.postcodes.io/${kind}/${encodeURIComponent(q.replace(/\s+/g, kind === 'outcodes' ? '' : ' '))}`);
+        const j = r.ok ? await r.json() : null;
+        if (j?.result?.latitude) return setOrigin(j.result.latitude, j.result.longitude, q.toUpperCase());
+        nearStatus.textContent = 'We could not find that postcode. Check it and try again.';
+        return;
+      }
+      const map = document.getElementById('catmap')?.dataset;
+      const u = new URL('https://nominatim.openstreetmap.org/search');
+      u.search = new URLSearchParams({ q, format: 'jsonv2', limit: '1', countrycodes: 'gb', ...(map?.lat ? { viewbox: `${Number(map.lng) - 0.15},${Number(map.lat) + 0.1},${Number(map.lng) + 0.15},${Number(map.lat) - 0.1}` } : {}) }).toString();
+      const r = await fetch(u, { headers: { 'Accept-Language': 'en-GB' } });
+      const j = r.ok ? await r.json() : [];
+      if (j[0]?.lat) return setOrigin(Number(j[0].lat), Number(j[0].lon), q);
+      nearStatus.textContent = 'We could not find that place. Try a postcode.';
+    } catch {
+      nearStatus.textContent = 'The lookup is not working just now. Try "Use my location" instead.';
+    }
+  }
+
+  document.getElementById('near-me')?.addEventListener('click', useMyLocation);
+  document.getElementById('near-go')?.addEventListener('click', lookUp);
+  document.getElementById('near-where')?.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); lookUp(); } });
+  // The map's "show my location" button also sorts the list.
+  addEventListener('sb-location', (e) => { const d = (e as CustomEvent).detail; setOrigin(d.lat, d.lng, 'you'); });
 
   function reset() {
     form?.reset();
@@ -241,6 +360,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     };
     m.addLayer(group);
     refreshMap();
+    (window as any).sbAddLocate?.(L, m);
 
     for (const btn of document.querySelectorAll<HTMLButtonElement>('[data-show-on-map]')) {
       btn.hidden = false;
@@ -283,6 +403,15 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   :global(.card .linkbtn) { margin-top: 8px; font-size: 0.88rem; min-height: 32px; }
   :global(.linkbtn:focus-visible), .filters :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
   #noresults { margin-top: 20px; }
+  .near { flex-basis: 100%; }
+  .near-row { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: flex-end; }
+  .near-row .muted { align-self: center; }
+  .filters .near-pc { flex: 1 1 200px; }
+  .near-pc input { width: 100%; font: inherit; font-size: 1rem; font-weight: 400; padding: 10px 12px; min-height: 44px; border: 1px solid #c9d2d8; border-radius: 8px; }
+  .near-status:empty { display: none; }
+  .near-status { margin: 10px 0 0; font-weight: 600; }
+  .near-note { margin: 8px 0 0; font-size: 0.82rem; color: var(--muted); }
+  :global(.card .dist) { color: var(--teal-dark); font-weight: 600; }
   .msg-intro { margin: 12px 0 0; padding: 12px 16px; background: color-mix(in srgb, var(--teal-light) 35%, #fff); border-radius: var(--radius); }
   /* Clusters in the site colours rather than the plugin's traffic-light defaults. */
   .catmap :global(.marker-cluster) { background: color-mix(in srgb, var(--teal) 30%, transparent); }

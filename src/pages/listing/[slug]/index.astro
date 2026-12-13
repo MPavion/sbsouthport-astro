@@ -3,7 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import FoodHygiene from '../../../components/FoodHygiene.astro';
 import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
-import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress } from '../../../lib/data';
+import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress, directionsUrl } from '../../../lib/data';
 import OfficialRegisters from '../../../components/OfficialRegisters.astro';
 import MessageBusinesses from '../../../components/MessageBusinesses.astro';
 import { canMessage } from '../../../lib/messaging.mjs';
@@ -26,6 +26,7 @@ const team = (d.team ?? []).filter((t) => t.name);
 const fmtDate = (s?: string | null) => s ? new Date(s).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
 const ward = ((registers as any).listings?.[listing.id]?.ward ?? null) as string | null;
 const address = displayAddress(d);
+const directions = directionsUrl(d);
 // Review links: the owner's own review pages (sent via the claim form), plus a plain
 // Tripadvisor search link for hospitality listings. No review data is copied or stored.
 const safeUrl = (u?: string | null) => { try { const x = new URL(u ?? ''); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
@@ -53,6 +54,7 @@ const jsonld = {
       {catList[0] ? <a href={`/listing-category/${catList[0].id}/`}>{catList[0].name}</a> : <a href="/categories/">Categories</a>}
     </div>
     {isPaid(d) && <span class="featured-tag">Featured</span>}
+    {d.soleTrader && <span class="sole-tag" title="The owner told us they are a sole trader">Sole trader</span>}
     <h1 data-pagefind-meta="title">{d.name}</h1>
     {d.tagline && <p class="muted">{d.tagline}</p>}
     <div class="chips" style="margin:12px 0 20px">
@@ -65,7 +67,7 @@ const jsonld = {
         {d.lat && d.lng && (
           <>
             <div id="map" class="map" data-lat={d.lat} data-lng={d.lng} data-name={d.name}></div>
-            <p class="muted" style="font-size:.85rem"><a href={`https://www.google.com/maps/dir/?api=1&destination=${d.lat},${d.lng}`} rel="nofollow">Get directions</a></p>
+            {directions && <p class="muted" style="font-size:.85rem"><a href={directions} target="_blank" rel="nofollow noopener">Get directions in Google Maps</a></p>}
           </>
         )}
         <OfficialRegisters kind="listings" slug={listing.id} name={d.name} />
@@ -101,7 +103,7 @@ const jsonld = {
           ? <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>
           : <a class="btn" style="display:block;text-align:center;margin-bottom:14px" href={`/claim/${listing.id}/`} data-pagefind-ignore>Claim this listing</a>}
         <dl class="info">
-          {address && <><dt>Address</dt><dd>{address}</dd></>}
+          {address && <><dt>Address</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener">Directions</a></>}</dd></>}
           {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
           {d.phone && <><dt>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
           {d.website && !isCompaniesHouse && <><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
@@ -136,6 +138,7 @@ const jsonld = {
     <Fragment slot="head">
       <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+      <script src="/js/locate.js" defer></script>
       <script is:inline>
         addEventListener('load', () => {
           const el = document.getElementById('map'); if (!el || !window.L) return;
@@ -143,6 +146,7 @@ const jsonld = {
           const m = L.map(el, { scrollWheelZoom: false }).setView(ll, 16);
           L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(m);
           L.marker(ll).addTo(m).bindPopup(el.dataset.name);
+          window.sbAddLocate && window.sbAddLocate(L, m);
         });
       </script>
     </Fragment>
