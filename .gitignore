@@ -15,3 +15,5 @@ public/images/share.jpg
 # Graphify code graph (rebuilt at session start)
 graphify-out/
 src/data/search-categories.json
+data-check-report.md
+data-check-summary.md

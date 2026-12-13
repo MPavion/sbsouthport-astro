@@ -1,6 +1,6 @@
 {
   "name": "Fleet Removals",
-  "status": "live",
+  "status": "hidden",
   "tagline": "",
   "description": "",
   "categories": [
@@ -36,5 +36,6 @@
   "importedPhoto": "fleet-removals-2.webp",
   "importedPhotoApproved": false,
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "duplicateOf": "fleet-removals"
 }

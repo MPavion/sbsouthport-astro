@@ -382,6 +382,7 @@ export default config({
         extraPhones: fields.text({ label: 'Other phone numbers', description: 'Other numbers found on their website, comma separated' }),
         contactFormUrl: fields.url({ label: 'Contact form page', description: 'Page on their website with a contact form, found by the monthly check' }),
         enrichedAt: fields.date({ label: 'Last enriched' }),
+        duplicateOf: fields.text({ label: 'Duplicate of', description: 'Set by the weekly data check: the slug of the listing this one repeats. Hidden duplicates redirect there.' }),
         reviewLinks: fields.array(
           fields.object({
             site: fields.select({
