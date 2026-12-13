@@ -52,6 +52,12 @@
     "operatesFrom": "Southport",
     "email": "hello@sbsouthport.com"
   },
+  "aiSearch": {
+    "enabled": true,
+    "minResults": 3,
+    "perIpDaily": 20,
+    "dailyLimit": 250
+  },
   "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.",
   "areas": [
     {

@@ -238,3 +238,7 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 /* "Sole trader" badge: only for owners who told us (soleTrader in the listing), never guessed. */
 .sole-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--sun); color: var(--ink); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; transform: rotate(-1.5deg); }
 .detail-head .sole-tag, h1 + .sole-tag { margin-top: 8px; }
+.ai-suggest:not(:empty) { margin-top: 16px; padding: 12px 16px; border-left: 4px solid var(--teal); background: #fff; border-radius: 8px; }
+.ai-suggest p { margin: 0 0 8px; }
+.ai-suggest .chips { margin-bottom: 8px; }
+.ai-suggest-note { font-size: 0.85rem; opacity: 0.75; }

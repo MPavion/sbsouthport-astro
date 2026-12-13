@@ -5,6 +5,8 @@ import '@fontsource-variable/fraunces/full.css';
 import '../styles/global.css';
 import supportPage from '../data/mental-health.json';
 import interesting from '../data/interesting.json';
+import { aiSettings } from '../lib/aiSearch.mjs';
+const ai = aiSettings(site);
 const hasFacts = (interesting.facts ?? []).length > 0;
 const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
 interface Props { title: string; description?: string; noindex?: boolean; jsonld?: object; }
@@ -15,7 +17,7 @@ const c = site.colours as typeof site.colours & { background?: string; sky?: str
 const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -32,6 +34,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     <link rel="alternate" type="application/rss+xml" title={`${site.siteName} news`} href="/rss.xml" />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <slot name="head" />
+    {ai.enabled && <script src="/js/ai-search.js" defer is:inline></script>}
   </head>
   <body>
     <header class="site">
@@ -71,7 +74,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           dlg.showModal();
           await load();
           if (!ui) ui = new PagefindUI({ element: '#search-pop', showSubResults: false, showImages: false, resetStyles: false, autofocus: true });
-          if (q) ui.triggerSearch(q);
+          if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search-pop'), q); }
           dlg.querySelector('input')?.focus();
         };
         document.querySelectorAll('[data-search-open]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(); }));

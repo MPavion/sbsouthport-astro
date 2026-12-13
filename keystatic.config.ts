@@ -126,6 +126,12 @@ export default config({
             itemLabel: (p) => p.fields.label.value || p.fields.id.value || 'Tile',
           }
         ),
+        aiSearch: fields.object({
+          enabled: fields.checkbox({ label: 'Use AI help when a search finds little', defaultValue: true, description: 'e.g. "aerial fitter" suggests TV repair and electricians. Needs the Workers AI binding in Cloudflare; without it the normal search is unchanged.' }),
+          minResults: fields.integer({ label: 'Ask the AI when the search finds fewer than', defaultValue: 3 }),
+          perIpDaily: fields.integer({ label: 'AI questions per visitor per day', defaultValue: 20 }),
+          dailyLimit: fields.integer({ label: 'AI questions for the whole site per day', defaultValue: 250, description: 'Repeat searches are answered from a cache and do not count.' }),
+        }, { label: 'AI search help' }),
         operator: fields.object({
           name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy, terms and footer' }),
           companyNumber: fields.text({ label: 'Company number', description: 'Companies House number, shown in the footer and legal pages. Leave empty if not a company.' }),
