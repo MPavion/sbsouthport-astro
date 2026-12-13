@@ -74,16 +74,16 @@ export const GET: APIRoute = async ({ request, locals }) => {
     await Promise.all([kv.put(kIp, String(Number(byIp ?? 0) + 1), ttl), kv.put(kAll, String(Number(all ?? 0) + 1), ttl)]);
   }
 
-  let body: { suggestions: { id: string; name: string; count: number }[]; trades: string[] };
+  let body: { suggestions: { id: string; name: string; count: number; score: number }[]; trades: string[] };
   try {
     const r = await env.AI.run(cfg.model, { messages: buildMessages(q, town), max_tokens: 60, temperature: 0 });
     const trades = parseTrades((r as any)?.response);
-    let found: Cat[] = [];
+    let found: (Cat & { score: number })[] = [];
     if (trades.length) {
       const [vecs, tradeVecs] = await Promise.all([categoryVectors(env.AI, cfg.embeddingModel), embed(env.AI, cfg.embeddingModel, trades)]);
       found = matchCategories(trades, tradeVecs, cats, vecs, cfg);
     }
-    body = { suggestions: found.map((c) => ({ id: c.id, name: c.name, count: c.count })), trades };
+    body = { suggestions: found.map((c) => ({ id: c.id, name: c.name, count: c.count, score: c.score })), trades };
   } catch (e) {
     console.log('AI SEARCH: model call failed', String(e));
     return empty('error');

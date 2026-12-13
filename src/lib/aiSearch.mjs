@@ -74,13 +74,14 @@ export function cosine(a, b) {
 export function matchCategories(trades, tradeVecs, categories, catVecs, { minSimilarity, maxSuggestions }) {
   const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const out = [];
+  const taken = new Set();
   trades.forEach((t, i) => {
     let best = categories.findIndex((c) => norm(c.name) === norm(t));
+    let top = best >= 0 ? 1 : minSimilarity;
     if (best < 0 && tradeVecs?.[i]) {
-      let top = minSimilarity;
-      catVecs.forEach((v, j) => { const s = cosine(tradeVecs[i], v); if (s >= top && !out.includes(categories[j])) { top = s; best = j; } });
+      catVecs.forEach((v, j) => { const s = cosine(tradeVecs[i], v); if (s >= top && !taken.has(j)) { top = s; best = j; } });
     }
-    if (best >= 0 && !out.includes(categories[best])) out.push(categories[best]);
+    if (best >= 0 && !taken.has(best)) { taken.add(best); out.push({ ...categories[best], score: Math.round(top * 100) / 100 }); }
   });
   return out.slice(0, maxSuggestions);
 }
