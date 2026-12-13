@@ -14,7 +14,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
     <div class="plans">
       <section class="card">
         <h2>Free</h2>
-        <p class="who">For every business</p>
+        <p class="who">For small businesses (not VAT registered)</p>
         <ul>
           <li>Your listing, with contact details and opening hours</li>
           <li>Messages from visitors, sent straight to your inbox</li>
@@ -23,7 +23,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
       </section>
       <section class="card">
         <h2>{price}</h2>
-        <p class="who">Featured, if you want it</p>
+        <p class="who">Featured, open to any business</p>
         <ul>
           <li>Everything in the free listing</li>
           {plans.paidIncludes.map((x) => <li>{x}</li>)}
@@ -31,7 +31,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
       </section>
     </div>
 
-    <p class="muted">Every business can have a free listing. Featured is optional. We're not VAT registered, so no VAT is added to any price.</p>
+    <p class="muted">Small businesses that aren't VAT registered can claim and update their listing free. Larger businesses stay listed too, and can claim and add to their listing with Featured. No VAT is added to our prices.</p>
 
     <h2>No commission, no bidding</h2>
     <p>We don't charge for messages or take a cut of any work. Visitors write to you directly and you reply to them directly.</p>
@@ -40,7 +40,7 @@ const price = plans.paidPricePerYear ? `£${plans.paidPricePerYear} a year` : 'P
     <p>Want more people to see you? <a href="/advertise/">Put a banner on the site</a> from £{Number((site as any).advertising?.pricePerMonth ?? 29.99).toFixed(2)} a month.</p>
 
     <h2>Getting started</h2>
-    <p>Find your business and use “Claim this free listing”, or <a href="/claim/">claim it here</a>. If you're not listed yet, <a href="/add-business/">add your business</a>. We check every claim before changing a listing.</p>
+    <p>Find your business and use “Claim this listing”, or <a href="/claim/">claim it here</a>. If you're not listed yet, <a href="/add-business/">add your business</a>. We check every claim before changing a listing.</p>
     <p>Don't want messages from visitors? Tell us through the <a href="/contact/">contact page</a> and we'll switch them off.</p>
     <p><a href="/how-it-works/">How the site works</a></p>
   </div>

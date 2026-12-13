@@ -3,9 +3,9 @@ import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
 ---
-<Base title="Claim your listing" description={`Own a ${town} business listed on ${site.siteName}? Claim your free listing to correct your details and add photos, opening hours, news and your team.`}>
+<Base title="Claim your listing" description={`Own a ${town} business listed on ${site.siteName}? Claim your listing to correct your details and add photos, opening hours, news and your team.`}>
   <div class="wrap">
-    <h1>Claim your free listing</h1>
+    <h1>Claim your listing</h1>
     <p class="muted">Tell us which business is yours and what needs changing. We'll check and update it, and you can send a photo you own to show on your listing. <a href="/for-businesses/">What listings include</a>.</p>
     <LeadForm kind="claim" />
   </div>
