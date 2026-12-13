@@ -11,7 +11,7 @@
   "lat": "53.624655",
   "lng": "-3.0092555",
   "phone": "+44 1704 500080",
-  "email": "",
+  "email": "graham@yanktanx.co.uk",
   "website": "https://yanktanx.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -35,11 +35,17 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "yanktanx.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "contactName": "Graham Henry Golightly",
   "contactRole": "director",
   "contactSource": "companies-house",
   "officers": "Graham Henry Golightly",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "mobile": "07812 102404",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

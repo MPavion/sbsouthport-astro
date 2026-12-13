@@ -36,11 +36,14 @@
   "importedPhoto": "southport-honda.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://coxmotorgroup.com/locations/dealership/southport-honda",
+  "contactFormUrl": "https://coxmotorgroup.com/locations/dealership/north-west-honda-super-store",
   "contactName": "Christyna O'",
   "contactRole": "manager",
   "contactSource": "website",
   "extraPhones": "01704 333867, 01253 547516, 01253 547570",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

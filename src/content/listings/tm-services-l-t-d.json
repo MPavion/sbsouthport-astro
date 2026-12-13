@@ -39,5 +39,8 @@
   "contactFormUrl": "http://quotingyouhappywithcleaning.co.uk/contact.php",
   "mobile": "07706 778182",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

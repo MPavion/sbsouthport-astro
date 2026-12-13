@@ -39,5 +39,8 @@
   "newsFeedUrl": "https://thehubatbanks.co.uk/?feed=rss2",
   "latestNews": [],
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -35,12 +35,15 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "gentle-beauty-and-aesthetics.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "contactFormUrl": "https://www.gentle-beauty.co.uk/contact-us/",
   "newsFeedUrl": "https://www.gentle-beauty.co.uk/feed/",
   "latestNews": [],
   "emailSource": "website",
   "emailStatus": "domain-ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

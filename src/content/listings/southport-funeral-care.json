@@ -36,7 +36,7 @@
   "importedPhoto": "southport-funeral-care.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
-  "contactFormUrl": "https://southportfuneralcare.co.uk/about-us/",
+  "contactFormUrl": "https://southportfuneralcare.co.uk/contact/",
   "newsFeedUrl": "https://southportfuneralcare.co.uk/feed/",
   "latestNews": [
     {
@@ -62,5 +62,8 @@
   "emailStatus": "domain-ok",
   "officers": "David Richard Jackson",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

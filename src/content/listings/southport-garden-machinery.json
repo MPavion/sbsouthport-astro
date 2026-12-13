@@ -11,7 +11,7 @@
   "lat": "53.6391467",
   "lng": "-3.0053364",
   "phone": "+44 1704 542894",
-  "email": "",
+  "email": "sales@southportlawnmowers.co.uk",
   "website": "http://www.southportlawnmowers.co.uk/",
   "facebook": "https://www.facebook.com/nwgardenmachinery",
   "instagram": "",
@@ -42,5 +42,10 @@
   "contactSource": "companies-house",
   "officers": "William Arthur Addison, Andrew Adam  Holden Hall",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "177347673",
+  "vatStatus": "number-on-website",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

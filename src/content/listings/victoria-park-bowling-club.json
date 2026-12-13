@@ -48,5 +48,8 @@
   "mobile": "07860 309723",
   "extraPhones": "07818 093151, 07816 287273, 07543 345700",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

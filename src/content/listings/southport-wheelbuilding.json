@@ -35,7 +35,12 @@
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-wheelbuilding.webp",
   "importedPhotoApproved": false,
-  "websiteStatus": "unreachable",
+  "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "newsFeedUrl": "http://wheelbuilders.blogspot.com/feeds/posts/default",
+  "latestNews": [],
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13"
 }

@@ -11,7 +11,7 @@
   "lat": "53.658678",
   "lng": "-2.964262",
   "phone": "+44 1704 538507",
-  "email": "",
+  "email": "sophie.maddocks@hotmail.co.uk",
   "website": "http://www.sophiemaddocks.co.uk/",
   "facebook": "https://m.facebook.com/sophieandannadressmakers",
   "instagram": "https://www.instagram.com/sophieandannaofficial/",
@@ -39,5 +39,10 @@
   "contactFormUrl": "https://www.sophiemaddocks.co.uk/contact.html",
   "mobile": "07738 914963",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

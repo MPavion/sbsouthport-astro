@@ -11,7 +11,7 @@
   "lat": "53.6433964",
   "lng": "-2.9624901",
   "phone": "+44 7712 358403",
-  "email": "",
+  "email": "sales@southportcontainerstorage.co.uk",
   "website": "http://www.southportcontainerstorage.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -41,5 +41,10 @@
   "contactSource": "companies-house",
   "officers": "Joanna Jane Lyon, Paul Andrew Lyon, Penelope Jane Lyon",
   "organisationType": "company",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "domain-ok"
 }

@@ -11,10 +11,10 @@
   "lat": "53.6450504",
   "lng": "-3.0024528",
   "phone": "+44 7970 704957",
-  "email": "",
+  "email": "info@yogabyrose.co",
   "website": "https://yogabyrose.co.uk/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/rose.x.rose.x.rose/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -37,5 +37,28 @@
   "importedPhotoApproved": false,
   "websiteStatus": "ok",
   "organisationType": "not-found",
-  "enrichedAt": "2026-12-13"
+  "enrichedAt": "2026-12-13",
+  "newsFeedUrl": "https://yogabyrose.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "You’ve Got Mail: The Trouble With Reinventing The Wheel",
+      "url": "https://yogabyrose.co.uk/youve-got-mail-the-trouble-with-reinventing-the-wheel/",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Neighbourhoods &#038; Banana Bread",
+      "url": "https://yogabyrose.co.uk/neighbourhoods-banana-bread/",
+      "date": "2026-07-16"
+    },
+    {
+      "title": "The Glory Of Inconvenience",
+      "url": "https://yogabyrose.co.uk/the-glory-of-inconvenience/",
+      "date": "2026-07-16"
+    }
+  ],
+  "vatNumber": "",
+  "vatStatus": "none-found",
+  "vatCheckedAt": "2026-12-13",
+  "emailSource": "website",
+  "emailStatus": "invalid"
 }
