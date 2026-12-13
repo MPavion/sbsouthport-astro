@@ -11,13 +11,13 @@
   "lat": "53.654962",
   "lng": "-2.9760491",
   "phone": "+44 7956 997582",
-  "email": "",
+  "email": "team@spp-driving.school",
   "website": "http://spp-driving.school/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/sppdrivingschool",
+  "instagram": "https://www.instagram.com/sppdrivingschool",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@sppdrivingschool",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "spp-driving-school.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "http://spp-driving.school/contact-spp-driving-school.php",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

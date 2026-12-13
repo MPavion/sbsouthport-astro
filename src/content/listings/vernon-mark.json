@@ -11,11 +11,11 @@
   "lat": "53.6312749",
   "lng": "-3.013123",
   "phone": "+44 1704 565649",
-  "email": "",
+  "email": "mark@mjvernon.co.uk",
   "website": "https://markvernon.net/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/pages/Mark-Vernon-Heating-Plumbing-Engineer/957898907633303",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/MarkVernonHeat",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vernon-mark.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.markvernon.net/contact-us/",
+  "newsFeedUrl": "https://www.markvernon.net/feed/",
+  "latestNews": [
+    {
+      "title": "Winter Tips for Your Worcester Bosch Boiler",
+      "url": "https://www.markvernon.net/winter-tips-for-your-worcester-bosch-boiler/",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Why Should you Choose a Worcester Bosch Compact Boiler for Your Home?",
+      "url": "https://www.markvernon.net/why-should-you-choose-a-worcester-bosch-compact-boiler-for-your-home/",
+      "date": "2026-10-29"
+    },
+    {
+      "title": "Choosing the right size Worcester Bosch boiler for your home",
+      "url": "https://www.markvernon.net/choosing-right-size-worcester-bosch-boiler-home/",
+      "date": "2026-09-21"
+    }
+  ],
+  "mobile": "07966 364863",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

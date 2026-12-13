@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "09129698",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "wayland-environmental.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Andrea Lamble",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrea Lamble, John Lamble",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

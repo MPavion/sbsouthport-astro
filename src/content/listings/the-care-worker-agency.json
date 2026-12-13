@@ -11,9 +11,9 @@
   "lat": "53.6436072",
   "lng": "-3.0106202",
   "phone": "+44 1704 545544",
-  "email": "",
+  "email": "info@careworkeragency.com",
   "website": "http://www.careworkeragency.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/thecareworkeragency/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,30 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-care-worker-agency.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.careworkeragency.com/contact/",
+  "newsFeedUrl": "https://www.careworkeragency.com/feed/",
+  "latestNews": [
+    {
+      "title": "Right Support, Right Care, Right Culture Policy",
+      "url": "https://www.careworkeragency.com/right-support-right-care-right-culture-policy/",
+      "date": "2026-09-17"
+    },
+    {
+      "title": "CONSENT AND CUSTOMER INVOLVEMENT policy",
+      "url": "https://www.careworkeragency.com/consent-and-customer-involvement-policy-2/",
+      "date": "2026-06-19"
+    },
+    {
+      "title": "Digital Records Management Policy",
+      "url": "https://www.careworkeragency.com/digital-records-management-policy/",
+      "date": "2026-02-23"
+    }
+  ],
+  "mobile": "07503 648680",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

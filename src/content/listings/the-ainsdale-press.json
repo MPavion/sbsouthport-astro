@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "00880572",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-ainsdale-press.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "John Robert Myerscough",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "John Robert Myerscough",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

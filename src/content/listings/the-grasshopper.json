@@ -15,7 +15,7 @@
   "website": "https://twitter.com/the_grasshopper",
   "facebook": "",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/the_grasshopper",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-grasshopper.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

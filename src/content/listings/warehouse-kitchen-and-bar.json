@@ -1,6 +1,6 @@
 {
   "name": "Warehouse Kitchen and Bar",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -28,11 +28,13 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03109087",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "warehouse-kitchen-and-bar.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

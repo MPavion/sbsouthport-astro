@@ -11,10 +11,10 @@
   "lat": "53.6515963",
   "lng": "-3.0002556",
   "phone": "+44 1704 546232",
-  "email": "",
+  "email": "info@volaresouthport.co.uk",
   "website": "http://www.volaresouthport.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/Volaresouthport/",
+  "instagram": "https://www.instagram.com/Volaresouthport",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "volare.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

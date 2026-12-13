@@ -11,7 +11,7 @@
   "lat": "53.6491708",
   "lng": "-2.9911758",
   "phone": "+44 1704 532208",
-  "email": "",
+  "email": "stokersusedcarcentre@hotmail.co.uk",
   "website": "http://www.stokersusedcarcentre.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "stokers-used-car-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.stokersusedcarcentre.co.uk/contact",
+  "mobile": "07790 522127",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

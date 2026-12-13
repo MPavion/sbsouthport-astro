@@ -28,11 +28,17 @@
     "Sunday": "07:00 AM - 11:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "13205479",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "v-k-saba-wines.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Kinothini Visvanathan",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Kinothini Visvanathan",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

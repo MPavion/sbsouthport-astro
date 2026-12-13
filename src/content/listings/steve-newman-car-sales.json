@@ -28,11 +28,18 @@
     "Sunday": "11:00 AM - 04:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "16891194",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "steve-newman-car-sales.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Harry Austen Newman",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Harry Austen Newman",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

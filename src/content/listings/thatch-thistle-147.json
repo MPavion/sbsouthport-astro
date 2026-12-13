@@ -11,10 +11,10 @@
   "lat": "53.6394882",
   "lng": "-2.9729699",
   "phone": "+44 1704 320754",
-  "email": "",
+  "email": "info@thethatchandthistlesouthport.co.uk",
   "website": "https://thethatchandthistlesouthport.co.uk/index",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/239026922622644",
+  "instagram": "https://www.instagram.com/thethatchandthistle",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "thatch-thistle-147.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

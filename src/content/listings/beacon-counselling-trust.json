@@ -8,13 +8,13 @@
   ],
   "address": "Sefton",
   "phone": "0151 226 0696",
-  "email": "support@beaconcounsellingtrust.co.uk",
+  "email": "admin@beaconcounsellingtrust.co.uk",
   "website": "https://beaconcounsellingtrust.co.uk/get-support/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/BCTNorthWest",
+  "instagram": "https://www.instagram.com/BCTNorthWest/",
+  "twitter": "https://twitter.com/BCTNorthWest",
+  "linkedin": "https://uk.linkedin.com/company/beacon-counselling-trust",
+  "youtube": "https://www.youtube.com/c/BeaconcounsellingtrustCoUk263",
   "hours": null,
   "image": null,
   "companyNumber": "",
@@ -22,5 +22,32 @@
   "featured": false,
   "source": "manual-2026-12",
   "lastChecked": "2026-12-13",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://beaconcounsellingtrust.co.uk/contacts/",
+  "newsFeedUrl": "https://beaconcounsellingtrust.co.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Paul's Place Quiz at The British Music Experience",
+      "url": "https://beaconcounsellingtrust.co.uk/pauls-place-quiz-at-the-british-music-experience/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Paul's Place at The Cavern – Wednesday 03/02/2027",
+      "url": "https://beaconcounsellingtrust.co.uk/pauls-place-at-the-cavern/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Beacon brings workplace wellbeing conversation to BuildForce Armed Forces Insight Day",
+      "url": "https://beaconcounsellingtrust.co.uk/beacon-brings-workplace-wellbeing-conversation-to-buildforce-armed-forces-insight-day/",
+      "date": "2026-10-22"
+    }
+  ],
+  "contactName": "Professor David Best",
+  "contactRole": "director",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

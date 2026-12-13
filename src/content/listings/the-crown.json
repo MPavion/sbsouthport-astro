@@ -11,7 +11,7 @@
   "lat": "53.6175443",
   "lng": "-3.0166265",
   "phone": "+44 1704 569149",
-  "email": "",
+  "email": "josh.stable@verse.co.uk",
   "website": "https://emberinns.co.uk/nationalsearch/yorkshireandthehumber/thecrownbirkdale?utm_source=google",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-crown.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

@@ -11,13 +11,13 @@
   "lat": "53.6524399",
   "lng": "-3.0145145",
   "phone": "",
-  "email": "",
+  "email": "data.requests@tenpin.co.uk",
   "website": "https://tenpin.co.uk/our-locations/southport/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/TenpinUK",
+  "instagram": "https://www.instagram.com/tenpin_uk/",
   "twitter": "",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/@TenpinRollWithIt",
   "hours": {
     "Monday": "10:00 AM - 12:00 AM",
     "Tuesday": "10:00 AM - 12:00 AM",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tenpin-southport.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.tenpin.co.uk/our-company/contact-us/",
+  "extraPhones": "03330 346100, 03330 050221, 020 3441 0700",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

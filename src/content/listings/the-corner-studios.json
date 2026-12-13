@@ -11,7 +11,7 @@
   "lat": "53.6607196",
   "lng": "-2.9660272",
   "phone": "+44 1704 618452",
-  "email": "",
+  "email": "hello@thecorner-studios.co.uk",
   "website": "https://thecorner-studios.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-corner-studios.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.thecorner-studios.co.uk/pages/contact",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

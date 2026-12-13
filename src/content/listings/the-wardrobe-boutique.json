@@ -28,11 +28,17 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14007323",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-wardrobe-boutique.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "contactName": "Denise Collins",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Denise Collins",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

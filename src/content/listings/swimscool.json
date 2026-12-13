@@ -1,6 +1,6 @@
 {
   "name": "Swimscool",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -11,10 +11,10 @@
   "lat": "53.6735293",
   "lng": "-2.960857",
   "phone": "+44 7853 814777",
-  "email": "",
+  "email": "aaron@swimscoolmhc.co.uk",
   "website": "http://swims.cool/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/swimscool",
+  "instagram": "https://www.instagram.com/swims.cool",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -28,11 +28,16 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "05390159",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "swimscool.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

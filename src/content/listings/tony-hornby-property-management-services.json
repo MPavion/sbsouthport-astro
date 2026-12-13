@@ -11,7 +11,7 @@
   "lat": "53.6485444",
   "lng": "-3.0015856",
   "phone": "+44 1704 500388",
-  "email": "",
+  "email": "office@tonyhornby.co.uk",
   "website": "http://www.tonyhornby.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tony-hornby-property-management-services.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.hornbylettings.co.uk/contact-us",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

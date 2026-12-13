@@ -14,7 +14,7 @@
   "email": "",
   "website": "https://instagram.com/topgbarber1?igshid=MzMyNGUyNmU2YQ==",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://instagram.com/topgbarber1",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "top-g-barber.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

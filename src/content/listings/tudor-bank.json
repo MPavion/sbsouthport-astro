@@ -11,13 +11,13 @@
   "lat": "53.6418696",
   "lng": "-3.019357",
   "phone": "+44 1704 569260",
-  "email": "",
+  "email": "manager.tudorbank@wecaregroup.co.uk",
   "website": "https://wecaregroup.co.uk/our-homes/tudor-bank-nursing-home",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/tudorbanknursinghome/",
+  "instagram": "https://www.instagram.com/the_wecaregroup/",
   "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "linkedin": "https://uk.linkedin.com/company/we-care-group",
+  "youtube": "https://www.youtube.com/channel/UCR57wIjOxToFMOhFxw6a08Q",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,33 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tudor-bank.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://wecaregroup.co.uk/contact-us",
+  "newsFeedUrl": "https://wecaregroup.co.uk/feed",
+  "latestNews": [
+    {
+      "title": "We Care Group and Summit Care Group Celebrate Four National Care Awards Finalists",
+      "url": "https://wecaregroup.co.uk/news/7140-2",
+      "date": "2026-10-19"
+    },
+    {
+      "title": "We Care Group Team Member Reaches Final of Care Sector’s Got Talent",
+      "url": "https://wecaregroup.co.uk/news/we-care-group-team-member-reaches-final-of-care-sectors-got-talent",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "We Care Group Named Among the UK's Top 10 Mid-Size Care Providers in the 2026 Lottie Awards",
+      "url": "https://wecaregroup.co.uk/news/we-care-group-named-among-the-uks-top-10-mid-size-care-providers-in-the-2026-lottie-awards",
+      "date": "2026-07-20"
+    }
+  ],
+  "contactName": "Holly Daniel",
+  "contactRole": "director",
+  "contactSource": "website",
+  "extraPhones": "01923 820909",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

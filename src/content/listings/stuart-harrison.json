@@ -11,7 +11,7 @@
   "lat": "53.6362596",
   "lng": "-3.0008923",
   "phone": "+44 7956 370037",
-  "email": "",
+  "email": "stu@funcrew.co.uk",
   "website": "http://stu-art.biz/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "stuart-harrison.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactName": "Content Creator",
+  "contactRole": "co-owner",
+  "contactSource": "website",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

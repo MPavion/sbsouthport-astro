@@ -11,10 +11,10 @@
   "lat": "53.6711496",
   "lng": "-2.962102",
   "phone": "+44 7958 626296",
-  "email": "",
+  "email": "john@grffn.co",
   "website": "https://sparkesgardens.tumblr.com/",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/emilie.hofferber",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "sparkes-gardens.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "invalid",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

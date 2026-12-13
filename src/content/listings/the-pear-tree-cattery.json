@@ -28,11 +28,18 @@
     "Sunday": "08:00 PM - 11:00 AM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14021429",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-pear-tree-cattery.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Jennifer Joinson",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Jennifer Joinson, Karen Marie Joinson",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

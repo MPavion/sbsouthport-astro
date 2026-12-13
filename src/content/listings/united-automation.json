@@ -11,13 +11,13 @@
   "lat": "53.6288053",
   "lng": "-2.9881371",
   "phone": "+44 1704 516517",
-  "email": "",
+  "email": "enquiries@united-automation.com",
   "website": "https://united-automation.com/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
-  "linkedin": "",
-  "youtube": "",
+  "facebook": "https://www.facebook.com/unitedautomationltd",
+  "instagram": "https://www.instagram.com/unitedautomationltd/",
+  "twitter": "https://twitter.com/UA_Limited",
+  "linkedin": "https://www.linkedin.com/company/united-automation-limited/",
+  "youtube": "https://www.youtube.com/@unitedautomationltd/",
   "hours": {
     "Monday": "08:00 AM - 05:30 PM",
     "Tuesday": "08:00 AM - 05:30 PM",
@@ -28,9 +28,38 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "02714552",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30"
+  "lastChecked": "2024-08-30",
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://united-automation.com/contact-us/",
+  "newsFeedUrl": "https://united-automation.com/feed/",
+  "latestNews": [
+    {
+      "title": "Industrial Heating Audit Checklist: Pre-Winter Guide",
+      "url": "https://united-automation.com/industrial-heating-audit-checklist-winter-maintenance/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "What Are Thyristor Power Controllers and How Do They Work?",
+      "url": "https://united-automation.com/thyristor-power-controllers-how-they-work/",
+      "date": "2026-11-09"
+    },
+    {
+      "title": "Infresco Infrared Heater Controllers: Cut Energy Costs &#038; Protect Lamps",
+      "url": "https://united-automation.com/infresco-infrared-heater-controllers-cut-energy-costs-protect-lamps/",
+      "date": "2026-10-02"
+    }
+  ],
+  "extraPhones": "01704 516501",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "Dean Bernard Fashoni",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Dean Bernard Fashoni, Jean Constance Fashoni, Sarah Louise Fashoni",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

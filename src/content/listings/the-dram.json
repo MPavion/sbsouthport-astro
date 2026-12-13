@@ -13,8 +13,8 @@
   "phone": "+44 1704 790597",
   "email": "",
   "website": "http://www.the-dram.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/The-Dram-Gift-Shop-100644755912999",
+  "instagram": "https://www.instagram.com/thedramofchurchtown/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-dram.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://the-dram.co.uk/contact/",
+  "newsFeedUrl": "https://the-dram.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07548 643758",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

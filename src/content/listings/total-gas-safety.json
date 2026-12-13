@@ -11,7 +11,7 @@
   "lat": "53.6399956",
   "lng": "-3.0038877",
   "phone": "+44 1704 577700",
-  "email": "",
+  "email": "totalgassafety@outlook.com",
   "website": "https://totalgassafety.com/",
   "facebook": "",
   "instagram": "",
@@ -28,11 +28,20 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03440507",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "total-gas-safety.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "contactName": "James David Darby",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "James David Darby",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -13,7 +13,7 @@
   "phone": "",
   "email": "",
   "website": "https://facebook.com/southportofficespace/",
-  "facebook": "",
+  "facebook": "https://facebook.com/southportofficespace/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,7 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-shakespeare-centre.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

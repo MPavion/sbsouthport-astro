@@ -34,5 +34,16 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "st-philip-and-st-paul-with-wesley.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://stphilipandstpaulwithwesley.org.uk/feed/",
+  "latestNews": [
+    {
+      "title": "Hello world!",
+      "url": "https://stphilipandstpaulwithwesley.org.uk/hello-world/",
+      "date": "2026-12-02"
+    }
+  ],
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

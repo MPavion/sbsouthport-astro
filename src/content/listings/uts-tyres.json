@@ -11,9 +11,9 @@
   "lat": "53.6409568",
   "lng": "-2.9681749",
   "phone": "+44 1704 541649",
-  "email": "",
+  "email": "info@utstyres.com",
   "website": "https://utstyres.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/UtsTyres/",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "uts-tyres.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://utstyres.com/contact-us/",
+  "newsFeedUrl": "https://utstyres.com/feed/",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

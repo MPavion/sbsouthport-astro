@@ -11,11 +11,11 @@
   "lat": "53.652282",
   "lng": "-2.9669653",
   "phone": "+44 1704 212047",
-  "email": "",
+  "email": "admin@stsimonsouthport.org.uk",
   "website": "http://stsimonsouthport.org.uk/",
-  "facebook": "",
-  "instagram": "",
-  "twitter": "",
+  "facebook": "https://www.facebook.com/stsimonandstjudewithallsouls",
+  "instagram": "https://www.instagram.com/stsimonsouthport",
+  "twitter": "https://www.twitter.com/",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "st-simon-st-jude-with-all-souls-church.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://stsimonsouthport.org.uk/Groups/332199/Contact_Us.aspx",
+  "newsFeedUrl": "https://stsimonsouthport.org.uk/publisher/RSS.xml",
+  "latestNews": [],
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

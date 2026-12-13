@@ -11,13 +11,13 @@
   "lat": "53.6449264",
   "lng": "-3.0045307",
   "phone": "",
-  "email": "",
+  "email": "phishing@tescobank.com",
   "website": "https://tescobank.com/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/tesco.bank/",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://x.com/TescoBankHelp",
   "linkedin": "",
-  "youtube": "",
+  "youtube": "https://www.youtube.com/user/tescobank",
   "hours": {
     "Monday": "12:00 AM - 12:00 AM",
     "Tuesday": "12:00 AM - 12:00 AM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "tesco-bank-atm-2.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "extraPhones": "03001 232040, 03453 004278, 01268 508027",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

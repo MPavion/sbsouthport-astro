@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "03263617",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "trm-international.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Tony Ronald Mcdonald",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Tony Ronald Mcdonald",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -16,7 +16,7 @@
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/united-legal-assistance",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 08:00 PM",
@@ -28,11 +28,20 @@
     "Sunday": "08:00 AM - 08:00 PM"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08934259",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "united-legal-assistance.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.united-legal.co.uk/contact-us/",
+  "extraPhones": "01704 337642, 01704 337645, 01704 337643",
+  "contactName": "Adam Michael Hughes",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Adam Michael Hughes, Gavin Alan Hughes, Peter Mitchell",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

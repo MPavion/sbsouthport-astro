@@ -11,9 +11,9 @@
   "lat": "53.5961494",
   "lng": "-3.0406756",
   "phone": "+44 1704 809003",
-  "email": "",
+  "email": "info@theainsdaleclub.co.uk",
   "website": "https://theainsdaleclub.co.uk/",
-  "facebook": "",
+  "facebook": "https://facebook.com/543355895824497",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-ainsdale-club.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://theainsdaleclub.co.uk/club-info/",
+  "newsFeedUrl": "https://theainsdaleclub.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07515 353434",
+  "extraPhones": "01704 578534, 07753 172339, 07977 275197",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

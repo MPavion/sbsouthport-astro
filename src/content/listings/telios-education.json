@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "08675629",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "telios-education.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "unreachable",
+  "contactName": "Andrew John Murden",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Andrew John Murden",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

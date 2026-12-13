@@ -11,7 +11,7 @@
   "lat": "53.6449098",
   "lng": "-2.9967945",
   "phone": "+44 1704 534411",
-  "email": "",
+  "email": "customerservices@warehousefashion.com",
   "website": "http://www.warehouse.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,10 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "warehouse.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

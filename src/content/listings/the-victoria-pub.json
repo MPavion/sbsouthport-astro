@@ -34,5 +34,12 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-victoria-pub.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://victoriasouthport.co.uk/home/contact-us/",
+  "newsFeedUrl": "https://victoriasouthport.co.uk/feed/",
+  "latestNews": [],
+  "extraPhones": "01704 544121",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

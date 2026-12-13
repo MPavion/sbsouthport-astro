@@ -11,11 +11,11 @@
   "lat": "53.6454063",
   "lng": "-3.0083648",
   "phone": "+44 1704 532192",
-  "email": "",
+  "email": "info@barbersparlour.co.uk",
   "website": "https://barbersparlour.co.uk/",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/barbersparloursouthport",
   "instagram": "",
-  "twitter": "",
+  "twitter": "https://twitter.com/Barbers_Parlour",
   "linkedin": "",
   "youtube": "",
   "hours": {
@@ -34,5 +34,15 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "the-barbers-parlour.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://barbersparlour.co.uk/contact-2/",
+  "newsFeedUrl": "https://barbersparlour.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07841 410060",
+  "extraPhones": "01704 618082",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

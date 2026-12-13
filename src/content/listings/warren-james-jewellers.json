@@ -11,10 +11,10 @@
   "lat": "53.6466199",
   "lng": "-3.0048481",
   "phone": "+44 1704 500045",
-  "email": "",
+  "email": "customers@warren-james.co.uk",
   "website": "http://www.warrenjames.co.uk/",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://facebook.com/warrenjamesjewellers",
+  "instagram": "https://instagram.com/warrenjamesjewellers",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "warren-james-jewellers.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.warrenjames.co.uk/contact-us/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

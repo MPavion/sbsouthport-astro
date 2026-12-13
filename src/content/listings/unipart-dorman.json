@@ -11,12 +11,12 @@
   "lat": "53.6421048",
   "lng": "-2.969992",
   "phone": "+44 1704 518000",
-  "email": "",
+  "email": "dorman.enquiries@unipartdorman.co.uk",
   "website": "http://unipartdorman.co.uk/",
   "facebook": "",
   "instagram": "",
   "twitter": "",
-  "linkedin": "",
+  "linkedin": "https://www.linkedin.com/company/unipart-dorman/",
   "youtube": "",
   "hours": {
     "Monday": "08:00 AM - 05:00 PM",
@@ -34,5 +34,11 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "unipart-dorman.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "contactFormUrl": "https://www.unipartdorman.co.uk/contact-us/",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

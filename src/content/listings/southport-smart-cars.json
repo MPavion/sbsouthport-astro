@@ -11,7 +11,7 @@
   "lat": "53.6436872",
   "lng": "-2.9669131",
   "phone": "+44 1704 538713",
-  "email": "",
+  "email": "info@ww-smart-parts.co.uk",
   "website": "http://www.ww-smart-parts.co.uk/",
   "facebook": "",
   "instagram": "",
@@ -34,5 +34,13 @@
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "southport-smart-cars.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "ok",
+  "newsFeedUrl": "https://ww-smart-parts.co.uk/feed/",
+  "latestNews": [],
+  "mobile": "07581 430415",
+  "emailSource": "website",
+  "emailStatus": "domain-ok",
+  "organisationType": "not-found",
+  "enrichedAt": "2026-12-13"
 }

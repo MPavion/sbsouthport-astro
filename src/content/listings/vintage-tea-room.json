@@ -1,6 +1,6 @@
 {
   "name": "Vintage Tea Room",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -13,7 +13,7 @@
   "phone": "+44 7599 975339",
   "email": "",
   "website": "https://facebook.com/vintagetearoom1",
-  "facebook": "",
+  "facebook": "https://facebook.com/vintagetearoom1",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,13 @@
     "Sunday": "24 hours open"
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14551188",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "vintage-tea-room.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

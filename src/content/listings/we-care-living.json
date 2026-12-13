@@ -28,11 +28,18 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "14833931",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "we-care-living.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "websiteStatus": "dead",
+  "contactName": "Dean Dunston Thomas",
+  "contactRole": "director",
+  "contactSource": "companies-house",
+  "officers": "Dean Dunston Thomas",
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

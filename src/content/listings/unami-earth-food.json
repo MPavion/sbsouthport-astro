@@ -1,6 +1,6 @@
 {
   "name": "Unami Earth Food",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -13,7 +13,7 @@
   "phone": "+44 7761 020331",
   "email": "",
   "website": "https://facebook.com/unamiearthfood",
-  "facebook": "",
+  "facebook": "https://facebook.com/unamiearthfood",
   "instagram": "",
   "twitter": "",
   "linkedin": "",
@@ -28,11 +28,13 @@
     "Sunday": ""
   },
   "image": null,
-  "companyNumber": "",
+  "companyNumber": "15651300",
   "claimed": false,
   "featured": false,
   "source": "import-2024",
   "lastChecked": "2024-08-30",
   "importedPhoto": "unami-earth-food.webp",
-  "importedPhotoApproved": false
+  "importedPhotoApproved": false,
+  "organisationType": "company",
+  "enrichedAt": "2026-12-13"
 }

@@ -1,0 +1,8 @@
+# Data, not code: keep the graph about the site code
+src/content/
+photos/
+public/
+data/
+*.json
+!package.json
+!site.config.json
