@@ -15,12 +15,25 @@ export default config({
     brand: { name: site.siteName },
     navigation: {
       Settings: ['settings'],
+      Pages: ['about'],
       Directory: ['listings', 'categories'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
     },
   },
   singletons: {
+    // The About page. Edit the words here; the page is at /about/.
+    about: singleton({
+      label: 'About page',
+      path: 'src/content/pages/about',
+      format: { contentField: 'content' },
+      entryLayout: 'content',
+      schema: {
+        title: fields.text({ label: 'Page heading', validation: { isRequired: true } }),
+        description: fields.text({ label: 'Short description for search engines', multiline: true }),
+        content: fields.markdoc({ label: 'Page text' }),
+      },
+    }),
     // The town settings: everything that makes this copy of the directory about one place.
     // Saved to site.config.json. Changing them rebuilds the site.
     settings: singleton({
@@ -59,11 +72,36 @@ export default config({
         }, { label: 'Colours' }),
         heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
         heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
+        featuredCategories: fields.array(
+          fields.object({
+            id: fields.text({ label: 'Category id', description: 'As in the web address, e.g. restaurants' }),
+            label: fields.text({ label: 'Name on the tile', description: 'e.g. Cafés' }),
+            art: fields.text({ label: 'Drawing (optional)', description: 'Leave empty to use the category\'s own drawing. Or name one, e.g. pier, plate, pint, teacup, hotel, portico, beachhut, icecream, fish, bunting.' }),
+          }),
+          {
+            label: 'Featured tiles on the home page banner',
+            description: 'Up to 5 visitor favourites shown over the bottom of the banner photo.',
+            itemLabel: (p) => p.fields.label.value || p.fields.id.value || 'Tile',
+          }
+        ),
         operator: fields.object({
-          name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy' }),
-          address: fields.text({ label: 'Its address' }),
-          email: fields.text({ label: 'Contact email' }),
+          name: fields.text({ label: 'Business that runs the site', description: 'Shown in the privacy policy, terms and footer' }),
+          companyNumber: fields.text({ label: 'Company number', description: 'Companies House number, shown in the footer and legal pages. Leave empty if not a company.' }),
+          address: fields.text({ label: 'Its address', description: 'Registered office or business address' }),
+          operatesFrom: fields.text({ label: 'Where it operates from', description: 'e.g. Southport. Shown after the address when the registered office is elsewhere.' }),
+          email: fields.text({ label: 'Contact email', description: 'Shown on the contact, privacy and terms pages' }),
         }, { label: 'Owner details' }),
+        news: fields.object({
+          sources: fields.array(fields.object({
+            host: fields.text({ label: 'Website address', description: 'Without https://, e.g. standupforsouthport.com' }),
+            name: fields.text({ label: 'Name to show', description: 'e.g. Stand Up For Southport' }),
+          }), { label: 'News source names', description: 'How each news website is named under its headlines', itemLabel: (p) => p.fields.name.value || p.fields.host.value }),
+          hideSources: fields.array(fields.text({ label: 'Source name' }), {
+            label: 'Sources to leave out', description: 'Headlines from these sources (as named under the headline) are not shown', itemLabel: (p) => p.value,
+          }),
+          maxAgeDays: fields.integer({ label: 'Show news from the last ... days', defaultValue: 45 }),
+          maxItems: fields.integer({ label: 'Most headlines on the News page', defaultValue: 120 }),
+        }, { label: 'Town news headlines', description: 'Headlines come from the feed in the NEWS_FEED_URL setting in Cloudflare. Only the headline, date, source and (when the source supplies one in its feed) a picture are shown, each linking to the source.' }),
         marketingOptInText: fields.text({ label: 'Marketing tick-box wording on forms', multiline: true }),
         areas: fields.array(
           fields.object({
@@ -170,6 +208,15 @@ export default config({
         }),
         claimedAt: fields.date({ label: 'Claimed on' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
+        paidUntil: fields.date({
+          label: 'Paid listing until',
+          description: 'For VAT-registered businesses that pay. Until this date the listing is shown first in its categories with a Featured label. Leave empty for a free listing.',
+        }),
+        messagesOptOut: fields.checkbox({
+          label: 'No messages from visitors',
+          description: 'Tick if the business asked us to stop passing on visitor messages. Their "Add to my message" box and "Send a message" button disappear at the next build.',
+          defaultValue: false,
+        }),
         featured: fields.checkbox({ label: 'Featured on home page', defaultValue: false }),
         source: fields.select({
           label: 'Data source',

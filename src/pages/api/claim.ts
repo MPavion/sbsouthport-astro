@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
+import { leadWebhook } from '../../lib/leadWebhook';
 import index from '../../data/claim-index.json';
 import { maskEmail, emailAtDomain, isEmail, newCode } from '../../../scripts/lib/claim.mjs';
 
@@ -85,13 +86,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
       try { marked = await markClaimed(token, env.GITHUB_CONTENT_BRANCH ?? 'main', c.slug, c.method, at.slice(0, 10)); }
       catch (err) { console.log('Could not mark listing claimed', String(err).slice(0, 300)); }
     }
-    const hook = env.LEAD_WEBHOOK_URL;
-    if (hook) {
-      await fetch(hook, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ kind: 'claim-verified', received: at, business: listings[c.slug]?.n, listing_slug: c.slug, name: c.name, email: c.to, claim_method: c.method, marked_claimed: marked ? 'yes' : 'no' }),
-      }).catch(() => {});
-    }
+    const send = leadWebhook(env);
+    if (send) await send({ kind: 'claim-verified', received: at, business: listings[c.slug]?.n, listing_slug: c.slug, name: c.name, email: c.to, claim_method: c.method, marked_claimed: marked ? 'yes' : 'no' }).catch(() => {});
     return json({ ok: true, id });
   }
 

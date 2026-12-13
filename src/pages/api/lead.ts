@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import index from '../../data/claim-index.json';
 import { officerMatch } from '../../../scripts/lib/claim.mjs';
+import { leadWebhook } from '../../lib/leadWebhook';
 
 export const prerender = false;
 
@@ -51,10 +52,10 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
       ].filter(Boolean).join(' | ');
     }
   }
-  const hook = env.LEAD_WEBHOOK_URL ?? import.meta.env.LEAD_WEBHOOK_URL;
-  if (hook) {
-    const res = await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) });
-    if (!res.ok) return new Response('Sorry, something went wrong. Please email us instead.', { status: 502 });
+  const send = leadWebhook(env);
+  if (send) {
+    const res = await send(lead).catch(() => null);
+    if (!res?.ok) return new Response('Sorry, something went wrong. Please email us instead.', { status: 502 });
   } else {
     console.log('LEAD (no LEAD_WEBHOOK_URL set)', lead);
   }

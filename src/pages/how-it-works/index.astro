@@ -1,0 +1,25 @@
+---
+import { site, town } from '../../lib/site';
+import Base from '../../layouts/Base.astro';
+import { MAX_RECIPIENTS, EMAIL_DAILY_LIMIT } from '../../lib/messaging.mjs';
+---
+<Base title="How it works" description={`How ${site.siteName} works: finding ${town} businesses and messaging them.`}>
+  <div class="wrap prose" style="max-width:760px">
+    <h1>How it works</h1>
+
+    <h2>Find a business</h2>
+    <p>Pick a <a href="/categories/">category</a> or search. You can narrow the list by area, opening hours and more.</p>
+
+    <h2>Message several at once</h2>
+    <p>On a category page, tick “Add to my message” on up to {MAX_RECIPIENTS} businesses, then write one message. Each business gets its own copy and replies to you directly. You can contact up to {EMAIL_DAILY_LIMIT} businesses a day. Businesses without the box can't take messages through us yet, so please call them.</p>
+
+    <h2>Your details</h2>
+    <p>We pass your name, contact details and message only to the businesses you choose. We don't add you to a mailing list. We keep a copy for 12 months to stop misuse. See our <a href="/privacy/">privacy policy</a>.</p>
+
+    <h2>Where the listings come from</h2>
+    <p>Public records such as Companies House and the Food Standards Agency, businesses' own websites, and owners who claim their listing. If something is wrong, <a href="/contact/">tell us</a>.</p>
+
+    <h2>Is it free?</h2>
+    <p>Yes, for visitors. Listings are free for small businesses. <a href="/for-businesses/">More for businesses</a>.</p>
+  </div>
+</Base>
