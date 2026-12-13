@@ -1,4 +1,5 @@
 ---
+import SponsorBanners from '../../../components/SponsorBanners.astro';
 import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import { plural } from '../../../lib/plural';
@@ -115,6 +116,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
 
     <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} />)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
+    <SponsorBanners page="categories" />
   </div>
   {messageable > 0 && <MessageBusinesses />}
 </Base>

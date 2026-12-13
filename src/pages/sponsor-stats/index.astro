@@ -1,0 +1,71 @@
+---
+// Sponsor banner clicks per month. Protected by a password: set SPONSOR_STATS_PASSWORD in Cloudflare
+// (Pages project → Settings → Variables and secrets). Sign in with any user name and that password.
+import Base from '../../layouts/Base.astro';
+import { sponsors } from '../../lib/sponsors';
+export const prerender = false;
+
+const env = ((Astro.locals as any).runtime?.env ?? {}) as Record<string, any>;
+const password = env.SPONSOR_STATS_PASSWORD as string | undefined;
+const auth = Astro.request.headers.get('authorization') ?? '';
+let given = '';
+try { given = auth.startsWith('Basic ') ? atob(auth.slice(6)).split(':').slice(1).join(':') : ''; } catch {}
+const allowed = !!password && given === password;
+if (!allowed) {
+  return new Response(password ? 'Sign in to see sponsor clicks.' : 'Set SPONSOR_STATS_PASSWORD in Cloudflare to use this page.', {
+    status: 401,
+    headers: { 'WWW-Authenticate': 'Basic realm="Sponsor stats", charset="UTF-8"', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' },
+  });
+}
+Astro.response.headers.set('Cache-Control', 'no-store');
+Astro.response.headers.set('X-Robots-Tag', 'noindex');
+
+const kv = env.SPONSOR_CLICKS ?? env.MESSAGE_LIMITS;
+const counts = new Map<string, Map<string, number>>(); // id -> month -> clicks
+const months = new Set<string>();
+if (kv) {
+  let cursor: string | undefined;
+  do {
+    const page = await kv.list({ prefix: 'sp:', cursor });
+    const values = await Promise.all(page.keys.map((k: { name: string }) => kv.get(k.name)));
+    page.keys.forEach((k: { name: string }, i: number) => {
+      const [, month, id] = k.name.split(':');
+      months.add(month);
+      if (!counts.has(id)) counts.set(id, new Map());
+      counts.get(id)!.set(month, Number(values[i] ?? 0));
+    });
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+}
+const monthList = [...months].sort().reverse().slice(0, 12);
+const ids = [...new Set([...sponsors.map((s) => s.id), ...counts.keys()])];
+const nameOf = (id: string) => sponsors.find((s) => s.id === id)?.name || id;
+const monthName = (m: string) => new Date(`${m}-01T12:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+---
+<Base title="Sponsor clicks" noindex>
+  <div class="wrap">
+    <h1>Sponsor banner clicks</h1>
+    {!kv && <p class="notice">Clicks aren't being counted yet. Bind a KV namespace to the Pages project as SPONSOR_CLICKS (Settings → Bindings), then redeploy.</p>}
+    {kv && monthList.length === 0 && <p class="muted">No clicks counted yet.</p>}
+    {monthList.length > 0 && (
+      <div style="overflow-x:auto">
+        <table class="stats">
+          <thead><tr><th>Sponsor</th>{monthList.map((m) => <th>{monthName(m)}</th>)}<th>Total</th></tr></thead>
+          <tbody>
+            {ids.map((id) => {
+              const row = counts.get(id) ?? new Map();
+              const total = [...row.values()].reduce((a, b) => a + b, 0);
+              return <tr><td>{nameOf(id)}{!sponsors.find((s) => s.id === id && s.active) && <span class="muted"> (not showing)</span>}</td>{monthList.map((m) => <td>{row.get(m) ?? 0}</td>)}<td><b>{total}</b></td></tr>;
+            })}
+          </tbody>
+        </table>
+      </div>
+    )}
+    <p class="muted" style="margin-top:16px">Months run in UTC. Search engine robots are not counted. Add or change banners in the admin under Sponsors.</p>
+  </div>
+</Base>
+<style>
+  .stats { border-collapse: collapse; margin-top: 16px; }
+  .stats th, .stats td { border-bottom: 1px solid var(--line); padding: 8px 12px; text-align: right; }
+  .stats th:first-child, .stats td:first-child { text-align: left; }
+</style>

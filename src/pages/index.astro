@@ -1,4 +1,5 @@
 ---
+import SponsorBanners from '../components/SponsorBanners.astro';
 import { site, town } from '../lib/site';
 import Base from '../layouts/Base.astro';
 import { plural } from '../lib/plural';
@@ -89,6 +90,7 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
       <h2>Featured businesses</h2>
       <div class="grid">{featured.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>
     </>)}
+    <SponsorBanners page="home" />
   </div>
   {news.length > 0 && (
   <section class="band-sky" aria-labelledby="news-h"><div class="wrap">

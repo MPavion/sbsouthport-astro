@@ -86,6 +86,12 @@ const steps: Step[] = [
     links: [['Resend', 'https://resend.com/signup'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
+    title: 'Sponsor banner click counts',
+    done: (has('SPONSOR_CLICKS') || has('MESSAGE_LIMITS')) && has('SPONSOR_STATS_PASSWORD'),
+    body: 'Banners are added in the admin under Sponsors. Each click goes through /go/ and is counted per month. 1) Create a KV namespace (for example "sponsor-clicks") and bind it to the Pages project as SPONSOR_CLICKS (Settings → Bindings). The MESSAGE_LIMITS binding works too. 2) Add SPONSOR_STATS_PASSWORD as a secret. Then redeploy and open /sponsor-stats/ (any user name, that password).',
+    links: [['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
     title: 'Your domain',
     done: Astro.url.host === new URL(site.siteUrl).host,
     body: `In Cloudflare Pages → your project → Custom domains, add ${new URL(site.siteUrl).host}.`,

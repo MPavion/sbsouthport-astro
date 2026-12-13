@@ -1,0 +1,44 @@
+---
+// "Sponsored" banners. Shows up to SLOTS[page] banners; when there are more, the browser picks at random on each visit.
+// Every link goes through /go/<id>/, which counts the click and sends the visitor on to the sponsor.
+import { sponsorsFor, SLOTS, type SponsorPage } from '../lib/sponsors';
+interface Props { page: SponsorPage }
+const { page } = Astro.props;
+const list = sponsorsFor(page);
+const slots = SLOTS[page];
+---
+{list.length > 0 && (
+  <aside class="sponsors" aria-label="Sponsored" data-slots={slots}>
+    <p class="sponsors-label">Sponsored</p>
+    <ul class:list={['sponsors-list', Math.min(slots, list.length) > 1 && 'sponsors-two']}>
+      {list.map((s, i) => (
+        <li data-start={s.startDate ?? ''} data-end={s.endDate ?? ''} hidden={i >= slots}>
+          <a href={`/go/${s.id}/`} rel="sponsored nofollow noopener" target="_blank">
+            <img src={s.image} alt={s.alt || s.name} loading="lazy" decoding="async" width="1200" height="200" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </aside>
+)}
+{list.length > 0 && (
+  <script is:inline>
+    // Hide banners outside their dates, then show a random few up to the number of slots.
+    (function () {
+      var box = document.currentScript.previousElementSibling;
+      if (!box || !box.classList.contains('sponsors')) return;
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+      var items = [].slice.call(box.querySelectorAll('li'));
+      var ok = items.filter(function (li) {
+        var s = li.dataset.start, e = li.dataset.end;
+        return (!s || s <= today) && (!e || e >= today);
+      });
+      for (var i = ok.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = ok[i]; ok[i] = ok[j]; ok[j] = t; }
+      var n = Math.min(Number(box.dataset.slots) || 1, ok.length);
+      items.forEach(function (li) { li.hidden = true; });
+      ok.slice(0, n).forEach(function (li) { li.hidden = false; });
+      if (!n) box.remove();
+      else box.querySelector('ul').classList.toggle('sponsors-two', n > 1);
+    })();
+  </script>
+)}
