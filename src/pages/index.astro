@@ -1,6 +1,7 @@
 ---
 import { site, town } from '../lib/site';
 import Base from '../layouts/Base.astro';
+import { plural } from '../lib/plural';
 import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../lib/data';
 import { allNews, pickForHome } from '../lib/news';
@@ -66,7 +67,7 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
         <li>
           <a href={`/listing-category/${c.id}/`}>
             <span class="cat-icon" set:html={categoryArt(c.id)} />
-            <span class="cat-name">{sentence(c.name)}</span>
+            <span class="cat-name">{sentence(plural(c.name, c.count))}</span>
             <span class="cat-count">{n(c.count)} {c.count === 1 ? 'listing' : 'listings'}</span>
           </a>
         </li>
