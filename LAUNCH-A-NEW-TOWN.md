@@ -27,6 +27,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `town` | Town name used in page titles and text | `Liverpool` |
 | `siteUrl` | The domain, with https:// and no slash at the end | `https://sbliverpool.com` |
 | `githubRepo` | The new repo, owner/name | `MPavion/sbliverpool-astro` |
+| `googleAnalyticsId` | The new town's own GA4 measurement ID (make a new property in Google Analytics, account Martin Pavion). Leave empty to turn analytics off | `G-XXXXXXXXXX` |
 | `postcodeDistricts` | Postcode districts that count as local | `["L1","L2","L3",...]` |
 | `companiesHouseLocations` | Town words Companies House search should use | `["liverpool"]` |
 | `foodHygiene.localAuthorities` | Council(s) whose Food Standards Agency hygiene ratings are matched to listings. Find the id in https://api.ratings.food.gov.uk/Authorities/basic (send header `x-api-version: 2`) | `[{"id":179,"name":"Liverpool"}]` |

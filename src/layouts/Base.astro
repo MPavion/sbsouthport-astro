@@ -5,6 +5,7 @@ import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/fraunces/full.css';
 import '../styles/global.css';
 import '../styles/ai-search.css';
+import Analytics from '../components/Analytics.astro';
 import supportPage from '../data/mental-health.json';
 import interesting from '../data/interesting.json';
 import { aiSettings, PROMPT_VERSION } from '../lib/aiSearch.mjs';
@@ -159,8 +160,13 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
       </div>
       <div class="wrap foot-legal">
         <span>&copy; {new Date().getFullYear()} {site.siteName}, run by {operatorLine}</span>
-        <nav aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/terms/#credits">Data credits</a><a href="/contact/">Contact us</a></nav>
+        <nav aria-label="Legal"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/terms/#credits">Data credits</a><a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a><a href="/contact/">Contact us</a></nav>
       </div>
     </footer>
+    <Analytics
+      id={(site as { googleAnalyticsId?: string }).googleAnalyticsId}
+      domain={site.siteUrl}
+      text="We use Google Analytics to see which pages people find useful. It sets cookies, so it stays off unless you say yes."
+    />
   </body>
 </html>
