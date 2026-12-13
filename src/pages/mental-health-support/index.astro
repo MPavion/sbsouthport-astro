@@ -10,17 +10,18 @@ import { town } from '../../lib/site';
 type Service = {
   name: string; keywords?: string[]; who?: string; access?: string; cost?: string;
   phone?: string; text?: string; email?: string; url?: string; address?: string; hours?: string; note?: string; logo?: string;
-  listing?: string; // our own listing page, for directory entries
+  listing?: string; // the service's listing slug, so the owner can claim and update it
 };
 const urgent = (page.urgent ?? []) as Service[];
 const ours = (page.local ?? []) as Service[];
+const linked = new Set(ours.map((s) => s.listing).filter(Boolean));
 
 // Directory listings join the same list, tagged by their category.
 const catKw = new Map((page.categoryKeywords ?? []).map((c) => [c.category, c.keywords]));
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const ourNames = new Set(ours.map((s) => s.name.toLowerCase()));
 const fromDirectory: Service[] = (await liveListings())
-  .filter((l) => l.data.categories.some((c) => c && catKw.has(c)) && !ourNames.has(l.data.name.toLowerCase()))
+  .filter((l) => l.data.categories.some((c) => c && catKw.has(c)) && !linked.has(l.id) && !ourNames.has(l.data.name.toLowerCase()))
   .map((l) => {
     const cats = l.data.categories.filter((c): c is string => !!c && catKw.has(c));
     const kws = [...new Set(cats.flatMap((c) => catKw.get(c) ?? []))];
@@ -28,7 +29,7 @@ const fromDirectory: Service[] = (await liveListings())
     return {
       name: l.data.name, keywords: kws, note: cats.map((c) => catNames.get(c) ?? c).join(', '),
       cost: counselling ? 'Private: ask about fees' : '', phone: l.data.phone ?? '', email: '',
-      url: l.data.website ?? '', address: displayAddress(l.data) ?? '', listing: `/listing/${l.id}/`,
+      url: l.data.website ?? '', address: displayAddress(l.data) ?? '', listing: l.id,
     };
   });
 // Our checked services first, then directory entries A to Z.
@@ -81,7 +82,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
               <span class="mh-logo" data-initials={initials(s.name)}>
                 {logo && <img src={logo} alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />}
               </span>
-              <h3>{s.listing ? <a href={s.listing}>{s.name}</a> : s.name}</h3>
+              <h3>{s.listing ? <a href={`/listing/${s.listing}/`}>{s.name}</a> : s.name}</h3>
             </div>
             {s.note && <p>{s.note}</p>}
             <dl class="mh-facts">
@@ -98,6 +99,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
               {s.url && <a href={s.url} rel="noopener">{hostOf(s.url) || 'Website'}</a>}
             </p>
             {(s.keywords?.length ?? 0) > 0 && <p class="mh-tags">{s.keywords!.join(' · ')}</p>}
+            {s.listing && <p class="mh-claim"><a href={`/claim/${s.listing}/`}>Run this service? Update its details</a></p>}
           </li>
           );
         })}
@@ -151,5 +153,6 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   .mh-facts dt { font-weight: 700; color: #555; }
   .mh-facts dd { margin: 0; }
   .mh-contact { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .mh-claim { font-size: 0.85rem; margin-top: 8px !important; }
   .mh-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 760px; }
 </style>

@@ -20,6 +20,7 @@ const service = () => fields.object({
   address: fields.text({ label: 'Address' }),
   hours: fields.text({ label: 'Opening hours' }),
   note: fields.text({ label: 'What it offers', multiline: true }),
+  listing: fields.text({ label: 'Directory listing id', description: 'e.g. parenting-2000, so the service can claim and update its listing' }),
   logo: fields.text({ label: 'Logo', description: "Web address of the organisation's logo, or /images/support/name.png. Leave empty to show the icon from its website." }),
 });
 
