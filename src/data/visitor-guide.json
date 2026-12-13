@@ -64,14 +64,6 @@
       }
     },
     {
-      "listing": "ainsley-dale-sand-lizards-mural-by-paul-curtis",
-      "why": "Large painted mural of sand lizards by local artist Paul Curtis.",
-      "tags": [
-        "outdoors",
-        "free"
-      ]
-    },
-    {
       "listing": "botanic-gardens",
       "why": "Victorian gardens in Churchtown with a boating lake, aviary, fernery and café.",
       "tags": [
@@ -98,7 +90,7 @@
     },
     {
       "listing": "hall-of-mirrors",
-      "why": "Old-style hall of mirrors at Silcock's Funland on the pier forecourt.",
+      "why": "Seaside amusements by the pier, with arcade games, a Victorian carousel and an old-style hall of mirrors.",
       "tags": [
         "family",
         "rainy-day"
@@ -130,7 +122,7 @@
     },
     {
       "listing": "kings-gardens",
-      "why": "Restored Victorian gardens on the seafront, next to the Model Railway Village and crazy golf.",
+      "why": "Restored Victorian seafront gardens with listed shelters, the Venetian Bridge, the Model Railway Village and crazy golf.",
       "tags": [
         "family",
         "outdoors",
@@ -154,34 +146,8 @@
       ]
     },
     {
-      "listing": "lifeboat-monument",
-      "why": "Memorial to the 27 lifeboatmen lost in the Mexico disaster of December 1886.",
-      "tags": [
-        "outdoors",
-        "free",
-        "grown-ups"
-      ]
-    },
-    {
-      "listing": "lord-street-gardens",
-      "why": "Mile-long Victorian boulevard of shops under glass verandas, with gardens and fountains along one side.",
-      "tags": [
-        "grown-ups",
-        "outdoors",
-        "free",
-        "dogs"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Numbers_163-177_With_Attached_Verandah%2C_Lord_St%2C_Southport.jpg/960px-Numbers_163-177_With_Attached_Verandah%2C_Lord_St%2C_Southport.jpg",
-        "author": "Marnanel",
-        "licence": "CC BY-SA 4.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Numbers_163-177_With_Attached_Verandah,_Lord_St,_Southport.jpg"
-      }
-    },
-    {
       "listing": "marine-lake",
-      "why": "Large lake between the town and the sea. Walk over Marine Way Bridge, watch the sailing or take a boat trip.",
+      "why": "Large lake between the town and the sea. Hire a pedalo or powerboat, or walk over Marine Way Bridge.",
       "tags": [
         "family",
         "outdoors",
@@ -198,58 +164,11 @@
     },
     {
       "listing": "masters-putting-course",
-      "why": "Crazy golf in Kings Gardens, by the boats.",
+      "why": "Crazy golf in King's Gardens, by the lake.",
       "tags": [
         "family",
         "outdoors"
       ]
-    },
-    {
-      "listing": "meols-hall-events",
-      "why": "Historic house in Churchtown, open on set days and for events through the year.",
-      "tags": [
-        "grown-ups"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Meols_Hall_2.jpg/960px-Meols_Hall_2.jpg",
-        "author": "Small-town hero",
-        "licence": "Public domain",
-        "licenceUrl": "",
-        "source": "https://commons.wikimedia.org/wiki/File:Meols_Hall_2.jpg"
-      }
-    },
-    {
-      "listing": "playtown-southport",
-      "why": "Indoor soft play at Ocean Plaza.",
-      "tags": [
-        "family",
-        "rainy-day"
-      ]
-    },
-    {
-      "listing": "princes-park",
-      "why": "Seafront park by Marine Lake, near the skatepark and Splash World.",
-      "tags": [
-        "family",
-        "outdoors",
-        "free",
-        "dogs"
-      ]
-    },
-    {
-      "listing": "red-rum-mural",
-      "why": "Mural of the three-time Grand National winner, who trained on Southport sands.",
-      "tags": [
-        "outdoors",
-        "free"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Red_Rum_mural%2C_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg/960px-Red_Rum_mural%2C_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg",
-        "author": "Stephen Craven",
-        "licence": "CC BY-SA 2.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Red_Rum_mural,_Southport_Promenade_-_geograph.org.uk_-_7531513.jpg"
-      }
     },
     {
       "listing": "rspb-marshside",
@@ -268,45 +187,18 @@
       }
     },
     {
-      "listing": "southport-belle",
-      "why": "Boat trips around Marine Lake.",
+      "listing": "southport-beach",
+      "why": "Wide, flat sands by the pier and Marine Drive. The sea goes out a very long way, so check the tide before you walk out.",
       "tags": [
         "family",
-        "outdoors"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Southport_Belle%2C_Marine_Lake%2C_Southport_-_geograph.org.uk_-_5720634.jpg/960px-Southport_Belle%2C_Marine_Lake%2C_Southport_-_geograph.org.uk_-_5720634.jpg",
-        "author": "Graham Robson",
-        "licence": "CC BY-SA 2.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Southport_Belle,_Marine_Lake,_Southport_-_geograph.org.uk_-_5720634.jpg"
-      }
-    },
-    {
-      "listing": "southport-cycle-hire",
-      "why": "Bike hire at the Eco Centre on the Esplanade, handy for the coastal path. Check it is open before you go.",
-      "tags": [
-        "outdoors"
+        "outdoors",
+        "free",
+        "dogs"
       ]
     },
     {
-      "listing": "southport-dramatic-club",
-      "why": "The Little Theatre, where the town's long-running amateur company puts on plays through the year.",
-      "tags": [
-        "grown-ups",
-        "rainy-day"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Little_Theatre%2C_Hoghton_Street%2C_Southport_-_geograph.org.uk_-_8341005.jpg/960px-The_Little_Theatre%2C_Hoghton_Street%2C_Southport_-_geograph.org.uk_-_8341005.jpg",
-        "author": "Stephen Craven",
-        "licence": "CC BY-SA 2.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Little_Theatre,_Hoghton_Street,_Southport_-_geograph.org.uk_-_8341005.jpg"
-      }
-    },
-    {
       "listing": "southport-model-railway-village",
-      "why": "A miniature town in Kings Gardens with model trains running through it.",
+      "why": "A miniature town in King's Gardens with model trains running through it. Open from spring to autumn.",
       "tags": [
         "family",
         "outdoors"
@@ -321,38 +213,15 @@
     },
     {
       "listing": "southport-pleasureland",
-      "why": "Rides and rollercoasters on the seafront. Open on set days, mostly spring to autumn.",
+      "why": "Rides and rollercoasters on the seafront, formerly Southport Pleasureland. Open on set days from spring to autumn.",
       "tags": [
         "family",
         "outdoors"
       ]
     },
     {
-      "listing": "southport-war-memorial",
-      "why": "The town's war memorial on London Square, an obelisk between two colonnades.",
-      "tags": [
-        "outdoors",
-        "free",
-        "grown-ups"
-      ],
-      "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg/960px-The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg",
-        "author": "Steve Daniels",
-        "licence": "CC BY-SA 2.0",
-        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:The_war_memorial_in_London_Square_-_geograph.org.uk_-_2182647.jpg"
-      }
-    },
-    {
-      "listing": "southport-whisky-trail",
-      "why": "Guided whisky tastings in the town's bars.",
-      "tags": [
-        "grown-ups"
-      ]
-    },
-    {
       "listing": "splash-world",
-      "why": "Indoor water park on the seafront with slides and splash areas.",
+      "why": "Indoor water park and swimming pool at the Dunes leisure centre on the seafront, with slides and splash areas.",
       "tags": [
         "family",
         "rainy-day"
@@ -364,14 +233,6 @@
         "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Front_of_Splash_World_-_geograph.org.uk_-_7909241.jpg"
       }
-    },
-    {
-      "listing": "tenpin-southport",
-      "why": "Ten-pin bowling and arcade games at Ocean Plaza.",
-      "tags": [
-        "family",
-        "rainy-day"
-      ]
     },
     {
       "listing": "the-atkinson",
@@ -391,11 +252,13 @@
       }
     },
     {
-      "listing": "viking-golf",
-      "why": "Adventure golf on the Esplanade.",
+      "listing": "victoria-park-southport",
+      "why": "Large park by the seafront where the Flower Show, fireworks and many festivals are held.",
       "tags": [
         "family",
-        "outdoors"
+        "outdoors",
+        "free",
+        "dogs"
       ]
     }
   ],
@@ -462,8 +325,9 @@
     "plans": [
       {
         "title": "With children",
-        "text": "Start on the seafront. The Model Railway Village and crazy golf are in Kings Gardens, and Pleasureland and Splash World are a short walk along the Esplanade.",
+        "text": "Start on the seafront. The Model Railway Village and crazy golf are in King's Gardens, and Adventure Coast (the old Pleasureland) and Dunes Splash World are a short walk along the Esplanade.",
         "places": [
+          "southport-beach",
           "southport-model-railway-village",
           "kings-gardens",
           "lakeside-miniature-railway",
@@ -478,19 +342,20 @@
           "the-atkinson",
           "splash-world",
           "british-lawnmower-museum",
+          "hall-of-mirrors",
           "tenpin-southport",
           "playtown-southport"
         ]
       },
       {
         "title": "A grown-up day",
-        "text": "Walk the length of Lord Street, call in at The Atkinson, then eat in town and catch a play at the Little Theatre.",
+        "text": "Walk the length of Lord Street under its glass verandas, call in at The Atkinson, then head out to the Botanic Gardens or the birds at Marshside.",
         "places": [
           "lord-street-gardens",
           "the-atkinson",
-          "southport-whisky-trail",
-          "southport-dramatic-club",
-          "meols-hall-events"
+          "british-lawnmower-museum",
+          "botanic-gardens",
+          "rspb-marshside"
         ]
       },
       {
