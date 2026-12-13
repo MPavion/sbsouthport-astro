@@ -16,6 +16,7 @@ const countOf = new Map(allCats.map((c) => [c.id, c.count]));
 const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCategories) ?? [])
   .filter((f) => countOf.get(f.id))
   .slice(0, 5)
+  .sort((a, b) => a.label.localeCompare(b.label, 'en-GB'))
   .map((f) => ({ ...f, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const featureIds = new Set(features.map((f) => f.id));
 // 23 tiles plus the "all categories" tile fills rows of 2, 3, 4 and 6 evenly.
@@ -26,6 +27,7 @@ const news = pickForHome(await allNews(), 6);
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
+const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
 const n = (x: number) => x.toLocaleString('en-GB');
 // Category names come from mixed sources ("Estate Agent", "Beauty salon"). Show them in sentence case,
 // leaving acronyms such as MOT alone.
@@ -36,6 +38,7 @@ const sentence = (s: string) => s.split(' ').map((w, i) => (i === 0 || /^[A-Z0-9
     <svg class="sun" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="13" /><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6" /></svg>
     <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
     <div class="wrap">
+      {tagline && <p class="tagline">{tagline}</p>}
       <h1>Find a local business in {town}</h1>
       <p>{n(listings.length)} shops, trades, cafés and services across {town}. Each listing has a phone number, opening hours and a map.</p>
       <form class="searchbox" action="/search/" method="get">

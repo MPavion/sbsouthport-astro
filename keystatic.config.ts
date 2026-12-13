@@ -72,6 +72,7 @@ export default config({
         }, { label: 'Colours' }),
         heroImage: fields.text({ label: 'Home page banner photo', description: 'Path to a wide photo in public/images, e.g. /images/hero-southport.webp (about 1920 x 680). Leave empty for a plain colour banner.' }),
         heroImageSmall: fields.text({ label: 'Banner photo for phones', description: 'A smaller copy, about 960 px wide, e.g. /images/hero-southport-960.webp. Optional.' }),
+        tagline: fields.text({ label: 'Tagline on the home page banner', description: 'Write {town} where the town name goes, e.g. SB {town} stands for Small Businesses in {town}.' }),
         featuredCategories: fields.array(
           fields.object({
             id: fields.text({ label: 'Category id', description: 'As in the web address, e.g. restaurants' }),
