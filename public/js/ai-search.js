@@ -25,7 +25,7 @@
     if (q.length < 3) { b.innerHTML = ''; return; }
     seen.set(root, q);
     try {
-      if (!pf) { pf = await import('/pagefind/pagefind.js'); await pf.init(); }
+      if (!pf) { pf = await import('/pagefind-strict/pagefind.js'); await pf.init(); }
       var found = (await pf.search(q)).results.length;
       if (seen.get(root) !== q) return;
       if (found >= MIN) { b.innerHTML = ''; return; }

@@ -129,7 +129,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         const open = async (q) => {
           dlg.showModal();
           await load();
-          if (!ui) ui = new PagefindUI({ element: '#search-pop', showSubResults: false, showImages: false, resetStyles: false, autofocus: true });
+          if (!ui) ui = new PagefindUI({ element: '#search-pop', bundlePath: '/pagefind-strict/', showSubResults: false, showImages: false, resetStyles: false, autofocus: true });
           if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search-pop'), q); }
           dlg.querySelector('input')?.focus();
         };
