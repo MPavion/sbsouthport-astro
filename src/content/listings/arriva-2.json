@@ -1,0 +1,38 @@
+{
+  "name": "Arriva",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Arriva Bus Depot, Cobden Road, Southport",
+  "postcode": "PR9 7TS",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 639506,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

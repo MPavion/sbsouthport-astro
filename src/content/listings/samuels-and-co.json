@@ -1,0 +1,38 @@
+{
+  "name": "Samuels and Co",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "35c Liverpool Road, Birkdale",
+  "postcode": "PR8 4AG",
+  "lat": "53.6335871",
+  "lng": "-3.0124248",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 101137,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

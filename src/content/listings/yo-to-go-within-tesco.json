@@ -1,0 +1,38 @@
+{
+  "name": "Yo! To Go! (Within Tesco)",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Town Lane, Kew, Southport",
+  "postcode": "PR8 5JH",
+  "lat": "53.6331939697266",
+  "lng": "-2.97205400466919",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1181683,
+  "fsaBusinessType": "Takeaway/sandwich shop"
+}

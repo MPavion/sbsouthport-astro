@@ -1,0 +1,38 @@
+{
+  "name": "Dukes Bar & Bistro",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "108 - 110 Station Road, Ainsdale, Merseyside",
+  "postcode": "PR8 3HL",
+  "lat": "53.602293",
+  "lng": "-3.041374",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 71278,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}
