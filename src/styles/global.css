@@ -326,3 +326,53 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .news-list a { color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; }
 .news-list a:hover { color: var(--teal); text-decoration: underline; }
 .news-list .news-meta { font-size: 0.875rem; color: var(--muted); }
+
+/* Motion (Dec 2026). A few quiet moments, each with a job, all switched off for people who ask for
+   reduced motion. One easing family and three durations, used everywhere like the colours.
+   Only transform and opacity move, so nothing reflows. */
+:root { --ease-out: cubic-bezier(0.22, 1, 0.36, 1); --ease-sway: cubic-bezier(0.45, 0, 0.55, 1); --dur-1: 120ms; --dur-2: 250ms; --dur-3: 600ms; }
+
+/* 1. Gulls over the banner: each glides on its own slow loop and beats its wings now and then. */
+.hero .gull { transform-box: fill-box; transform-origin: center; }
+.hero .gull path { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero .gull { animation: sb-glide 11s var(--ease-sway) infinite; }
+  .hero .gull:nth-child(2) { animation-duration: 14s; animation-delay: -5s; }
+  .hero .gull:nth-child(3) { animation-duration: 9s; animation-delay: -2s; }
+  .hero .gull path { animation: sb-flap 7s var(--ease-sway) infinite; }
+  .hero .gull:nth-child(2) path { animation-duration: 9s; animation-delay: -3s; }
+  .hero .gull:nth-child(3) path { animation-duration: 6s; animation-delay: -1.5s; }
+  .hero .gulls.resting .gull, .hero .gulls.resting .gull path { animation-play-state: paused; }
+}
+@keyframes sb-glide { 0%, 100% { transform: translate(0, 0); } 30% { transform: translate(5px, -4px); } 65% { transform: translate(-4px, 2px); } }
+/* Two quick beats, then a long glide */
+@keyframes sb-flap { 0%, 22%, 100% { transform: scaleY(1); } 4%, 14% { transform: scaleY(0.55); } 9% { transform: scaleY(1.08); } }
+
+/* 2. The hand-drawn pictures give a little wobble when you point at them, like a paper cut-out. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .feature-tiles a:hover .feature-art svg, .feature-tiles a:focus-visible .feature-art svg,
+  .fact:hover .fact-art svg { animation: sb-wobble 480ms var(--ease-out); }
+}
+@keyframes sb-wobble { 0% { transform: rotate(0); } 25% { transform: rotate(-7deg) translateY(-2px); } 55% { transform: rotate(4deg) translateY(-1px); } 80% { transform: rotate(-1.5deg); } 100% { transform: rotate(0); } }
+
+/* 3. Buttons press in when tapped, so a tap on a phone visibly registers. */
+.btn { transition: background-color var(--dur-1) ease-out, transform var(--dur-1) ease-out; }
+.btn:active { transform: translateY(1px) scale(0.98); }
+
+/* 4. News pictures, featured businesses and fact notes rise into place as they scroll into view.
+   Pure CSS, only in browsers that support scroll-driven animation; everyone else sees them straight away. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .news-grid > *, main:has(> .hero) .grid > .listing-card, .facts > .fact, .owners {
+      animation: sb-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@keyframes sb-rise { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+
+/* 5. Pages cross-fade into each other instead of flashing white; the header stays put. */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+header.site { view-transition-name: site-header; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--dur-2); animation-timing-function: var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
