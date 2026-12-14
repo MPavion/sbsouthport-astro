@@ -291,6 +291,10 @@ export default config({
           description: 'Ticked for new companies from Companies House. The site then shows just the town and postcode district, because a registered office can be someone\'s home. Untick once you have the trading address.',
           defaultValue: false,
         }),
+        basedIn: fields.text({
+          label: 'Based outside town (call-out trades only)',
+          description: 'Only for trades that come to the customer, such as aerial fitters or plumbers, based nearby but covering the town. Write where they are based, e.g. "Aughton, Ormskirk". Leave address, postcode and map pin empty. The listing then shows "Based in ..., covers <town>" with no map. Shops and venues must have a town address.',
+        }),
         publicPlace: fields.checkbox({
           label: 'Public place, not a business',
           description: 'Tick for beaches, parks, gardens and memorials. Hides "Claim this listing", the message button and opening hours.',

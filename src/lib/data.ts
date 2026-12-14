@@ -66,14 +66,17 @@ export function hostOf(url: string) {
  * The address to show. New companies from Companies House only have their registered office,
  * which can be a director's home or an accountant's office, so only the town and postcode
  * district are shown until a trading address is confirmed.
+ * Call-out trades based outside the town (basedIn) show where they are based and that they cover the town.
  */
 export function displayAddress(d: Listing['data']) {
+  if (d.basedIn) return `Based in ${d.basedIn}, covers ${town}`;
   if (d.registeredOfficeOnly) return [town, d.postcode?.trim().split(/\s+/)[0]].filter(Boolean).join(' ');
   return d.address ?? '';
 }
 
 /** Google Maps directions to a listing: by name and street address when we show one, otherwise by map pin. */
 export function directionsUrl(d: Listing['data']): string | null {
+  if (d.basedIn) return null; // call-out trade: they come to you
   const base = 'https://www.google.com/maps/dir/?api=1&destination=';
   if (d.address && !d.registeredOfficeOnly) return base + encodeURIComponent(`${d.name}, ${d.address}`);
   if (Number(d.lat) && Number(d.lng)) return `${base}${d.lat},${d.lng}`;

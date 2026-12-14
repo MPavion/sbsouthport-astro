@@ -80,6 +80,12 @@ const ART: Record<string, string> = {
     <path d="M32 48v4q0 6 8 6h16"/>
     <path class="cream" d="M18 24h28v14q0 10-14 10T18 38Z"/>
     <path class="sun" d="M34 27l-7 10h5l-2 7 8-11h-5l2-6Z"/>`,
+  // A rooftop TV aerial on a chimney, with a satellite dish.
+  aerial: `
+    <path class="red" d="M12 46h18v14H12Z"/><path d="M12 53h18M21 46v7"/>
+    <path d="M21 46V8M8 15h28M11 11v8M17 11v8M23 11v8M29 11v8M35 12v6"/>
+    <path class="cream" d="M41 28q15-3 17 14q-13 5-17-14Z"/>
+    <path d="M49 39l-7 6v8"/><circle class="sun" cx="45" cy="35" r="2.5"/>`,
   // A tap with a drip.
   tap: `
     <path class="cream" d="M22 12h4v8h-4Z"/><path class="red" d="M15 8h18v4H15Z"/>
@@ -431,6 +437,7 @@ const BY_WORD: [RegExp, string][] = [
   [/charity|thrift|second-hand|vintage|antique|association|organi[sz]ation|volunteer|foundation|trust$/, 'heart'],
   [/recycl|scrap|waste|rubbish|skip/, 'bucket'],
   [/clean|laundr|launder|dry-clean|pressure-wash|chimney|pest|gutter/, 'bucket'],
+  [/tv-aerial|satellite|television/, 'aerial'],
   [/electric|lighting|solar/, 'plug'],
   [/plumb|heating|boiler|gas|drain|hvac|air-condition|bathroom|water/, 'tap'],
   [/paint|decorat|wallpaper/, 'roller'],

@@ -78,7 +78,7 @@ export function postFor({ slug, d }) {
   const catLower = one || lowerCat(cat);
   const isA = one ? `${aOrAn(one)} ${one}` : `listed under ${lowerCat(cat)}`;
   const lookingFor = one ? `${aOrAn(one)} ${one}` : lowerCat(cat);
-  const area = d.registeredOfficeOnly ? '' : areaFor(d, config.areas);
+  const area = d.registeredOfficeOnly || d.basedIn ? '' : areaFor(d, config.areas);
   const where = !area || area === town ? town : /centre$/i.test(area) ? `${town} ${area.toLowerCase()}` : `${area}, ${town}`;
   const hasHours = Object.values(d.hours || {}).some(Boolean);
   const bits = [d.phone || d.mobile ? 'phone number' : '', d.website ? 'website' : '', hasHours ? 'opening hours' : ''].filter(Boolean);

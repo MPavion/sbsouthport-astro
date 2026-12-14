@@ -59,6 +59,7 @@ const listings = defineCollection({
     vatCheckedAt: opt,
     duplicateOf: opt,
     registeredOfficeOnly: z.boolean().optional().nullable(),
+    basedIn: opt,
     reviewLinks: z.array(z.object({ site: z.string(), url: z.string() })).optional().nullable(),
   }),
 });
