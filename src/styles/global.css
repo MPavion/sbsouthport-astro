@@ -19,7 +19,14 @@ a { color: var(--teal); }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
-header.site { background: var(--teal); color: #fff; }
+/* Header stays on screen while scrolling, so the footer need not repeat its links.
+   It never changes height (no jump on phones); a soft shadow appears once the page moves. */
+header.site { position: sticky; top: 0; z-index: 1100; background: var(--teal); color: #fff; }
+html { scroll-padding-top: 72px; }
+@supports (animation-timeline: scroll()) {
+  header.site { animation: header-lift linear both; animation-timeline: scroll(); animation-range: 0 48px; }
+  @keyframes header-lift { from { box-shadow: 0 0 0 rgba(13, 40, 60, 0); } to { box-shadow: 0 3px 12px rgba(13, 40, 60, 0.28); } }
+}
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 4px; padding-bottom: 4px; flex-wrap: wrap; }
 header.site a { color: #fff; text-decoration: none; }
 .logo { display: inline-flex; align-items: center; gap: 0.3em; min-height: 44px; font-weight: 800; font-size: 1.25rem; letter-spacing: -0.01em; }
@@ -31,32 +38,43 @@ nav.main a:hover { text-decoration: underline; text-underline-offset: 4px; }
 nav.main .nav-search svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
 nav.main a.cta { background: var(--amber); padding: 0 16px; border-radius: var(--radius); font-weight: 600; }
 nav.main a.cta:hover { text-decoration: none; background: color-mix(in srgb, var(--amber) 85%, #000); }
-@media (max-width: 700px) {
-  header.site .wrap { gap: 0 12px; }
-  nav.main { width: 100%; gap: 0 16px; }
+/* Phones and tablets: two rows only. Logo, search and the button share the top row; the section links scroll sideways underneath. */
+@media (max-width: 999px) {
+  html { scroll-padding-top: 108px; }
+  header.site .wrap { gap: 0 8px; flex-wrap: wrap; padding-bottom: 0; }
+  nav.main { display: contents; }
+  nav.main .nav-search { margin-left: auto; min-width: 44px; justify-content: center; }
   nav.main .nav-links { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 14px; font-size: 0.88rem; border-top: 1px solid rgba(255, 255, 255, 0.2); scrollbar-width: none; }
   nav.main .nav-links a { white-space: nowrap; }
-  nav.main a.cta { margin-left: auto; padding: 0 12px; }
 }
+@media (max-width: 700px) {
+  nav.main .nav-search svg { width: 20px; height: 20px; }
+  nav.main .nav-search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  nav.main a.cta { padding: 0 10px; font-size: 0.85rem; }
+  nav.main .cta-your { display: none; }
+}
+@media (max-width: 389px) { .logo .logo-tag { display: none; } }
+@media (max-width: 359px) { header.site .wrap { gap: 0 4px; } .logo { font-size: 1.1rem; } }
 main { padding: 28px 0 48px; }
-footer.site { position: relative; background: var(--ink); color: #c9d2d8; padding: 44px 0 20px; margin-top: 24px; font-size: 0.92rem; }
+footer.site { position: relative; background: var(--ink); color: #c9d2d8; padding: 36px 0 16px; margin-top: 24px; font-size: 0.92rem; }
 /* Scalloped edge after the canopy valances on Southport's Victorian pier and Lord Street verandas */
 footer.site::before { content: ''; position: absolute; left: 0; right: 0; top: -12px; height: 12px; background: radial-gradient(circle at 12px 12px, var(--ink) 11.5px, transparent 12px) 0 0 / 24px 24px repeat-x; }
 footer.site a { color: #e6ecef; text-decoration: none; }
 footer.site a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px 32px; }
+.foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px; }
 .foot-brand p { margin: 8px 0 0; max-width: 30ch; line-height: 1.5; color: #b9c4cb; }
 .foot-logo { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.01em; }
 .foot-logo span { color: var(--teal-light); }
 .foot-gulls { display: block; width: 84px; margin-top: 18px; fill: none; stroke: var(--teal-light); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
-.foot-grid h2 { margin: 0 0 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-light); }
-.foot-grid ul { list-style: none; margin: 0; padding: 0; }
-.foot-grid li a { display: inline-flex; align-items: center; min-height: 34px; }
+.foot-links { flex: 0 1 460px; }
+.foot-links ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 40px; }
 .foot-note { color: #b9c4cb; }
-.foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; margin-top: 28px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.8rem; color: #9fb0ba; }
+.foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; margin-top: 24px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.8rem; color: #9fb0ba; }
+.foot-legal ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 18px; }
 footer.site .foot-legal a { color: #c9d2d8; display: inline-flex; align-items: center; min-height: 36px; }
-@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
-@media (max-width: 340px) { .foot-grid { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .foot-links { flex-basis: 100%; } }
+@media (max-width: 340px) { .foot-links ul { grid-template-columns: 1fr; } }
 h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 1.375rem; margin: 40px 0 16px; }
 .muted { color: var(--muted); }
