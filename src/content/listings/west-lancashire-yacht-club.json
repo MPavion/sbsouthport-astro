@@ -1,0 +1,38 @@
+{
+  "name": "West Lancashire Yacht Club",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "West Lancashire Yacht Club, Marine Drive, Southport",
+  "postcode": "PR8 1RY",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 108782,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

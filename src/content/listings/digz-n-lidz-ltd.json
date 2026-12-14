@@ -1,0 +1,38 @@
+{
+  "name": "DIGZ N LIDZ LTD",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "531-533 Lord Street, Southport",
+  "postcode": "PR9 0BB",
+  "lat": "53.6506622",
+  "lng": "-3.0020613",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1966053,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

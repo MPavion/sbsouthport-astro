@@ -1,0 +1,38 @@
+{
+  "name": "Crossens Methodist Church and St Johns C of E",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Crossens Methodist Church, Rufford Road, Southport",
+  "postcode": "PR9 8JH",
+  "lat": "53.6716636",
+  "lng": "-2.9488443",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 139004,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

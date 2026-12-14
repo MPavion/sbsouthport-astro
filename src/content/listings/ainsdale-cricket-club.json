@@ -1,0 +1,38 @@
+{
+  "name": "Ainsdale Cricket Club",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "772 Liverpool Road, Ainsdale",
+  "postcode": "PR8 3QF",
+  "lat": "53.5955586",
+  "lng": "-3.0383041",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1061351,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

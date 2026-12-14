@@ -1,0 +1,38 @@
+{
+  "name": "The Farmhouse Kitchen * Ainsdale Farmhouse",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "28 Station Road, Ainsdale",
+  "postcode": "PR8 3HS",
+  "lat": "53.6026214",
+  "lng": "-3.0364976",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1494371,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

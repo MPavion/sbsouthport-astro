@@ -1,0 +1,38 @@
+{
+  "name": "Hillside Golf Club",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "Hillside Golf Club, Hastings Road, Birkdale, Merseyside",
+  "postcode": "PR8 2LU",
+  "lat": "53.620028",
+  "lng": "-3.027826",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 88549,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}
