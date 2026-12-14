@@ -3,3 +3,5 @@
 .ai-suggest p { margin: 0 0 8px; }
 .ai-suggest .chips { margin-bottom: 8px; }
 .ai-suggest-note { font-size: 0.85rem; opacity: 0.75; }
+/* Plain Checkatrade search link added by public/js/checkatrade-link.js when our results are thin. */
+.ai-suggest .ct-link { margin: 4px 0 0; }
