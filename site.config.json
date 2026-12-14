@@ -127,6 +127,47 @@
       "lng": -2.951
     }
   ],
+  "checkatradeSearch": {
+    "enabled": true,
+    "location": "PR8",
+    "trades": [
+      { "words": "plumber plumbing plumbers", "slug": "plumber", "label": "Plumbers" },
+      { "words": "boiler boilers heating gas", "slug": "central-heating", "label": "Central heating and boilers" },
+      { "words": "electrician electricians electrical electric wiring", "slug": "electrician", "label": "Electricians" },
+      { "words": "roofer roofers roofing roof", "slug": "roofer", "label": "Roofers" },
+      { "words": "builder builders extension", "slug": "builder", "label": "Builders" },
+      { "words": "bricklayer bricklaying brickwork", "slug": "bricklayer", "label": "Bricklayers" },
+      { "words": "plasterer plastering", "slug": "plasterer", "label": "Plasterers" },
+      { "words": "painter painters decorator decorators decorating", "slug": "painter-decorator", "label": "Painters and decorators" },
+      { "words": "carpenter carpenters joiner joiners joinery carpentry", "slug": "carpenter", "label": "Carpenters" },
+      { "words": "tiler tilers tiling", "slug": "tiler-tiling", "label": "Tilers" },
+      { "words": "kitchen kitchens", "slug": "kitchens", "label": "Kitchens" },
+      { "words": "bathroom bathrooms", "slug": "bathrooms", "label": "Bathrooms" },
+      { "words": "aerial aerials satellite", "slug": "tv-aerials-satellite-services", "label": "TV aerials and satellite" },
+      { "words": "gardener gardeners gardening landscaper landscaping", "slug": "gardener", "label": "Gardeners" },
+      { "words": "tree trees surgeon arborist", "slug": "tree-surgeon", "label": "Tree surgeons" },
+      { "words": "fence fencing gate gates", "slug": "fencing-gates", "label": "Fencing and gates" },
+      { "words": "driveway driveways patio patios paving", "slug": "driveways-patios-paths", "label": "Driveways and patios" },
+      { "words": "window windows glazier glazing conservatory conservatories", "slug": "windows-doors-conservatories", "label": "Windows, doors and conservatories" },
+      { "words": "damp", "slug": "damp-proofer", "label": "Damp proofing" },
+      { "words": "gutter guttering gutters fascia soffit soffits", "slug": "fascia-soffits-guttering", "label": "Fascias, soffits and guttering" },
+      { "words": "drain drains drainage sewer blocked", "slug": "drain-sewer-clearance", "label": "Drain clearance" },
+      { "words": "pest pests vermin rats mice wasps", "slug": "pest-vermin-control", "label": "Pest control" },
+      { "words": "removal removals storage", "slug": "removals-storage", "label": "Removals and storage" },
+      { "words": "rubbish waste clearance skip", "slug": "rubbish-waste-clearance", "label": "Rubbish clearance" },
+      { "words": "carpet carpets flooring floor floors", "slug": "carpets-flooring", "label": "Carpets and flooring" },
+      { "words": "chimney sweep", "slug": "chimney-sweep", "label": "Chimney sweeps" },
+      { "words": "pressure jet washing", "slug": "jet-pressure-washing", "label": "Pressure washing" },
+      { "words": "scaffold scaffolder scaffolding", "slug": "scaffolder", "label": "Scaffolders" },
+      { "words": "insulation insulate", "slug": "insulation", "label": "Insulation" },
+      { "words": "solar renewable", "slug": "renewable-energy", "label": "Solar and renewable energy" },
+      { "words": "charger chargers ev", "slug": "electric-vehicle-charger-installation", "label": "EV charger installers" },
+      { "words": "alarm alarms burglar cctv", "slug": "alarms-security", "label": "Alarms and security" },
+      { "words": "cleaner cleaners cleaning", "slug": "cleaner", "label": "Cleaners" },
+      { "words": "loft lofts", "slug": "lofts-loft-ladders", "label": "Lofts" },
+      { "words": "stonemason stonemasonry", "slug": "stonemason", "label": "Stonemasons" }
+    ]
+  },
   "tripadvisorSearch": {
     "domain": "www.tripadvisor.co.uk",
     "categories": [

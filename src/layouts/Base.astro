@@ -10,6 +10,7 @@ import supportPage from '../data/mental-health.json';
 import interesting from '../data/interesting.json';
 import { aiSettings, PROMPT_VERSION } from '../lib/aiSearch.mjs';
 const ai = aiSettings(site);
+const ct = (site as { checkatradeSearch?: { enabled?: boolean; location?: string } }).checkatradeSearch;
 const hasFacts = (interesting.facts ?? []).length > 0;
 const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
 interface Props {
@@ -61,7 +62,7 @@ const c = site.colours as typeof site.colours & { background?: string; sky?: str
 const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
-<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined} data-ai-v={PROMPT_VERSION}>
+<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined} data-ai-v={PROMPT_VERSION} data-ct-loc={ai.enabled && ct?.enabled && ct.location ? ct.location : undefined} data-town={town}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -89,6 +90,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     {ld.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')} />}
     <slot name="head" />
     {ai.enabled && <script src="/js/ai-search.js" defer is:inline></script>}
+    {ai.enabled && ct?.enabled && ct.location && <script src="/js/checkatrade-link.js" defer is:inline></script>}
   </head>
   <body>
     <header class="site">
