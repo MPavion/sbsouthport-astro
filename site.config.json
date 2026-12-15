@@ -38,6 +38,7 @@
   "heroImage": "/images/hero-southport.webp",
   "heroImageSmall": "/images/hero-southport-960.webp",
   "tagline": "Small Businesses in {town}",
+  "openingNotice": "Opening in 2027",
   "featuredCategories": [
     { "id": "attractions", "label": "Attractions", "art": "pier" },
     { "id": "bars", "label": "Bars", "art": "pint" },
