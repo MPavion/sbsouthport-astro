@@ -7,6 +7,7 @@ import '../styles/global.css';
 import '../styles/ai-search.css';
 import Analytics from '../components/Analytics.astro';
 import supportPage from '../data/mental-health.json';
+import charities from '../data/charities.json';
 import interesting from '../data/interesting.json';
 import { aiSettings, PROMPT_VERSION } from '../lib/aiSearch.mjs';
 const ai = aiSettings(site);
@@ -152,6 +153,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         <nav class="foot-links" aria-label="More links">
           <ul>
             <li><a href="/community-groups/">Community groups</a></li>
+            {charities.organisations.length > 0 && <li><a href="/charities/">Charities and CICs</a></li>}
             {supportPage.showLink && <li><a href="/mental-health-support/">{supportPage.linkLabel}</a></li>}
             <li><a href="/whats-on/submit/">Add an event</a></li>
             <li><a href="/claim/">Claim your listing</a></li>
