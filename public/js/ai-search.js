@@ -34,6 +34,7 @@
       var data = r.ok ? await r.json() : { suggestions: [] };
       if (seen.get(root) !== q) return;
       var s = data.suggestions || [];
+      root.dispatchEvent(new CustomEvent('sb:thin-results', { bubbles: true, detail: { q: q, found: found, trades: data.trades || [], categories: s, box: b } }));
       if (!s.length) { b.innerHTML = ''; return; }
       b.innerHTML = '<p><strong>' + (found ? 'You could also try' : 'No exact match, but these could help') + '</strong></p>' +
         '<div class="chips">' + s.map(function (c) {

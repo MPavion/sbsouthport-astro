@@ -33,15 +33,23 @@ const day = (iso: string) => { const d = new Date(iso); return d.toLocaleDateStr
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
+// Short notice in the banner, e.g. "Opening in 2027" (site.config.json openingNotice). Empty or missing hides it.
+const openingNotice = (site as { openingNotice?: string }).openingNotice?.trim();
 const n = (x: number) => x.toLocaleString('en-GB');
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`} description={`The free directory of ${town}'s small businesses: shops, cafés, trades and services, plus What's On, community groups and local news. Phone numbers, opening hours and maps.`}>
   <section class:list={[heroImage ? "hero hero--photo" : "hero", features.length > 0 && "hero--tiles"]} style={heroStyle}>
     <svg class="sun" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="13" /><path d="M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6" /></svg>
-    <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
+    <svg class="gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><g class="gull"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0" /></g><g class="gull"><path d="M64 10c5-6 10-6 13 0 3-6 8-6 13 0" /></g><g class="gull"><path d="M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></g></svg>
+    <script>
+      // Let the gulls rest while the banner is scrolled out of view, so they cost nothing there.
+      const g = document.querySelector('.hero .gulls');
+      if (g && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => g.classList.toggle('resting', !e.isIntersecting)).observe(g);
+    </script>
     <div class="wrap">
       <h1>Find a local business in {town}</h1>
       <p>{n(listings.length)} businesses in {town}, and businesses supporting {town}.</p>
+      {openingNotice && <p class="opening-sign">{openingNotice}</p>}
       <form class="searchbox" action="/search/" method="get" role="search">
         <label class="sr-only" for="home-q">Search {n(listings.length)} {town} businesses</label>
         <span class="searchbox-field">

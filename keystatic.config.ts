@@ -253,6 +253,18 @@ export default config({
             itemLabel: (p) => p.value || 'Category',
           }),
         }, { label: 'Tripadvisor link' }),
+        checkatradeSearch: fields.object({
+          enabled: fields.checkbox({ label: 'Show a Checkatrade link when our search finds little', defaultValue: true }),
+          location: fields.text({ label: 'Postcode or place for the Checkatrade search', description: 'e.g. PR8. Only a plain search link is shown: nothing is copied from Checkatrade.' }),
+          trades: fields.array(
+            fields.object({
+              words: fields.text({ label: 'Words that mean this trade', description: 'Space separated, e.g. plumber plumbing' }),
+              slug: fields.text({ label: 'Checkatrade category in the web address', description: 'e.g. plumber, as in checkatrade.com/Search/plumber/in/PR8' }),
+              label: fields.text({ label: 'Link text', description: 'e.g. Plumbers' }),
+            }),
+            { label: 'Trades that get a Checkatrade link', itemLabel: (p) => p.fields.label.value || p.fields.slug.value || 'Trade' }
+          ),
+        }, { label: 'Checkatrade link' }),
         advertising: fields.object({
           pricePerMonth: fields.number({ label: 'Price per month (£)', defaultValue: 29.99, step: 0.01 }),
           minimumMonths: fields.integer({ label: 'Minimum months', defaultValue: 3 }),

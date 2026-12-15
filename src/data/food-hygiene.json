@@ -1,7 +1,7 @@
 {
   "source": "Food Standards Agency, Food Hygiene Rating Scheme API v2. Contains public sector information licensed under the Open Government Licence v3.0.",
-  "fetched": "2026-12-12",
-  "fsaExtractDate": "2026-12-12",
+  "fetched": "2026-12-14",
+  "fsaExtractDate": "2026-12-14",
   "localAuthorities": [
     {
       "id": 185,
@@ -25,26 +25,6 @@
       "rating": "5",
       "ratingDate": "2024-09-18",
       "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "600-degrees": {
-      "fhrsId": 1008522,
-      "name": "600 Degrees",
-      "rating": "5",
-      "ratingDate": "2026-09-23",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "600-degrees-2": {
-      "fhrsId": 1391738,
-      "name": "600 Degrees",
-      "rating": "5",
-      "ratingDate": "2026-02-11",
-      "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -299,16 +279,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "baltic-super-market": {
-      "fhrsId": 552805,
-      "name": "Baltic Supermarket",
-      "rating": "3",
-      "ratingDate": "2026-06-18",
-      "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "bargain-booze": {
       "fhrsId": 735530,
       "name": "Bargain Booze Ainsdale",
@@ -425,16 +395,6 @@
       "rating": "5",
       "ratingDate": "2025-10-29",
       "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "birkdale-high-school": {
-      "fhrsId": 134012,
-      "name": "Birkdale High School",
-      "rating": "5",
-      "ratingDate": "2026-06-02",
-      "businessType": "School/college/university",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -859,16 +819,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "cheshire-lines-inn": {
-      "fhrsId": 94696,
-      "name": "Cheshire Lines Inn",
-      "rating": "5",
-      "ratingDate": "2026-11-11",
-      "businessType": "Pub/bar/nightclub",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "chews-noodle-bar": {
       "fhrsId": 75319,
       "name": "Chews Noodle Bar",
@@ -915,16 +865,6 @@
       "rating": "5",
       "ratingDate": "2018-08-09",
       "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "churchtown-deli": {
-      "fhrsId": 508335,
-      "name": "Churchtown Deli Ltd",
-      "rating": "4",
-      "ratingDate": "2026-07-23",
-      "businessType": "Retailers - other",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -989,26 +929,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "concept-food-bar": {
-      "fhrsId": 583419,
-      "name": "Concept Food Bar",
-      "rating": "5",
-      "ratingDate": "2025-06-18",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "corridor-bar-eatery": {
-      "fhrsId": 106960,
-      "name": "The Corridor Bar & Eatery",
-      "rating": "5",
-      "ratingDate": "2025-07-30",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "costa-coffee": {
       "fhrsId": 817036,
       "name": "Costa Coffee",
@@ -1040,16 +960,6 @@
       "how": "postcode"
     },
     "costa-coffee-4": {
-      "fhrsId": 1698055,
-      "name": "Costa Coffee",
-      "rating": "5",
-      "ratingDate": "2024-04-09",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "costa-coffee-5": {
       "fhrsId": 1698055,
       "name": "Costa Coffee",
       "rating": "5",
@@ -1159,16 +1069,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "dalemain-house": {
-      "fhrsId": 133544,
-      "name": "Dalemain House Residential Home Ltd",
-      "rating": "5",
-      "ratingDate": "2026-05-01",
-      "businessType": "Caring Premises",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "deli-mio": {
       "fhrsId": 1570360,
       "name": "Deli Mio",
@@ -1265,16 +1165,6 @@
       "rating": "5",
       "ratingDate": "2026-03-10",
       "businessType": "Caring Premises",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "dukes-folly-hotel": {
-      "fhrsId": 639435,
-      "name": "Dukes Folly Hotel",
-      "rating": "5",
-      "ratingDate": "2025-11-13",
-      "businessType": "Hotel/bed & breakfast/guest house",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -1435,16 +1325,6 @@
       "rating": "5",
       "ratingDate": "2026-10-07",
       "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "flight-22": {
-      "fhrsId": 1346459,
-      "name": "Flight 22",
-      "rating": "5",
-      "ratingDate": "2025-03-06",
-      "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -1699,6 +1579,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "hall-of-mirrors": {
+      "fhrsId": 119516,
+      "name": "Silcocks Funland Snack Bar",
+      "rating": "5",
+      "ratingDate": "2026-05-13",
+      "businessType": "Retailers - other",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "hamletts-sandwich-bar": {
       "fhrsId": 131916,
       "name": "Hamlett's",
@@ -1785,16 +1675,6 @@
       "rating": "5",
       "ratingDate": "2022-10-03",
       "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "hey-burger": {
-      "fhrsId": 73307,
-      "name": "Hey Burger",
-      "rating": "5",
-      "ratingDate": "2026-07-22",
-      "businessType": "Takeaway/sandwich shop",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -2009,16 +1889,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "kellens-kitchen": {
-      "fhrsId": 1294477,
-      "name": "Kellen's Kitchen",
-      "rating": "5",
-      "ratingDate": "2026-12-03",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "kew-woods-primary-school": {
       "fhrsId": 134586,
       "name": "Kew Woods Primary School (Taylorshaw@Kew Woods Primary School)",
@@ -2129,31 +1999,11 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "landos-bbq": {
-      "fhrsId": 1288478,
-      "name": "Landos BBQ",
-      "rating": "AwaitingInspection",
-      "ratingDate": "1901-01-01",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "langdons-of-southport": {
       "fhrsId": 118632,
       "name": "Langdons of Southport",
       "rating": "5",
       "ratingDate": "2025-02-03",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "lansdowne-bistro": {
-      "fhrsId": 376475,
-      "name": "Lansdowne Bistro",
-      "rating": "5",
-      "ratingDate": "2026-09-16",
       "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -2234,16 +2084,6 @@
       "name": "Lings on Kings",
       "rating": "5",
       "ratingDate": "2025-10-08",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "little-gourmet": {
-      "fhrsId": 106896,
-      "name": "Little Gourmet",
-      "rating": "5",
-      "ratingDate": "2025-07-29",
       "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -2559,16 +2399,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "morrisons-daily-3": {
-      "fhrsId": 352498,
-      "name": "Morrisons Daily",
-      "rating": "5",
-      "ratingDate": "2026-08-18",
-      "businessType": "Retailers - supermarkets/hypermarkets",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "morrisons-daily-4": {
       "fhrsId": 650922,
       "name": "Morrisons Daily",
@@ -2609,16 +2439,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "mr-caseys": {
-      "fhrsId": 106944,
-      "name": "Mr Casey's Sandwich & Pizza Bar",
-      "rating": "4",
-      "ratingDate": "2024-10-17",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "mr-chips": {
       "fhrsId": 142265,
       "name": "Mr Chips",
@@ -2649,31 +2469,11 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "new-china-city": {
-      "fhrsId": 94444,
-      "name": "New China City",
-      "rating": "5",
-      "ratingDate": "2025-08-27",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "new-golden-star": {
       "fhrsId": 108211,
       "name": "New Golden Star",
       "rating": "5",
       "ratingDate": "2026-07-22",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "new-spring-deer": {
-      "fhrsId": 131810,
-      "name": "New Spring Deer",
-      "rating": "5",
-      "ratingDate": "2025-08-27",
       "businessType": "Takeaway/sandwich shop",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -2905,16 +2705,6 @@
       "rating": "5",
       "ratingDate": "2026-08-14",
       "businessType": "Caring Premises",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "pebbles-bar-and-grill": {
-      "fhrsId": 664913,
-      "name": "Pebbles Bar & Grill",
-      "rating": "5",
-      "ratingDate": "2025-06-11",
-      "businessType": "Pub/bar/nightclub",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -3659,6 +3449,16 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
+    "southport-pleasureland": {
+      "fhrsId": 784812,
+      "name": "Adventure Coast Southport",
+      "rating": "5",
+      "ratingDate": "2025-05-28",
+      "businessType": "Takeaway/sandwich shop",
+      "newRatingPending": false,
+      "scheme": "FHRS",
+      "how": "postcode"
+    },
     "southport-railway-club": {
       "fhrsId": 606532,
       "name": "Railway Club",
@@ -3705,16 +3505,6 @@
       "rating": "5",
       "ratingDate": "2024-11-27",
       "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "southport-supermarket": {
-      "fhrsId": 57464,
-      "name": "Southport Supermarket",
-      "rating": "5",
-      "ratingDate": "2025-07-02",
-      "businessType": "Retailers - other",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -3785,16 +3575,6 @@
       "rating": "5",
       "ratingDate": "2025-01-21",
       "businessType": "Pub/bar/nightclub",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "splash-world": {
-      "fhrsId": 71462,
-      "name": "Splashworld - Cafe",
-      "rating": "5",
-      "ratingDate": "2024-12-19",
-      "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"
@@ -4789,16 +4569,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "tilleys-sandwich-shop": {
-      "fhrsId": 1683389,
-      "name": "Tilleys Sandwich Shop",
-      "rating": "5",
-      "ratingDate": "2025-11-26",
-      "businessType": "Takeaway/sandwich shop",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "tipple-bar": {
       "fhrsId": 943721,
       "name": "Tipple",
@@ -4879,16 +4649,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "turkish-grill-house": {
-      "fhrsId": 973306,
-      "name": "Turkish Grill House",
-      "rating": "5",
-      "ratingDate": "2026-11-19",
-      "businessType": "Restaurant/Cafe/Canteen",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "twelve-fushion-kitchen": {
       "fhrsId": 841465,
       "name": "Twelve",
@@ -4935,16 +4695,6 @@
       "rating": "Exempt",
       "ratingDate": "1901-01-01",
       "businessType": "Pub/bar/nightclub",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
-    "vintage-tea-room": {
-      "fhrsId": 115817,
-      "name": "Vintage Tea Rooms",
-      "rating": "5",
-      "ratingDate": "2026-11-23",
-      "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
       "how": "postcode"

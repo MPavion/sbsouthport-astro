@@ -7,9 +7,11 @@ import '../styles/global.css';
 import '../styles/ai-search.css';
 import Analytics from '../components/Analytics.astro';
 import supportPage from '../data/mental-health.json';
+import charities from '../data/charities.json';
 import interesting from '../data/interesting.json';
 import { aiSettings, PROMPT_VERSION } from '../lib/aiSearch.mjs';
 const ai = aiSettings(site);
+const ct = (site as { checkatradeSearch?: { enabled?: boolean; location?: string } }).checkatradeSearch;
 const hasFacts = (interesting.facts ?? []).length > 0;
 const tagline = ((site as { tagline?: string }).tagline ?? '').replaceAll('{town}', town);
 interface Props {
@@ -61,7 +63,7 @@ const c = site.colours as typeof site.colours & { background?: string; sky?: str
 const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-light:${c.highlight};--amber:${c.button}${c.background ? `;--page-bg:${c.background}` : ''}${c.sky ? `;--page-sky:${c.sky}` : ''}${c.sun ? `;--page-sun:${c.sun}` : ''}}`;
 ---
 <!doctype html>
-<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined} data-ai-v={PROMPT_VERSION}>
+<html lang="en-GB" data-ai-min={ai.enabled ? ai.minResults : undefined} data-ai-v={PROMPT_VERSION} data-ct-loc={ai.enabled && ct?.enabled && ct.location ? ct.location : undefined} data-town={town}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -89,6 +91,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     {ld.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')} />}
     <slot name="head" />
     {ai.enabled && <script src="/js/ai-search.js" defer is:inline></script>}
+    {ai.enabled && ct?.enabled && ct.location && <script src="/js/checkatrade-link.js" defer is:inline></script>}
   </head>
   <body>
     <header class="site">
@@ -102,8 +105,8 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
             <a href="/news/">News</a>
             {hasFacts && <a href="/interesting/">Interesting</a>}
           </div>
-          <a href="/search/" class="nav-search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>Search</a>
-          <a href="/add-business/" class="cta">Add your business</a>
+          <a href="/search/" class="nav-search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg><span class="nav-search-label">Search</span></a>
+          <a href="/add-business/" class="cta">Add <span class="cta-your">your </span>business</a>
         </nav>
       </div>
     </header>
@@ -140,47 +143,34 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
       })();
     </script>
     <footer class="site">
-      <div class="wrap foot-grid">
+      <div class="wrap foot-top">
         <div class="foot-brand">
           <a href="/" class="foot-logo">{site.logoFirst} <span>{site.logoSecond}</span></a>
           <p>The free directory of {town}'s small businesses, and what's on in town.</p>
           <svg class="foot-gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
         </div>
-        <nav aria-labelledby="foot-explore">
-          <h2 id="foot-explore">Explore {town}</h2>
+        {/* Only links the header does not already have; the header stays on screen while scrolling. */}
+        <nav class="foot-links" aria-label="More links">
           <ul>
-            <li><a href="/categories/">Local businesses</a></li>
-            <li><a href="/day-out/">A day out</a></li>
-            <li><a href="/whats-on/">What's On</a></li>
-            <li><a href="/news/">News</a></li>
-            {hasFacts && <li><a href="/interesting/">Interesting {town}</a></li>}
             <li><a href="/community-groups/">Community groups</a></li>
+            {charities.organisations.length > 0 && <li><a href="/charities/">Charities and CICs</a></li>}
             {supportPage.showLink && <li><a href="/mental-health-support/">{supportPage.linkLabel}</a></li>}
-          </ul>
-        </nav>
-        <nav aria-labelledby="foot-business">
-          <h2 id="foot-business">For businesses</h2>
-          <ul>
-            <li><a href="/add-business/">Add your business</a></li>
+            <li><a href="/whats-on/submit/">Add an event</a></li>
             <li><a href="/claim/">Claim your listing</a></li>
             <li><a href="/advertise/">Advertise with us</a></li>
-            <li><a href="/whats-on/submit/">Add an event</a></li>
-          </ul>
-        </nav>
-        <nav aria-labelledby="foot-about">
-          <h2 id="foot-about">About</h2>
-          <ul>
-            <li><a href="/about/">About {site.siteName}</a></li>
+            <li><a href="/about/">About us</a></li>
             <li><a href="/contact/">Contact us</a></li>
-            <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a></li>
           </ul>
         </nav>
       </div>
       <div class="wrap foot-legal">
         <span>&copy; {new Date().getFullYear()} {site.siteName}, run by {operatorLine}</span>
-        <a href="/terms/#credits">Data and photo credits</a>
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a></li>
+          <li><a href="/terms/#credits">Data and photo credits</a></li>
+        </ul>
       </div>
     </footer>
     <Analytics

@@ -19,7 +19,14 @@ a { color: var(--teal); }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
-header.site { background: var(--teal); color: #fff; }
+/* Header stays on screen while scrolling, so the footer need not repeat its links.
+   It never changes height (no jump on phones); a soft shadow appears once the page moves. */
+header.site { position: sticky; top: 0; z-index: 1100; background: var(--teal); color: #fff; }
+html { scroll-padding-top: 72px; }
+@supports (animation-timeline: scroll()) {
+  header.site { animation: header-lift linear both; animation-timeline: scroll(); animation-range: 0 48px; }
+  @keyframes header-lift { from { box-shadow: 0 0 0 rgba(13, 40, 60, 0); } to { box-shadow: 0 3px 12px rgba(13, 40, 60, 0.28); } }
+}
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 4px; padding-bottom: 4px; flex-wrap: wrap; }
 header.site a { color: #fff; text-decoration: none; }
 .logo { display: inline-flex; align-items: center; gap: 0.3em; min-height: 44px; font-weight: 800; font-size: 1.25rem; letter-spacing: -0.01em; }
@@ -31,32 +38,43 @@ nav.main a:hover { text-decoration: underline; text-underline-offset: 4px; }
 nav.main .nav-search svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
 nav.main a.cta { background: var(--amber); padding: 0 16px; border-radius: var(--radius); font-weight: 600; }
 nav.main a.cta:hover { text-decoration: none; background: color-mix(in srgb, var(--amber) 85%, #000); }
-@media (max-width: 700px) {
-  header.site .wrap { gap: 0 12px; }
-  nav.main { width: 100%; gap: 0 16px; }
+/* Phones and tablets: two rows only. Logo, search and the button share the top row; the section links scroll sideways underneath. */
+@media (max-width: 999px) {
+  html { scroll-padding-top: 108px; }
+  header.site .wrap { gap: 0 8px; flex-wrap: wrap; padding-bottom: 0; }
+  nav.main { display: contents; }
+  nav.main .nav-search { margin-left: auto; min-width: 44px; justify-content: center; }
   nav.main .nav-links { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 14px; font-size: 0.88rem; border-top: 1px solid rgba(255, 255, 255, 0.2); scrollbar-width: none; }
   nav.main .nav-links a { white-space: nowrap; }
-  nav.main a.cta { margin-left: auto; padding: 0 12px; }
 }
+@media (max-width: 700px) {
+  nav.main .nav-search svg { width: 20px; height: 20px; }
+  nav.main .nav-search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  nav.main a.cta { padding: 0 10px; font-size: 0.85rem; }
+  nav.main .cta-your { display: none; }
+}
+@media (max-width: 389px) { .logo .logo-tag { display: none; } }
+@media (max-width: 359px) { header.site .wrap { gap: 0 4px; } .logo { font-size: 1.1rem; } }
 main { padding: 28px 0 48px; }
-footer.site { position: relative; background: var(--ink); color: #c9d2d8; padding: 44px 0 20px; margin-top: 24px; font-size: 0.92rem; }
+footer.site { position: relative; background: var(--ink); color: #c9d2d8; padding: 36px 0 16px; margin-top: 24px; font-size: 0.92rem; }
 /* Scalloped edge after the canopy valances on Southport's Victorian pier and Lord Street verandas */
 footer.site::before { content: ''; position: absolute; left: 0; right: 0; top: -12px; height: 12px; background: radial-gradient(circle at 12px 12px, var(--ink) 11.5px, transparent 12px) 0 0 / 24px 24px repeat-x; }
 footer.site a { color: #e6ecef; text-decoration: none; }
 footer.site a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px 32px; }
+.foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px; }
 .foot-brand p { margin: 8px 0 0; max-width: 30ch; line-height: 1.5; color: #b9c4cb; }
 .foot-logo { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.01em; }
 .foot-logo span { color: var(--teal-light); }
 .foot-gulls { display: block; width: 84px; margin-top: 18px; fill: none; stroke: var(--teal-light); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; }
-.foot-grid h2 { margin: 0 0 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-light); }
-.foot-grid ul { list-style: none; margin: 0; padding: 0; }
-.foot-grid li a { display: inline-flex; align-items: center; min-height: 34px; }
+.foot-links { flex: 0 1 460px; }
+.foot-links ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 40px; }
 .foot-note { color: #b9c4cb; }
-.foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; margin-top: 28px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.8rem; color: #9fb0ba; }
+.foot-legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; margin-top: 24px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.8rem; color: #9fb0ba; }
+.foot-legal ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 18px; }
 footer.site .foot-legal a { color: #c9d2d8; display: inline-flex; align-items: center; min-height: 36px; }
-@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-brand { grid-column: 1 / -1; } }
-@media (max-width: 340px) { .foot-grid { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .foot-links { flex-basis: 100%; } }
+@media (max-width: 340px) { .foot-links ul { grid-template-columns: 1fr; } }
 h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 1.375rem; margin: 40px 0 16px; }
 .muted { color: var(--muted); }
@@ -208,6 +226,8 @@ h1, h2, h3, .logo { font-family: 'Bricolage Grotesque Variable', system-ui, sans
 h1, h2 { font-family: 'Fraunces Variable', Georgia, serif; font-weight: 700; font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 72; letter-spacing: 0; }
 /* Home banner title: a second colour pass offset behind the white, like the drawings */
 .hero h1 { font-weight: 800; text-shadow: 3px 3px 0 var(--amber); }
+/* Opening notice: a small painted board, tilted like a sign hung on the pier railings */
+.hero .opening-sign { display: inline-block; margin: 0 0 16px; padding: 4px 12px; background: var(--sun); color: var(--ink); border: 2px solid var(--ink); border-radius: 4px; box-shadow: 3px 3px 0 var(--ink); font-family: 'Fraunces Variable', Georgia, serif; font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 24; font-weight: 700; font-size: 1.125rem; transform: rotate(-2deg); transform-origin: left center; }
 /* Home section headings: a hand-drawn wave underneath, in the town's sea colour */
 main:has(> .hero) h2::after { content: ''; display: block; width: 96px; height: 10px; margin-top: 6px; background: var(--teal); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 10'%3E%3Cpath d='M2 6q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 8-1' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 10'%3E%3Cpath d='M2 6q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 8-1' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
 main:has(> .hero) .owners h2::after { background: var(--amber); }
@@ -326,3 +346,53 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .news-list a { color: var(--ink); font-weight: 600; line-height: 1.35; text-decoration: none; }
 .news-list a:hover { color: var(--teal); text-decoration: underline; }
 .news-list .news-meta { font-size: 0.875rem; color: var(--muted); }
+
+/* Motion (Dec 2026). A few quiet moments, each with a job, all switched off for people who ask for
+   reduced motion. One easing family and three durations, used everywhere like the colours.
+   Only transform and opacity move, so nothing reflows. */
+:root { --ease-out: cubic-bezier(0.22, 1, 0.36, 1); --ease-sway: cubic-bezier(0.45, 0, 0.55, 1); --dur-1: 120ms; --dur-2: 250ms; --dur-3: 600ms; }
+
+/* 1. Gulls over the banner: each glides on its own slow loop and beats its wings now and then. */
+.hero .gull { transform-box: fill-box; transform-origin: center; }
+.hero .gull path { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero .gull { animation: sb-glide 11s var(--ease-sway) infinite; }
+  .hero .gull:nth-child(2) { animation-duration: 14s; animation-delay: -5s; }
+  .hero .gull:nth-child(3) { animation-duration: 9s; animation-delay: -2s; }
+  .hero .gull path { animation: sb-flap 7s var(--ease-sway) infinite; }
+  .hero .gull:nth-child(2) path { animation-duration: 9s; animation-delay: -3s; }
+  .hero .gull:nth-child(3) path { animation-duration: 6s; animation-delay: -1.5s; }
+  .hero .gulls.resting .gull, .hero .gulls.resting .gull path { animation-play-state: paused; }
+}
+@keyframes sb-glide { 0%, 100% { transform: translate(0, 0); } 30% { transform: translate(5px, -4px); } 65% { transform: translate(-4px, 2px); } }
+/* Two quick beats, then a long glide */
+@keyframes sb-flap { 0%, 22%, 100% { transform: scaleY(1); } 4%, 14% { transform: scaleY(0.55); } 9% { transform: scaleY(1.08); } }
+
+/* 2. The hand-drawn pictures give a little wobble when you point at them, like a paper cut-out. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .feature-tiles a:hover .feature-art svg, .feature-tiles a:focus-visible .feature-art svg,
+  .fact:hover .fact-art svg { animation: sb-wobble 480ms var(--ease-out); }
+}
+@keyframes sb-wobble { 0% { transform: rotate(0); } 25% { transform: rotate(-7deg) translateY(-2px); } 55% { transform: rotate(4deg) translateY(-1px); } 80% { transform: rotate(-1.5deg); } 100% { transform: rotate(0); } }
+
+/* 3. Buttons press in when tapped, so a tap on a phone visibly registers. */
+.btn { transition: background-color var(--dur-1) ease-out, transform var(--dur-1) ease-out; }
+.btn:active { transform: translateY(1px) scale(0.98); }
+
+/* 4. News pictures, featured businesses and fact notes rise into place as they scroll into view.
+   Pure CSS, only in browsers that support scroll-driven animation; everyone else sees them straight away. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .news-grid > *, main:has(> .hero) .grid > .listing-card, .facts > .fact, .owners {
+      animation: sb-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@keyframes sb-rise { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+
+/* 5. Pages cross-fade into each other instead of flashing white; the header stays put. */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+header.site { view-transition-name: site-header; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--dur-2); animation-timing-function: var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
