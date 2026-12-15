@@ -14,7 +14,15 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
-const URL_ZIP = 'https://ccewuksprodstorageaccount.blob.core.windows.net/data/json/publicextract.charity_classification.zip';
+// The storage host behind the download links has changed before, so read the link from the page.
+const PAGE = 'https://register-of-charities.charitycommission.gov.uk/register/full-register-download';
+const FALLBACK_ZIP = 'https://ccewuksprdoneregsadata1.blob.core.windows.net/data/json/publicextract.charity_classification.zip';
+async function zipUrl() {
+  try {
+    const html = await (await fetch(PAGE)).text();
+    return html.match(/https:\/\/[^"'\s]+\/json\/publicextract\.charity_classification\.zip/)?.[0] ?? FALLBACK_ZIP;
+  } catch { return FALLBACK_ZIP; }
+}
 const dataFile = new URL('../src/data/charities.json', import.meta.url);
 
 // Register wording → the labels on our filter chips (see WHO/HOW in import_charities.mjs).
@@ -43,14 +51,16 @@ const HOW = {
 let file = process.argv[2];
 if (!file) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cc-'));
-  const res = await fetch(URL_ZIP);
+  const url = await zipUrl();
+  console.log(`Downloading ${url}`);
+  const res = await fetch(url);
   if (!res.ok) throw new Error(`Download failed: HTTP ${res.status}`);
   fs.writeFileSync(path.join(dir, 'c.zip'), Buffer.from(await res.arrayBuffer()));
   execFileSync('unzip', ['-o', '-q', path.join(dir, 'c.zip'), '-d', dir]);
   file = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => path.join(dir, f))[0];
 }
 const rows = JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
-console.log(`${rows.length} classification rows in the extract.`);
+console.log(`${rows.length} classification rows in the extract. Fields: ${Object.keys(rows[0] ?? {}).join(', ')}`);
 
 const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
 const wanted = new Set(data.organisations.filter((o) => o.type === 'charity').map((o) => String(o.number)));
@@ -84,3 +94,4 @@ data.how = [...order(HOW), ...(data.how ?? []).filter((x) => !order(HOW).include
 data.classifiedAt = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(dataFile, `${JSON.stringify(data, null, 2)}\n`);
 console.log(`Register classifications applied to ${n} of ${wanted.size} charities.`);
+if (n === 0) { console.error('No charity matched: has the extract format changed?'); process.exit(1); }
