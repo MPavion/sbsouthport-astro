@@ -5,12 +5,14 @@
 import Base from '../../layouts/Base.astro';
 import { liveListings, categoryMap, telHref, displayAddress } from '../../lib/data';
 import page from '../../data/mental-health.json';
+import charityData from '../../data/charities.json';
 import { town } from '../../lib/site';
 
 type Service = {
   name: string; keywords?: string[]; who?: string; access?: string; cost?: string;
   phone?: string; text?: string; email?: string; url?: string; address?: string; hours?: string; note?: string; logo?: string;
   listing?: string; // the service's listing slug, so the owner can claim and update it
+  register?: { label: string; url: string }; // charities and CICs: their entry on the official register
 };
 const urgent = (page.urgent ?? []) as Service[];
 const ours = (page.local ?? []) as Service[];
@@ -32,8 +34,26 @@ const fromDirectory: Service[] = (await liveListings())
       url: l.data.website ?? '', address: displayAddress(l.data) ?? '', listing: l.id,
     };
   });
-// Our checked services first, then directory entries A to Z.
-const services = [...ours, ...fromDirectory.sort((a, b) => a.name.localeCompare(b.name))];
+// Local charities and CICs picked from the Charities and CICs page (src/data/charities.json), by number,
+// so their contact details stay in step with the register import.
+type Org = { name: string; type: string; number: string; about: string; district: string; phone?: string; email?: string; website?: string; hidden?: boolean };
+const orgsByNumber = new Map((charityData.organisations as Org[]).filter((o) => !o.hidden).map((o) => [o.number, o]));
+const firstSentence = (t: string) => { const s = t.replace(/\s+/g, ' ').trim().split(/(?<=[a-z)])\.\s/)[0]; return s.length > 180 ? `${s.slice(0, 177).replace(/\s\S*$/, '')}…` : s.replace(/\.$/, '') + '.'; };
+const fromCharities: Service[] = ((page.charities ?? []) as { number: string; keywords?: string[]; note?: string }[])
+  .map((p) => ({ p, o: orgsByNumber.get(p.number) }))
+  .filter((x): x is { p: typeof x.p; o: Org } => !!x.o && !ourNames.has(x.o.name.toLowerCase()))
+  .map(({ p, o }) => ({
+    name: o.name, keywords: p.keywords ?? [],
+    note: p.note || (o.type === 'cic' ? `Community interest company based in ${o.district}.` : firstSentence(o.about)),
+    phone: o.phone ?? '', email: o.email ?? '', url: o.website && !/no\.website|charitycommission\.gov\.uk/.test(o.website) ? o.website : '',
+    register: o.type === 'cic'
+      ? { label: `CIC, company ${o.number}`, url: `https://find-and-update.company-information.service.gov.uk/company/${o.number}` }
+      : { label: `Registered charity ${o.number}`, url: `https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/${o.number}` },
+  }));
+// Our checked services first, then local charities and CICs, then directory entries, each A to Z.
+const az = (a: Service, b: Service) => a.name.localeCompare(b.name);
+const services = [...ours, ...fromCharities.sort(az), ...fromDirectory.sort(az)];
+const nOrgs = orgsByNumber.size;
 
 const used = new Set(services.flatMap((s) => s.keywords ?? []));
 const keywordList = (page.keywordList ?? []).filter((k) => used.has(k));
@@ -86,6 +106,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
               <h3>{s.listing ? <a href={`/listing/${s.listing}/`}>{s.name}</a> : s.name}</h3>
             </div>
             {(s.keywords?.length ?? 0) > 0 && <div class="meta mh-tags">{s.keywords!.join(' · ')}</div>}
+            {s.register && <div class="meta mh-reg"><a href={s.register.url} rel="noopener">{s.register.label}</a></div>}
             {s.note && <div class="meta" title={[s.who && `For: ${s.who}`, s.access && `How: ${s.access}`].filter(Boolean).join('. ')}>{s.note}</div>}
             {facts.length > 0 && <div class="meta">{facts.join(' · ')}</div>}
             {s.address && <div class="meta">{s.address}</div>}
@@ -100,6 +121,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
           );
         })}
       </div>
+      {nOrgs > 0 && <p class="mh-more">More local groups that may help: <a href="/charities/">all {nOrgs} charities and CICs in {town}</a>.</p>}
     </section>
 
     {(page.footnote || checked) && <p class="mh-foot">{page.footnote} <a href="/contact/">Contact us</a>. Logos belong to each organisation. Directory listings are businesses, not NHS services; for private counselling, look for membership of a professional body such as the BACP or UKCP. {checked && <>Last checked {checked}.</>}</p>}
@@ -144,5 +166,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   .mh-logo { position: relative; flex: none; width: 40px; height: 40px; border-radius: 8px; background: var(--teal-light); display: grid; place-items: center; overflow: hidden; }
   .mh-logo::before { content: attr(data-initials); font-weight: 800; color: var(--teal-dark); }
   .mh-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; padding: 4px; }
+  .mh-reg { font-size: 0.85rem; }
+  .mh-more { margin-top: 20px; }
   .mh-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 760px; }
 </style>
