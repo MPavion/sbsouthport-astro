@@ -33,6 +33,8 @@ const day = (iso: string) => { const d = new Date(iso); return d.toLocaleDateStr
 const heroImage = (site as { heroImage?: string }).heroImage;
 const heroImageSmall = (site as { heroImageSmall?: string }).heroImageSmall || heroImage;
 const heroStyle = heroImage ? `--hero-img: url('${heroImage}'); --hero-img-sm: url('${heroImageSmall}');` : undefined;
+// Short notice in the banner, e.g. "Opening in 2027" (site.config.json openingNotice). Empty or missing hides it.
+const openingNotice = (site as { openingNotice?: string }).openingNotice?.trim();
 const n = (x: number) => x.toLocaleString('en-GB');
 ---
 <Base title={`${site.siteName}: ${town}'s small business directory`} description={`The free directory of ${town}'s small businesses: shops, cafés, trades and services, plus What's On, community groups and local news. Phone numbers, opening hours and maps.`}>
@@ -47,6 +49,7 @@ const n = (x: number) => x.toLocaleString('en-GB');
     <div class="wrap">
       <h1>Find a local business in {town}</h1>
       <p>{n(listings.length)} shops, trades, cafés and services across {town}.</p>
+      {openingNotice && <p class="opening-sign">{openingNotice}</p>}
       <form class="searchbox" action="/search/" method="get" role="search">
         <label class="sr-only" for="home-q">Search {n(listings.length)} {town} businesses</label>
         <span class="searchbox-field">
