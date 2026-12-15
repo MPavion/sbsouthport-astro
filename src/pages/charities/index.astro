@@ -1,0 +1,144 @@
+---
+// Registered charities and community interest companies (CICs) based in town, from the
+// Charity Commission register and Companies House (both Open Government Licence).
+// Data: src/data/charities.json, rebuilt by `node scripts/import_charities.mjs <csv>`.
+// To hide one, set "hidden": true on it; to fix its wording or topics, edit "about" / "topics"
+// (re-running the import keeps those edits).
+import Base from '../../layouts/Base.astro';
+import data from '../../data/charities.json';
+import { liveListings, telHref } from '../../lib/data';
+import { town } from '../../lib/site';
+
+type Org = {
+  name: string; type: 'charity' | 'cic'; number: string; about: string; topics: string[];
+  since?: string; size?: string; district: string; phone?: string; email?: string; website?: string; hidden?: boolean;
+};
+const orgs = (data.organisations as Org[]).filter((o) => !o.hidden);
+
+// Link to the directory listing when we have one: same company number, or the same name.
+const norm = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/\b(the|ltd|limited|cic|c\.i\.c\.|community interest company|charity|trust)\b/g, '').replace(/[^a-z0-9]/g, '');
+const listings = await liveListings();
+const byCompany = new Map(listings.filter((l) => l.data.companyNumber).map((l) => [String(l.data.companyNumber).padStart(8, '0'), l.id]));
+const byName = new Map(listings.map((l) => [norm(l.data.name), l.id]));
+const listingFor = (o: Org) => (o.type === 'cic' && byCompany.get(o.number.padStart(8, '0'))) || (norm(o.name).length >= 6 ? byName.get(norm(o.name)) : undefined);
+
+const registerUrl = (o: Org) => o.type === 'cic'
+  ? `https://find-and-update.company-information.service.gov.uk/company/${o.number}`
+  : `https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/${o.number}`;
+const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const topics = (data.topics as string[]).filter((t) => orgs.some((o) => o.topics.includes(t)));
+const count = (t: string) => orgs.filter((o) => o.topics.includes(t)).length;
+const nCharity = orgs.filter((o) => o.type === 'charity').length;
+const nCic = orgs.length - nCharity;
+const updated = new Date(data.updatedAt).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+const title = `Charities and CICs in ${town}`;
+const intro = `${nCharity} registered charities and ${nCic} community interest companies based in ${town}: what they do and how to get in touch.`;
+---
+<Base title={title} description={intro} breadcrumbs={[{ name: 'Home', href: '/' }]}>
+  <div class="wrap ch">
+    <h1>{title}</h1>
+    <p class="lead">{intro} If you want to volunteer, donate or find help, this is a good place to start.</p>
+
+    <div class="ch-tools">
+      <label class="ch-search">
+        <span class="visually-hidden">Search charities and CICs</span>
+        <input type="search" placeholder="Search by name or what they do" autocomplete="off" />
+      </label>
+      <div class="ch-chips" role="group" aria-label="Type">
+        <button type="button" class="chip" aria-pressed="true" data-type="">All ({orgs.length})</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="charity">Charities ({nCharity})</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="cic">CICs ({nCic})</button>
+      </div>
+    </div>
+    <div class="ch-chips" role="group" aria-label="Topic">
+      <button type="button" class="chip" aria-pressed="true" data-topic="">Any topic</button>
+      {topics.map((t) => <button type="button" class="chip" aria-pressed="false" data-topic={slug(t)}>{t} ({count(t)})</button>)}
+    </div>
+    <p class="ch-shown" aria-live="polite"></p>
+
+    <div class="grid ch-list">
+      {orgs.map((o) => {
+        const listing = listingFor(o);
+        const facts = [o.since && `Since ${o.since}`, o.size && `${o.size} charity`, `${town} ${o.district}`].filter(Boolean);
+        return (
+          <article class="card ch-item" data-type={o.type} data-topics={o.topics.map(slug).join(' ')} data-text={`${o.name} ${o.about}`.toLowerCase()}>
+            <h3>{listing ? <a href={`/listing/${listing}/`}>{o.name}</a> : o.name}</h3>
+            <div class="ch-badge"><a href={registerUrl(o)} rel="noopener">{o.type === 'cic' ? `CIC, company ${o.number}` : `Registered charity ${o.number}`}</a></div>
+            {o.about && <p class="ch-about">{o.about}</p>}
+            <div class="meta">{facts.join(' · ')}</div>
+            {o.phone && <div class="meta"><a href={telHref(o.phone)}>{o.phone}</a></div>}
+            <div class="card-links">
+              {o.website && <a class="linkbtn" href={o.website} rel="noopener">Website</a>}
+              {o.email && <a class="linkbtn" href={`mailto:${o.email}`}>Email</a>}
+              {listing && <a class="linkbtn" href={`/listing/${listing}/`}>Listing</a>}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+    <p class="ch-none" hidden>Nothing matches. Try another word or topic.</p>
+
+    <p class="ch-foot">
+      Taken from the Charity Commission register and Companies House (Open Government Licence), updated {updated}.
+      CICs describe themselves only by their official business type, so their entries are brief.
+      Run one of these and want to add more, or spotted a mistake? <a href="/contact/">Contact us</a>.
+      Not a registered charity? <a href="/community-groups/add/">List your community group</a> for free.
+    </p>
+  </div>
+</Base>
+<script>
+  const items = [...document.querySelectorAll<HTMLElement>('.ch-item')];
+  const typeChips = [...document.querySelectorAll<HTMLButtonElement>('[data-type].chip')];
+  const topicChips = [...document.querySelectorAll<HTMLButtonElement>('[data-topic].chip')];
+  const input = document.querySelector<HTMLInputElement>('.ch-search input')!;
+  const shown = document.querySelector('.ch-shown')!;
+  const none = document.querySelector<HTMLElement>('.ch-none')!;
+  const state = { type: '', topic: '', q: '' };
+  function apply() {
+    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const it of items) {
+      const on = (!state.type || it.dataset.type === state.type)
+        && (!state.topic || (it.dataset.topics ?? '').split(' ').includes(state.topic))
+        && words.every((w) => (it.dataset.text ?? '').includes(w));
+      it.hidden = !on; if (on) n++;
+    }
+    typeChips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.type ?? '') === state.type)));
+    topicChips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.topic ?? '') === state.topic)));
+    shown.textContent = n === items.length ? '' : `Showing ${n} of ${items.length}`;
+    none.hidden = n > 0;
+    const u = new URL(location.href);
+    for (const [k, v] of [['type', state.type], ['topic', state.topic], ['q', state.q]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+    history.replaceState(null, '', u);
+  }
+  typeChips.forEach((c) => c.addEventListener('click', () => { state.type = c.dataset.type ?? ''; apply(); }));
+  topicChips.forEach((c) => c.addEventListener('click', () => { state.topic = c.dataset.topic ?? ''; apply(); }));
+  input.addEventListener('input', () => { state.q = input.value.trim(); apply(); });
+  const p = new URL(location.href).searchParams;
+  state.type = p.get('type') ?? ''; state.topic = p.get('topic') ?? ''; state.q = p.get('q') ?? ''; input.value = state.q;
+  if (state.type || state.topic || state.q) apply();
+</script>
+<style>
+  .ch { padding-bottom: 48px; }
+  .ch .lead { font-size: 1.1rem; max-width: 720px; }
+  .ch-tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 20px 0 8px; }
+  .ch-search { flex: 1 1 280px; max-width: 460px; }
+  .ch-search input { width: 100%; font: inherit; padding: 10px 14px; border: 1px solid var(--line, #d9d2c3); border-radius: 10px; background: #fff; }
+  .ch-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0; }
+  .chip { font: inherit; font-size: 0.92rem; padding: 6px 12px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line, #d9d2c3); background: #fff; color: var(--ink); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .ch-shown { min-height: 1.2em; margin: 8px 0; color: #555; font-size: 0.9rem; }
+  .ch-item[hidden], .ch-none[hidden] { display: none; }
+  .ch-item h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .ch-badge { font-size: 0.85rem; margin-bottom: 6px; }
+  .ch-badge a { color: #555; }
+  .ch-about { margin: 4px 0 6px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+  .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }
+  @media (max-width: 700px) {
+    .ch-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+    .ch-chips .chip { flex: none; }
+  }
+  .ch-foot { margin-top: 32px; color: #555; font-size: 0.92rem; max-width: 760px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
