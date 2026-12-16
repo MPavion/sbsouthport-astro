@@ -1,0 +1,36 @@
+{
+  "name": "footprints@kingsmeadow",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "preschool"
+  ],
+  "address": "Kings Meadow Cp School, Meadow Lane, Southport",
+  "postcode": "PR8 3RS",
+  "lat": "53.591526",
+  "lng": "-3.035879",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}

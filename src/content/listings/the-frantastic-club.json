@@ -1,0 +1,36 @@
+{
+  "name": "The Frantastic Club",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "after-school-program"
+  ],
+  "address": "Holy Family Catholic Primary, Norwood Crescent, Southport",
+  "postcode": "PR9 7DU",
+  "lat": "53.64894",
+  "lng": "-2.978874",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}
