@@ -2,6 +2,116 @@
   "entries": [
     {
       "date": "2026-12-16",
+      "listing": "alltogether-animal-assisted-therapy",
+      "name": "Alltogether Animal Assisted Therapy",
+      "field": "website",
+      "before": "https://alltogethertherapy.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "c-h-burgess",
+      "name": "C H Burgess",
+      "field": "website",
+      "before": "https://only-gas.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-booth-mrss-contemporary-gallery",
+      "name": "David Booth Mrss Contemporary Gallery",
+      "field": "website",
+      "before": "http://www.davidboothmrss.com/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "oyo-tequila-and-dunlin-rooms",
+      "name": "OYO Tequila and Dunlin Rooms",
+      "field": "website",
+      "before": "https://oyorooms.com/GB/79511/?utm_source=GMB_GB",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "window-care-north-west",
+      "name": "Window Care North West",
+      "field": "website",
+      "before": "https://window-care.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "wkd-building-contractors",
+      "name": "WKD Building Contractors",
+      "field": "website",
+      "before": "http://wkdbuilding.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "woods-barbershop",
+      "name": "Woods Barbershop",
+      "field": "website",
+      "before": "https://davidwoodsbarbers.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "wright-motor",
+      "name": "Wright Motor",
+      "field": "website",
+      "before": "http://www.wrightmotor.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "xanders-fish-bar",
+      "name": "Xanders Fish Bar",
+      "field": "website",
+      "before": "https://xandersfishbar-pr8.co.uk/?utm_source=GMBwebsite",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "xp-processing",
+      "name": "XP Processing",
+      "field": "website",
+      "before": "http://xpprocessing.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "zim-vehicle-sales",
+      "name": "Zim Vehicle Sales",
+      "field": "website",
+      "before": "http://zimvehiclesales.co.uk/",
+      "after": "",
+      "reason": "Website no longer works",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
       "listing": "busy-bodys",
       "name": "Busy Bodys",
       "field": "description",
