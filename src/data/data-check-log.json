@@ -1,6 +1,2026 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "listing": "busy-bodys",
+      "name": "Busy Bodys",
+      "field": "description",
+      "before": "",
+      "after": "They sell a wide range of luxury lingerie brands including Prima Donna, Marie Jo, and others.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "busters-dog-walking-and-pet-care",
+      "name": "Busters Dog Walking and Pet Care",
+      "field": "description",
+      "before": "",
+      "after": "Provides dog walking and pet care services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "bury-road-garage",
+      "name": "Bury Road Garage",
+      "field": "description",
+      "before": "",
+      "after": "They sell and repair vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "buttylicious",
+      "name": "Buttylicious",
+      "field": "description",
+      "before": "",
+      "after": "They offer authentic salad takeaway for delivery from Leicester Street.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "busy-bees",
+      "name": "Busy Bees",
+      "field": "description",
+      "before": "",
+      "after": "Cares for children aged 0-5 in a nursery with a large garden area and various activities.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "byrom-thomas-chartered-surveyors",
+      "name": "Byrom & Thomas Chartered Surveyors",
+      "field": "description",
+      "before": "",
+      "after": "Chartered surveyors undertake homebuyer and building surveys, and provide property valuations and advice.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "c-thompson-tarmacadam",
+      "name": "C Thompson Tarmacadam",
+      "field": "description",
+      "before": "",
+      "after": "They provide tarmacadam surfacing for roads, car parks, paths, and playgrounds in Preston and Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "c12-shopping-park",
+      "name": "C12 Shopping Park",
+      "field": "description",
+      "before": "",
+      "after": "A retail park offering everyday shopping, home essentials, and casual dining in Southport, Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "c-d-vans",
+      "name": "C & D Vans",
+      "field": "description",
+      "before": "",
+      "after": "They supply used vans, light commercial vehicles, and four wheel drive pick up trucks sourced from the UK's major fleet leasing companies.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cafe-bar-nista",
+      "name": "Cafe Bar Nista",
+      "field": "description",
+      "before": "",
+      "after": "A cafe bar and bistro serving breakfast and lunch, with a bar open until late.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cake-creations-southport",
+      "name": "Cake Creations Southport",
+      "field": "description",
+      "before": "",
+      "after": "Sells a variety of cakes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cake-corner",
+      "name": "Cake Corner",
+      "field": "description",
+      "before": "",
+      "after": "They sell occasion cakes and offer postal orders and event services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "caffe-dolce",
+      "name": "Caffè Dolce",
+      "field": "description",
+      "before": "",
+      "after": "Serves coffee, cakes, breakfast, lunch, snacks, hot food, sandwiches, and offers wines, beers, and ice cream.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "calderbanks-metals-scrap-metals",
+      "name": "Calderbanks Metals – Scrap Metals",
+      "field": "description",
+      "before": "",
+      "after": "Calderbanks Metals collects and buys scrap metals, including ferrous and non-ferrous metals, and offers skip hire services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cambridge-road-pharmacy",
+      "name": "Cambridge Road Pharmacy",
+      "field": "description",
+      "before": "",
+      "after": "The pharmacy provides healthcare advice and medication services, including private consultations and assistance for disabled customers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "canning-road-evangelical-church",
+      "name": "Canning Road Evangelical Church",
+      "field": "description",
+      "before": "",
+      "after": "It holds Sunday morning services, an after-school club for children aged 5-11, and occasional Saturday events.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cambridge-walks-gallery",
+      "name": "Cambridge Walks Gallery",
+      "field": "description",
+      "before": "",
+      "after": "The gallery showcases the work of talented, local artists in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cambridge-road-cafe-bar",
+      "name": "Cambridge Road Cafe & Bar",
+      "field": "description",
+      "before": "",
+      "after": "Serves a variety of food and drinks in a cafe and bar setting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "caramocare",
+      "name": "CaramoCare",
+      "field": "description",
+      "before": "",
+      "after": "Provides trauma therapy and training for healthcare professionals, therapists, and high performers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "carbon-fibre-solutions",
+      "name": "Carbon Fibre Solutions",
+      "field": "description",
+      "before": "",
+      "after": "Repairs and manufactures carbon fibre components for various types of bicycles and offers collection and delivery throughout the UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cardiac-rehabilitation-centre",
+      "name": "Cardiac Rehabilitation Centre",
+      "field": "description",
+      "before": "",
+      "after": "The centre provides cardiac rehabilitation services as part of a teaching hospital trust.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cardboard-king",
+      "name": "Cardboard King",
+      "field": "description",
+      "before": "",
+      "after": "Cardboard King provides recycling services for cardboard, paper, plastics, and metals in the North West.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "card-io",
+      "name": "Card-io",
+      "field": "description",
+      "before": "",
+      "after": "Sells Clear Stamp sets, Peg Stamps, and related papercraft items from a craft shop in Wigan.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "careplus-chemist-health-clinic",
+      "name": "CarePlus Chemist & Health Clinic",
+      "field": "description",
+      "before": "",
+      "after": "They provide NHS Pharmacy First and Private Health Clinic services, including vaccinations and repeat prescription collection and delivery.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cash-converters",
+      "name": "Cash Converters",
+      "field": "description",
+      "before": "",
+      "after": "They buy and sell second-hand goods such as jewellery, phones, and watches.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "casablanca-bar",
+      "name": "Casablanca Bar",
+      "field": "description",
+      "before": "",
+      "after": "They serve drinks and food at a bar and grill.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "carrisma-autobody-repair",
+      "name": "Carrisma Autobody Repair",
+      "field": "description",
+      "before": "",
+      "after": "Repairs and paints vehicles using OEM or equivalent parts and premium automotive paints and finishes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "catholic-church-of-saint-maries",
+      "name": "Catholic Church of Saint Maries",
+      "field": "description",
+      "before": "",
+      "after": "The Catholic Church provides Mass services and Catholic Chaplaincy services at local hospitals and hospices.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "ce-plumbing-heating",
+      "name": "CE Plumbing & Heating",
+      "field": "description",
+      "before": "",
+      "after": "They offer a range of services including boiler installations, emergency call outs and gas safety checks.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cats-protection-charity-shop",
+      "name": "Cats Protection Charity Shop",
+      "field": "description",
+      "before": "",
+      "after": "Sells donated items to raise funds for a UK cat welfare charity.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cashformodels-co-uk",
+      "name": "Cashformodels.co.uk",
+      "field": "description",
+      "before": "",
+      "after": "They buy model railways, Dinky toys, vintage toys, and other die cast items for cash.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cedar-grange-care-centre",
+      "name": "Cedar Grange Care Centre",
+      "field": "description",
+      "before": "",
+      "after": "Provides person-centred care in a family and homely environment for elderly people.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "central-12-car-park",
+      "name": "Central 12 Car Park",
+      "field": "description",
+      "before": "",
+      "after": "The car park has 636 parking spaces and offers 2 hours of free parking, open 24 hours.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "central-cabs",
+      "name": "Central Cabs",
+      "field": "description",
+      "before": "",
+      "after": "Provides taxi services covering Southport and its surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chapelhouse",
+      "name": "Chapelhouse",
+      "field": "description",
+      "before": "",
+      "after": "Dealership selling new and used cars from MG, Suzuki, Omoda, and Jaecoo, including electric and hybrid vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chapelhouse-suzuki",
+      "name": "Chapelhouse Suzuki",
+      "field": "description",
+      "before": "",
+      "after": "Dealers in new and used Suzuki cars, offering finance options and servicing.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chapelhouse-mg",
+      "name": "Chapelhouse MG",
+      "field": "description",
+      "before": "",
+      "after": "Dealership selling new and used MG cars, offering flexible finance options and test drives at multiple showrooms.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chapelhouse-southport-vauxhall-service",
+      "name": "Chapelhouse Southport Vauxhall Service",
+      "field": "description",
+      "before": "",
+      "after": "They offer servicing for any make and model of car.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "charlotte-court",
+      "name": "Charlotte Court",
+      "field": "description",
+      "before": "",
+      "after": "Retirement homes for sale in the UK, offering a blend of comfort, security, and community.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chatterbox-private-day-nursery",
+      "name": "Chatterbox Private Day Nursery",
+      "field": "description",
+      "before": "",
+      "after": "The nursery provides care and education for children in a pre-school/day nursery/out-of-school setting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "checkers-of-churchtown",
+      "name": "Checkers of Churchtown",
+      "field": "description",
+      "before": "",
+      "after": "Provides expert design and installation services for home improvements.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chestnutts-solicitors",
+      "name": "Chestnutts Solicitors",
+      "field": "description",
+      "before": "",
+      "after": "They are a law firm authorised and regulated by the Solicitors Regulation Authority.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cherish-reach-and-connect",
+      "name": "Cherish Reach And Connect",
+      "field": "description",
+      "before": "",
+      "after": "They reach out to people aged 50+ who are lonely or isolated, offering friendship and support.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cheetham-jackson",
+      "name": "Cheetham Jackson",
+      "field": "description",
+      "before": "",
+      "after": "They provide personal, face-to-face and truly independent financial advice to clients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chic-beaute-by-emma",
+      "name": "Chic Beautè by Emma",
+      "field": "description",
+      "before": "",
+      "after": "Specialising in nail, Biab, brow, and BIABlash treatments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chinese-medical-centre",
+      "name": "Chinese Medical Centre",
+      "field": "description",
+      "before": "",
+      "after": "Provides Traditional Chinese Medicine (TCM) in the Northwest of England.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chez-moi",
+      "name": "Chez Moi",
+      "field": "description",
+      "before": "",
+      "after": "A family-run classical French restaurant serving traditional French cuisine, including fish, seafood, steaks, and French house wines.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "christiana-hartley-medical-practice",
+      "name": "Christiana Hartley Medical Practice",
+      "field": "description",
+      "before": "",
+      "after": "Provides general medical services, including flu vaccinations and shingles vaccinations, to patients in the area.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "chris-wrights-school-of-dance-drama",
+      "name": "Chris Wrights School of Dance & Drama",
+      "field": "description",
+      "before": "",
+      "after": "Offering dance, drama, and music lessons for children and adults in various styles and disciplines.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "christ-church",
+      "name": "Christ Church",
+      "field": "description",
+      "before": "",
+      "after": "A church providing a warm space on Mondays from 10.30am to 2.30pm.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "christ-the-king-catholic-high-school-sixth-form-centre",
+      "name": "Christ the King Catholic High School & Sixth Form Centre",
+      "field": "description",
+      "before": "",
+      "after": "It is a secondary school for young people, underpinned by Gospel values and principles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "churchtown-accounts",
+      "name": "Churchtown Accounts",
+      "field": "description",
+      "before": "",
+      "after": "Churchtown Accounts provides proactive accounting solutions, including tax support and compliant software, for businesses in Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "churchtown-medical-centre",
+      "name": "Churchtown Medical Centre",
+      "field": "description",
+      "before": "",
+      "after": "The centre provides medical services, including information on conditions, symptoms, and treatments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "churchtown-chimney-sweeping-services",
+      "name": "Churchtown Chimney Sweeping Services",
+      "field": "description",
+      "before": "",
+      "after": "They provide chimney sweeping, repairs, lead work, and stove servicing services using manual or rotary sweeping methods.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "church-of-st-francis-of-assisi",
+      "name": "Church of St Francis of Assisi",
+      "field": "description",
+      "before": "",
+      "after": "Holds Anglican and Methodist services, offering a variety of traditional and fresh expressions of worship.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "christopher-maerevoet",
+      "name": "Christopher Maerevoet",
+      "field": "description",
+      "before": "",
+      "after": "Provides hair cuts, colours, styles, and treatments, as well as various face, body, and skin treatments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "churchtown-wedding-cars",
+      "name": "Churchtown Wedding Cars",
+      "field": "description",
+      "before": "",
+      "after": "Provides wedding car services in Southport and surrounding areas of Lancashire and Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "churchtown-pet-boutique",
+      "name": "Churchtown Pet Boutique",
+      "field": "description",
+      "before": "",
+      "after": "Sells premium food, tasty treats, and stylish accessories for pets.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "circuit-hydraulics",
+      "name": "Circuit Hydraulics",
+      "field": "description",
+      "before": "",
+      "after": "They manufacture and distribute hydraulic and pneumatic components, including hydraulic jacks and powerpacks.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "citizens-advice-sefton-southport",
+      "name": "Citizens Advice Sefton Southport",
+      "field": "description",
+      "before": "",
+      "after": "Free, confidential and impartial advice is given on debt, benefits, housing, employment, consumer issues and other topics.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clarks",
+      "name": "Clarks",
+      "field": "description",
+      "before": "",
+      "after": "Sells shoes, boots, trainers, accessories, bags, and jewellery for men and women.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clarins-boots-store",
+      "name": "Clarins Boots Store",
+      "field": "description",
+      "before": "",
+      "after": "Sells ultra-effective targeted skincare formulas made from sustainable natural ingredients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cjs-solicitors",
+      "name": "CJS Solicitors",
+      "field": "description",
+      "before": "",
+      "after": "The firm provides support and assistance with Personal Contract Purchase (PCP) claims and other civil matters.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "claridges",
+      "name": "Claridges",
+      "field": "description",
+      "before": "",
+      "after": "Vehicle body repair services, including dent repair and structural chassis alignment jig work and welding.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "claire-williams",
+      "name": "Claire Williams",
+      "field": "description",
+      "before": "",
+      "after": "Piano and vocal lessons are offered for children and adults of all skill levels.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clinic-al",
+      "name": "Clinic-Al",
+      "field": "description",
+      "before": "",
+      "after": "Provides treatment and management for injuries and other health complaints.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cleveland-house",
+      "name": "Cleveland House",
+      "field": "description",
+      "before": "",
+      "after": "Cleveland House provides specialist complex neurorehabilitation and neurological care for adults with significant physical and respiratory needs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cleanitall",
+      "name": "Cleanitall",
+      "field": "description",
+      "before": "",
+      "after": "They provide a window cleaning service.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clayton-architecture",
+      "name": "Clayton Architecture",
+      "field": "description",
+      "before": "",
+      "after": "They offer a comprehensive suite of architectural services including planning, residential, commercial, and landscaping services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clinton-cards",
+      "name": "Clinton Cards",
+      "field": "description",
+      "before": "",
+      "after": "They sell cards, gifts, and other items, including giftsets and home fragrance products.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clinique",
+      "name": "Clinique",
+      "field": "description",
+      "before": "",
+      "after": "Sells skincare products, makeup, fragrances, and gifts, including sets and individual items.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "clouds-restaurant",
+      "name": "Clouds Restaurant",
+      "field": "description",
+      "before": "",
+      "after": "Clouds Restaurant is a fully licensed restaurant offering panoramic views of Southport's skyline.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "coco-beauty-clinic",
+      "name": "Coco Beauty Clinic",
+      "field": "description",
+      "before": "",
+      "after": "Provides expert skin analysis and consultation, and offers microneedling, laser, and other treatments for skin issues.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "coast",
+      "name": "Coast",
+      "field": "description",
+      "before": "",
+      "after": "Serves breakfast, lunch, dinner, and cocktails in a heated outdoor area with a bar.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "coastline-crossfit",
+      "name": "Coastline CrossFit",
+      "field": "description",
+      "before": "",
+      "after": "A CrossFit gym offering classes, personal training, and programmes for various age groups and abilities.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cockshott-peck-lewis",
+      "name": "Cockshott Peck Lewis",
+      "field": "description",
+      "before": "",
+      "after": "They are a general practice law firm acting for private individuals, families, and businesses in the Southport area.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "colin-taylor-son",
+      "name": "Colin Taylor & Son",
+      "field": "description",
+      "before": "",
+      "after": "They undertake many accident repairs, fully refurbish damaged alloy wheels, and carry out major and minor re-sprays.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "combat-fitness-with-jennie",
+      "name": "Combat Fitness with Jennie",
+      "field": "description",
+      "before": "",
+      "after": "Offering personal training, kickboxing classes, and self-defence workshops for individuals of all fitness levels.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "coco-boutique",
+      "name": "Coco Boutique",
+      "field": "description",
+      "before": "",
+      "after": "They sell women's clothing and footwear.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "colourtone",
+      "name": "Colourtone",
+      "field": "description",
+      "before": "",
+      "after": "Suppliers of automotive car paints, industrial paints, and consumable items for spray painting vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "community-care-direct",
+      "name": "Community Care Direct",
+      "field": "description",
+      "before": "",
+      "after": "Provides in-home care, palliative care, and live-in services for individuals in need of assistance.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "connard-son",
+      "name": "Connard & Son",
+      "field": "description",
+      "before": "",
+      "after": "Connard & Son sells Saturno Sterling Silver Animal Ornaments and diamond rings, as well as Comitti Clocks.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "community-link-foundation",
+      "name": "Community Link Foundation",
+      "field": "description",
+      "before": "",
+      "after": "A local charity providing financial support to people in Southport and surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "community-church",
+      "name": "Community Church",
+      "field": "description",
+      "before": "",
+      "after": "The Community Church is a place of worship and community events in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "corazon-counselling-southport",
+      "name": "Corazon Counselling Southport",
+      "field": "description",
+      "before": "",
+      "after": "Provides individual and couples counselling using integrative psychodynamic methods and tools for effective communication.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "copper-beech-vets",
+      "name": "Copper Beech Vets",
+      "field": "description",
+      "before": "",
+      "after": "Comprehensive pet health services including check-ups, vaccinations, and emergency care are offered.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "conpar",
+      "name": "Conpar",
+      "field": "description",
+      "before": "",
+      "after": "Suppliers of spare and replacement parts for containers and trailers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cook-and-talbot-solicitors",
+      "name": "Cook and Talbot Solicitors",
+      "field": "description",
+      "before": "",
+      "after": "They specialise in various areas of law and provide legal services to clients in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cost-chambers-legal-cost-consultants",
+      "name": "Cost Chambers Legal Cost Consultants",
+      "field": "description",
+      "before": "",
+      "after": "They provide a service that simplifies secondary litigation law costs for clients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "costa-coffee-2",
+      "name": "Costa Coffee",
+      "field": "description",
+      "before": "",
+      "after": "Serves coffee and other beverages.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "corkills",
+      "name": "Corkills",
+      "field": "description",
+      "before": "",
+      "after": "Dealership and servicing specialist for Volkswagen and Hyundai vehicles in Northwich, Southport, and Wigan.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cornerstone-community-library",
+      "name": "Cornerstone Community Library",
+      "field": "description",
+      "before": "",
+      "after": "The library provides access to a catalogue of items that can be searched and browsed.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cornelius-cocoalasu",
+      "name": "Cornelius Cocoalasu",
+      "field": "description",
+      "before": "",
+      "after": "They offer bespoke dresses and tailored suits.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cove",
+      "name": "Cove",
+      "field": "description",
+      "before": "",
+      "after": "Serves coffee, nutritious dishes, and smoothies, with eat-in, takeaway, and outdoor seating options available.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cradle-charity",
+      "name": "CRADLE Charity",
+      "field": "description",
+      "before": "",
+      "after": "Provides compassionate support, practical resources, and guidance for people affected by pregnancy loss.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "craig-cowan",
+      "name": "Craig Cowan",
+      "field": "description",
+      "before": "",
+      "after": "Teaches methods for achieving lasting physical and mental health and wellbeing results.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "craig-manchester",
+      "name": "Craig Manchester",
+      "field": "description",
+      "before": "",
+      "after": "Teaches piano lessons online, helping students to play without relying on sheet music.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "creating-colourful-memories",
+      "name": "Creating Colourful Memories",
+      "field": "description",
+      "before": "",
+      "after": "Unique lighting products and services available for hire to create party atmospheres.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "creative-design-and-build",
+      "name": "Creative Design and Build",
+      "field": "description",
+      "before": "",
+      "after": "They design and build custom homes, extensions, and bespoke items such as conservatories and joinery.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "creative-landscapes",
+      "name": "Creative Landscapes",
+      "field": "description",
+      "before": "",
+      "after": "They specialise in crafting outdoor environments that are aesthetically stunning and functionally practical.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crossens-bowling-club",
+      "name": "Crossens Bowling Club",
+      "field": "description",
+      "before": "",
+      "after": "Home of crown green bowling in Crossens for over 80 years.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crossens-nursery-school",
+      "name": "Crossens Nursery School",
+      "field": "description",
+      "before": "",
+      "after": "The nursery school provides a learning journey for children aged 2-4 years old.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crown-decorating-centre",
+      "name": "Crown Decorating Centre",
+      "field": "description",
+      "before": "",
+      "after": "Sells a range of paints and decorating supplies for DIY and trade customers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "croziers-of-birkdale",
+      "name": "Croziers of Birkdale",
+      "field": "description",
+      "before": "",
+      "after": "They serve coffee and other beverages in a cafe setting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cumfybus",
+      "name": "Cumfybus",
+      "field": "description",
+      "before": "",
+      "after": "Provides bus travel services in the region.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crown-world",
+      "name": "Crown World",
+      "field": "description",
+      "before": "",
+      "after": "They provide investment opportunities in emerging and established property markets worldwide.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "curlett-jones-estates",
+      "name": "Curlett Jones Estates",
+      "field": "description",
+      "before": "",
+      "after": "They sell and let properties, and provide free valuations and a free tenant find service for new landlords.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crown-dental-surgery",
+      "name": "Crown Dental Surgery",
+      "field": "description",
+      "before": "",
+      "after": "They offer a wide range of general and cosmetic dental treatments for the whole family in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "crystal-clear-opticians",
+      "name": "Crystal Clear Opticians",
+      "field": "description",
+      "before": "",
+      "after": "Eye tests, expert optometrists, and stylish eyewear are available at this optician in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "custom-woodturnings",
+      "name": "Custom Woodturnings",
+      "field": "description",
+      "before": "",
+      "after": "Manufactures and creates custom-made staircases for homes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cycle-sos",
+      "name": "Cycle SOS",
+      "field": "description",
+      "before": "",
+      "after": "Specialist solicitors provide legal advice and assistance with cycling accident claims and bike injury compensation.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "cw-controls",
+      "name": "CW Controls",
+      "field": "description",
+      "before": "",
+      "after": "Designs and manufactures electronic control and measuring equipment for businesses in the North West.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "d-k-g-hobbies",
+      "name": "D K G Hobbies",
+      "field": "description",
+      "before": "",
+      "after": "Sells model-related items and hobbies.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "daffodil-lodge-care-home",
+      "name": "Daffodil Lodge Care Home",
+      "field": "description",
+      "before": "",
+      "after": "The business provides residential, dementia, or respite care in a welcoming home with comfortable living spaces and beautiful gardens.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dabcab",
+      "name": "DABCAB",
+      "field": "description",
+      "before": "",
+      "after": "They manage property at Units 12/13, 95a Canning Road, Southport, Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dale-park-care-home",
+      "name": "Dale Park Care Home",
+      "field": "description",
+      "before": "",
+      "after": "The care home provides care for residents.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dabs-wholesale",
+      "name": "DABS Wholesale",
+      "field": "description",
+      "before": "",
+      "after": "They trade in surplus and redundant car parts, supplying manufacturers, wholesalers, dealerships, and repairers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-booth-mrss-contemporary-gallery",
+      "name": "David Booth Mrss Contemporary Gallery",
+      "field": "description",
+      "before": "",
+      "after": "The gallery showcases a curated selection of contemporary sculptures, paintings, and other artwork by David Booth MRSS.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "darrow-knowler-paving-contractors",
+      "name": "Darrow Knowler Paving Contractors",
+      "field": "description",
+      "before": "",
+      "after": "They install driveways, patios, pathways, block paving, and walls using various types of stone and paving materials.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-davies",
+      "name": "David Davies",
+      "field": "description",
+      "before": "",
+      "after": "Dealing with sales and lettings properties in St Helens, Ormskirk, Southport, and surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-halsall-sons-daughter-removals",
+      "name": "David Halsall, Sons & Daughter Removals",
+      "field": "description",
+      "before": "",
+      "after": "They offer packing, removals, and storage services in the UK, including house and commercial removals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-h-myers-opticians-2",
+      "name": "David H Myers Opticians",
+      "field": "description",
+      "before": "",
+      "after": "They provide first class eye care and have invested in cutting edge technology for diagnosing potential eye problems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-h-myers-opticians",
+      "name": "David H. Myers Opticians",
+      "field": "description",
+      "before": "",
+      "after": "They provide first class eye care using cutting edge technology to diagnose potential eye problems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-hayton-mazda",
+      "name": "David Hayton Mazda",
+      "field": "description",
+      "before": "",
+      "after": "Sells new and used Mazda cars, and offers vehicle servicing and MOT checks.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-machell-architecture",
+      "name": "David Machell Architecture",
+      "field": "description",
+      "before": "",
+      "after": "Provides bespoke architectural design, planning applications, and building regulations drawings for homeowners and developers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "davidson-decorators",
+      "name": "Davidson Decorators",
+      "field": "description",
+      "before": "",
+      "after": "They provide a range of decorating services including transforming spaces into works of art.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-search-jewellers",
+      "name": "David Search Jewellers",
+      "field": "description",
+      "before": "",
+      "after": "They sell bespoke jewellery, engagement and wedding rings, pre-owned watches and offer valuations and diamond grading services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-rowell",
+      "name": "David Rowell",
+      "field": "description",
+      "before": "",
+      "after": "They provide a 24-hour emergency service for blocked drains and carry out various types of drainage work and paving.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-roberts-partners",
+      "name": "David Roberts & Partners",
+      "field": "description",
+      "before": "",
+      "after": "They provide specialist risk and insurance solutions to SME and Commercial clients through regional expertise and global reach.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "david-vella-plumbing-and-heating-services",
+      "name": "David Vella Plumbing and Heating Services",
+      "field": "description",
+      "before": "",
+      "after": "They provide plumbing and heating services, including repairs, replacements, and installations in Ainsdale and surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "deluxe-images-by-helen",
+      "name": "Deluxe Images by Helen",
+      "field": "description",
+      "before": "",
+      "after": "Helen provides permanent makeup services including eyebrow, eyeliner, and lip blushing treatments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "davidson-property-group-management",
+      "name": "Davidson Property Group Management",
+      "field": "description",
+      "before": "",
+      "after": "They offer low-cost studio's, flats, and houses to rent in Southport town centre, UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "denis-oates-photography",
+      "name": "Denis Oates Photography",
+      "field": "description",
+      "before": "",
+      "after": "Denis Oates offers a wide range of photography services for weddings, businesses, properties, and events in the north west.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "delta-care",
+      "name": "Delta Care",
+      "field": "description",
+      "before": "",
+      "after": "Delta Care provides a range of care services, including residential, nursing, and adult day care support.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dc-law",
+      "name": "DC Law",
+      "field": "description",
+      "before": "",
+      "after": "DC Law provides a conveyancing service, helping people move home through expert conveyancers and innovative technology.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dental-arts",
+      "name": "Dental Arts",
+      "field": "description",
+      "before": "",
+      "after": "A denture clinic and dental laboratory providing denture repairs, relines, and new dentures, as well as crowns and bridges.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dg-contracts",
+      "name": "DG Contracts",
+      "field": "description",
+      "before": "",
+      "after": "They provide bespoke fit-out and refurbishment services for various sectors including Retail, Education, and Healthcare.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "designer-travel-by-lynne-burnley",
+      "name": "Designer Travel by Lynne Burnley",
+      "field": "description",
+      "before": "",
+      "after": "They provide luxury travel services, arranging trips to various destinations for customers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dermal-essence",
+      "name": "Dermal Essence",
+      "field": "description",
+      "before": "",
+      "after": "The clinic provides skin rejuvenation, laser treatments, blemish removal, HIFU, micro-needling, chemical peels, skin tightening, and body contouring.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "diamonds-direct-wholesalers",
+      "name": "Diamonds Direct Wholesalers",
+      "field": "description",
+      "before": "",
+      "after": "They sell jewellery, including engagement rings, luxury watches, and antique items, and buy gold, silver, and platinum.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "digidog-tech",
+      "name": "DigiDog Tech",
+      "field": "description",
+      "before": "",
+      "after": "DigiDog Tech provides tailored IT solutions, including cloud services, cybersecurity, and IT management.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dinodanes",
+      "name": "DinoDanes",
+      "field": "description",
+      "before": "",
+      "after": "DinoDanes sells animal feeds and supplies, and also breeds Great Danes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "digital-coproduction",
+      "name": "Digital Coproduction",
+      "field": "description",
+      "before": "",
+      "after": "They provide place-based software for early help and prevention, and digital solutions for various public sector needs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dickinson-parker-hill-solicitors",
+      "name": "Dickinson Parker Hill Solicitors",
+      "field": "description",
+      "before": "",
+      "after": "Dickinson Parker Hill Solicitors offer a comprehensive range of legal services including conveyancing and commercial law.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "direct-conveyancing-uk",
+      "name": "Direct Conveyancing UK",
+      "field": "description",
+      "before": "",
+      "after": "They provide a platform for instructing a solicitor when buying, selling or remortgaging a property.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "diva-fish-chips",
+      "name": "Diva Fish & Chips",
+      "field": "description",
+      "before": "",
+      "after": "Serves fish and chips in a cafe setting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "discretion-hearing",
+      "name": "Discretion Hearing",
+      "field": "description",
+      "before": "",
+      "after": "They offer hearing tests, latest hearing aids, ear wax removal, and expert hearing care across the North West.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "discount-bathrooms",
+      "name": "Discount Bathrooms",
+      "field": "description",
+      "before": "",
+      "after": "Supplies and installs luxury bathrooms, ensuites, and cloakrooms to homes throughout the North West region.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dkh-projects",
+      "name": "DKH Projects",
+      "field": "description",
+      "before": "",
+      "after": "DKH Projects provides life science operations project management services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "doggie-dayz",
+      "name": "Doggie Dayz",
+      "field": "description",
+      "before": "",
+      "after": "Provides a daycare service for dogs in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "djp-handyman-services",
+      "name": "DJP Handyman Services",
+      "field": "description",
+      "before": "",
+      "after": "Provides a handyman and property maintenance service for small home and garden needs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "domestic-appliance-centre",
+      "name": "Domestic Appliance Centre",
+      "field": "description",
+      "before": "",
+      "after": "They sell and repair reconditioned domestic appliances, including washing machines and vacuum cleaners, with spare parts available.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dolce-vita",
+      "name": "Dolce Vita",
+      "field": "description",
+      "before": "",
+      "after": "Serving authentic Italian cuisine with handcrafted pasta, wood-fired pizzas, and fresh seasonal dishes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dovehaven-rest-home",
+      "name": "Dovehaven Rest Home",
+      "field": "description",
+      "before": "",
+      "after": "Dovehaven Residential Home provides residential care for adults with physical, emotional, and social care needs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dovehaven-house",
+      "name": "Dovehaven House",
+      "field": "description",
+      "before": "",
+      "after": "A purpose-built care home offering care and support for 40 residents living with dementia in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "down-oot",
+      "name": "Down & Oot",
+      "field": "description",
+      "before": "",
+      "after": "Serves Canadian-inspired cuisine using fresh, locally sourced ingredients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dr-h-mulla",
+      "name": "Dr H Mulla",
+      "field": "description",
+      "before": "",
+      "after": "This GP surgery provides general medical services to patients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dream-web-design",
+      "name": "Dream Web Design",
+      "field": "description",
+      "before": "",
+      "after": "Designs and builds websites for local businesses in Southport using WordPress.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dreamtastic",
+      "name": "Dreamtastic",
+      "field": "description",
+      "before": "",
+      "after": "The business sells vitamins, supplements, and wellness products.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "driver-guardian",
+      "name": "Driver Guardian",
+      "field": "description",
+      "before": "",
+      "after": "Provides breakdown cover quotes for vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dss-electrical",
+      "name": "DSS Electrical",
+      "field": "description",
+      "before": "",
+      "after": "Carries out electrical installation condition reports and provides qualified electricians in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dt-electrical",
+      "name": "DT Electrical",
+      "field": "description",
+      "before": "",
+      "after": "They design and install modern and efficient lighting and electrical systems for commercial and industrial businesses.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "drm-legal",
+      "name": "DRM Legal",
+      "field": "description",
+      "before": "",
+      "after": "Specialist law firm dealing with data breach claims and helping people obtain financial compensation.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "duke-street-cemetery",
+      "name": "Duke Street Cemetery",
+      "field": "description",
+      "before": "",
+      "after": "Duke Street Cemetery is the oldest cemetery in Sefton, situated near Southport town centre on the A5267.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dune-radio",
+      "name": "Dune Radio",
+      "field": "description",
+      "before": "",
+      "after": "Dune Radio broadcasts local news and music across the North West Coast areas of Southport and Liverpool Bay.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dunelm",
+      "name": "Dunelm",
+      "field": "description",
+      "before": "",
+      "after": "Sells furniture, bedding, home décor, curtains, blinds, and electrical items.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "duck-wallflower",
+      "name": "Duck Wallflower",
+      "field": "description",
+      "before": "",
+      "after": "Design agency providing architectural ideas and strategies for the bio economy and contested environmental areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dune-design",
+      "name": "Dune Design",
+      "field": "description",
+      "before": "",
+      "after": "Dune Design provides comprehensive branding services, including design, photography, video, and consultancy.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dukes-wine-bar",
+      "name": "Dukes Wine Bar",
+      "field": "description",
+      "before": "",
+      "after": "Serves seasonal dishes, including steaks, seafood, and vegetarian options, with a curated wine list and signature cocktails.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dunes-leisure-centre",
+      "name": "Dunes Leisure Centre",
+      "field": "description",
+      "before": "",
+      "after": "The leisure centre has a 12m learner pool and a large 25m main pool for swimming.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "easy-pass-automatic",
+      "name": "Easy Pass (Automatic)",
+      "field": "description",
+      "before": "",
+      "after": "They provide driving lessons and courses in the Preston, Blackburn, and Southport areas, including manual and automatic lessons.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dw-smith-sons",
+      "name": "DW Smith & Sons",
+      "field": "description",
+      "before": "",
+      "after": "DW Smith & Sons manufacture and install bespoke doors, door frames, windows, and gates in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "dunes-leisure-centre-2",
+      "name": "Dunes Leisure Centre",
+      "field": "description",
+      "before": "",
+      "after": "The leisure centre has a car park.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "ear-wax-care",
+      "name": "Ear Wax Care",
+      "field": "description",
+      "before": "",
+      "after": "Trained clinicians offer ear wax removal and full audiology consultations using microsuction.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "earle-consulting",
+      "name": "Earle Consulting",
+      "field": "description",
+      "before": "",
+      "after": "Provides tender support, PQQ/SQ's and bid management services across various business sectors.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "eaves-co",
+      "name": "Eaves & Co",
+      "field": "description",
+      "before": "",
+      "after": "A team of specialist tax advisers offering tailored services to businesses, professionals, individuals, and accountancy firms.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "ee",
+      "name": "EE",
+      "field": "description",
+      "before": "",
+      "after": "Sells phones, tablets, and accessories, offering help and advice from fully-trained staff.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "edge-hall",
+      "name": "Edge Hall",
+      "field": "description",
+      "before": "",
+      "after": "Provides specialist care for people with learning disabilities and various mental health conditions.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "edendale-house",
+      "name": "Edendale House",
+      "field": "description",
+      "before": "",
+      "after": "Edendale House offers bed and breakfast accommodation in a family-run guesthouse at the northern end of Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "elevens-of-birkdale",
+      "name": "Elevens of Birkdale",
+      "field": "description",
+      "before": "",
+      "after": "Serves breakfast, second breakfast, elevenses, brunch, and luncheon.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "emergency-plumber",
+      "name": "Emergency Plumber",
+      "field": "description",
+      "before": "",
+      "after": "They install, repair, and replace radiators, pipework, and heat pumps, and clear clogged drains and sinks.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "emilys-sandwich-bar",
+      "name": "Emilys Sandwich Bar",
+      "field": "description",
+      "before": "",
+      "after": "They offer a large selection of sandwiches, salad boxes, and hot breakfasts, as well as outside catering services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "eml-direct",
+      "name": "EML Direct",
+      "field": "description",
+      "before": "",
+      "after": "EML Direct supplies a range of emergency lights, including bulkheads and illuminated fire exit signs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "elmore-electrical-services",
+      "name": "Elmore Electrical Services",
+      "field": "description",
+      "before": "",
+      "after": "They provide a wide range of electrical services to domestic and commercial clients in Birkdale.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "emmanuel-church",
+      "name": "Emmanuel Church",
+      "field": "description",
+      "before": "",
+      "after": "Emmanuel Church holds Sunday services, including Holy Communion, Toy and Gift Service, and Carols by Candlelight.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "emmas-therapy-services",
+      "name": "Emmas Therapy Services",
+      "field": "description",
+      "before": "",
+      "after": "Provides cognitive behavioural therapy (CBT) tailored to meet individual mental health needs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "envirolawn",
+      "name": "Envirolawn",
+      "field": "description",
+      "before": "",
+      "after": "Supply and installation of artificial grass for sports pitches, MUGAs, schools, and gardens nationwide.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "enterprise-car-van-hire",
+      "name": "Enterprise Car & Van Hire",
+      "field": "description",
+      "before": "",
+      "after": "They offer a wide range of clean and sanitised vehicles for hire in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "empowered-bumps",
+      "name": "Empowered Bumps",
+      "field": "description",
+      "before": "",
+      "after": "They offer antenatal classes, hypnobirthing, baby massage, and baby yoga in Southport and Crosby, Liverpool.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "enigma-signs-uk",
+      "name": "Enigma Signs Uk",
+      "field": "description",
+      "before": "",
+      "after": "They create custom flat cut letters, shop signs, vehicle graphics, and printed displays in various materials.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "envirocool-maintenance",
+      "name": "EnviroCool Maintenance",
+      "field": "description",
+      "before": "",
+      "after": "They install, maintain, service, and repair air conditioning systems for domestic and commercial clients in the North West.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "envirosport",
+      "name": "Envirosport",
+      "field": "description",
+      "before": "",
+      "after": "Specialist maintenance, deep cleaning, repairs, infill and line marking for artificial sports surfaces and play areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "epb-specialists",
+      "name": "Epb specialists",
+      "field": "description",
+      "before": "",
+      "after": "Repairs and services parking brakes for various car models, including Land Rover and Mercedes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "eros-care-service",
+      "name": "Eros Care Service",
+      "field": "description",
+      "before": "",
+      "after": "Providing elderly, live-in, and dementia care services by trained caregivers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "event-catering",
+      "name": "Event Catering",
+      "field": "description",
+      "before": "",
+      "after": "They offer a variety of mobile catering services, including canapes, tasting menus, weddings, and banquets.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "esso-3",
+      "name": "Esso",
+      "field": "description",
+      "before": "",
+      "after": "They sell petrol and diesel at service stations across the United Kingdom.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "esso-2",
+      "name": "Esso",
+      "field": "description",
+      "before": "",
+      "after": "They sell petrol and diesel at service stations across the United Kingdom.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "esso",
+      "name": "Esso",
+      "field": "description",
+      "before": "",
+      "after": "They sell petrol and diesel at service stations across the United Kingdom.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "esplanade-car-park-southport-sefton-council",
+      "name": "Esplanade Car Park Southport Sefton Council",
+      "field": "description",
+      "before": "",
+      "after": "Provides parking for visitors to Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "evri-parcelshop-10",
+      "name": "Evri ParcelShop",
+      "field": "description",
+      "before": "",
+      "after": "They offer a parcel delivery and courier service for high street, catalogues, and online shops in the UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "eventuality-initiatives",
+      "name": "Eventuality Initiatives",
+      "field": "description",
+      "before": "",
+      "after": "The company provides support for arts and cultural activities through various services including project management and event management.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-16",
+      "listing": "evri-parcelshop-11",
+      "name": "Evri ParcelShop",
+      "field": "description",
+      "before": "",
+      "after": "A parcel delivery and courier service that returns parcels for high street, catalogues and online shops in the UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
       "date": "2026-12-14",
       "listing": "abbingdon-global",
       "name": "Abbingdon Global",
