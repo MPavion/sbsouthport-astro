@@ -1,6 +1,1956 @@
 {
   "entries": [
     {
+      "date": "2026-12-19",
+      "listing": "sam-thai-restaurant",
+      "name": "Sam Thai Restaurant",
+      "field": "description",
+      "before": "",
+      "after": "A traditional Thai restaurant in Southport serving authentic Thai food prepared by a Thai chef.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "salsam-medical-services",
+      "name": "Salsam Medical Services",
+      "field": "description",
+      "before": "",
+      "after": "The business provides HGV medicals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "samantha-greenhill",
+      "name": "Samantha Greenhill",
+      "field": "description",
+      "before": "",
+      "after": "Creates highly detailed paintings of wildlife using mediums of pastels and charcoal.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sanderson-maritime",
+      "name": "Sanderson Maritime",
+      "field": "description",
+      "before": "",
+      "after": "Providers of marine accommodation.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sarah-hall-sports-injury-pilates",
+      "name": "Sarah Hall Sports Injury & Pilates",
+      "field": "description",
+      "before": "",
+      "after": "Provides Clinical Pilates classes for sports rehabilitation and mental wellness through modified exercises.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sandbrook-chippy",
+      "name": "Sandbrook Chippy",
+      "field": "description",
+      "before": "",
+      "after": "Serves traditional fish and chips takeaway meals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "santander",
+      "name": "Santander",
+      "field": "description",
+      "before": "",
+      "after": "They offer current accounts, savings, mortgages, loans, credit cards, and other financial services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sapori-italian-restaurant",
+      "name": "Sapori Italian Restaurant",
+      "field": "description",
+      "before": "",
+      "after": "Serves traditional, home-cooked Italian food in a welcoming and relaxed atmosphere.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sb-patel",
+      "name": "SB Patel",
+      "field": "description",
+      "before": "",
+      "after": "They assist with VAT, payroll, and tax compliance, as well as bookkeeping and accounts preparation.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sc-joinery",
+      "name": "SC Joinery",
+      "field": "description",
+      "before": "",
+      "after": "A family-run joinery business offering bespoke joinery and carpentry services across Southport and surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "save-the-children",
+      "name": "Save The Children",
+      "field": "description",
+      "before": "",
+      "after": "They sell Christmas gifts, accessories, and essentials through an online shop.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scoota-mart",
+      "name": "Scoota Mart",
+      "field": "description",
+      "before": "",
+      "after": "They supply and demonstrate mobility scooters, powerchairs, wheelchairs, and riser recliners for customers to try.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scope-seo",
+      "name": "Scope SEO",
+      "field": "description",
+      "before": "",
+      "after": "Reviews and compares SEO and AEO platforms, agencies, and tools to help users shortlist options.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scarisbrick-new-road-baptist-church",
+      "name": "Scarisbrick New Road Baptist Church",
+      "field": "description",
+      "before": "",
+      "after": "A place of worship for the Baptist community in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "schultz-medical",
+      "name": "Schultz Medical",
+      "field": "description",
+      "before": "",
+      "after": "They supply and manufacture CE certified single use and reusable medical instruments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scooty-mobility",
+      "name": "Scooty Mobility",
+      "field": "description",
+      "before": "",
+      "after": "Scooty Mobility supplies a range of mobility products including mobility scooters.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scott-landscapes",
+      "name": "Scott Landscapes",
+      "field": "description",
+      "before": "",
+      "after": "They design, build, and maintain bespoke outdoor spaces, including patios, driveways, decking, and garden lighting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "seaview-guest-house",
+      "name": "Seaview Guest House",
+      "field": "description",
+      "before": "",
+      "after": "The guest house offers accommodation with spotlessly clean rooms and a beautiful breakfast in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "scope",
+      "name": "Scope",
+      "field": "description",
+      "before": "",
+      "after": "They accept pre-loved items and sell them to fund calls to their helpline.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "secrets-medical-centre",
+      "name": "Secrets Medical Centre",
+      "field": "description",
+      "before": "",
+      "after": "They provide private dentistry, aesthetic treatments, and GP appointments in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "screwfix-southport",
+      "name": "Screwfix Southport",
+      "field": "description",
+      "before": "",
+      "after": "Electrical, plumbing, and building supplies are sold at this store.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sea-audio-visual",
+      "name": "SEA Audio Visual",
+      "field": "description",
+      "before": "",
+      "after": "They install and design home technology systems, including smart home, home cinema, and whole home audio systems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "section-one-computers",
+      "name": "Section One Computers",
+      "field": "description",
+      "before": "",
+      "after": "They offer virus removal, Windows reinstall, and data backup and restore services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sefton-acupuncture-clinic-2",
+      "name": "Sefton Acupuncture Clinic",
+      "field": "description",
+      "before": "",
+      "after": "Traditional acupuncture is offered by experienced acupuncturists Clare and Tim at clinics in Formby and Ainsdale.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sefton-council-one-stop-shop",
+      "name": "Sefton Council One Stop Shop",
+      "field": "description",
+      "before": "",
+      "after": "Provides information on local services, schools, libraries, councillors, and MP.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sefton-council",
+      "name": "Sefton Council",
+      "field": "description",
+      "before": "",
+      "after": "Provides information on local services, schools, libraries, leisure centres, parks, and recycling centres, as well as councillor and MP details.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sefton-north-scouts",
+      "name": "Sefton North Scouts",
+      "field": "description",
+      "before": "",
+      "after": "The organisation provides Scouting activities for young people aged 4-25 in Southport and Formby, Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sefton-local-medical-committee",
+      "name": "Sefton Local Medical Committee",
+      "field": "description",
+      "before": "",
+      "after": "The organisation represents and supports local member GPs in the borough of Sefton.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "serene-springs-counselling",
+      "name": "Serene Springs Counselling",
+      "field": "description",
+      "before": "",
+      "after": "Provides CBT, Person Centred talking therapy, and TFCBT in Southport and Ormskirk.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sephora-nails-and-beauty",
+      "name": "Sephora Nails and Beauty",
+      "field": "description",
+      "before": "",
+      "after": "Provides nail and beauty services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "seo-developments",
+      "name": "SEO Developments",
+      "field": "description",
+      "before": "",
+      "after": "Assists customers involved in non-fault road traffic accidents with claims management services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "servoca-nursing-care",
+      "name": "Servoca Nursing & Care",
+      "field": "description",
+      "before": "",
+      "after": "Servoca Nursing & Care provides nursing and care services through its team of healthcare staff.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sg-injury-specialist",
+      "name": "SG Injury Specialist",
+      "field": "description",
+      "before": "",
+      "after": "The clinic provides treatment and physio to assist rehabilitation and recovery for patients with injuries.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sfc",
+      "name": "SFC",
+      "field": "description",
+      "before": "",
+      "after": "SFC supplies a range of coated chicken products to wholesale consumers, foodservice, and retail providers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sgt-peppers-pizzeria",
+      "name": "Sgt Peppers Pizzeria",
+      "field": "description",
+      "before": "",
+      "after": "They deliver authentic pizza takeaway in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sg-stream",
+      "name": "SG Stream",
+      "field": "description",
+      "before": "",
+      "after": "Provides HD live video streaming for meetings, events, sports, and ceremonies in real time.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "ses",
+      "name": "SES",
+      "field": "description",
+      "before": "",
+      "after": "Security services provider operating throughout the UK, offering solutions to corporate and retail clients.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shaws",
+      "name": "Shaws",
+      "field": "description",
+      "before": "",
+      "after": "Women's clothing shop selling Marc Cain, Joseph Ribkoff, Marella, Mos Mosh, and Uno de 50.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shell-2",
+      "name": "Shell",
+      "field": "description",
+      "before": "",
+      "after": "A service station with a Spar Express and a toilet is available.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shaws-jewellery-workshop",
+      "name": "Shaws Jewellery Workshop",
+      "field": "description",
+      "before": "",
+      "after": "They design, resize, repair, and craft bespoke jewellery, including engagement, eternity, and wedding rings.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shogun-world",
+      "name": "Shogun World",
+      "field": "description",
+      "before": "",
+      "after": "Martial arts training is offered at Shogunworld in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shell",
+      "name": "Shell",
+      "field": "description",
+      "before": "",
+      "after": "A service station with a shop and a toilet.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shockwave-foot-clinic-at-healthpoint",
+      "name": "Shockwave Foot Clinic at Healthpoint",
+      "field": "description",
+      "before": "",
+      "after": "Provides extracorporeal shockwave therapy for the treatment of plantar fasciitis, heel pain, and Achilles tendinitis.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shoezone",
+      "name": "Shoezone",
+      "field": "description",
+      "before": "",
+      "after": "Sells men's, women's, and kids' shoes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shift8",
+      "name": "Shift8",
+      "field": "description",
+      "before": "",
+      "after": "Provides web design, photography, and graphics services for visual marketing solutions.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shoreline-church",
+      "name": "Shoreline Church",
+      "field": "description",
+      "before": "",
+      "after": "A church that provides a place to explore faith, connect with community, and discover God's truth.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shoreside-county-primary-school",
+      "name": "Shoreside County Primary School",
+      "field": "description",
+      "before": "",
+      "after": "It provides education to children in a primary school setting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sidney-road-lights",
+      "name": "Sidney Road Lights",
+      "field": "description",
+      "before": "",
+      "after": "Sidney Road Lights displays a computer-controlled Christmas light show synchronised to music.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sicily-pizza",
+      "name": "Sicily Pizza",
+      "field": "description",
+      "before": "",
+      "after": "They offer a wide range of menu items for delivery to surrounding areas of Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "shuttershots",
+      "name": "Shuttershots",
+      "field": "description",
+      "before": "",
+      "after": "They offer photography lessons and studio hire for various purposes, including family portraits and special events.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "simon-ford-jewellery-workshop",
+      "name": "Simon Ford Jewellery Workshop",
+      "field": "description",
+      "before": "",
+      "after": "The business offers jewellery repairs, remodelling, bespoke handmade pieces, and jewellery sales.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "simms-builders",
+      "name": "Simms Builders",
+      "field": "description",
+      "before": "",
+      "after": "Simms Builders offers construction services including home extensions, loft conversions, conservatories, and kitchen and bathroom fitting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "silcocks-funland-snack-bar",
+      "name": "Silcocks Funland Snack Bar",
+      "field": "description",
+      "before": "",
+      "after": "They serve breakfast, fish and chips, and ice cream at their amusement centres.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "situation-research-insight",
+      "name": "Situation Research & Insight",
+      "field": "description",
+      "before": "",
+      "after": "This company provides research and insight services to enterprise technology buyers and their assistants.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "simply-accounts-online",
+      "name": "Simply Accounts Online",
+      "field": "description",
+      "before": "",
+      "after": "They provide online accounting services, including tax returns, payroll, VAT, and bookkeeping for small businesses.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sinclairs-bar-lounge-rooms",
+      "name": "Sinclairs Bar Lounge & Rooms",
+      "field": "description",
+      "before": "",
+      "after": "Sinclair's Bar is located at 589 Lord St, Southport, offering a bar experience.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "simpson-consultancy",
+      "name": "Simpson Consultancy",
+      "field": "description",
+      "before": "",
+      "after": "Specialising in RISQS certification for the UK Rail Industry and ISO Certification.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "skin-deep-beauty",
+      "name": "Skin Deep Beauty",
+      "field": "description",
+      "before": "",
+      "after": "Specialised beauty treatments and accredited training courses are offered at this beauty salon.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sj-pey-landscapes",
+      "name": "SJ Pey Landscapes",
+      "field": "description",
+      "before": "",
+      "after": "They offer bespoke landscape garden design and build services, including patios, driveways, and various types of paving and planting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "skipton-building-society",
+      "name": "Skipton Building Society",
+      "field": "description",
+      "before": "",
+      "after": "Skipton Building Society offers a range of services at its branches, including online services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "smart-charge-charging-station",
+      "name": "Smart Charge Charging Station",
+      "field": "description",
+      "before": "",
+      "after": "Ultra-rapid charging hubs are available for all fully electric vehicle drivers to use with CCS2 and CHAdeMO connectors.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "smacks-hamburgers",
+      "name": "Smacks Hamburgers",
+      "field": "description",
+      "before": "",
+      "after": "They serve freshly ground prime Angus beef burgers and freshly prepared chicken.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "smiths-tv-2",
+      "name": "Smiths TV",
+      "field": "description",
+      "before": "",
+      "after": "Sells 4K TVs, washing machines, built-in appliances, Sonos multiroom audio, fridge freezers, and various other electrical items.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "smiths-tv",
+      "name": "Smiths TV",
+      "field": "description",
+      "before": "",
+      "after": "Sells 4K TVs, washing machines, built-in appliances, Sonos multiroom audio, fridge freezers, and various other electronic goods.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "smr-creative",
+      "name": "SMR Creative",
+      "field": "description",
+      "before": "",
+      "after": "They provide full service creative agency services based in the North West, UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "somerset-structural",
+      "name": "Somerset Structural",
+      "field": "description",
+      "before": "",
+      "after": "They provide structural and civil design, temporary works, project management, and site supervision services to the construction industry.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "solo-fitness",
+      "name": "Solo Fitness",
+      "field": "description",
+      "before": "",
+      "after": "They supply and sell home gym equipment, including weights benches and power racks, designed in the UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "snap-fitness",
+      "name": "Snap Fitness",
+      "field": "description",
+      "before": "",
+      "after": "This gym offers 24/7 access to cardio, strength, functional training equipment and group fitness classes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sofa-clearance-outlet",
+      "name": "Sofa Clearance Outlet",
+      "field": "description",
+      "before": "",
+      "after": "They sell a range of sofas, chairs, and footstools in fabric or leather from famous high street brands.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "something-special",
+      "name": "Something Special",
+      "field": "description",
+      "before": "",
+      "after": "It is a cafés offering dine-in services, located at 59-61 London St, Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sophie-anna-maddocks-dressmakers",
+      "name": "Sophie & Anna Maddocks Dressmakers",
+      "field": "description",
+      "before": "",
+      "after": "They offer dressmaking and bridal alterations services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southbank-road-launderette",
+      "name": "Southbank Road Launderette",
+      "field": "description",
+      "before": "",
+      "after": "Provides modern washing machines and dryers for public use.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sounds-good",
+      "name": "Sounds Good",
+      "field": "description",
+      "before": "",
+      "after": "They provide video live streaming and locations sound recording services for events, ceremonies, conferences, weddings, and funerals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-air-conditioning",
+      "name": "Southport Air Conditioning",
+      "field": "description",
+      "before": "",
+      "after": "Based in Southport, the company installs, services, and repairs office, home, and shop air conditioning systems.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-and-formby-district-general-hospital",
+      "name": "Southport and Formby District General Hospital",
+      "field": "description",
+      "before": "",
+      "after": "Delivering acute hospital care, intermediate care, primary care, and community-based services to a population of over 600,000.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-and-formby-health",
+      "name": "Southport and Formby Health",
+      "field": "description",
+      "before": "",
+      "after": "This organisation provides NHS services including community cardiology and a 7-day GP service to the local community.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-and-ainsdale-golf-club",
+      "name": "Southport and Ainsdale Golf Club",
+      "field": "description",
+      "before": "",
+      "after": "Southport and Ainsdale Golf Club is a historic championship links golf course established in 1906.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-airport-transfer",
+      "name": "Southport Airport Transfer",
+      "field": "description",
+      "before": "",
+      "after": "They provide airport transfers to and from major UK airports with punctual collections and comfortable vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-badminton-club",
+      "name": "Southport Badminton Club",
+      "field": "description",
+      "before": "",
+      "after": "The club provides badminton facilities and tuition for beginners and those looking to improve their standard.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-auto-centre",
+      "name": "Southport Auto Centre",
+      "field": "description",
+      "before": "",
+      "after": "The business provides service and repair for Volvo and other vehicles, and offers MOT tests and pre-owned vehicle sales.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-athletic-jfc",
+      "name": "Southport Athletic JFC",
+      "field": "description",
+      "before": "",
+      "after": "A football club providing a fun, safe, and inclusive environment for children and young people to learn and play.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-christadelphians",
+      "name": "Southport Christadelphians",
+      "field": "description",
+      "before": "",
+      "after": "They hold Sunday services at the hall with a Bible presentation and offer coffee.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-caravan-and-motorhome-club-campsite",
+      "name": "Southport Caravan and Motorhome Club Campsite",
+      "field": "description",
+      "before": "",
+      "after": "The campsite welcomes caravans and motorhomes and is open all year exclusively to members.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-carpet-centre",
+      "name": "Southport Carpet Centre",
+      "field": "description",
+      "before": "",
+      "after": "They sell a range of rugs, carpets, and flooring from various big-name suppliers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-chiropody",
+      "name": "Southport Chiropody",
+      "field": "description",
+      "before": "",
+      "after": "Joanne offers a full podiatry service from her clinic in Southport for foot care and treatment.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-community-centre",
+      "name": "Southport Community Centre",
+      "field": "description",
+      "before": "",
+      "after": "The centre provides a wide range of services and activities, including venue hire and computer access.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-civic-society",
+      "name": "Southport Civic Society",
+      "field": "description",
+      "before": "",
+      "after": "The society campaigns for local causes, protects heritage, and promotes new initiatives and developments in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-coach-house",
+      "name": "Southport Coach House",
+      "field": "description",
+      "before": "",
+      "after": "Self-catering accommodation in a former coaching house with original features, near Lord Street and Southport train station.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-computers",
+      "name": "Southport Computers",
+      "field": "description",
+      "before": "",
+      "after": "They provide managed IT support, including phones, security, and communication services for growing businesses.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-college",
+      "name": "Southport College",
+      "field": "description",
+      "before": "",
+      "after": "Southport College offers a range of courses for adults, including English, leadership, and specialist training.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-counselling-north-coast-counselling",
+      "name": "Southport Counselling North Coast Counselling",
+      "field": "description",
+      "before": "",
+      "after": "Provides face-to-face and online counselling to individuals, couples, and young people with emotional difficulties.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-container-storage",
+      "name": "Southport Container Storage",
+      "field": "description",
+      "before": "",
+      "after": "Provides secure, accessible containerised storage for goods in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-crematorium",
+      "name": "Southport Crematorium",
+      "field": "description",
+      "before": "",
+      "after": "A crematorium located in Scarisbrick on the A570, open from dawn every day of the year.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-design",
+      "name": "Southport Design",
+      "field": "description",
+      "before": "",
+      "after": "Southport Design provides graphic, display, and interior design services, including branding, signage, and wall graphics.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-dental-services",
+      "name": "Southport Dental Services",
+      "field": "description",
+      "before": "",
+      "after": "A family-run dental laboratory delivering precision implants, crowns, bridges, and dentures.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-dance-academy",
+      "name": "Southport Dance Academy",
+      "field": "description",
+      "before": "",
+      "after": "Teaches ballet, tap, Riverdance, musical theatre, modern, pointe, and jazz dance to students of all levels.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-dramatic-club",
+      "name": "Southport Dramatic Club",
+      "field": "description",
+      "before": "",
+      "after": "The Southport Dramatic Club hosts plays, musicals, concerts, comedy, and other performances at The Little Theatre.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-delivery-office",
+      "name": "Southport Delivery Office",
+      "field": "description",
+      "before": "",
+      "after": "The office accepts and processes parcels of various sizes for posting.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-cycling-club",
+      "name": "Southport Cycling Club",
+      "field": "description",
+      "before": "",
+      "after": "The club welcomes cyclists of all ages, levels, and ability and is affiliated to several cycling organisations.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-estate-agents",
+      "name": "Southport Estate Agents",
+      "field": "description",
+      "before": "",
+      "after": "They provide estate agency services, including buying, selling, and renting properties.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-emdr",
+      "name": "Southport EMDR",
+      "field": "description",
+      "before": "",
+      "after": "Provides EMDR therapy for help with trauma, anxiety, and other challenges to everyday life.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-flat-green-bowling-club",
+      "name": "Southport Flat-Green Bowling Club",
+      "field": "description",
+      "before": "",
+      "after": "The club offers indoor short mat bowls on Monday evenings during winter months at Dunes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-foodbank",
+      "name": "Southport Foodbank",
+      "field": "description",
+      "before": "",
+      "after": "Provides food to people in need.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-garden-services",
+      "name": "Southport Garden Services",
+      "field": "description",
+      "before": "",
+      "after": "Provides gardening services for homes, offices, and buildings in the West Lancashire area.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-football-club",
+      "name": "Southport Football Club",
+      "field": "description",
+      "before": "",
+      "after": "Southport Football Club hosts football matches and events at Haig Avenue.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-funeral-care",
+      "name": "Southport Funeral Care",
+      "field": "description",
+      "before": "",
+      "after": "They provide personal guidance and direct support to families arranging a funeral in the surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-guitar-school",
+      "name": "Southport Guitar School",
+      "field": "description",
+      "before": "",
+      "after": "Guitar lessons are given by an experienced teacher in Southport, Merseyside and Lancashire.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-happy-homes",
+      "name": "Southport Happy Homes",
+      "field": "description",
+      "before": "",
+      "after": "They manage and rent out rental properties, refurbish tired properties, and source properties with character.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-hire-centre",
+      "name": "Southport Hire Centre",
+      "field": "description",
+      "before": "",
+      "after": "They rent various power tools, including circular saws and a drum or orbital floor sander.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-golf-tours",
+      "name": "Southport Golf Tours",
+      "field": "description",
+      "before": "",
+      "after": "Organises golf trips to England's Golf Coast, featuring 13 championship links courses, including three Open Championship venues.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-jobcentre",
+      "name": "Southport Jobcentre",
+      "field": "description",
+      "before": "",
+      "after": "Jobcentre Plus provides contact details for claims, appointments, job searching, and finding a nearest office.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-honda",
+      "name": "Southport Honda",
+      "field": "description",
+      "before": "",
+      "after": "Dealership selling new and used Honda cars, providing servicing and genuine Honda parts and accessories.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-homeopathic-practice",
+      "name": "Southport Homeopathic Practice",
+      "field": "description",
+      "before": "",
+      "after": "Provides homeopathy and EFT treatments in Southport, Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-islamic-society-mosque",
+      "name": "Southport Islamic Society Mosque",
+      "field": "description",
+      "before": "",
+      "after": "The mosque provides information about Islam and offers a place for congregated Salah and children's classes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-offshore-rescue-trust-charity-shop",
+      "name": "Southport Offshore Rescue Trust Charity Shop",
+      "field": "description",
+      "before": "",
+      "after": "Sells donated clothing, books, DVDs, household items, and toys, with proceeds going towards Southport Lifeboat.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-learning-trust",
+      "name": "Southport Learning Trust",
+      "field": "description",
+      "before": "",
+      "after": "Southport Learning Trust is a trust of secondary schools in Southport, supporting students and their communities.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-model-railway-village",
+      "name": "Southport Model Railway Village",
+      "field": "description",
+      "before": "",
+      "after": "A miniature landscape with model trains and buildings, set in 1.5 acres of gardens.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-methodist-circuit",
+      "name": "Southport Methodist Circuit",
+      "field": "description",
+      "before": "",
+      "after": "The Southport Methodist Circuit shares the Gospel of Jesus Christ and serves local communities through various activities and ceremonies.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-masonic-hall-co",
+      "name": "Southport Masonic Hall Co",
+      "field": "description",
+      "before": "",
+      "after": "The Southport Masonic Hall is a historic venue offering exclusive backdrops for weddings, functions, and celebrations.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-piano-academy",
+      "name": "Southport Piano Academy",
+      "field": "description",
+      "before": "",
+      "after": "Teaching ABRSM piano and music theory, with exams available for various grades.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-offshore-rescue-trust-southport-lifeboat",
+      "name": "Southport Offshore Rescue Trust Southport Lifeboat",
+      "field": "description",
+      "before": "",
+      "after": "The charity provides a 24-hour lifesaving service around the Southport coastline.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-old-links-golf-club",
+      "name": "Southport Old Links Golf Club.",
+      "field": "description",
+      "before": "",
+      "after": "A golf club offering 18 holes and 9 holes options, with weekday and Saturday tee times available.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-pdsa-charity-shop",
+      "name": "Southport PDSA Charity Shop",
+      "field": "description",
+      "before": "",
+      "after": "The shop sells pet essentials from the PDSA Vet Care range and offers PDSA Pet Insurance.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-pier-pavilion",
+      "name": "Southport Pier Pavilion",
+      "field": "description",
+      "before": "",
+      "after": "The Southport Pier Pavilion offers a spot of lunch, a coffee, or a glass of wine with a view of the coastline.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-potted-shrimps",
+      "name": "Southport Potted Shrimps",
+      "field": "description",
+      "before": "",
+      "after": "Locally caught brown shrimp are used to make potted shrimps.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-restart-humankind",
+      "name": "Southport Restart – Humankind",
+      "field": "description",
+      "before": "",
+      "after": "They provide support for mental health, alcohol, drugs, housing, and related areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-pleasureland",
+      "name": "Adventure Coast Southport",
+      "field": "description",
+      "before": "",
+      "after": "It is a destination for rides, shows, and fun-filled experiences for families and thrill-seekers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-salvation-army",
+      "name": "Southport Salvation Army",
+      "field": "description",
+      "before": "",
+      "after": "A church for people of all ages and backgrounds, helping them make sense of life and faith.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-rugby-football-club",
+      "name": "Southport Rugby Football Club",
+      "field": "description",
+      "before": "",
+      "after": "The club provides news, fixtures, player profiles, match highlights, and other information about rugby.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-sea-cadets",
+      "name": "Southport Sea Cadets",
+      "field": "description",
+      "before": "",
+      "after": "They provide a youth organisation for young people in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-rowing-club",
+      "name": "Southport Rowing Club",
+      "field": "description",
+      "before": "",
+      "after": "The club offers rowing for recreation and participates in local competitions, with introductory courses for new members.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-seafoods",
+      "name": "Southport Seafoods",
+      "field": "description",
+      "before": "",
+      "after": "They catch and sell brown shrimps, which are prepared and potted in salt and a blend of spices, lemon juice, and butter.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-soup-kitchen",
+      "name": "Southport Soup Kitchen",
+      "field": "description",
+      "before": "",
+      "after": "Provides hot meals, drinks, food parcels, toiletries, and other daily essentials to those in need.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-smart-cars",
+      "name": "Southport Smart Cars",
+      "field": "description",
+      "before": "",
+      "after": "They supply parts for Smart cars.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-talking-newspaper",
+      "name": "Southport Talking Newspaper",
+      "field": "description",
+      "before": "",
+      "after": "It offers a free service for registered blind and partially sighted people with local news and magazine editions.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-sub-aqua-club",
+      "name": "Southport Sub Aqua Club",
+      "field": "description",
+      "before": "",
+      "after": "The club offers BSAC diving qualifications and dive-related activities, including Try Dives and snorkelling lessons.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-telecom",
+      "name": "Southport Telecom",
+      "field": "description",
+      "before": "",
+      "after": "A telecommunications company providing businesses with communication solutions and a fully managed personal service.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-town-hall",
+      "name": "Southport Town Hall",
+      "field": "description",
+      "before": "",
+      "after": "Provides information on local councillors and MP, as well as nearby schools and other public facilities.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-town-football-club",
+      "name": "Southport Town Football Club",
+      "field": "description",
+      "before": "",
+      "after": "The club provides grassroots football for boys and girls aged 11 and above in local leagues.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-tarleton-physiotherapy-services",
+      "name": "Southport & Tarleton Physiotherapy Services",
+      "field": "description",
+      "before": "",
+      "after": "They provide internet marketing services including website design, search engine optimisation, and social media integration.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-trinity-cricket-club",
+      "name": "Southport Trinity Cricket Club",
+      "field": "description",
+      "before": "",
+      "after": "The club provides facilities and opportunities for playing cricket.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-watersport-centre",
+      "name": "Southport Watersport Centre",
+      "field": "description",
+      "before": "",
+      "after": "Boat hire and jet boat rides are available on the Southport Marine Lake.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-vets",
+      "name": "Southport Vets",
+      "field": "description",
+      "before": "",
+      "after": "They provide veterinary care, surgery, and treatment for companion animals at their practice in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-website-design",
+      "name": "Southport Website Design",
+      "field": "description",
+      "before": "",
+      "after": "Websites are built for Southport businesses.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sp-luxury-nails-spa",
+      "name": "SP Luxury Nails & Spa",
+      "field": "description",
+      "before": "",
+      "after": "They offer manicures, pedicures, gel, acrylic nails, waxing, and other nail and beauty services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-wills",
+      "name": "Southport Wills",
+      "field": "description",
+      "before": "",
+      "after": "They provide wills, property trust wills, lasting powers of attorney, and funeral plans services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "southport-wheelbuilding",
+      "name": "Southport Wheelbuilding",
+      "field": "description",
+      "before": "",
+      "after": "They build and repair bicycle wheels.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sparkes-gardens",
+      "name": "Sparkes Gardens",
+      "field": "description",
+      "before": "",
+      "after": "They provide creative garden solutions and grow a variety of plants including parsley, rocket, and rhubarb.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sparkles-boutique-uk",
+      "name": "Sparkles Boutique UK",
+      "field": "description",
+      "before": "",
+      "after": "Sparkles Boutique sells modern, trending fashions for women of all sizes, including dresses, jumpsuits, and casual clothing.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sparkles-diamond-art",
+      "name": "Sparkles Diamond Art",
+      "field": "description",
+      "before": "",
+      "after": "Sparkles Diamond Art UK provides artistic services in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sparkles-boutique",
+      "name": "Sparkles Boutique",
+      "field": "description",
+      "before": "",
+      "after": "They sell modern, trending women's fashions of all sizes, including dresses, jumpsuits, and casual clothing.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sphynx-tennis-club",
+      "name": "Sphynx Tennis Club",
+      "field": "description",
+      "before": "",
+      "after": "The club offers tennis activities for adult and junior players, including lessons, leagues, and tournaments.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "spencer-gordon",
+      "name": "Spencer Gordon",
+      "field": "description",
+      "before": "",
+      "after": "They sell houses and provide estate agency services in Ainsdale Village and surrounding areas.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "splash-world",
+      "name": "Dunes Splash World",
+      "field": "description",
+      "before": "",
+      "after": "A combined leisure centre and water-based theme park offering swimming pools and fitness classes.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "spp-driving-school",
+      "name": "SPP Driving School",
+      "field": "description",
+      "before": "",
+      "after": "Manual and automatic driving lessons are available in Southport, Formby, and Ormskirk.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "ss-therapy-injury-clinic",
+      "name": "SS Therapy Injury Clinic",
+      "field": "description",
+      "before": "",
+      "after": "Provides sports injury assessment, physiotherapy, rehab, and sports massage services in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sprayed-concrete-solutions",
+      "name": "Sprayed Concrete Solutions",
+      "field": "description",
+      "before": "",
+      "after": "They offer wet, dry, and gunite sprayed concrete services, as well as concrete repairs and shuttered & poured concrete.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sr-network-systems",
+      "name": "SR Network Systems",
+      "field": "description",
+      "before": "",
+      "after": "SR Network Systems designs, supplies, and implements optical fibre and wireless networking solutions for businesses.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sps-decorators",
+      "name": "SPS Decorators",
+      "field": "description",
+      "before": "",
+      "after": "They provide decorating and spray painting services for domestic and commercial projects, including kitchens and UPVC windows.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-john-stones-roman-catholic-parish-woodvale",
+      "name": "St John Stones Roman Catholic Parish Woodvale",
+      "field": "description",
+      "before": "",
+      "after": "The parish offers Masses in Sacred Heart and St John Stone churches and delivers communion to the housebound.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-james-c-of-e-church",
+      "name": "St James C Of E Church",
+      "field": "description",
+      "before": "",
+      "after": "It is an Anglican church with Sunday services, including Holy Communion and Morning Prayer.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-john-ambulance-first-aid-training",
+      "name": "St John Ambulance First Aid Training",
+      "field": "description",
+      "before": "",
+      "after": "Teaching and providing first aid and medical services across the UK through training and education.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-cuthberts-church",
+      "name": "St Cuthberts Church",
+      "field": "description",
+      "before": "",
+      "after": "A historic church offering worship, fellowship, and support for weddings, baptisms, and times of bereavement.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-johns-anglican-church",
+      "name": "St Johns Anglican Church",
+      "field": "description",
+      "before": "",
+      "after": "A place of worship for the Anglican denomination, serving the local community in Ainsdale.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-johns-church-2",
+      "name": "St Johns Church",
+      "field": "description",
+      "before": "",
+      "after": "A place of worship for the local community in the village of Crossens.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-patricks-catholic-church",
+      "name": "St Patricks Catholic Church",
+      "field": "description",
+      "before": "",
+      "after": "The church provides Catholic worship services and chaplaincy to Southport Hospital and Queenscourt Hospice.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-josephs-church",
+      "name": "St Josephs Church",
+      "field": "description",
+      "before": "",
+      "after": "St Joseph's is one of three churches forming the Birkdale Catholic community in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-johns-church",
+      "name": "St Johns Church",
+      "field": "description",
+      "before": "",
+      "after": "A church in Birkdale offering Sunday services at 8.30am and 10.30am, with mid-week groups and social events.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-patricks-rc-primary-school",
+      "name": "St Patricks RC Primary School",
+      "field": "description",
+      "before": "",
+      "after": "The school provides education for children from nursery to primary level with a Catholic ethos.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-teresas-r-c-church",
+      "name": "St Teresas R C Church",
+      "field": "description",
+      "before": "",
+      "after": "The community gathers for worship and community engagement at three churches in Birkdale.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-simon-st-jude-with-all-souls-church",
+      "name": "St Simon & St Jude with All Souls Church",
+      "field": "description",
+      "before": "",
+      "after": "A group of people gather every Sunday at 9.15am and 11am for church services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-philips-c-of-e-primary-school",
+      "name": "St Philips C Of E Primary School",
+      "field": "description",
+      "before": "",
+      "after": "It provides primary education to children, including those in the early years, in a school community.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "st-philip-and-st-paul-with-wesley",
+      "name": "St. Philip and St Paul With Wesley",
+      "field": "description",
+      "before": "",
+      "after": "A church serving the local community with Anglican and Methodist services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "starbucks-3",
+      "name": "Starbucks",
+      "field": "description",
+      "before": "",
+      "after": "They sell coffee and other beverages.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stanleys-security",
+      "name": "Stanleys Security",
+      "field": "description",
+      "before": "",
+      "after": "They provide emergency lockout services, key cutting, car keys, locks, safes, CCTV, padlocks, chains, transponders, and keys.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "star-paws-dog-grooming",
+      "name": "Star Paws Dog Grooming",
+      "field": "description",
+      "before": "",
+      "after": "Qualified groomer provides one-to-one dog grooming services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stanley-high-school",
+      "name": "Stanley High School",
+      "field": "description",
+      "before": "",
+      "after": "Provides education to students from Year 7 to Year 9 and hosts various assemblies and workshops.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stephanie-burke-personal-trainer-nutritionist",
+      "name": "Stephanie Burke Personal Trainer & Nutritionist",
+      "field": "description",
+      "before": "",
+      "after": "Provides personal training and nutrition coaching to clients across the Southport area.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "steven-rooney-photography",
+      "name": "Steven Rooney Photography",
+      "field": "description",
+      "before": "",
+      "after": "Photographs weddings in a light-hearted, artfully unplanned style, capturing fleeting, beautiful moments for couples.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stories-shape-lives",
+      "name": "Stories Shape Lives",
+      "field": "description",
+      "before": "",
+      "after": "Provides a selection of business coaching and motivational speaking services as a life coach.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stoney-acre",
+      "name": "Stoney Acre",
+      "field": "description",
+      "before": "",
+      "after": "Provides equine education and training through an equestrian school.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "storm-consultancy",
+      "name": "Storm Consultancy",
+      "field": "description",
+      "before": "",
+      "after": "They provide health and safety services, including fire risk assessments and safety compliance audits.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "stuart-harrison",
+      "name": "Stuart Harrison",
+      "field": "description",
+      "before": "",
+      "after": "Cartoon illustrator and character designer providing services in various fields including advertising and animation.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "straits-kitchen",
+      "name": "Straits Kitchen",
+      "field": "description",
+      "before": "",
+      "after": "Straits Kitchen offers exclusive oriental cuisine for takeaway.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "subway-4",
+      "name": "Subway",
+      "field": "description",
+      "before": "",
+      "after": "Serves fresh subs, sandwiches, salads, and more, with options to create custom meals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "subway-3",
+      "name": "Subway",
+      "field": "description",
+      "before": "",
+      "after": "Serves fresh subs, sandwiches, salads, and more, with a range of meats and plant-based alternatives.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sudorf-tools-limited",
+      "name": "Sudorf Tools Limited.",
+      "field": "description",
+      "before": "",
+      "after": "They supply specialist tools throughout Europe.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "subway",
+      "name": "Subway",
+      "field": "description",
+      "before": "",
+      "after": "Serves fresh subs, sandwiches, salads, and other meals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "summit-physiotherapy",
+      "name": "Summit Physiotherapy",
+      "field": "description",
+      "before": "",
+      "after": "Provides physiotherapy, sports injury treatment, and rehabilitation services for various musculoskeletal issues.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "style-lab",
+      "name": "Style Lab",
+      "field": "description",
+      "before": "",
+      "after": "They offer hair appointments and services at their Southport location.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sunflowers-southport",
+      "name": "Sunflowers Southport",
+      "field": "description",
+      "before": "",
+      "after": "A child care agency provides a home from home environment for young children with a key person approach.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "susan-hayward-vintage",
+      "name": "Susan Hayward Vintage",
+      "field": "description",
+      "before": "",
+      "after": "Sells authentic vintage clothing.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "surfr-media",
+      "name": "Surfr Media",
+      "field": "description",
+      "before": "",
+      "after": "Video production, photography, graphic design, and content services for businesses across the UK and worldwide.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sweet-jaspers",
+      "name": "Sweet Jaspers",
+      "field": "description",
+      "before": "",
+      "after": "They sell traditional, freeze-dried, vegan, and retro sweets for delivery across the UK and locally.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-19",
+      "listing": "sweeneys-florist",
+      "name": "Sweeneys Florist",
+      "field": "description",
+      "before": "",
+      "after": "They sell and arrange flowers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
       "date": "2026-12-18",
       "listing": "nista-boutique-rooms",
       "name": "Nista Boutique Rooms",
