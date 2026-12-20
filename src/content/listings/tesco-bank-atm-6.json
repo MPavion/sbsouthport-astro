@@ -2,7 +2,7 @@
   "name": "Tesco Bank ATM",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "This ATM provides a service for customers to withdraw cash and check their account balances.",
   "categories": [
     "atm"
   ],
