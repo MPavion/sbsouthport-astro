@@ -62,9 +62,9 @@ const taCats = new Set(ta?.categories ?? []);
 const showTaSearch = !!ta?.domain && (d.name.match(/[a-z]/gi)?.length ?? 0) >= 3 && d.categories.some((c) => c && taCats.has(c)) && !reviewLinks.some((r) => /tripadvisor\./i.test(r.url));
 const taSearchUrl = showTaSearch ? `https://${ta.domain}/Search?q=${encodeURIComponent(`${d.name} ${town}`)}` : null;
 const isCompaniesHouse = d.website?.includes('companieshouse.gov.uk');
-const area = areaFor(d, (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? []);
+const area = d.basedIn ? '' : areaFor(d, (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? []);
 // First part of the street address without the house number, e.g. "Lord Street".
-const parts = !d.registeredOfficeOnly && d.address ? d.address.split(',').map((p) => p.trim()) : [];
+const parts = !d.registeredOfficeOnly && !d.basedIn && d.address ? d.address.split(',').map((p) => p.trim()) : [];
 const isTownOrPostcode = (p: string) => p.toLowerCase().includes(town.toLowerCase()) || /\d[a-z]{2}$/i.test(p);
 const numbered = parts.find((p) => /^\d+[a-z]?(-\d+[a-z]?)?\s+\S/i.test(p) && !isTownOrPostcode(p));
 const street = numbered ? numbered.replace(/^\d+[a-z]?(-\d+[a-z]?)?\s+/i, '') : (parts.find((p) => p && !isTownOrPostcode(p)) ?? '');
@@ -73,7 +73,7 @@ const place = sharedName ? (street ? `${street}, ${town}` : inArea) : town;
 const pageTitle = `${d.name}, ${place}`;
 const catLabel = catList[0]?.name.toLowerCase();
 const extras = [hours && 'Opening hours', d.lat && d.lng && (hours ? 'map and directions' : 'Map and directions')].filter(Boolean).join(', ');
-const autoDesc = `${d.name}${catLabel ? `, ${catLabel}` : ''} in ${inArea}.${address ? ` ${address}.` : ''}${d.phone ? ` Phone ${d.phone}.` : ''}${extras ? ` ${extras}.` : ''}`;
+const autoDesc = `${d.name}${catLabel ? `, ${catLabel}` : ''} ${d.basedIn ? `covering ${town}` : `in ${inArea}`}.${address ? ` ${address}.` : ''}${d.phone ? ` Phone ${d.phone}.` : ''}${extras ? ` ${extras}.` : ''}`;
 const desc = d.description && d.description.length >= 80 ? d.description : `${d.description ? d.description.replace(/\.?\s*$/, '. ') : ''}${autoDesc}`;
 const pageUrl = abs(`/listing/${listing.id}/`);
 const jsonld = {
@@ -82,7 +82,8 @@ const jsonld = {
   '@id': `${pageUrl}#business`,
   name: d.name,
   ...(d.description && { description: d.description }),
-  ...(d.address && !d.registeredOfficeOnly && { address: { '@type': 'PostalAddress', streetAddress: d.address, addressLocality: town, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
+  ...(d.basedIn && { address: { '@type': 'PostalAddress', addressLocality: d.basedIn, addressCountry: 'GB' }, areaServed: { '@type': 'City', name: town } }),
+  ...(d.address && !d.registeredOfficeOnly && !d.basedIn && { address: { '@type': 'PostalAddress', streetAddress: d.address, addressLocality: town, postalCode: d.postcode ?? undefined, addressCountry: 'GB' } }),
   ...(d.phone && { telephone: d.phone }),
   ...(d.website && !isCompaniesHouse && { url: d.website }),
   ...(photo && { image: abs(photo) }),
@@ -167,7 +168,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
       <aside class="card">
         {!d.publicPlace && d.claimed && <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>}
         <dl class="info">
-          {address && <><dt data-pagefind-ignore>Address</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener" data-pagefind-ignore>Directions</a></>}</dd></>}
+          {address && <><dt data-pagefind-ignore>{d.basedIn ? 'Area' : 'Address'}</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener" data-pagefind-ignore>Directions</a></>}</dd></>}
           {ward && <><dt data-pagefind-ignore>Council ward</dt><dd>{ward}</dd></>}
           {d.phone && <><dt data-pagefind-ignore>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
           {d.website && !isCompaniesHouse && <><dt data-pagefind-ignore>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}

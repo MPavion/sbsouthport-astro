@@ -37,7 +37,7 @@ const rows = sorted.map((l) => {
   return {
     listing: l,
     paid: isPaid(d),
-    area: areaFor(d, areas),
+    area: d.basedIn ? '' : areaFor(d, areas),
     hours: compactHours(d.hours),
     attrs: {
       'data-item': '',
