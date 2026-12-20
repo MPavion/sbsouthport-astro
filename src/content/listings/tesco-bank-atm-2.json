@@ -2,7 +2,7 @@
   "name": "Tesco Bank ATM",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "It provides access to cash through an ATM.",
   "categories": [
     "atm"
   ],

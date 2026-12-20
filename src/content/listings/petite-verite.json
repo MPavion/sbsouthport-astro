@@ -1,0 +1,38 @@
+{
+  "name": "Petite Verite",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "9 Liverpool Road, Birkdale",
+  "postcode": "PR8 4AR",
+  "lat": "53.6343145",
+  "lng": "-3.0134957",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 535062,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

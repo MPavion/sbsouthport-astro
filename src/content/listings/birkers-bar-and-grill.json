@@ -1,0 +1,38 @@
+{
+  "name": "Birkers Bar and Grill",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "4a Liverpool Road, Birkdale",
+  "postcode": "PR8 4AR",
+  "lat": "53.6338213",
+  "lng": "-3.0141233",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 69754,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

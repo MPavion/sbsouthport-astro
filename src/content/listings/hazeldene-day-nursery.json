@@ -1,0 +1,36 @@
+{
+  "name": "Hazeldene Day Nursery",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "day-care-centre"
+  ],
+  "address": "116 Sussex Road, Southport",
+  "postcode": "PR8 6AE",
+  "lat": "53.643746",
+  "lng": "-2.981991",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}

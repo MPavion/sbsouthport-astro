@@ -1,0 +1,38 @@
+{
+  "name": "St James Parish Church Birkdale",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "26 Lulworth Road, Birkdale",
+  "postcode": "PR8 2BQ",
+  "lat": "53.6383066",
+  "lng": "-3.0200248",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1704404,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

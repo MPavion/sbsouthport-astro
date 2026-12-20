@@ -1,0 +1,38 @@
+{
+  "name": "Prezzo",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "128 Lord Street, Southport, Merseyside",
+  "postcode": "PR8 1AB",
+  "lat": "53.4958686828613",
+  "lng": "-2.9205150604248",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 410219,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

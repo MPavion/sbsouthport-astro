@@ -8,7 +8,7 @@
 // The source CSV comes from the Charity Commission register extract and Companies House basic
 // company data (both Open Government Licence). Trustees, directors and street addresses are
 // left out on purpose: the page shows what each organisation does and how to reach it.
-// Re-running keeps any hand edits to `about`, `topics` or `hidden` for the same register number.
+// Re-running keeps any hand edits to `about`, `who`, `how`, `topics` or `hidden` for the same register number.
 import fs from 'node:fs';
 import { site, localPostcode } from './lib/site.mjs';
 
@@ -33,21 +33,37 @@ function parseCsv(text) {
   return body.filter((r) => r.length > 1).map((r) => Object.fromEntries(keys.map((k, i) => [k, (r[i] ?? '').trim()])));
 }
 
-// Plain-English topics, matched against the name and what they do. Order = order of the filter chips.
-const TOPICS = [
-  ['Children and young people', /\b(child|children|young|youth|kids?|school|pupil|scout|guide|brownie|cadet|nursery|pre-?school|playgroup|teen|student|sixth form)/i],
-  ['Older people', /\b(older|elderly|old age|aged\b|retire|pensioner|later life|dementia)/i],
-  ['Health and disability', /\b(health|disab|hospice|hospital|patient|cancer|deaf|blind|sight\b|hearing|autis|medical|nurs|mental|wellbeing|well-being|therap|carer|care home|residential care|stroke|heart\b|recovery|addiction|alcohol|drug)/i],
-  ['Poverty, housing and food', /\b(poverty|hardship|homeless|housing|accommodation|food ?bank|food|relief of need|need, hardship|almshouse|debt|unemploy|financial)/i],
-  ['Arts, music and heritage', /\b(arts?\b|music|theatre|choir|orchestra|band\b|drama|film\b|motion picture|cultur|heritage|museum|history|historic|preservation|festival|dance|gallery|library|literature|creative)/i],
-  ['Sport and leisure', /\b(sport|football|cricket|rugby|golf|tennis|bowling|swim|boxing|athlet|running|cycling|sailing|rowing|fitness|recreation|leisure|physical activit)/i],
-  ['Faith', /\b(church|chapel|parish|christian|methodist|baptist|catholic|anglican|diocese|mosque|islam|muslim|synagogue|jewish|hebrew|religio|faith|gospel|ministry|evangel|worship|quaker|salvation army)/i],
-  ['Learning and skills', /\b(educat|learning|training|skills|employab|literacy|tuition|college|university|bursar|scholarship|apprentice)/i],
-  ['Animals and environment', /\b(animal|pets?\b|dogs?\b|cats?\b|horse|wildlife|birds?\b|animal rescue|environment|conservation|nature\b|green space|garden|allotment|climate|recycl|beach|coast|trees?\b|parks?\b)/i],
-  ['Armed forces', /\b(armed forces|veteran|ex-service|military|navy|army|raf\b|royal british legion|forces)/i],
-  ['Community', /\b(community|village|residents|neighbourhood|social club|community centre|halls?\b|volunteer|lifeboat)/i],
-  ['Grants and funding', /\b(grants?\b|trust fund|bounty|donations?\b|fundrais|benevolent)/i],
+// Three sets of filters. "Who" and "how" use the Charity Commission's own classification labels
+// (scripts/charity_classifications.mjs fills them from the register for charities); these keyword
+// rules are the first guess, and all CICs get (CICs describe themselves only by business type).
+// "Topics" are our own keyword groups. Order = order of the filter chips.
+const WHO = [
+  ['Children and young people', /\b(child|children|young|youth|kids?\b|school|pupil|scouts?\b|guides?\b|brownie|cadet|nursery|pre-?school|playgroup|teen|students?\b|sixth form|boys|girls)/i],
+  ['Older people', /\b(older|elderly|old age|aged\b|retire|pensioner|later life|dementia|housebound|lunch(eon)? club)/i],
+  ['Disabled people', /\b(disab|deaf|blind|sight\b|visually|hearing|autis|learning difficult|special needs|wheelchair|talking newspaper)/i],
+  ['Ethnic and minority communities', /\b(refugee|asylum|migrant|bangladeshi|ethnic|minorit|immigra|african|polish|eastern european)/i],
 ];
+const HOW = [
+  ['Grants to people', /\b(grants? to (individuals|people|students)|bursar|scholarship|relief of (those in )?need|hardship grants?)/i],
+  ['Grants to organisations', /\b(grants? to (other )?(charities|organisations|groups|causes)|trust fund|bounty|distribut(es|ing) funds|donations? to|charitable purposes)/i],
+  ['Buildings and open spaces', /\b(building|halls?\b|premises|community centre|venue|facilit|playing fields?|open space|parks?\b|allotment|museum|library)/i],
+  ['Services', /\b(care\b|caring|support(s|ing)?\b|befriend|respite|residential|nursing|social work|outreach|meals|lunch(eon)? club|delivery service|rescue|rehom|hospice|accommodation|housing|food ?bank|soup kitchen|activit|clubs?\b|sessions?\b|classes|courses?\b|training|educat|teach|tuition|therap|health|sports?\b|fitness|recreation)/i],
+  ['Advice and information', /\b(advice|advise|advocacy|information|guidance|signpost|counsell|helpline|consultancy)/i],
+  ['Research', /\b(research)/i],
+];
+const TOPICS = [
+  ['Health and wellbeing', /\b(health|disab|hospice|hospital|patient|cancer|deaf|blind|sight\b|hearing|autis|medical|nurs|mental|wellbeing|well-being|therap|carer|stroke|heart\b|recovery|addiction|alcohol|drug)/i],
+  ['Poverty, housing and food', /\b(poverty|hardship|homeless|housing|accommodation|food ?bank|food|relief of need|almshouse|debt|unemploy)/i],
+  ['Education and skills', /\b(educat|learning|training|skills|employab|literacy|tuition|college|university|bursar|scholarship|apprentice)/i],
+  ['Arts, music and heritage', /\b(arts?\b|music|theatre|choir|orchestra|band\b|drama|film\b|motion picture|cultur|heritage|museum|history|historic|preservation|festival|dance|gallery|literature|creative)/i],
+  ['Sport and leisure', /\b(sport|football|cricket|rugby|golf|tennis|bowling|swim|boxing|athlet|running|cycling|sailing|rowing|fitness|gymnastic|recreation|physical activit)/i],
+  ['Faith', /\b(church|chapel|parish|christian|methodist|baptist|catholic|anglican|diocese|mosque|islam|muslim|synagogue|jewish|religio|faith|gospel|ministry|evangel|worship|quaker|salvation army)/i],
+  ['Animals', /\b(animal|pets?\b|dogs?\b|cats?\b|kittens?\b|horses?\b|donkey|wildlife|birds?\b|veterinar)/i],
+  ['Environment and nature', /\b(environment|conservation|nature\b|green space|garden|allotment|climate|recycl|beach|coast|trees?\b|parks?\b|flower)/i],
+  ['Armed forces', /\b(armed forces|veteran|ex-service|military|navy|army\b|raf\b|royal british legion)/i],
+  ['Community', /\b(community|village|residents|neighbourhood|social club|community centre|volunteer|lifeboat)/i],
+];
+const match = (list, text) => list.filter(([, re]) => re.test(text)).map(([t]) => t);
 
 const titleCase = (s) => s.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\bCic\b/g, 'CIC').replace(/\bC\.i\.c\./gi, 'C.I.C.');
 // The source title-cases names letter by letter ("62Nd", "Bebe'S"): put those back.
@@ -83,7 +99,9 @@ for (const r of rows) {
     type,
     number,
     about: prev?.about ?? about,
-    topics: prev?.topics ?? TOPICS.filter(([, re]) => re.test(text)).map(([t]) => t),
+    who: prev?.who ?? match(WHO, text),
+    how: prev?.how ?? match(HOW, text),
+    topics: prev?.topics ?? match(TOPICS, text),
     since: (r['Date Established'] ?? '').slice(0, 4),
     size: type === 'charity' ? (r['Size Band'].match(/^(Micro|Small|Medium|Large|Major)/)?.[1] ?? '') : '',
     district: district(pc),
@@ -96,7 +114,7 @@ for (const r of rows) {
 organisations.sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 
 const source = [...new Set(rows.map((r) => r['Source']).filter(Boolean))];
-fs.writeFileSync(out, `${JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), town: site.town, source, topics: TOPICS.map(([t]) => t), organisations }, null, 2)}\n`);
+fs.writeFileSync(out, `${JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), town: site.town, source, who: WHO.map(([t]) => t), how: HOW.map(([t]) => t), topics: TOPICS.map(([t]) => t), organisations }, null, 2)}\n`);
 const n = (t) => organisations.filter((o) => o.type === t).length;
 console.log(`${organisations.length} organisations (${n('charity')} charities, ${n('cic')} CICs) written to src/data/charities.json.`);
 console.log(`Skipped: ${skipped.notLocal} outside ${site.postcodeDistricts.join('/')}, ${skipped.dormant} dormant CICs, ${skipped.otherPlace} charities only administered here.`);

@@ -1,0 +1,36 @@
+{
+  "name": "Fun 4 Kidz - Farnborough Road",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "after-school-program"
+  ],
+  "address": "Farnborough Road School, Farnborough Road, Southport",
+  "postcode": "PR8 3DF",
+  "lat": "53.61634",
+  "lng": "-3.015262",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}

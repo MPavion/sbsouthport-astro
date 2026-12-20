@@ -1,0 +1,38 @@
+{
+  "name": "Birkdale Conservative Club",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "12 Liverpool Road, Birkdale, Merseyside",
+  "postcode": "PR8 4AR",
+  "lat": "53.633928",
+  "lng": "-3.013691",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 352479,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

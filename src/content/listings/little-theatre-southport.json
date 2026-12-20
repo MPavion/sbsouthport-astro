@@ -1,0 +1,38 @@
+{
+  "name": "Little Theatre Southport",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "Southport Little Theatre, Hoghton Street, Southport",
+  "postcode": "PR9 0PA",
+  "lat": "53.6479181",
+  "lng": "-3.0009255",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 639467,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

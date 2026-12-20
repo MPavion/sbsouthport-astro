@@ -2,7 +2,7 @@
   "name": "InstaVolt Charging Station",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Provides a rapid charge for electric vehicles, with simple contactless payment and no connection charge.",
   "categories": [
     "electric-vehicle-charging-station"
   ],

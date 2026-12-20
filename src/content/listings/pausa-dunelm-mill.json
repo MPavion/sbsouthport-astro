@@ -1,0 +1,38 @@
+{
+  "name": "Pausa (Dunelm Mill)",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Ocean Plaza, Marine Drive, Southport",
+  "postcode": "PR8 1SQ",
+  "lat": "53.654081",
+  "lng": "-3.011481",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 144759,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

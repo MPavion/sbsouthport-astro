@@ -1,0 +1,38 @@
+{
+  "name": "Sun Tin Chinese Takeaway",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "131A Eastbank Street, Southport, Merseyside",
+  "postcode": "PR8 1DQ",
+  "lat": "53.643828",
+  "lng": "-3.002613",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 74528,
+  "fsaBusinessType": "Takeaway/sandwich shop"
+}

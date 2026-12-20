@@ -56,6 +56,12 @@ export default config({
         lastChecked: fields.date({ label: 'Details last checked on', description: 'Shown on the page. Please re-check every number every few months.' }),
         urgent: fields.array(service(), { label: 'Urgent help (shown first)', itemLabel: (p) => p.fields.name.value }),
         local: fields.array(service(), { label: 'Local services', itemLabel: (p) => p.fields.name.value }),
+        charities: fields.array(fields.object({
+          number: fields.text({ label: 'Charity or company number', description: 'As shown on the Charities and CICs page. Contact details come from there.', validation: { isRequired: true } }),
+          name: fields.text({ label: 'Name (for this list only)' }),
+          keywords: fields.array(fields.text({ label: 'Keyword' }), { label: 'What it helps with', description: 'Use words from the keyword list, e.g. Loneliness', itemLabel: (p) => p.value }),
+          note: fields.text({ label: 'What it offers', description: 'Leave empty to use the wording from the register', multiline: true }),
+        }), { label: 'Local charities and CICs', description: 'Picked from the Charities and CICs page', itemLabel: (p) => p.fields.name.value || p.fields.number.value }),
         keywordList: fields.array(fields.text({ label: 'Keyword' }), { label: 'Filter buttons', description: 'The "what do you need help with" buttons, in order', itemLabel: (p) => p.value }),
         categoryKeywords: fields.array(fields.object({
           category: fields.text({ label: 'Directory category id', description: 'e.g. counsellor' }),

@@ -1,0 +1,38 @@
+{
+  "name": "St Simon & St Judes Church",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "St Simon & St Judes Church, Old Park Lane, Southport, Merseyside",
+  "postcode": "PR9 7BQ",
+  "lat": "53.651375",
+  "lng": "-2.966829",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 957400,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Fun 4 Kidz - St Philip's",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "after-school-program"
+  ],
+  "address": "St. Phillips C Of E Primary School, Hampton Road, Southport",
+  "postcode": "PR8 6SS",
+  "lat": "53.64204",
+  "lng": "-2.99257",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}
