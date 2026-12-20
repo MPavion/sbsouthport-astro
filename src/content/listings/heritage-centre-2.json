@@ -1,0 +1,38 @@
+{
+  "name": "Heritage Centre",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Princes Park, Promenade, Southport",
+  "postcode": "PR8 1RX",
+  "lat": "53.646171",
+  "lng": "-3.022062",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 508346,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

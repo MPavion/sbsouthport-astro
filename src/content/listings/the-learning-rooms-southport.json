@@ -1,0 +1,38 @@
+{
+  "name": "The Learning Rooms Southport",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Portland Chambers, 55 Portland Street, Southport",
+  "postcode": "PR8 1HN",
+  "lat": "53.6419041",
+  "lng": "-3.0035175",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1354299,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

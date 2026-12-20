@@ -1,0 +1,38 @@
+{
+  "name": "The Bugle Tap",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "118 Lord Street, Southport",
+  "postcode": "PR8 1AA",
+  "lat": "53.6481345",
+  "lng": "-3.004437",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1051537,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}

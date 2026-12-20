@@ -1,0 +1,38 @@
+{
+  "name": "Lucky Number 13 * Bar 13",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "19-21 Scarisbrick Avenue, Southport, Merseyside",
+  "postcode": "PR8 1NN",
+  "lat": "53.647575",
+  "lng": "-3.008058",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 590855,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}
