@@ -1,0 +1,36 @@
+{
+  "name": "Kids Planet Hoghton House",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "day-care-centre"
+  ],
+  "address": "54-56 Hoghton Street, SOUTHPORT",
+  "postcode": "PR9 0PQ",
+  "lat": "53.649514",
+  "lng": "-2.998524",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}

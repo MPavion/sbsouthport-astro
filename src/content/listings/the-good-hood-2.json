@@ -1,0 +1,38 @@
+{
+  "name": "The Good Hood",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Unit 8 Ocean Plaza, Marine Parade, Southport, Merseyside",
+  "postcode": "PR8 1SA",
+  "lat": "53.653038",
+  "lng": "-3.010473",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 71000,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

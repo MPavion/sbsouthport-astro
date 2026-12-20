@@ -493,6 +493,201 @@
       "logo": ""
     }
   ],
+  "charities": [
+    {
+      "number": "1200832",
+      "name": "Cherish (Reach And Connect)",
+      "keywords": [
+        "Loneliness"
+      ],
+      "note": "Friendship and support for people over 50 who are lonely or isolated: events, classes and groups."
+    },
+    {
+      "number": "1129183",
+      "name": "Ainsdale Lunch And Leisure",
+      "keywords": [
+        "Loneliness",
+        "Wellbeing and courses"
+      ],
+      "note": "Lunch club five days a week, meals delivered to people who are housebound, and weekly social and wellbeing activities."
+    },
+    {
+      "number": "224654",
+      "name": "The Southport And District Temperance Society",
+      "keywords": [
+        "Alcohol and drugs",
+        "Counselling and therapy"
+      ],
+      "note": "Drug and alcohol counselling and housing for people affected by alcohol, alongside music, youth and arts groups."
+    },
+    {
+      "number": "1146522",
+      "name": "Woodvale And Ainsdale Community Association",
+      "keywords": [
+        "Wellbeing and courses",
+        "Loneliness"
+      ],
+      "note": "Community centre with chair exercise, a community choir, lunches for older people, outdoor activities and courses."
+    },
+    {
+      "number": "1210782",
+      "name": "The Hub @ Banks Volunteers",
+      "keywords": [
+        "Loneliness"
+      ],
+      "note": "Volunteer-run lunch club and community activities at The Hub in Banks."
+    },
+    {
+      "number": "222928",
+      "name": "Southport And District Centre For The Deaf",
+      "keywords": [
+        "Loneliness"
+      ],
+      "note": "Social activities for deaf adults on Tuesday mornings and alternate Friday evenings."
+    },
+    {
+      "number": "1152481",
+      "name": "Phoenix Community & Youth Project",
+      "keywords": [
+        "Children and young people"
+      ],
+      "note": "Physical and educational activities to help young people build skills and confidence."
+    },
+    {
+      "number": "1187791",
+      "name": "West Lancs And Merseyside Myeloma Support Group",
+      "keywords": [
+        "Carers"
+      ],
+      "note": "Support group for people affected by myeloma, and their families and carers."
+    },
+    {
+      "number": "1155318",
+      "name": "Migrant Workers Sefton Community",
+      "keywords": [
+        "Advocacy and advice"
+      ],
+      "note": "Support for international workers and their families in Sefton facing unfair treatment or money problems."
+    },
+    {
+      "number": "1107226",
+      "name": "The Community Church In The North West Of England",
+      "keywords": [
+        "Counselling and therapy"
+      ],
+      "note": "Church that offers counselling, events for older people and social groups."
+    },
+    {
+      "number": "16026660",
+      "name": "Cod Mental Health And Wellbeing Services CIC",
+      "keywords": [
+        "Anxiety and depression",
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "10639227",
+      "name": "Manage Your Mind CIC",
+      "keywords": [
+        "Anxiety and depression",
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "13725171",
+      "name": "Mindful Futures CIC",
+      "keywords": [
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "16143699",
+      "name": "My Mind Matters (Merseyside) CIC",
+      "keywords": [
+        "Anxiety and depression",
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "17433572",
+      "name": "Our Stories Wellbeing CIC",
+      "keywords": [
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "17363974",
+      "name": "Naturemind CIC",
+      "keywords": [
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "15437713",
+      "name": "Identity Dads CIC",
+      "keywords": [
+        "Men",
+        "Families and parents"
+      ],
+      "note": ""
+    },
+    {
+      "number": "15550545",
+      "name": "Mums The Word Northwest CIC",
+      "keywords": [
+        "Families and parents"
+      ],
+      "note": ""
+    },
+    {
+      "number": "11635875",
+      "name": "Make Birth Better CIC",
+      "keywords": [
+        "Families and parents",
+        "Anxiety and depression"
+      ],
+      "note": ""
+    },
+    {
+      "number": "16527378",
+      "name": "Friendship Fusion Southport Community Interest Company",
+      "keywords": [
+        "Loneliness"
+      ],
+      "note": ""
+    },
+    {
+      "number": "17286117",
+      "name": "Southport Growing Together CIC",
+      "keywords": [
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "08968973",
+      "name": "Alltogether Animal Assisted Therapy And Learning CIC",
+      "keywords": [
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    },
+    {
+      "number": "10765206",
+      "name": "Southport & Formby Cancer Information & Support Centre CIC",
+      "keywords": [
+        "Carers",
+        "Wellbeing and courses"
+      ],
+      "note": ""
+    }
+  ],
   "categoryKeywords": [
     {
       "category": "mental-health-service",

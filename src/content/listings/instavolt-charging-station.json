@@ -2,7 +2,7 @@
   "name": "InstaVolt Charging Station",
   "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Provides a 62.5kW DC rapid electric vehicle charging station with simple contactless payment.",
   "categories": [
     "electric-vehicle-charging-station"
   ],

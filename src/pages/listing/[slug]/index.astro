@@ -124,7 +124,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
         {d.lat && d.lng && (
           <>
             <div id="map" class="map" data-lat={d.lat} data-lng={d.lng} data-name={d.name}></div>
-            {directions && <p class="muted" style="font-size:.85rem"><a href={directions} target="_blank" rel="nofollow noopener">Get directions in Google Maps</a></p>}
+            {directions && <p class="muted" style="font-size:.85rem" data-pagefind-ignore><a href={directions} target="_blank" rel="nofollow noopener">Get directions in Google Maps</a></p>}
           </>
         )}
         {eatNearby.length > 0 && (
@@ -168,13 +168,13 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
       <aside class="card">
         {!d.publicPlace && d.claimed && <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>}
         <dl class="info">
-          {address && <><dt>{d.basedIn ? 'Area' : 'Address'}</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener">Directions</a></>}</dd></>}
-          {ward && <><dt>Council ward</dt><dd>{ward}</dd></>}
-          {d.phone && <><dt>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
-          {d.website && !isCompaniesHouse && <><dt>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
-          {d.companyNumber && <><dt>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}
-          {isCompaniesHouse && !d.companyNumber && <><dt>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
-          {socials.length > 0 && <><dt>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
+          {address && <><dt data-pagefind-ignore>{d.basedIn ? 'Area' : 'Address'}</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener" data-pagefind-ignore>Directions</a></>}</dd></>}
+          {ward && <><dt data-pagefind-ignore>Council ward</dt><dd>{ward}</dd></>}
+          {d.phone && <><dt data-pagefind-ignore>Phone</dt><dd><a href={telHref(d.phone)}>{d.phone}</a></dd></>}
+          {d.website && !isCompaniesHouse && <><dt data-pagefind-ignore>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
+          {d.companyNumber && <><dt data-pagefind-ignore>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}
+          {isCompaniesHouse && !d.companyNumber && <><dt data-pagefind-ignore>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
+          {socials.length > 0 && <><dt data-pagefind-ignore>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
         {canMessage(d) && (
           <button type="button" class="btn" style="width:100%;margin-top:12px" data-message-one={listing.id} data-name={d.name} hidden data-pagefind-ignore>Send a message</button>

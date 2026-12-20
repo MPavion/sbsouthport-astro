@@ -5,19 +5,37 @@
     "Companies House basic company data 2026-11-01",
     "Charity Commission register extract 2026-11-14"
   ],
-  "topics": [
+  "who": [
     "Children and young people",
     "Older people",
-    "Health and disability",
+    "Disabled people",
+    "Ethnic and minority communities",
+    "Other charities and groups",
+    "Other specific groups",
+    "Everyone"
+  ],
+  "how": [
+    "Grants to people",
+    "Grants to organisations",
+    "Volunteers and staff",
+    "Buildings and open spaces",
+    "Services",
+    "Advice and information",
+    "Research",
+    "Support for other groups",
+    "Other activities"
+  ],
+  "topics": [
+    "Health and wellbeing",
     "Poverty, housing and food",
+    "Education and skills",
     "Arts, music and heritage",
     "Sport and leisure",
     "Faith",
-    "Learning and skills",
-    "Animals and environment",
+    "Animals",
+    "Environment and nature",
     "Armed forces",
-    "Community",
-    "Grants and funding"
+    "Community"
   ],
   "organisations": [
     {
@@ -25,9 +43,11 @@
       "type": "cic",
       "number": "12294818",
       "about": "Other residential care activities",
-      "topics": [
-        "Health and disability"
+      "who": [],
+      "how": [
+        "Services"
       ],
+      "topics": [],
       "since": "2019",
       "size": "",
       "district": "PR8",
@@ -40,27 +60,42 @@
       "type": "charity",
       "number": "516121",
       "about": "Local Scout Group that provides education and training for young people through sporting and recreational activities.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Children and young people",
-        "Sport and leisure",
-        "Learning and skills"
+        "Education and skills",
+        "Sport and leisure"
       ],
       "since": "1985",
       "size": "Small",
       "district": "PR9",
       "phone": "07976943805",
       "email": "claire.wall84@hotmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Ainsdale Community Wildlife Trust",
       "type": "charity",
       "number": "1153533",
       "about": "The development of the original playing fields of the Ainsdsale High School to provide a return to the original low dune habitat ensuring a site of easy access for everyone. . The variation in land conditions on the playing field provide an opportunity for a wide variety of plant and wildlife to thrive; we will add to Ainsdale?s rich existing heritage and protect its existing habitat.",
-      "topics": [
+      "who": [
         "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
+      "topics": [
         "Arts, music and heritage",
-        "Animals and environment",
+        "Animals",
         "Community"
       ],
       "since": "2013",
@@ -68,18 +103,25 @@
       "district": "PR8",
       "phone": "07988281154",
       "email": "themcnortons@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Ainsdale Lunch And Leisure",
       "type": "charity",
       "number": "1129183",
       "about": "Welcoming facility providing a Luncheon Club 5 days a week with a delivery service to the housebound.Range of weekly activities focussing on Health, Wellbeing & Learning as well as Social activities.Open to the local Ainsdale community and environs with the aim of reducing loneliness & social isolation amongst its older citizens.Volunteering opportunities for those both able and less able.",
-      "topics": [
+      "who": [
         "Older people",
-        "Health and disability",
-        "Sport and leisure",
-        "Learning and skills",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Education and skills",
         "Community"
       ],
       "since": "2009",
@@ -87,13 +129,24 @@
       "district": "PR8",
       "phone": "01704574838",
       "email": "info@ainsdalelunchandleisure.org.uk",
-      "website": "https://ainsdalelunchandleisure.org.uk"
+      "website": "https://ainsdalelunchandleisure.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "All Souls Dramatic Club",
       "type": "charity",
       "number": "1072034",
       "about": "A local Dramatic Club producing plays /shows the benefit of the local community",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
         "Arts, music and heritage",
         "Community"
@@ -103,32 +156,45 @@
       "district": "PR9",
       "phone": "01704201538",
       "email": "contact@allsoulsdramaticclub.co.uk",
-      "website": "https://allsoulsdramaticclub.co.uk"
+      "website": "https://allsoulsdramaticclub.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Alley Cats And Kittens",
       "type": "charity",
       "number": "1207926",
       "about": "",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Animals and environment"
+        "Animals"
       ],
       "since": "2024",
       "size": "Small",
       "district": "PR90RT",
       "phone": "07938483188",
       "email": "alleycatsandkittenscharity@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Alltogether Animal Assisted Therapy And Learning CIC",
       "type": "cic",
       "number": "08968973",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills",
-        "Animals and environment"
+        "Health and wellbeing",
+        "Education and skills",
+        "Animals"
       ],
       "since": "2014",
       "size": "",
@@ -142,6 +208,10 @@
       "type": "cic",
       "number": "15602539",
       "about": "Other social work activities without accommodation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food",
         "Armed forces",
@@ -159,9 +229,13 @@
       "type": "cic",
       "number": "15776911",
       "about": "Cultural education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2024",
       "size": "",
@@ -175,6 +249,11 @@
       "type": "cic",
       "number": "08829583",
       "about": "Performing arts; support activities to performing arts; artistic creation; operation of arts facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -190,35 +269,61 @@
       "type": "charity",
       "number": "1092404",
       "about": "The object of the choir is the study and practice of choral music in order to foster public knowledge, education and appreciation of such music by means of public performances.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Other charities and groups",
+        "Other specific groups",
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2002",
       "size": "Small",
       "district": "PR8",
       "phone": "01704 538161",
       "email": "aughtonmvcsec@virginmedia.com",
-      "website": "https://www.aughtonmvc.co.uk"
+      "website": "https://www.aughtonmvc.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Bangladeshi Family Welfare And Advice Centre",
       "type": "charity",
       "number": "515495",
       "about": "Provide general advice and information particularly to people of Bangladeshi origin with english as a second language.",
+      "who": [
+        "Children and young people",
+        "Ethnic and minority communities"
+      ],
+      "how": [
+        "Advice and information"
+      ],
       "topics": [],
       "since": "1984",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704547161",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Banks Community And Leisure Centre C.I.C.",
       "type": "cic",
       "number": "12954877",
       "about": "Public houses and bars; operation of sports facilities; fitness facilities; other amusement and recreation activities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Sport and leisure",
         "Community"
@@ -235,28 +340,38 @@
       "type": "charity",
       "number": "1098192",
       "about": "Raising money for the school to enhance opportunities for it's pupils. Fundraising Events include whole school activities; mufti days, skipathons and discos and public events held at school and our local community centre include; Summer Fairs, Charity Ladies Nights, Bingo and Raffles.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
         "Faith",
-        "Community",
-        "Grants and funding"
+        "Community"
       ],
       "since": "2003",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704227323",
       "email": "head@banks-methodist.lancs.sch.uk",
-      "website": "https://www.banks.lancsngfl.ac.uk/"
+      "website": "https://www.banks.lancsngfl.ac.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Bebe’s Hive CIC",
       "type": "cic",
       "number": "16406248",
       "about": "Educational support services; other social work activities without accommodation; artistic creation; operation of arts facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food",
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2025",
       "size": "",
@@ -270,19 +385,36 @@
       "type": "charity",
       "number": "1218996",
       "about": "",
+      "who": [
+        "Children and young people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information",
+        "Support for other groups"
+      ],
       "topics": [],
       "since": "2026",
       "size": "",
       "district": "PR8",
       "phone": "07918682744",
       "email": "foundation@bebeshive.org",
-      "website": "https://www.bebeshive.org"
+      "website": "https://www.bebeshive.org",
+      "whoHowSource": "register"
     },
     {
       "name": "Birkdale Boxing Club CIC",
       "type": "cic",
       "number": "16940263",
       "about": "Fitness facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Sport and leisure"
       ],
@@ -298,8 +430,12 @@
       "type": "cic",
       "number": "17185272",
       "about": "Educational support services",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -313,10 +449,15 @@
       "type": "charity",
       "number": "1153611",
       "about": "To advance the well-being and education of the public by provision of community activities and library resources in the former Station Master's House in Birkdale for the benefit of the residents of Birkdale and Southport and the surrounding area within the borough of Sefton.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Arts, music and heritage",
-        "Learning and skills",
+        "Health and wellbeing",
+        "Education and skills",
         "Community"
       ],
       "since": "2013",
@@ -324,46 +465,65 @@
       "district": "PR8",
       "phone": "01704566992",
       "email": "treasurer@thestationmastershouse.co.uk",
-      "website": "http://www.thestationmastershouse.co.uk"
+      "website": "http://www.thestationmastershouse.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Birkdale High School Parents Association",
       "type": "charity",
       "number": "1046478",
       "about": "Raising money to provide equipment which is not supplied by the local education authority",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1995",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704577253",
       "email": "bpa@birkdalehigh.co.uk",
-      "website": "https://www.birkdalehigh.co.uk"
+      "website": "https://www.birkdalehigh.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Blundellsands Kindergarten Playgroup",
       "type": "charity",
       "number": "1047898",
       "about": "Educational provision for children aged 2-5 years old",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Older people",
-        "Learning and skills"
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Education and skills"
       ],
       "since": "1995",
       "size": "Medium",
       "district": "PR9",
       "phone": "01519247795",
       "email": "Blundellsandskind@gmail.com",
-      "website": "https://blundellsandskindergarten.com"
+      "website": "https://blundellsandskindergarten.com",
+      "whoHowSource": "register"
     },
     {
       "name": "Bos Musical Theatre Company",
       "type": "charity",
       "number": "701236",
       "about": "We produce two musicals a year shown at a local theatre for members of the public",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -372,15 +532,28 @@
       "district": "PR9",
       "phone": "07516709198",
       "email": "treasurer@bosmtc.co.uk",
-      "website": "https://www.bosmtc.co.uk"
+      "website": "https://www.bosmtc.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Botanic Gardens Community Association",
       "type": "charity",
       "number": "1164497",
       "about": "The Botanic Gardens Community Association of volunteers was formed in 2012 to help the gardens to continue providing beautiful flora displays and other attractions which were in the process of being reduced, ended or closed by severe funding cuts.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Animals and environment",
+        "Environment and nature",
         "Community"
       ],
       "since": "2015",
@@ -388,16 +561,23 @@
       "district": "PR9",
       "phone": "07516601570",
       "email": "d.cobham@sky.com",
-      "website": "https://botanicgardensca.org.uk"
+      "website": "https://botanicgardensca.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Boys Leadership Academy CIC",
       "type": "cic",
       "number": "17344179",
       "about": "Sports and recreation education",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Sport and leisure",
-        "Learning and skills"
+        "Education and skills",
+        "Sport and leisure"
       ],
       "since": "2026",
       "size": "",
@@ -411,8 +591,25 @@
       "type": "charity",
       "number": "1101722",
       "about": "The principal activity of the company continues to be that of the preservation, protection and promotion of good health of persons living in the Metropolitan Borough of Sefton and its surrounding areas.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information",
+        "Research",
+        "Support for other groups"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Arts, music and heritage"
       ],
       "since": "2004",
@@ -420,13 +617,19 @@
       "district": "PR8",
       "phone": "01704517810",
       "email": "darren.holloran@brighterliving.org.uk",
-      "website": "https://www.brighterliving.org.uk"
+      "website": "https://www.brighterliving.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Burscough Recreation And Football Club C.I.C.",
       "type": "cic",
       "number": "11559288",
       "about": "Operation of sports facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Sport and leisure"
       ],
@@ -442,6 +645,15 @@
       "type": "charity",
       "number": "1089182",
       "about": "To advance the christian religion through the provisioon of a christian cafe and drop in centre and the provision of a place for youg people as an alternative to meeting place to pubs abd clubs.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Faith"
       ],
@@ -450,13 +662,21 @@
       "district": "PR8",
       "phone": "01704532527",
       "email": "churchinfo@btconnect.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Canning Road Evangelical Church",
       "type": "charity",
       "number": "1195749",
       "about": "The Object of the Canning Road Evangelical Church CIO is, for the public benefit, the advancement of the Christian faith in Southport, Merseyside and such other parts of the United Kingdom and the world as the Charity Trustees may from time to time decide.",
+      "who": [
+        "Children and young people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Faith"
       ],
@@ -465,15 +685,20 @@
       "district": "PR9",
       "phone": "01704227755",
       "email": "info@canningroad.co.uk",
-      "website": "https://canningroad.co.uk/"
+      "website": "https://canningroad.co.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Changing Together CIC",
       "type": "cic",
       "number": "16681427",
       "about": "Educational support services",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2025",
       "size": "",
@@ -487,40 +712,60 @@
       "type": "charity",
       "number": "1200832",
       "about": "Cherish (Reach And Connect) reach out to people (generally aged 50 or over) who are lonely or isolated, by offering friendship and support, hosting events, classes, groups and signposting to other services.",
-      "topics": [
-        "Older people"
+      "who": [
+        "Older people",
+        "Disabled people"
       ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
+      "topics": [],
       "since": "2022",
       "size": "Small",
       "district": "PR9",
       "phone": "01704461582",
       "email": "admin@cherishreachandconnect.org",
-      "website": "https://www.cherishgroup.org"
+      "website": "https://www.cherishgroup.org",
+      "whoHowSource": "register"
     },
     {
       "name": "Christ The King School Association",
       "type": "charity",
       "number": "1019919",
       "about": "Fundraising for school",
-      "topics": [
-        "Children and young people",
-        "Grants and funding"
+      "who": [
+        "Children and young people"
       ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff"
+      ],
+      "topics": [],
       "since": "1993",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704565121",
       "email": "parkerm@christtheking-school.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Christian Science Society, Southport",
       "type": "charity",
       "number": "236306",
       "about": "Church services Sunday School. Meetings for testimony of the saving and healing power of God on our lives. Talks on Christian science its teachings with relevance to our lives. Maintaining a room for private study of the bible and the Christian science text book \"science and health with key to the scriptures by Mary Baker Eddy and publications of the church all activities free and open to all.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Other activities"
+      ],
       "topics": [
-        "Children and young people",
-        "Health and disability",
+        "Health and wellbeing",
         "Faith"
       ],
       "since": "1965",
@@ -528,32 +773,45 @@
       "district": "PR8",
       "phone": "01704514009",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Church Of England School At Banks, Southport And Proceeds Of Sale Of Church Of England School At Banks",
       "type": "charity",
       "number": "1078339",
       "about": "The trust was originally set up in 1873 to provide education for the children of the poor of the parish of St Stephen in the Banks.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Children and young people",
-        "Faith",
-        "Learning and skills"
+        "Education and skills",
+        "Faith"
       ],
       "since": "1999",
       "size": "Small",
       "district": "PR9",
       "phone": "01704 233738",
       "email": "revdrebecca@hotmail.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Churchtown Home-School Association",
       "type": "charity",
       "number": "702383",
       "about": "Fund raising for Churchtown Primary School",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff"
+      ],
       "topics": [
-        "Children and young people",
         "Faith"
       ],
       "since": "1990",
@@ -561,16 +819,21 @@
       "district": "PR9",
       "phone": "01704 508500",
       "email": "Churchtownpta2@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Cived CIC",
       "type": "cic",
       "number": "13014553",
       "about": "Cultural education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2020",
       "size": "",
@@ -584,8 +847,12 @@
       "type": "cic",
       "number": "16026660",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2024",
       "size": "",
@@ -599,27 +866,45 @@
       "type": "charity",
       "number": "1154506",
       "about": "The provision of financial grants to individuals or groups in order to develop life chances from a position of adversity through the relief of those in need by reason of poverty, youth, age, ill health, disability, financial hardship or other disadvantage. In so doing, the Charity supports the advancement of citizenship or community development, in Southport/surrounding areas.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations",
+        "Volunteers and staff",
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food",
-        "Community",
-        "Grants and funding"
+        "Community"
       ],
       "since": "2013",
       "size": "Small",
       "district": "PR9",
       "phone": "01704 531080",
       "email": "info@clfoundation.co.uk",
-      "website": "https://www.clfoundation.co.uk"
+      "website": "https://www.clfoundation.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Compassion Acts",
       "type": "charity",
       "number": "1172948",
       "about": "Provide emergency food for adults and children within Trussell's guidelines. Debt advice through auspices of Community Money Advice. Food Pantries for those on low incomes Benefits advice and act as advocates at tribunals.Next Steps programme for on-going assistance and family space projectOperate in churches and community centres. Help anyone regardless of their religious beliefs or non",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Advice and information"
+      ],
       "topics": [
-        "Children and young people",
         "Poverty, housing and food",
         "Faith",
         "Community"
@@ -629,15 +914,21 @@
       "district": "PR8",
       "phone": "01704264505",
       "email": "hello@compassionacts.uk",
-      "website": "https://www.compassionacts.uk"
+      "website": "https://www.compassionacts.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Cool Kids Zone Out Of School Club",
       "type": "charity",
       "number": "1158616",
       "about": "We are a breakfast and after school club run for the children at Tarleton Holy Trinity Church of England Primary School.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Faith"
       ],
       "since": "2014",
@@ -645,15 +936,21 @@
       "district": "PR9",
       "phone": "07889211992",
       "email": "jaggerw@holytrinity-tarleton.lancs.sch.uk",
-      "website": "http://tarletonholytrinity.org/out-of-school-club/"
+      "website": "http://tarletonholytrinity.org/out-of-school-club/",
+      "whoHowSource": "register"
     },
     {
       "name": "Cradle Consultancy CIC",
       "type": "cic",
       "number": "12905292",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2020",
       "size": "",
@@ -667,6 +964,17 @@
       "type": "charity",
       "number": "1125913",
       "about": "Community Association, so provides the services to the community, social activites and sports activites",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Other activities"
+      ],
       "topics": [
         "Sport and leisure",
         "Community"
@@ -676,15 +984,20 @@
       "district": "PR9",
       "phone": "07471165364",
       "email": "chriswright21@sky.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Developme Northwest CIC",
       "type": "cic",
       "number": "16489826",
       "about": "Educational support services",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2025",
       "size": "",
@@ -698,21 +1011,34 @@
       "type": "charity",
       "number": "266214",
       "about": "Grants to other Charities in Lancashire and Sefton",
-      "topics": [
-        "Grants and funding"
+      "who": [
+        "Other charities and groups"
       ],
+      "how": [
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1973",
       "size": "Micro",
       "district": "PR8",
       "phone": "07785222807",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "England Amputee Football Association",
       "type": "charity",
       "number": "328551",
       "about": "football activities for amputees and les autres",
+      "who": [
+        "Children and young people",
+        "Disabled people"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
         "Sport and leisure"
       ],
@@ -721,49 +1047,66 @@
       "district": "PR8",
       "phone": "01704576676",
       "email": "",
-      "website": "https://www.theEAFA.co.uk"
+      "website": "https://www.theEAFA.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Farnborough Road Infant School Parent Teacher And Friends Association",
       "type": "charity",
       "number": "702015",
       "about": "Fundraising activities include discos, fairs, sponsored events, shopping evenings, quizzes",
-      "topics": [
-        "Children and young people",
-        "Grants and funding"
+      "who": [
+        "Children and young people"
       ],
+      "how": [
+        "Other activities"
+      ],
+      "topics": [],
       "since": "1990",
       "size": "Small",
       "district": "PR8",
       "phone": "07872172571",
       "email": "PTA.FRIS@SCHOOLS.SEFTON.GOV.UK",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Fleetwood-Hesketh Institute",
       "type": "charity",
       "number": "521326",
       "about": "Sport & sports coaching for children from age 7-18. Room for fund raising occasions:- Queens Court Hospice, Derian House - Childrens Hospice, Guide Dogs - Southport Swimming Club to name a few.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Everyone"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Sport and leisure",
-        "Animals and environment"
+        "Animals"
       ],
       "since": "1964",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704227968",
       "email": "fleetwoodhesketh@btconnect.com",
-      "website": "https://charitycommission.gov.uk"
+      "website": "https://charitycommission.gov.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Fletcher Healthcare Northwest CIC",
       "type": "cic",
       "number": "17307864",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2026",
       "size": "",
@@ -777,54 +1120,79 @@
       "type": "charity",
       "number": "1202851",
       "about": "",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [],
       "since": "2023",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704578427",
       "email": "helen@halsall.family",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of Farnborough Road Junior School",
       "type": "charity",
       "number": "1068676",
       "about": "Educational support of pupils of Farnborough Road Junior School",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1998",
       "size": "Small",
       "district": "PR8",
       "phone": "07739362626",
       "email": "jenniepearson108@googlemail.com",
-      "website": "https://www.farnboroughroadjuniors.co.uk"
+      "website": "https://www.farnboroughroadjuniors.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of Holy Family (Fohf)",
       "type": "charity",
       "number": "1188532",
       "about": "THE OBJECT OF THE ASSOCIATION (THE OBJECTS) IS TO ADVANCE THE EDUCATION OF PUPILS IN THE SCHOOL IN PARTICULAR BY:2.1 DEVELOPING EFFECTIVE RELATIONSHIPS BETWEEN THE STAFF, PARENTS AND OTHERS ASSOCIATED WITH THE SCHOOL2.2 ENGAGING IN ACTIVITIES OR PROVIDING FACILITIES OR EQUIPMENT WHICH SUPPORT THE SCHOOL AND ADVANCE THE EDUCATION OF THE PUPILS.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2020",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704213084",
       "email": "admin.holyfamilyprimary@schools.sefton.gov.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of King's Gardens Southport",
       "type": "charity",
       "number": "1167700",
       "about": "Supporting volunteers with gardening, organising events, guided tours, liaising with Sefton Council with regard to the management and maintenance of the gardens.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Children and young people",
-        "Animals and environment",
+        "Environment and nature",
         "Community"
       ],
       "since": "2016",
@@ -832,78 +1200,104 @@
       "district": "PR9",
       "phone": "01704213638",
       "email": "fokgsouthport@gmail.com",
-      "website": "https://kingsgardens.sefton.gov.uk"
+      "website": "https://kingsgardens.sefton.gov.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of Marshside Primary School",
       "type": "charity",
       "number": "1017342",
       "about": "Fundraising to support the school",
-      "topics": [
-        "Children and young people",
-        "Grants and funding"
+      "who": [
+        "Children and young people"
       ],
+      "how": [
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1993",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704 211177",
       "email": "pfa@marshside-primary.uk",
-      "website": "https://www.marshsideprimary.org.uk"
+      "website": "https://www.marshsideprimary.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of Merefield School",
       "type": "charity",
       "number": "1136501",
       "about": "'to advance the education of the pupils who attend Merefield'develop more extended relationships between staff, parents and othersengage in activities which support the school to advance their educationprovide and assist in the provisions of facilities for education at the school",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Learning and skills"
+        "Disabled people"
+      ],
+      "how": [
+        "Other activities"
+      ],
+      "topics": [
+        "Education and skills"
       ],
       "since": "2010",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704577613",
       "email": "k.roberts.gov@merefieldschool.co.uk",
-      "website": "https://www.merefieldschool.co.uk"
+      "website": "https://www.merefieldschool.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends of Norwood",
       "type": "charity",
       "number": "1023568",
       "about": "Fundraising events such as Summer & Christmas fairs, Discos, ice skating, fashion shows and quiz nights",
-      "topics": [
-        "Grants and funding"
+      "who": [
+        "Children and young people"
       ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff"
+      ],
+      "topics": [],
       "since": "1993",
       "size": "Small",
       "district": "PR9",
       "phone": "01704211960",
       "email": "friendsofnorwood@norwoodmail.co.uk",
-      "website": "https://www.norwoodprimaryschool.com/pta.asp"
+      "website": "https://www.norwoodprimaryschool.com/pta.asp",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of St Stephens",
       "type": "charity",
       "number": "1006023",
       "about": "SCHOOL FUNDRAISING ACTIVITIES AND EVENTS",
-      "topics": [
-        "Children and young people",
-        "Grants and funding"
+      "who": [
+        "Children and young people"
       ],
+      "how": [
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1991",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704225332",
       "email": "head@bank-st-stephens.lancs.sch.uk",
-      "website": "https://www.st.stephens.ce34.lancsngfl.ac.uk"
+      "website": "https://www.st.stephens.ce34.lancsngfl.ac.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Friends Of Thornton CIC",
       "type": "cic",
       "number": "16356051",
       "about": "Environmental consulting activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "2025",
       "size": "",
@@ -917,8 +1311,12 @@
       "type": "cic",
       "number": "16527378",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Community"
       ],
       "since": "2025",
@@ -933,6 +1331,10 @@
       "type": "cic",
       "number": "00712286",
       "about": "Other amusement and recreation activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Sport and leisure",
         "Community"
@@ -949,22 +1351,37 @@
       "type": "charity",
       "number": "810331",
       "about": "The Charity operates in the Lancashire and Sefton area.",
+      "who": [
+        "Older people",
+        "Other specific groups"
+      ],
+      "how": [
+        "Grants to people"
+      ],
       "topics": [],
       "since": "1986",
       "size": "Small",
       "district": "PR9",
       "phone": "01704500299",
       "email": "southport@jafell.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Ghostlight Performers",
       "type": "charity",
       "number": "1206085",
       "about": "Ghostlight Performers is a theatre group that looks at producing four productions a year, these will consist of plays, musicals and concerts and all utilising the skills/abilities of members formed from the local community.",
+      "who": [
+        "Children and young people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
+        "Education and skills",
         "Arts, music and heritage",
-        "Learning and skills",
         "Community"
       ],
       "since": "2023",
@@ -972,18 +1389,26 @@
       "district": "PR9",
       "phone": "07460008100",
       "email": "secretary.ghostlight@outlook.com",
-      "website": "http://www.ghostlightperformers.co.uk/"
+      "website": "http://www.ghostlightperformers.co.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Glasshouse Church",
       "type": "charity",
       "number": "1172945",
       "about": "The activities of our charity includes Sunday church service, youth & young adult small group bible studies, youth & young adult social activities, music lessons, joining in community events, training for young ministers, prayer meetings.",
-      "topics": [
+      "who": [
         "Children and young people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Education and skills",
         "Arts, music and heritage",
         "Faith",
-        "Learning and skills",
         "Community"
       ],
       "since": "2017",
@@ -991,13 +1416,27 @@
       "district": "PR9",
       "phone": "07715984644",
       "email": "office@glasshousechurch.uk",
-      "website": "https://glasshousechurch.uk"
+      "website": "https://glasshousechurch.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Grace Baptist Church, Southport",
       "type": "charity",
       "number": "1130672",
       "about": "The primary activity is to maintain the work of a local church in the advancement of the Christian faith in accordance with its Basis of Faith, in the area of Southport. The charity also operates through its members in other areas, including missionary activity overseas. The charity also carries out other charitable purposes such as the relief of the poor but these are not the primary activity.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
         "Faith"
       ],
@@ -1006,15 +1445,20 @@
       "district": "PR8",
       "phone": "01704531751",
       "email": "admin@gracebaptist.org.uk",
-      "website": "https://www.gracebaptist.org.uk"
+      "website": "https://www.gracebaptist.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Green Pastures Education CIC",
       "type": "cic",
       "number": "16995241",
       "about": "Post-secondary non-tertiary education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -1028,23 +1472,32 @@
       "type": "charity",
       "number": "510116",
       "about": "Raise funds for the benefit of pupils, staff and users of Greenbank High School.",
-      "topics": [
+      "who": [
         "Children and young people"
       ],
+      "how": [
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1980",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704 567591",
       "email": "pta@greenbankhigh.co.uk",
-      "website": "https://www.greenbankhigh.co.uk"
+      "website": "https://www.greenbankhigh.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Growing Hearts And Minds CIC",
       "type": "cic",
       "number": "16991866",
       "about": "Educational support services",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -1058,8 +1511,12 @@
       "type": "cic",
       "number": "10478061",
       "about": "Other education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills",
+        "Education and skills",
         "Community"
       ],
       "since": "2016",
@@ -1074,8 +1531,13 @@
       "type": "charity",
       "number": "510636",
       "about": "PROVIDES SPORTING FACILITIES FOR THE YOUNG PEOPLE OF SOUTHPORT",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Children and young people",
         "Sport and leisure"
       ],
       "since": "1980",
@@ -1083,15 +1545,23 @@
       "district": "PR9",
       "phone": "07976153363",
       "email": "manuuel.bob@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Home-Start Southport & Formby",
       "type": "charity",
       "number": "1108802",
       "about": "Recruit and train volunteers to support families with at least one child under 5 years",
-      "topics": [
+      "who": [
         "Children and young people",
+        "Other specific groups"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Services"
+      ],
+      "topics": [
         "Community"
       ],
       "since": "2005",
@@ -1099,28 +1569,41 @@
       "district": "PR9",
       "phone": "01704542276",
       "email": "admin@homestartsouthport.co.uk",
-      "website": "https://www.homestart-southportandformby.org.uk"
+      "website": "https://www.homestart-southportandformby.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Hopes Help",
       "type": "charity",
       "number": "1216305",
       "about": "Bringinghopetopeoplesliveswhereverpossible",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to people",
+        "Services"
+      ],
       "topics": [],
       "since": "2025",
       "size": "",
       "district": "PR8",
       "phone": "01704264018",
       "email": "Hopeshelpcharity@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Identity Dads CIC",
       "type": "cic",
       "number": "15437713",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2024",
       "size": "",
@@ -1134,22 +1617,38 @@
       "type": "charity",
       "number": "700771",
       "about": "Providing for the College such special benefits of any kind not normally provided by the Local Education Authority.Promoting the education of students at the College.Providing amenities or facilities for the academic staff of the College so as to assist them in the better performance of their duties.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1988",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704530601",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Knights Of St Columba (Council 146 Southport) Charity Fund",
       "type": "charity",
       "number": "505822",
       "about": "Raising money for charity & Religious activities",
+      "who": [
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations",
+        "Volunteers and staff"
+      ],
       "topics": [
         "Faith"
       ],
@@ -1158,16 +1657,22 @@
       "district": "PR9",
       "phone": "01704 229583",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Lancashire Heritage (2018) CIC",
       "type": "cic",
       "number": "11732945",
       "about": "Activities of amusement parks and theme parks",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage",
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "2018",
       "size": "",
@@ -1181,10 +1686,14 @@
       "type": "charity",
       "number": "1129905",
       "about": "Provision of regular public acts of worship open to both members and non-members of the church. Pastoral work including visiting the sick and bereaved. Promoting the whole mission of the church through provision of activities for older people, parents and toddlers, and youth clubs and lunch clubs, all with a Christian ethos. Supporting other UK and overseas charities financially and with prayer.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Other activities"
+      ],
       "topics": [
-        "Children and young people",
-        "Older people",
-        "Poverty, housing and food",
         "Faith"
       ],
       "since": "2009",
@@ -1192,15 +1701,24 @@
       "district": "PR9",
       "phone": "01704536648",
       "email": "leyland.road@btopenworld.com",
-      "website": "https://www.methodist.org.uk"
+      "website": "https://www.methodist.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Light For Life Sefton Ltd",
       "type": "charity",
       "number": "1163280",
       "about": "Housing AdviceBond SchemeFloating Support/NavigatorsRough Sleeper services and outreachYouth crime interventionsSpecialist Clinic and hospital In-reachFamily support/Turnaround",
+      "who": [
+        "Children and young people",
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Poverty, housing and food"
       ],
       "since": "2015",
@@ -1208,16 +1726,21 @@
       "district": "PR8",
       "phone": "01704501256",
       "email": "SHC@lightforlifesefton.org.uk",
-      "website": "https://www.lightforlifesefton.org.uk"
+      "website": "https://www.lightforlifesefton.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Liv Limitless CIC",
       "type": "cic",
       "number": "17117804",
       "about": "Educational support services; other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -1231,9 +1754,15 @@
       "type": "cic",
       "number": "10639677",
       "about": "Social work activities without accommodation for the elderly and disabled",
-      "topics": [
+      "who": [
         "Older people",
-        "Health and disability",
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food"
       ],
       "since": "2017",
@@ -1248,9 +1777,12 @@
       "type": "cic",
       "number": "16361570",
       "about": "Management consultancy activities other than financial management",
-      "topics": [
-        "Poverty, housing and food"
+      "who": [],
+      "how": [
+        "Services",
+        "Advice and information"
       ],
+      "topics": [],
       "since": "2025",
       "size": "",
       "district": "PR8",
@@ -1263,10 +1795,14 @@
       "type": "charity",
       "number": "1193119",
       "about": "Providing Christian services such as Sunday worship services, Iona worship services (Thursday AM), Weddings, Baptisms and Funerals. Girls Brigade, FACETS (pensioner activities day (Tues)), Food Pantry, Warm Space, Free Library (in partnership with Birkdale Community Hub and Library).",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Older people",
         "Poverty, housing and food",
-        "Arts, music and heritage",
         "Faith",
         "Community"
       ],
@@ -1275,13 +1811,22 @@
       "district": "PR8",
       "phone": "01704573147",
       "email": "hitasco@aol.com",
-      "website": "https://www.birkdalemethodist.org.uk"
+      "website": "https://www.birkdalemethodist.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Living Faith Fellowship Trust",
       "type": "charity",
       "number": "1206031",
       "about": "Living Faith Fellowship holds weekly Christian worship services.Weekly Bible studies are held.Weekly Prayer meetings.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Faith"
       ],
@@ -1290,16 +1835,23 @@
       "district": "PR8",
       "phone": "07769959216",
       "email": "info@livingfaith.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Lord Street West United Church",
       "type": "charity",
       "number": "1163996",
       "about": "a) Celebration of public worshipb) The teaching of the Christian faithc) Mission and evangelismd) Pastoral work, including visiting the sick and bereavede) The provision of facilities with a Christian ethos for the local community, including the elderly, the young and other groups with special needs, andf) The support of other charities in the UK and overseas",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Other activities"
+      ],
       "topics": [
-        "Children and young people",
-        "Older people",
         "Faith",
         "Community"
       ],
@@ -1308,31 +1860,43 @@
       "district": "PR9",
       "phone": "01704226160",
       "email": "",
-      "website": "https://www.lordstreetwestunitedchurch.co.uk"
+      "website": "https://www.lordstreetwestunitedchurch.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Maghull Musical Theatre Company",
       "type": "charity",
       "number": "503479",
       "about": "To entertain the public in the musical theatre arts and to provide a safe, enjoyable environment for people to pursue musical theatre as a hobby.",
+      "who": [
+        "Other charities and groups"
+      ],
+      "how": [
+        "Grants to people"
+      ],
       "topics": [
         "Arts, music and heritage",
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "1974",
       "size": "Small",
       "district": "PR9",
       "phone": "07854738744",
       "email": "info@maghullmtc.co.uk",
-      "website": "https://www.maghullmtc.co.uk"
+      "website": "https://www.maghullmtc.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Make Birth Better CIC",
       "type": "cic",
       "number": "11635875",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2018",
       "size": "",
@@ -1346,6 +1910,8 @@
       "type": "cic",
       "number": "08092646",
       "about": "Retail sale of other second-hand goods in stores (not incl. antiques)",
+      "who": [],
+      "how": [],
       "topics": [
         "Community"
       ],
@@ -1361,8 +1927,12 @@
       "type": "cic",
       "number": "10639227",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2017",
       "size": "",
@@ -1376,9 +1946,24 @@
       "type": "charity",
       "number": "233530",
       "about": "Community Hall: Over 60s Club, Tai Chi Club, Chair Exercise Club, Chris Wright's School of Dance & Drama, Marshside School of Dance, Marshside Brass Band. R. Hardy Group. Promotes equal opportunities and supports the underpriviledged. Funds underpriviledged, disabled, disadvantaged to learn within any of the groups. Supports Sefton Fit and Active with free Summer School for ages 1 - 17",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information",
+        "Support for other groups",
+        "Other activities"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Arts, music and heritage",
         "Community"
       ],
@@ -1387,31 +1972,45 @@
       "district": "PR9",
       "phone": "07917333845",
       "email": "LMWOODSTIGHBAN@BTINTERNET.COM",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Meols, Southport U3A",
       "type": "charity",
       "number": "1071759",
       "about": "Providing Leisure and Educational activities for people not in full time employment.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Sport and leisure",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1998",
       "size": "Small",
       "district": "PR8",
       "phone": "07742041753",
       "email": "dinescatherine@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Migrant Workers Sefton Community",
       "type": "charity",
       "number": "1155318",
       "about": "MWSC was establishes in 2007 to support international workers and their dependents in Sefton and surrounding area who were experiencing discrimination, unfair treatment and financial hardship in particular in the fields of access to employment, housing, healthcare, welfare entitlements and financial services. Registered as a charity on January 2009 and in January 2014 converted to a CIO.",
+      "who": [
+        "Ethnic and minority communities"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Poverty, housing and food",
         "Community"
       ],
@@ -1420,15 +2019,20 @@
       "district": "PR8",
       "phone": "01704514159",
       "email": "mwsc@hotmail.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Mindful Futures CIC",
       "type": "cic",
       "number": "13725171",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2021",
       "size": "",
@@ -1442,8 +2046,12 @@
       "type": "cic",
       "number": "17216198",
       "about": "Event catering activities; other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2026",
       "size": "",
@@ -1457,8 +2065,12 @@
       "type": "cic",
       "number": "15550545",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2024",
       "size": "",
@@ -1472,8 +2084,12 @@
       "type": "cic",
       "number": "16143699",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2024",
       "size": "",
@@ -1487,6 +2103,10 @@
       "type": "cic",
       "number": "17363974",
       "about": "Other social work activities without accommodation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food"
       ],
@@ -1502,6 +2122,8 @@
       "type": "cic",
       "number": "15807888",
       "about": "Performing arts",
+      "who": [],
+      "how": [],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -1517,6 +2139,10 @@
       "type": "cic",
       "number": "17178728",
       "about": "Other professional, scientific and technical activities; other social work activities without accommodation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food",
         "Community"
@@ -1533,11 +2159,19 @@
       "type": "charity",
       "number": "1162565",
       "about": "TO ADVANCE EDUCATION OF THE PUBLIC IN CHURCHTOWN, SOUTHPORT AND ENVIRONS, BY THE RUNNING AND MANAGEMENT OF A COMMUNITY LIBRARY FOR THE BENEFIT OF THE SAID RESIDENTS",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Arts, music and heritage",
+        "Education and skills",
         "Sport and leisure",
         "Faith",
-        "Learning and skills",
         "Community"
       ],
       "since": "2015",
@@ -1545,31 +2179,43 @@
       "district": "PR9",
       "phone": "07979293536",
       "email": "thecornerstonelibrary@gmail.com",
-      "website": "https://cornerstonelibrary.org/"
+      "website": "https://cornerstonelibrary.org/",
+      "whoHowSource": "register"
     },
     {
       "name": "Northern Counties Eventide Home Limited",
       "type": "charity",
       "number": "517478",
       "about": "Operation of a nursing home",
+      "who": [
+        "Older people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "1986",
       "size": "Large",
       "district": "PR8",
       "phone": "01704568019",
       "email": "generalmanager@eventidecarehome.co.uk",
-      "website": "https://www.eventidecarehome.co.uk"
+      "website": "https://www.eventidecarehome.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Nw Heritage CIC",
       "type": "cic",
       "number": "12453982",
       "about": "Environmental consulting activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage",
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "2020",
       "size": "",
@@ -1583,6 +2229,8 @@
       "type": "cic",
       "number": "17368819",
       "about": "Performing arts",
+      "who": [],
+      "how": [],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -1598,6 +2246,8 @@
       "type": "cic",
       "number": "11157734",
       "about": "Artistic creation",
+      "who": [],
+      "how": [],
       "topics": [],
       "since": "2018",
       "size": "",
@@ -1611,23 +2261,35 @@
       "type": "charity",
       "number": "1042258",
       "about": "Fund raising for the benefit of the pupils in the school",
-      "topics": [
+      "who": [
         "Children and young people"
       ],
+      "how": [
+        "Grants to organisations",
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Support for other groups"
+      ],
+      "topics": [],
       "since": "1994",
       "size": "Small",
       "district": "PR8",
       "phone": "01704568375",
       "email": "hsa@ololprimary.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Our Stories Wellbeing CIC",
       "type": "cic",
       "number": "17433572",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2026",
       "size": "",
@@ -1641,60 +2303,99 @@
       "type": "charity",
       "number": "1042989",
       "about": "We work with disadvantaged children, young people, families &amp; individuals, providing emotional, practical support and wellbeing at an early intervention stage. We Provide a diverse range of open access and targeted youth activities, therapy from aged 6 years, whole family support, parenting programmes &amp; activities to support mental health &amp; wellbeing. Centres in Southport &amp; Crosby, Merseyside.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Older people",
-        "Health and disability"
+        "Disabled people",
+        "Other specific groups"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
+      "topics": [
+        "Health and wellbeing"
       ],
       "since": "1994",
       "size": "Medium",
       "district": "PR9",
       "phone": "01519207137",
       "email": "christina.mcgarrigle@parenting2000.org.uk",
-      "website": "https://www.parenting2000.org.uk"
+      "website": "https://www.parenting2000.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Peacehaven House",
       "type": "charity",
       "number": "1068393",
       "about": "Charity run Care Home For Elderly Persons",
-      "topics": [
+      "who": [
         "Older people",
-        "Health and disability"
+        "Disabled people"
       ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services"
+      ],
+      "topics": [],
       "since": "1998",
       "size": "Large",
       "district": "PR9",
       "phone": "01704227030",
       "email": "admin@peacehavenhouse.com",
-      "website": "https://www.peacehavenhouse.com"
+      "website": "https://www.peacehavenhouse.com",
+      "whoHowSource": "register"
     },
     {
       "name": "Peter Lathom (Including The Lathom Educational Foundation)",
       "type": "charity",
       "number": "228828",
       "about": "The key objectives of the charity are to provide financial assistance for the education and training of persons under the age of 25 years resident within the districts forming the area of benefit of the charity, and in the application of income for the relief of persons in need, hardship or distress similarly resident within the said districts - qualifying.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Other specific groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations"
+      ],
       "topics": [
         "Poverty, housing and food",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1964",
       "size": "Small",
       "district": "PR9",
       "phone": "07845798400",
       "email": "karen.thompson1624@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Phoenix Community & Youth Project",
       "type": "charity",
       "number": "1152481",
       "about": "To provide support, programmes of Physical, Educational activities as a means of: Advancing life, helping young people by developing capacities, skills, capabilities, enable them to participate in society. Advancing Education. Relieving Unemployment. Providing activities for those living in the area, regardless of their age, sexual orientation, gender, race, disability or economic circumstances.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food",
-        "Learning and skills",
+        "Education and skills",
         "Community"
       ],
       "since": "2013",
@@ -1702,59 +2403,92 @@
       "district": "PR8",
       "phone": "07714406280",
       "email": "raymoore007@hotmail.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Queenscourt Hospice",
       "type": "charity",
       "number": "518801",
       "about": "Provide specialist palliative care free of charge to adults with a serious and life limiting illness. To promote the practice of palliative care by example and by teaching and training.",
+      "who": [
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "1987",
       "size": "Large",
       "district": "PR8",
       "phone": "01704517926",
       "email": "hospice@queenscourt.org.uk",
-      "website": "https://www.queenscourt.org.uk"
+      "website": "https://www.queenscourt.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Rotary Club Of Southport Trust Fund",
       "type": "charity",
       "number": "508851",
       "about": "The objective of the Rotary Club Of Southport Trust Fund is the relief of the poor & needy or such other charitable purpose, institution, society or object as the club shall in duly constituted meeting from time to time direct",
-      "topics": [
-        "Grants and funding"
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Everyone"
       ],
+      "how": [
+        "Volunteers and staff"
+      ],
+      "topics": [],
       "since": "1979",
       "size": "Small",
       "district": "PR9",
       "phone": "01704532310",
       "email": "janet02@hotmail.co.uk",
-      "website": "https://www.southportrotary-ribi"
+      "website": "https://www.southportrotary-ribi",
+      "whoHowSource": "register"
     },
     {
       "name": "Royal Society For The Prevention Of Cruelty To Animals Southport, Ormskirk And District Branch",
       "type": "charity",
       "number": "232258",
       "about": "The objects of the Branch are to promote the work and objects of the National Society of the RSPCA, with particular reference to the area of the Branch. This includes the promotion of kindness and to prevent cruelty to animals and to do such lawful acts as the Society may consider being conducive to the attainment of its objectives.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people"
+      ],
       "topics": [
-        "Animals and environment"
+        "Animals"
       ],
       "since": "1963",
       "size": "Medium",
       "district": "PR8",
       "phone": "01704567624",
       "email": "info@rspcasouthport.co.uk",
-      "website": "https://www.rspca-southport.org.uk"
+      "website": "https://www.rspca-southport.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Scarisbrick New Road Baptist Church",
       "type": "charity",
       "number": "1190214",
       "about": "Regular public worship, prayer, Bible study, preaching and teaching.Baptism, as defined by Baptist Union's Declaration of Principal.The Communion of the Lord's Supper which shall normally be observed at least once a month.Evangelism and mission, locally, regionally, nationally and internationally.Nurture and growth of Christian disciples.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
         "Faith"
       ],
@@ -1763,15 +2497,20 @@
       "district": "PR8",
       "phone": "01704501673",
       "email": "info@southportbaptist.org.uk",
-      "website": "http://www.southportbaptist.org.uk/"
+      "website": "http://www.southportbaptist.org.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Scottie Press C.I.C.",
       "type": "cic",
       "number": "11260549",
       "about": "Publishing of newspapers; educational support services",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2018",
       "size": "",
@@ -1785,6 +2524,19 @@
       "type": "charity",
       "number": "1094825",
       "about": "The charity provides advocacy and information services to vulnerable residents of Sefton. Its objects are to relieve these vulnerable residents from social exclusion empowering them to make informed decisions and choices about their lives to achieve change. The charity promotes confidence to speak out and where this is not possible will represent and speak on behalf of the service user.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Everyone"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Services",
+        "Advice and information",
+        "Other activities"
+      ],
       "topics": [
         "Community"
       ],
@@ -1793,80 +2545,115 @@
       "district": "PR9",
       "phone": "01704500500",
       "email": "info@seftonadvocacy.org",
-      "website": "https://www.seftonadvocacy.org"
+      "website": "https://www.seftonadvocacy.org",
+      "whoHowSource": "register"
     },
     {
       "name": "Sefton Cu Trust",
       "type": "charity",
       "number": "1147624",
       "about": "Sefton Children?s University exists to raise aspirations and broaden pupil horizons through encouraging children and young people to voluntarily engage in extra-curricula learning activities. Our goal is to support the desire to be life-long learners by celebrating participation and independent learning through local learning opportunities.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2012",
       "size": "Small",
       "district": "PR8",
       "phone": "01704577625",
       "email": "admin.FarnboroughRoadJun@schools.sefton.gov.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Sefton Group Of Advanced Motorists",
       "type": "charity",
       "number": "517780",
       "about": "Promotion of Road Safety.Improving Driver and Rider Skills",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Services"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1986",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704213221",
       "email": "secretary@samadvanced.co.uk",
-      "website": "https://www.iamroadsmart.com/groups/seftonam"
+      "website": "https://www.iamroadsmart.com/groups/seftonam",
+      "whoHowSource": "register"
     },
     {
       "name": "Sefton North Deanery",
       "type": "charity",
       "number": "1161582",
       "about": "The advancement of the Christian faith in particular but not exclusively by promoting Christian mission and/or growth within the Sefton Deanery by the distribution of grants to or via the Church of England parishes within the Deanery.",
+      "who": [
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Support for other groups"
+      ],
       "topics": [
-        "Faith",
-        "Grants and funding"
+        "Faith"
       ],
       "since": "2015",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704578737",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Sefton North District Scout Council",
       "type": "charity",
       "number": "521672",
       "about": "TO PROVIDE TRAINING AND EDUCATION FOR YOUNG PEOPLE VIA THE WORLDWIDE SCOUTING MOVEMENT",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Learning and skills"
+        "Disabled people"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces"
+      ],
+      "topics": [
+        "Education and skills"
       ],
       "since": "1964",
       "size": "Medium",
       "district": "PR8",
       "phone": "01704510900",
       "email": "",
-      "website": "https://www.seftonnorthscouts.com"
+      "website": "https://www.seftonnorthscouts.com",
+      "whoHowSource": "register"
     },
     {
       "name": "Sefton Pride CIC",
       "type": "cic",
       "number": "14867621",
       "about": "Cultural education; other human health activities; artistic creation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2023",
       "size": "",
@@ -1880,9 +2667,13 @@
       "type": "cic",
       "number": "17476081",
       "about": "Educational support services; other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -1896,10 +2687,14 @@
       "type": "cic",
       "number": "17197636",
       "about": "Other education; other social work activities without accommodation; performing arts",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food",
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2026",
       "size": "",
@@ -1913,27 +2708,41 @@
       "type": "charity",
       "number": "1141607",
       "about": "The objects of the charity are for the benefit of the public:1. To advance the Christian Faith.2. To relieve sickness and financial hardship and to promote and preserve good health by the provision of funds, goods or services of any kind including through the provision of counseling and support; and3. To advance education in such ways.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Poverty, housing and food",
-        "Faith",
-        "Learning and skills"
+        "Education and skills",
+        "Faith"
       ],
       "since": "2011",
       "size": "Medium",
       "district": "PR9",
       "phone": "01704535989",
       "email": "office@shorelinechurch.org.uk",
-      "website": "http://www.shorelinechurch.org.uk/"
+      "website": "http://www.shorelinechurch.org.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Shoreside P.T.F.A",
       "type": "charity",
       "number": "1143040",
       "about": "Parent teacher and friends association at Shoreside Primary School. Our aim is to raise funds for the school to purchase equipment and activities which are outside the normal school budget to enhance the learning and enjoyment of the pupils at the school. The PTFA adds to the social network in the school community so that everyone can get involved in fun activities outside normal school hours.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills",
+        "Education and skills",
         "Community"
       ],
       "since": "2011",
@@ -1941,13 +2750,18 @@
       "district": "PR8",
       "phone": "01704576040",
       "email": "shoresidepta@gmail.com",
-      "website": "https://www.shoresideprimary.co.uk"
+      "website": "https://www.shoresideprimary.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Sisu Crew C.I.C.",
       "type": "cic",
       "number": "15849959",
       "about": "Sound recording and music publishing activities; performing arts; artistic creation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -1963,9 +2777,16 @@
       "type": "cic",
       "number": "10765206",
       "about": "Social work activities without accommodation for the elderly and disabled",
-      "topics": [
+      "who": [
         "Older people",
-        "Health and disability",
+        "Disabled people"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food"
       ],
       "since": "2017",
@@ -1980,42 +2801,64 @@
       "type": "charity",
       "number": "519470",
       "about": "Learning Disability support group",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "1987",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704576096",
       "email": "KOKOMO_LOOP@HOTMAIL.COM",
-      "website": "https://no.website"
+      "website": "https://no.website",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport And Area Schools Worker Trust",
       "type": "charity",
       "number": "1075068",
       "about": "Supporting 2 full time schools workers who work in schools and colleges providing support to school clubs and assistance in curricular areas ( assemblies, religious education,citizenship, PHSE).Working in partnership with other schools/youth workers; joint presentations at Easter, end of school year 6 and Christmas; Encouraging prayer and financial support from Churches and individuals",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Support for other groups"
+      ],
       "topics": [
-        "Children and young people",
-        "Poverty, housing and food",
-        "Faith",
-        "Learning and skills"
+        "Education and skills",
+        "Faith"
       ],
       "since": "1999",
       "size": "Small",
       "district": "PR8",
       "phone": "07891 044949",
       "email": "info@saswtrust.com",
-      "website": "https://www.saswtrust.com"
+      "website": "https://www.saswtrust.com",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport And District Centre For The Deaf",
       "type": "charity",
       "number": "222928",
       "about": "Southport Centre for the Deaf follows its constitution by serving profoundly, severely and partially deaf adults. It provides social activities weekly on Tuesday mornings and fortnightly on Friday evenings. Occasional church services take place throughout the year.",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Faith"
       ],
       "since": "1963",
@@ -2023,13 +2866,22 @@
       "district": "PR9",
       "phone": "01704 537001",
       "email": "info@southportcfd.org.uk",
-      "website": "https://www.southportcfd.org.uk"
+      "website": "https://www.southportcfd.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport and District Reform Synagogue",
       "type": "charity",
       "number": "227576",
       "about": "To provide a Progressive Jewish Ethos and services for the Jewish community in Southport and to help maintain the Jewish Cemetery.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Ethnic and minority communities"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
         "Faith",
         "Community"
@@ -2039,15 +2891,22 @@
       "district": "PR8",
       "phone": "01704535950",
       "email": "southportsynagogue@gmail.com",
-      "website": "https://www.southportreform.org.uk"
+      "website": "https://www.southportreform.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport And Formby Special Athletes",
       "type": "charity",
       "number": "1037697",
       "about": "Provides sports activities and competition for people with intellectual disabilities",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Sport and leisure"
       ],
       "since": "1994",
@@ -2055,13 +2914,18 @@
       "district": "PR9",
       "phone": "07779241906",
       "email": "southportspecialathletes@gmail.com",
-      "website": "https://www.southportspecialathletes.org.uk"
+      "website": "https://www.southportspecialathletes.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Arts Initiative CIC",
       "type": "cic",
       "number": "16264184",
       "about": "Operation of arts facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -2077,6 +2941,15 @@
       "type": "charity",
       "number": "505751",
       "about": "Choral performances of classical music",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -2085,16 +2958,22 @@
       "district": "PR8",
       "phone": "01704578248",
       "email": "robertrussell1061@icloud.com",
-      "website": "http://www.southportbachchoir.uk"
+      "website": "http://www.southportbachchoir.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Bijou Cinema CIC",
       "type": "cic",
       "number": "10581205",
       "about": "Motion picture projection activities; cultural education; operation of arts facilities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2017",
       "size": "",
@@ -2108,23 +2987,39 @@
       "type": "charity",
       "number": "519273",
       "about": "To promote interest in the cultivation of the Chrysanthemum and horticulture in general in Southport and District by the holding of meetings, lectures, discussions, flower shows and exhibitions and by other means which may from time to time be considered desirable.",
+      "who": [
+        "Other charities and groups",
+        "Other specific groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Advice and information"
+      ],
       "topics": [
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "1987",
       "size": "Small",
       "district": "PR9",
       "phone": "01704225708",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Churches Welfare Committee",
       "type": "charity",
       "number": "221955",
       "about": "The Charity aims to help young people overcome poverty and assist with accommodation issues.",
-      "topics": [
+      "who": [
         "Children and young people",
+        "Other specific groups"
+      ],
+      "how": [
+        "Grants to people"
+      ],
+      "topics": [
         "Poverty, housing and food",
         "Faith"
       ],
@@ -2133,15 +3028,21 @@
       "district": "PR9",
       "phone": "01704500299",
       "email": "southport@jafell.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Community Sports CIC",
       "type": "cic",
       "number": "14221115",
       "about": "Operation of sports facilities; fitness facilities; other sports activities; physical well-being activities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Sport and leisure",
         "Community"
       ],
@@ -2157,6 +3058,13 @@
       "type": "charity",
       "number": "1164398",
       "about": "The activities of the Charity are the production and performance of dramatic plays, the encouragement of dramatic art and the raising of funds for charitable purposes.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -2165,31 +3073,46 @@
       "district": "PR9",
       "phone": "01704 530521",
       "email": "info@littletheatresouthport.co.uk",
-      "website": "http://www.littletheatresouthport.co.uk/"
+      "website": "http://www.littletheatresouthport.co.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Flower Show",
       "type": "charity",
       "number": "1000698",
       "about": "The Company is established for the promotion, maintenance, and improvement of horticulture for the public benefit, lifestyle, educational and environmental activities in relation to the same.",
+      "who": [
+        "Children and young people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Learning and skills",
-        "Animals and environment"
+        "Education and skills",
+        "Environment and nature"
       ],
       "since": "1990",
       "size": "Large",
       "district": "PR8",
       "phone": "01704547147",
       "email": "info@southportflowershow.co.uk",
-      "website": "https://www.southportflowershow.co.uk"
+      "website": "https://www.southportflowershow.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Growing Together CIC",
       "type": "cic",
       "number": "17286117",
       "about": "Other human health activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2026",
       "size": "",
@@ -2203,9 +3126,14 @@
       "type": "charity",
       "number": "1163781",
       "about": "PROVIDING FACILITIES FOR PHYSICAL RECREATION, IN PARTICULAR GYMNASTICS AND CHEERLEADING, FOR THE BENEFIT OF IMPROVING HEALTH AND WELLBEING, IN PARTICULAR YOUNG PEOPLE. PROMOTING COMMUNITY PARTICIPATION IN HEALTHY RECREATION FOR THE BENEFITS OF SEFTON AND THE SURROUNDING AREA.AREA OF BENEFIT - SEFTON AND WEST LANCASHIRE",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
-        "Health and disability",
+        "Health and wellbeing",
         "Sport and leisure",
         "Community"
       ],
@@ -2214,33 +3142,45 @@
       "district": "PR8",
       "phone": "01704571707",
       "email": "info@southportgymnastics.org.uk",
-      "website": "https://www.southportgymnastics.org.uk"
+      "website": "https://www.southportgymnastics.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Hebrew Philanthropic Society",
       "type": "charity",
       "number": "224769",
       "about": "The charity makes grants to needy cases & charitable activities amongst the Jewish community at the discretion of the trustees.",
+      "who": [
+        "Older people",
+        "Ethnic and minority communities"
+      ],
+      "how": [
+        "Grants to people"
+      ],
       "topics": [
         "Faith",
-        "Community",
-        "Grants and funding"
+        "Community"
       ],
       "since": "1964",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704536126",
       "email": "rayroukin@btopenworld.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Hesketh CIC",
       "type": "cic",
       "number": "17432910",
       "about": "Sports and recreation education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Sport and leisure",
-        "Learning and skills"
+        "Education and skills",
+        "Sport and leisure"
       ],
       "since": "2026",
       "size": "",
@@ -2254,76 +3194,113 @@
       "type": "charity",
       "number": "1054120",
       "about": "Charity bonfire display Victoria Park SouthportFather Christmas float/carol wagon in Churchtown, Marshside, Kew and town area of Southport.Mad Dog 10k Charity Race in Southport",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups"
+      ],
+      "how": [
+        "Support for other groups"
+      ],
       "topics": [
         "Faith",
-        "Animals and environment"
+        "Animals",
+        "Environment and nature"
       ],
       "since": "1996",
       "size": "Medium",
       "district": "PR8",
       "phone": "07970 111221",
       "email": "southporthesketh@roundtable.org.uk",
-      "website": "https://www.shrt.org.uk"
+      "website": "https://www.shrt.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Horticultural Society",
       "type": "charity",
       "number": "700578",
       "about": "The Charity runs a programme of meetings, with guest speakers and also garden visits, with the aim of educating the members and any visitors in aspects of horticulture",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Advice and information",
+        "Other activities"
+      ],
       "topics": [
-        "Learning and skills",
-        "Animals and environment"
+        "Education and skills",
+        "Environment and nature"
       ],
       "since": "1988",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704229765",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Kidney Fund [Patient Support And Research]",
       "type": "charity",
       "number": "510320",
       "about": "GIVING HELP FINANCIAL AND OTHERWISE TO LOCAL KIDNEY PATIENTS IN ANY WAY WE CAN HELP AND ALSO BY GIVING GRANTS TO PATIENTS, HELPING WITH TRANSPORT COSTS ETC AND ALSO GIVING DONATIONS TO RESEARCH VIA VARIOUS KIDNEY RESEARCH CHARITIES.",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Grants to people",
+        "Services",
+        "Research"
+      ],
       "topics": [
-        "Children and young people",
-        "Health and disability",
-        "Poverty, housing and food",
-        "Grants and funding"
+        "Health and wellbeing"
       ],
       "since": "1980",
       "size": "Small",
       "district": "PR9",
       "phone": "01704220951",
       "email": "southportkidneyfund@yahoo.co.uk",
-      "website": "https://www.southportkidneyfund.org"
+      "website": "https://www.southportkidneyfund.org",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Lions Club Charity Trust Fund",
       "type": "charity",
       "number": "512156",
       "about": "Fundraise within the Southport locale for primarily local causes, but through the worldwide network of our organisation we also donate to national and international causes.",
-      "topics": [
-        "Grants and funding"
+      "who": [
+        "Everyone"
       ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations",
+        "Volunteers and staff"
+      ],
+      "topics": [],
       "since": "1981",
       "size": "Small",
       "district": "PR8",
       "phone": "01704 544510",
       "email": "limetreed@outlook.com",
-      "website": "https://www.lionsclub.info"
+      "website": "https://www.lionsclub.info",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Marine Detachment Unit No 314 Of The Sea Cadet Corps",
       "type": "charity",
       "number": "505070",
       "about": "Provides a safe environment to teach children between the ages of 10 and 18 about the Royal Navy, discipline, seamanship, engineering, sailing, rowing, and many other skills.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
-        "Children and young people",
+        "Education and skills",
         "Sport and leisure",
-        "Learning and skills",
-        "Animals and environment",
+        "Environment and nature",
         "Armed forces"
       ],
       "since": "1976",
@@ -2331,32 +3308,45 @@
       "district": "PR8",
       "phone": "01704531632",
       "email": "tsactive@hotmail.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Methodist Circuit",
       "type": "charity",
       "number": "1134383",
       "about": "We are the UK Methodist Church in Southport (including Scarisbrick). It supports the Presbyters and staff with administration. Where directed by its Managing Trustees, through the Circuit Meeting, it supports other charities with small donations.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Support for other groups"
+      ],
       "topics": [
-        "Faith",
-        "Grants and funding"
+        "Faith"
       ],
       "since": "2010",
       "size": "Medium",
       "district": "PR9",
       "phone": "01704 264775",
       "email": "PATRICK.EVANS@METHODIST.ORG.UK",
-      "website": "https://www.southportmethodist.org.uk"
+      "website": "https://www.southportmethodist.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Music Festival Association",
       "type": "charity",
       "number": "503797",
       "about": "Organise music events in order to support and stimulate music activity within Sefton and Merseyside for amateur choirs, school choirs and dementia friendly choirs. Fund, in partnership with Sefton Music Service, choral workshops in primary schools leading to celebratory concerts annually under the 'Sing for Sefton' identity. Support the weekly Memories R Made dementia friendly choir, Southport.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
+      "topics": [
         "Arts, music and heritage"
       ],
       "since": "1976",
@@ -2364,13 +3354,25 @@
       "district": "PR8",
       "phone": "07713485131",
       "email": "SUEDEXTER3175@ICLOUD.COM",
-      "website": "https://singforsefton.net"
+      "website": "https://singforsefton.net",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Muslim Society",
       "type": "charity",
       "number": "1044154",
       "about": "Teaching of Islamic studies and place of worship.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Ethnic and minority communities",
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
         "Faith"
       ],
@@ -2379,15 +3381,24 @@
       "district": "PR9",
       "phone": "07767216515",
       "email": "babu@sbpatel.co.uk",
-      "website": "https://www.southportmosque.com"
+      "website": "https://www.southportmosque.com",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Rest Home",
       "type": "charity",
       "number": "1123524",
       "about": "To provide a home for permanent residence of Jewish people who are aged, in particular but not exclusively for poor Jewish persons who have been resident in Southport.To provide a convalescent home for poor Jewish people.With discretion for the Trustees to waive the requirement for a beneficiary under either of the above objects to be Jewish.",
-      "topics": [
+      "who": [
         "Older people",
+        "Disabled people",
+        "Ethnic and minority communities"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
+      "topics": [
         "Faith"
       ],
       "since": "2008",
@@ -2395,28 +3406,43 @@
       "district": "PR9",
       "phone": "07843789115",
       "email": "thesouthportresthome@hotmail.co.uk",
-      "website": "https://www.thesouthportresthome.co.uk"
+      "website": "https://www.thesouthportresthome.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Scientific Society",
       "type": "charity",
       "number": "512701",
       "about": "To advance public education by the promotion of the study of all branches of science.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Advice and information"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "1982",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704576332",
       "email": "office@southportscientificsociety.org.uk",
-      "website": "https://www.southportscientificsociety.org.uk"
+      "website": "https://www.southportscientificsociety.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Soup Kitchen",
       "type": "charity",
       "number": "1137947",
       "about": "Southport soup Kitchen's goal is to offer help and support to any one in need in the local community. Our mission is to feed and support those in need by providing hot meals and drinks as well as food parcels and resources such as toiletries and other daily essentials.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
         "Poverty, housing and food",
         "Community"
@@ -2426,13 +3452,19 @@
       "district": "PR9",
       "phone": "07793216994",
       "email": "INFO@SOUTHPORTSOUPKITCHEN.NET",
-      "website": "https://www.southportsoupkitchen.net"
+      "website": "https://www.southportsoupkitchen.net",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport Sports And Community Centre Community Interest Company",
       "type": "cic",
       "number": "17246804",
       "about": "Operation of sports facilities; fitness facilities; other sports activities",
+      "who": [],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
         "Sport and leisure",
         "Community"
@@ -2449,41 +3481,59 @@
       "type": "charity",
       "number": "502783",
       "about": "SSMTS seeks to educate the public in the dramatic and operatic arts, to further the development and public appreciation of the arts and to assist and further such charitable institutions and charitable purposes as the management committee shall for time to time determine",
+      "who": [
+        "Children and young people",
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "1973",
       "size": "Medium",
       "district": "PR9",
       "phone": "07930145249",
       "email": "tanya_anderson@hotmail.com",
-      "website": "https://www.southportspotlights.co.uk"
+      "website": "https://www.southportspotlights.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Southport U3A",
       "type": "charity",
       "number": "1164448",
       "about": "The charitable purpose of the u3a is the advancement of education and, in particular,the education of older people and those who have retired from full time work, by all means' including associated activities conducive to learning and personal development",
+      "who": [
+        "Older people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Older people",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2015",
       "size": "Medium",
       "district": "PR9",
       "phone": "07778016040",
       "email": "SECRETARY@SOUTHPORTU3A.ORG.UK",
-      "website": "https://www.u3asites.org.uk/southport"
+      "website": "https://www.u3asites.org.uk/southport",
+      "whoHowSource": "register"
     },
     {
       "name": "Sptjam Community Interest Company",
       "type": "cic",
       "number": "15919709",
       "about": "Sports and recreation education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
+        "Education and skills",
         "Sport and leisure",
-        "Learning and skills",
         "Community"
       ],
       "since": "2024",
@@ -2498,23 +3548,36 @@
       "type": "charity",
       "number": "1085385",
       "about": "Provision of Pre-school and Playgroup facilities at St Cuthbert's church hall, Churchtown, Southport",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
-        "Faith",
-        "Community"
+        "Faith"
       ],
       "since": "2001",
       "size": "Medium",
       "district": "PR9",
       "phone": "01704211776",
       "email": "info@stcuthbertspreschool.co.uk",
-      "website": "https://www.stcuthbertspreschool.co.uk"
+      "website": "https://www.stcuthbertspreschool.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "St Philip And St Paul With Wesley, Southport",
       "type": "charity",
       "number": "1155030",
       "about": "We carry out the celebration of public worship and occasional offices.We teach the Christian faith.We engage in mission and evangelism seeking to share our Christian faithWe engage in pastoral work which includes visiting the sick and bereaved.We provide facilities with a Christian ethos for the local community.We support other charities in the UK and overseas.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Other activities"
+      ],
       "topics": [
         "Faith",
         "Community"
@@ -2524,15 +3587,25 @@
       "district": "PR8",
       "phone": "07504806760",
       "email": "stppw.office@gmail.com",
-      "website": "https://www.stphilipandstpaulwithwesley.org.uk"
+      "website": "https://www.stphilipandstpaulwithwesley.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Ainsdale Horticultural Society",
       "type": "charity",
       "number": "514064",
       "about": "Annual Tented Village Show held 1st Saturday in July, talks and events held throughout the year to promote the advancement of education in horticulture.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Everyone"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Advice and information"
+      ],
       "topics": [
-        "Learning and skills",
+        "Education and skills",
         "Community"
       ],
       "since": "1983",
@@ -2540,81 +3613,118 @@
       "district": "PR8",
       "phone": "01704576122",
       "email": "ainsdalehs@gmail.com",
-      "website": "https://www.ainsdalehorticulturalsociety.org.uk"
+      "website": "https://www.ainsdalehorticulturalsociety.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Atkinson Development Trust",
       "type": "charity",
       "number": "1161020",
       "about": "The Atkinson Development Trust exists to support fundraising that enables The Atkinson and its partners to change the lives of Sefton residents and visitors through ambitious, creative and inspiring engagement with the arts, with heritage and with literature.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Advice and information"
+      ],
       "topics": [
         "Arts, music and heritage",
-        "Community",
-        "Grants and funding"
+        "Community"
       ],
       "since": "2015",
       "size": "Small",
       "district": "PR8",
       "phone": "01704 533333",
       "email": "hello@atkinsontrust.org.uk",
-      "website": "https://www.theatkinson.co.uk"
+      "website": "https://www.theatkinson.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Charles And Edith Aveling Bounty",
       "type": "charity",
       "number": "235820",
       "about": "The charity invites donation requests and distributes funds for any charitable purposes in the Southport area",
-      "topics": [
-        "Grants and funding"
+      "who": [
+        "Other charities and groups"
       ],
+      "how": [
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1964",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704542002",
       "email": "matthew.skeels@brownturnerross.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Charles And Edna Broadhurst Charitable Trust",
       "type": "charity",
       "number": "702543",
       "about": "To collect monies from investments and give -£1000 minimum to St Philip and St Paul with Wesley Church per annum and other charitable donations principally for social welfare and medical or academic research and for Christian causes to organisations primarily in the Southport area.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Health and disability",
-        "Faith",
-        "Grants and funding"
+        "Health and wellbeing",
+        "Faith"
       ],
       "since": "1990",
       "size": "Small",
       "district": "PR9",
       "phone": "01704621013",
       "email": "woodypowr@hotmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Charles Hesketh Fleetwood Hesketh Marshside Recreation Ground",
       "type": "charity",
       "number": "521325",
       "about": "Sport & sports coaching for children aged 7-18. Room for fund raising occasions:- Queenscourt Hospice. Derian House - Childrens Hospice. Guide Dogs - Southport Swimming Club, to name a few.",
-      "topics": [
+      "who": [
         "Children and young people",
         "Older people",
-        "Health and disability",
+        "Everyone"
+      ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Sport and leisure",
-        "Animals and environment"
+        "Animals"
       ],
       "since": "1964",
       "size": "Micro",
       "district": "PR9",
       "phone": "01704227968",
       "email": "fleetwoodhesketh@btconnect.com",
-      "website": "https://charitycommission.gov.uk"
+      "website": "https://charitycommission.gov.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Class 502 Preservation Trust",
       "type": "charity",
       "number": "1205641",
       "about": "",
+      "who": [],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
         "Arts, music and heritage"
       ],
@@ -2623,18 +3733,27 @@
       "district": "PR8",
       "phone": "07885435542",
       "email": "tony.kuivala@btinternet.com",
-      "website": "https://www.class502.org.uk"
+      "website": "https://www.class502.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Community Church In The North West Of England",
       "type": "charity",
       "number": "1107226",
       "about": "Counselling, Senior Citizens Events, Ministries Meetings, Social Gatherings, Ministers Meetings, Workshops, Teaching, Equipping and Training Courses, Fund Raising, Worship Events, Alpha Courses, Cell Group lunches, Top Ten Course, Youth Events, Healing Rooms, Prayer & Praise meetings, Kid's Clubs, Hospitality, Concerts, Sublets",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Older people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Education and skills",
         "Faith",
-        "Learning and skills",
         "Community"
       ],
       "since": "2004",
@@ -2642,45 +3761,66 @@
       "district": "PR8",
       "phone": "01704500911",
       "email": "info@communitychurch.org.uk",
-      "website": "https://www.communitychurch.org.uk"
+      "website": "https://www.communitychurch.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Grundy Homes",
       "type": "charity",
       "number": "223361",
       "about": "'- the provision of benefits to 26 almspersons in Haig Ave., Southport:- the relief of elderly persons in Southport.",
-      "topics": [
+      "who": [
         "Older people"
       ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1963",
       "size": "Micro",
       "district": "PR8",
       "phone": "07504806760",
       "email": "rachbray@blueyonder.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Guide Association-County Of Sefton",
       "type": "charity",
       "number": "506468",
       "about": "To pursue the objectives of Girlguiding UK concerned with assisting girls and young women to fulfil their potential by taking an active and responsible role in society.",
-      "topics": [
+      "who": [
         "Children and young people"
       ],
+      "how": [
+        "Grants to people"
+      ],
+      "topics": [],
       "since": "1977",
       "size": "Small",
       "district": "PR8",
       "phone": "01704573147",
       "email": "",
-      "website": "https://www.girlguidingsefton.org.uk"
+      "website": "https://www.girlguidingsefton.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Hub @ Banks Volunteers",
       "type": "charity",
       "number": "1210782",
       "about": "The Volunteers Charity is based at The Hub in Banks, operating independently to increase community involvement and volunteering opportunities for the local community. Our volunteers run a lunch club, we support the community cafe to provide social and work experience, and we provide free activities for local children and their families. Our volunteers also help to maintain The Hub and its grounds.",
-      "topics": [
+      "who": [
         "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other specific groups",
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
         "Community"
       ],
       "since": "2024",
@@ -2688,51 +3828,70 @@
       "district": "PR9",
       "phone": "01704651622",
       "email": "volunteers@thehubatbanks.co.uk",
-      "website": "https://thehubatbanks.co.uk/?page_id=124"
+      "website": "https://thehubatbanks.co.uk/?page_id=124",
+      "whoHowSource": "register"
     },
     {
       "name": "The John Fernley Educational Fund",
       "type": "charity",
       "number": "1041119",
       "about": "Makes grants to individuals (children and young people) for Education/Training within the Sefton area",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to people"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills",
-        "Grants and funding"
+        "Education and skills"
       ],
       "since": "1994",
       "size": "Micro",
       "district": "PR8",
       "phone": "07808302700",
       "email": "janet_r_carver@icloud.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Lady Scarisbrick Fund",
       "type": "charity",
       "number": "223734",
       "about": "Young people in Southport and theHomeless and those struggling financially",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Poverty, housing and food"
+        "Older people",
+        "Other charities and groups"
       ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations"
+      ],
+      "topics": [],
       "since": "1964",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704531229",
       "email": "mariaparker248@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Learning Rooms C.I.C.",
       "type": "cic",
       "number": "08507329",
       "about": "Social work activities without accommodation for the elderly and disabled",
-      "topics": [
+      "who": [
         "Older people",
-        "Health and disability",
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food",
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2013",
       "size": "",
@@ -2746,25 +3905,36 @@
       "type": "charity",
       "number": "1181010",
       "about": "WE PROVIDE A REALISTIC WORKING ENVIRONMENT FOR INDIVIDUALS WITH ADDITIONAL NEEDS AND HAVE ASSISTED THEM TO GAIN LIFE AND WORK SKILLS AND PROMOTED INDEPENDENCE, THROUGH DELIVERING LIFE AND WORK SKILLS AND GIVING THE PEOPLE ATTENDING A PLACE IN SOCIETY, BY PROMOTING INDEPENDENCE AND INCLUSIVITY, ADDRESSING EQUALITY AND DIVERSITY AND BREAKING DOWN STEREOTYPICAL ATTITUDES.",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Learning and skills",
-        "Animals and environment"
+        "Education and skills",
+        "Environment and nature"
       ],
       "since": "2018",
       "size": "Medium",
       "district": "PR8",
       "phone": "01704551521",
       "email": "info@thelearningrooms.org.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Lumen Nest CIC",
       "type": "cic",
       "number": "17531343",
       "about": "Other education; other human health activities; physical well-being activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
-        "Learning and skills"
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
@@ -2778,8 +3948,14 @@
       "type": "charity",
       "number": "1193031",
       "about": "The advancement of funds to promote the objects of the following charities:1. The Greyhound Trust (RCN269668) of \"Peeks\", Brook Lane, Horley, Surrey, RU6 9SX2. Queenscourt Hospice (RCN 518801) of Town Lane, Southport, PR8 6RE3. Southport Offshore Rescue Trust (RCN1146805) of the Lifeboat House, Esplanade, Southport, PR8 1RX",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Community"
       ],
       "since": "2021",
@@ -2787,15 +3963,23 @@
       "district": "PR9",
       "phone": "01704531991",
       "email": "Mark.Robinson@hhlegal.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Ainsdale St John",
       "type": "charity",
       "number": "1128996",
       "about": "Regular public worship open to all; the provision of sacred space for personal prayer and contemplation; pastoral work, including visiting the sick and the bereaved; teaching of Christianity; the provision of a youth club with a Christan ethos; provision of activities for senior citizens, parents and toddlers and other special needs groups; supporting other charities in the UK and overseas.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Faith"
       ],
       "since": "2009",
@@ -2803,16 +3987,24 @@
       "district": "PR8",
       "phone": "01704577760",
       "email": "info@stjohnsainsdale.org.uk",
-      "website": "http://www.stjohnsainsdale.org.uk/"
+      "website": "http://www.stjohnsainsdale.org.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Christ Church, Southport",
       "type": "charity",
       "number": "1129342",
       "about": "Furthered the whole mission of the Christian Church: Providing worship services, Alpha etc. Small groups. Supporting Christian individuals/Charities working in the UK and abroad. Providing clubs and activities for children, teenagers and adults including the elderly. Helping the poor and needy in our area. Providing a venue. Holidays arranged. For more details- see annual report",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services",
+        "Other activities"
+      ],
       "topics": [
-        "Children and young people",
-        "Older people",
         "Faith"
       ],
       "since": "2009",
@@ -2820,15 +4012,23 @@
       "district": "PR8",
       "phone": "01704531756",
       "email": "office@christchurchsouthport.org.uk",
-      "website": "http://www.christchurchsouthport.org.uk"
+      "website": "http://www.christchurchsouthport.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Emmanuel Southport",
       "type": "charity",
       "number": "1131223",
       "about": "REGULAR PUBLIC WORSHIP OPEN TO ALL WITH SPACE FOR PERSONAL PRAYER & CONTEMPLATION.PASTORAL WORK VISITING SICK & BEREAVED TEACHING CHRISTIANITY THROUGH SERMONS COURSES SMALL GROUPS SUNDAY SCHOOL & SCHOOL ASSEMBLIES.PROMOTING THE WHOLE MISSION OF THE CHURCH THROUGH ACTIVITIES FOR SENIOR CITIZENS PARENTS TODDLERS AND FAMILIES WITH EVENTS AND MEETINGS.SUPPORTING OTHER CHARITIES IN UK & OVERSEAS",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Faith"
       ],
       "since": "2009",
@@ -2836,15 +4036,23 @@
       "district": "PR9",
       "phone": "01704 213986",
       "email": "stewartmctaggartis@hotmail.com",
-      "website": "https://emmanuelsouthport.org.uk"
+      "website": "https://emmanuelsouthport.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Great Crosby St Faith",
       "type": "charity",
       "number": "1134518",
       "about": "* Regular public worship open to all * The provision of sacred space for personal prayer and contemplation * Pastoral work, including visiting the sick and bereaved * Teaching of Christianity through sermons, courses and small groups * Taking of religious assemblies in schools * Promotion of Christianity * Supporting other charities in the UK and overseas.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Faith"
       ],
       "since": "2010",
@@ -2852,13 +4060,27 @@
       "district": "PR8",
       "phone": "01704567782",
       "email": "treasurer@stfaithsgreatcrosby.org.uk",
-      "website": "https://www.stfaithsgreatcrosby.org.uk"
+      "website": "https://www.stfaithsgreatcrosby.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Holy Trinity, Southport",
       "type": "charity",
       "number": "1134814",
       "about": "Regular public worship open to all providing: sacred space, pastoral support, teaching Christianity, taking religious assemblies, a supporting choir and music. Promoting Christianity through meetings, events and literature. Promoting the Church's mission through activities for senior citizens, parents & toddlers and other special need groups. Supporting charities locally, nationally and overseas.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to people",
+        "Grants to organisations",
+        "Volunteers and staff",
+        "Buildings and open spaces"
+      ],
       "topics": [
         "Arts, music and heritage",
         "Faith"
@@ -2868,13 +4090,21 @@
       "district": "PR9",
       "phone": "01704535825",
       "email": "anne.tudor@sky.com",
-      "website": "https://www.holytrinitysouthport.org.uk"
+      "website": "https://www.holytrinitysouthport.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of St Cuthbert, North Meols",
       "type": "charity",
       "number": "1133850",
       "about": "The principle objective of the PCC is to cooperate with the clergy of the North Meols Team Ministry in promoting, in the Parish of North Meols, the whole pastoral, evangelical, social and ecumenical mission of the Church.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces"
+      ],
       "topics": [
         "Faith"
       ],
@@ -2883,13 +4113,20 @@
       "district": "PR9",
       "phone": "01704232139",
       "email": "stcuthberts_southport@hotmail.co.uk",
-      "website": "https://www.stcuthbertnorthmeols.org"
+      "website": "https://www.stcuthbertnorthmeols.org",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of St James' Birkdale",
       "type": "charity",
       "number": "1127793",
       "about": "Regular public worship open to all. The provision of sacred space for personal prayer and contemplation. Pastoral work, including visiting the sick and the bereaved. Teaching of Christianity through sermons, courses and small groups. Promoting the whole mission of the Christian Church through provision of activities for senior citizens and others. Supporting other charities in the UK and overseas.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces"
+      ],
       "topics": [
         "Faith"
       ],
@@ -2898,15 +4135,23 @@
       "district": "PR8",
       "phone": "01704564907",
       "email": "stjamesbirkdale@googlemail.com",
-      "website": "https://www.stjamesbirkdale.co.uk"
+      "website": "https://www.stjamesbirkdale.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of St John Birkdale",
       "type": "charity",
       "number": "1128171",
       "about": "Regular public worshipProvision of sacred space for prayer Pastoral work- visiting the sick and bereavedChristian teaching Religious assemblies in schoolsProvision of a youth club with a Christian ethosPromotion of Christianity through events, meetings and literaturePromoting the mission of the church through various activities Supporting charities in the UK and overseas",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Arts, music and heritage",
         "Faith"
       ],
@@ -2915,29 +4160,50 @@
       "district": "PR8",
       "phone": "07872400718",
       "email": "revjenniferhardy@gmail.com",
-      "website": "https://www.stjohnschurchbirkdale.co.uk"
+      "website": "https://www.stjohnschurchbirkdale.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of St Simon And St Jude With All Souls",
       "type": "charity",
       "number": "1204145",
       "about": "Providing a place of worship, providing and maintaining a building for religious practices, conducting religious ceremonies, raising awareness of religious beliefs and practices, generally advancing religion and educating people. Pastoral care and outreach, evangelical mission",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Everyone"
+      ],
+      "how": [
+        "Grants to organisations",
+        "Buildings and open spaces",
+        "Services"
+      ],
       "topics": [
-        "Faith",
-        "Learning and skills"
+        "Education and skills",
+        "Faith"
       ],
       "since": "2023",
       "size": "Medium",
       "district": "PR9",
       "phone": "01704212047",
       "email": "admin@stsimonsouthport.org.uk",
-      "website": "https://www.stsimonsouthport.org.uk"
+      "website": "https://www.stsimonsouthport.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Redeemed Christian Church Of God, Rccg, Grace Chapel, Southport",
       "type": "charity",
       "number": "1216614",
       "about": "RCCG Grace Chapel is a religious charity. We support the general public through the teaching of the bible, prayer, social events, food bank and other activities .",
+      "who": [
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information",
+        "Other activities"
+      ],
       "topics": [
         "Poverty, housing and food",
         "Faith"
@@ -2947,16 +4213,22 @@
       "district": "PR8",
       "phone": "07404100782",
       "email": "info@rccggracechapelsouthport.uk",
-      "website": "https://www.rccggracechapelsouthport.uk"
+      "website": "https://www.rccggracechapelsouthport.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Responsible Dog Rescue C.I.C.",
       "type": "cic",
       "number": "13090550",
       "about": "Retail sale of flowers, plants, seeds, fertilizers, pet animals and pet food in specialised stores; other transportation support activities; veterinary activities",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
         "Poverty, housing and food",
-        "Animals and environment"
+        "Animals",
+        "Environment and nature"
       ],
       "since": "2020",
       "size": "",
@@ -2970,40 +4242,61 @@
       "type": "charity",
       "number": "1071499",
       "about": "To give charitable donations to charitable institutions or other charitable projects for social welfare and medical or academic research, and for Christian causes, specifically operating in the Southport area.",
+      "who": [
+        "Children and young people",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Health and disability",
-        "Faith",
-        "Community",
-        "Grants and funding"
+        "Health and wellbeing",
+        "Faith"
       ],
       "since": "1998",
       "size": "Small",
       "district": "PR9",
       "phone": "01704225274",
       "email": "june.hobley@hotmail.co.uk",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Royal Scottish Country Dance Society Southport Branch",
       "type": "charity",
       "number": "1073159",
       "about": "TO ADVANCE THE EDUCATION OF THE PUBLIC WITHIN THE AREA OF BENEFIT IN TRADITIONAL SCOTTISH COUNTRY DANCING",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "1999",
       "size": "Micro",
       "district": "PR8",
       "phone": "01704578359",
       "email": "Hjones9007@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Southport And Birkdale Provident Society",
       "type": "charity",
       "number": "224460",
       "about": "The relief of Hardship, Need and Distress amongst the residents of Sefton MBC.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Support for other groups"
+      ],
       "topics": [
         "Poverty, housing and food",
         "Community"
@@ -3013,130 +4306,191 @@
       "district": "PR9",
       "phone": "01704214023",
       "email": "sandbprov@mail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Southport And District Temperance Society",
       "type": "charity",
       "number": "224654",
       "about": "Our current activities are music & dancing, youth clubs, arts and drama, choir practices, musical education, health education, drug and alcohol counselling, providing housing for those affected by alcohol and drugs.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Health and disability",
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information",
+        "Support for other groups"
+      ],
+      "topics": [
+        "Health and wellbeing",
         "Poverty, housing and food",
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "1963",
       "size": "Small",
       "district": "PR8",
       "phone": "07875 884845",
       "email": "TEMPERANCEINSTITUTE@YAHOO.COM",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The Southport Orchestra",
       "type": "charity",
       "number": "1154684",
       "about": "Performance of classical music, presenting three concerts for the public each year.Sponsorship of music tuition for children in a local school.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2013",
       "size": "Small",
       "district": "PR9",
       "phone": "01704506711",
       "email": "SIMON@SJPBARKER.FREE-ONLINE.CO.UK",
-      "website": "http://southportorchestra.co.uk"
+      "website": "http://southportorchestra.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Southport Saviours Foundation",
       "type": "charity",
       "number": "1203151",
       "about": "The Southport Saviours Foundation's aim is to not only increase the coverage with more defibrillators, but to educate & raise awareness through first aid training.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2023",
       "size": "Small",
       "district": "PR8",
       "phone": "07821082661",
       "email": "hello@southportsaviours.co.uk",
-      "website": "https://www.southportsaviours.co.uk"
+      "website": "https://www.southportsaviours.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Southport Talking Newspaper",
       "type": "charity",
       "number": "519677",
       "about": "Supply weekly recordings of local news, to registered blind and partially sighted in Southport and district.",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "1988",
       "size": "Micro",
       "district": "PR9",
       "phone": "07999496322",
       "email": "stn.secretary@yahoo.com",
-      "website": "https://www.southporttalkingnewspaper.org.uk/"
+      "website": "https://www.southporttalkingnewspaper.org.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "The Spinal Unit Action Group",
       "type": "charity",
       "number": "1101507",
       "about": "Support patients and former patients of the Southport Regional Spinal Injuries Centre by provision of grants or equipment and to provide a hostel care facility at 6 Weld Road Southport",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [
+        "Grants to people",
+        "Volunteers and staff",
+        "Services",
+        "Research"
+      ],
       "topics": [
-        "Health and disability",
-        "Grants and funding"
+        "Health and wellbeing"
       ],
       "since": "2004",
       "size": "Medium",
       "district": "PR8",
       "phone": "07592 020648",
       "email": "spinalunitactiongroup@yahoo.co.uk",
-      "website": "https://www.suag.co.uk"
+      "website": "https://www.suag.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "The Trapnell Fund",
       "type": "charity",
       "number": "517177",
       "about": "To support or promote the advancement of education by the provision of bursaries and scholarships at Rossall School and by the provision of grants and scholarships to persons leaving Rossall School in full-time education at any university, college, school or other educational establishment.",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Grants to organisations"
+      ],
       "topics": [
-        "Children and young people",
-        "Learning and skills",
-        "Grants and funding"
+        "Education and skills"
       ],
       "since": "1986",
       "size": "Medium",
       "district": "PR9",
       "phone": "01253774299",
       "email": "",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "The West Lancashire Locomotive Trust",
       "type": "charity",
       "number": "1091983",
       "about": "The advancement of the education of the public in the preservation, operation, restoration, maintenance and history of Narrow Gauge Railway Locomotives.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2002",
       "size": "Micro",
       "district": "PR8",
       "phone": "07775451080",
       "email": "grahamfairhurst.pwc@gmail.com",
-      "website": "https://www.westlancslocomotivetrust.org"
+      "website": "https://www.westlancslocomotivetrust.org",
+      "whoHowSource": "register"
     },
     {
       "name": "The Youth & Community Partnership CIC",
       "type": "cic",
       "number": "07929940",
       "about": "Other social work activities without accommodation",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Children and young people",
         "Poverty, housing and food",
         "Community"
       ],
@@ -3152,8 +4506,12 @@
       "type": "cic",
       "number": "16998066",
       "about": "Other human health activities; other social work activities without accommodation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Health and disability",
+        "Health and wellbeing",
         "Poverty, housing and food"
       ],
       "since": "2026",
@@ -3168,9 +4526,13 @@
       "type": "cic",
       "number": "15773848",
       "about": "Cultural education",
+      "who": [],
+      "how": [
+        "Services"
+      ],
       "topics": [
-        "Arts, music and heritage",
-        "Learning and skills"
+        "Education and skills",
+        "Arts, music and heritage"
       ],
       "since": "2024",
       "size": "",
@@ -3184,60 +4546,94 @@
       "type": "charity",
       "number": "1140141",
       "about": "Raising awareness of Sudden Cardiac Arrest in young peopleProviding free heart screening for young people aged 16-35 for undiagnosed heart conditions using ECG &amp; Echocardiogram screeningsPromoting healthy lifestyle choicesAllocation of free defibrillators in Sixth Form Schools, Colleges, Universities and Public Access defibrillators in local communities.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Older people",
-        "Health and disability",
-        "Learning and skills"
+        "Everyone"
+      ],
+      "how": [
+        "Services",
+        "Advice and information"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Education and skills"
       ],
       "since": "2011",
       "size": "Micro",
       "district": "PR8",
       "phone": "07769944100",
       "email": "info@vsf.org.uk",
-      "website": "http://www.vsf.org.uk/"
+      "website": "http://www.vsf.org.uk/",
+      "whoHowSource": "register"
     },
     {
       "name": "Voice Of The Families",
       "type": "charity",
       "number": "1219110",
       "about": "Educational talks",
+      "who": [
+        "Children and young people"
+      ],
+      "how": [
+        "Advice and information",
+        "Support for other groups"
+      ],
       "topics": [
-        "Learning and skills"
+        "Education and skills"
       ],
       "since": "2026",
       "size": "",
       "district": "PR8",
       "phone": "01519325520",
       "email": "votf74@gmail.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "West Lancs And Merseyside Myeloma Support Group",
       "type": "charity",
       "number": "1187791",
       "about": "To relieve the needs and preserve and protect the good health of people affected by myeloma residing in the West Lancs and Merseyside area, their families and carers, through the provision of a support group and other such activities, services, advice and information as the trustees deem fit with the aim of facilitating the best possible care of such persons and raise awareness of myeloma.",
+      "who": [
+        "Older people",
+        "Disabled people",
+        "Other charities and groups",
+        "Everyone"
+      ],
+      "how": [
+        "Advice and information"
+      ],
       "topics": [
-        "Health and disability"
+        "Health and wellbeing"
       ],
       "since": "2020",
       "size": "Micro",
       "district": "PR8",
       "phone": "07515668762",
       "email": "DAVID@SIMISTER.UK",
-      "website": "https://wlm,dash,myeloma.uk"
+      "website": "https://wlm,dash,myeloma.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Woodvale And Ainsdale Community Association",
       "type": "charity",
       "number": "1146522",
       "about": "Arts/Crafts, Blokarting, Bike Maintenance, Canoeing, Chair Based Exercise, Climbing Wall, Community Choir, Employability Training Course, afternoon lunches for older people, Cooking and Healthy Eating courses, Computers, Mums/tots Club, Martial Arts Club, Bike Maintenance classes, Mountain biking sessions, Staying Safe-Self Defence for Women, Tai Chi and chair Tai Chi and youth activities.",
-      "topics": [
+      "who": [
         "Children and young people",
         "Older people",
-        "Health and disability",
+        "Disabled people",
+        "Everyone"
+      ],
+      "how": [
+        "Buildings and open spaces",
+        "Services",
+        "Advice and information"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Education and skills",
         "Arts, music and heritage",
-        "Learning and skills",
         "Community"
       ],
       "since": "2012",
@@ -3245,16 +4641,21 @@
       "district": "PR8",
       "phone": "01704573084",
       "email": "manager@woodvalecentre.co.uk",
-      "website": "https://www.woodvalecommunitycentre.co.uk"
+      "website": "https://www.woodvalecommunitycentre.co.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Woodvale Chapel Christian Fellowship",
       "type": "charity",
       "number": "1135893",
       "about": "An independent Christian church meeting at Woodvale Chapel for worship, Bible study, prayer and evangelism amongst all ages. Outreach to adults aged 55 years and over at weekly Woodvale Seniors group during term time. Social outreach to the elderly who make up a sizeable number of our members. Interest in and financial support to worldwide Christian missionary activities.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Other activities"
+      ],
       "topics": [
-        "Older people",
-        "Poverty, housing and food",
         "Faith"
       ],
       "since": "2010",
@@ -3262,38 +4663,55 @@
       "district": "PR8",
       "phone": "01704575928",
       "email": "jesroy27@icloud.com",
-      "website": ""
+      "website": "",
+      "whoHowSource": "register"
     },
     {
       "name": "Workspot Ministries Trust",
       "type": "charity",
       "number": "1114951",
       "about": "Fundraising and related activities to support a school in India.",
-      "topics": [
+      "who": [
         "Children and young people",
-        "Grants and funding"
+        "Ethnic and minority communities",
+        "Everyone"
       ],
+      "how": [
+        "Volunteers and staff",
+        "Buildings and open spaces",
+        "Services"
+      ],
+      "topics": [],
       "since": "2006",
       "size": "Small",
       "district": "PR8",
       "phone": "07703325695",
       "email": "DARREN@HCCFOODS.CO.UK",
-      "website": "https://workspot.org.uk"
+      "website": "https://workspot.org.uk",
+      "whoHowSource": "register"
     },
     {
       "name": "Wyre River Trust",
       "type": "charity",
       "number": "1161776",
       "about": "The conservation, protection, restoration and improvement of the River Wyre and surrounding area from its source to the Irish Sea including its flora and fauna for the public benefit.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Support for other groups"
+      ],
       "topics": [
-        "Animals and environment"
+        "Environment and nature"
       ],
       "since": "2015",
       "size": "Large",
       "district": "PR9",
       "phone": "01704 500299",
       "email": "info@fellgrills.co.uk",
-      "website": "https://www.wyreriverstrust.org.uk"
+      "website": "https://www.wyreriverstrust.org.uk",
+      "whoHowSource": "register"
     }
-  ]
+  ],
+  "classifiedAt": "2026-12-15"
 }

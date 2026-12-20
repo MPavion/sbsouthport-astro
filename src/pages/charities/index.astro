@@ -10,7 +10,7 @@ import { liveListings, telHref } from '../../lib/data';
 import { town } from '../../lib/site';
 
 type Org = {
-  name: string; type: 'charity' | 'cic'; number: string; about: string; topics: string[];
+  name: string; type: 'charity' | 'cic'; number: string; about: string; who: string[]; how: string[]; topics: string[];
   since?: string; size?: string; district: string; phone?: string; email?: string; website?: string; hidden?: boolean;
 };
 const orgs = (data.organisations as Org[]).filter((o) => !o.hidden);
@@ -26,8 +26,14 @@ const registerUrl = (o: Org) => o.type === 'cic'
   ? `https://find-and-update.company-information.service.gov.uk/company/${o.number}`
   : `https://register-of-charities.charitycommission.gov.uk/charity-search/-/charity-details/${o.number}`;
 const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-const topics = (data.topics as string[]).filter((t) => orgs.some((o) => o.topics.includes(t)));
-const count = (t: string) => orgs.filter((o) => o.topics.includes(t)).length;
+type Key = 'who' | 'how' | 'topics';
+const groups: { key: Key; label: string; any: string }[] = [
+  { key: 'who', label: 'Who they help', any: 'Anyone' },
+  { key: 'how', label: 'How they help', any: 'Any way' },
+  { key: 'topics', label: 'Topic', any: 'Any topic' },
+];
+const chipsFor = (k: Key) => ((data as Record<string, unknown>)[k] as string[] ?? []).filter((t) => orgs.some((o) => (o[k] ?? []).includes(t)));
+const count = (k: Key, t: string) => orgs.filter((o) => (o[k] ?? []).includes(t)).length;
 const nCharity = orgs.filter((o) => o.type === 'charity').length;
 const nCic = orgs.length - nCharity;
 const updated = new Date(data.updatedAt).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
@@ -50,10 +56,15 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
         <button type="button" class="chip" aria-pressed="false" data-type="cic">CICs ({nCic})</button>
       </div>
     </div>
-    <div class="ch-chips" role="group" aria-label="Topic">
-      <button type="button" class="chip" aria-pressed="true" data-topic="">Any topic</button>
-      {topics.map((t) => <button type="button" class="chip" aria-pressed="false" data-topic={slug(t)}>{t} ({count(t)})</button>)}
-    </div>
+    {groups.map((g) => (
+      <div class="ch-row">
+        <span class="ch-label" id={`f-${g.key}`}>{g.label}</span>
+        <div class="ch-chips" role="group" aria-labelledby={`f-${g.key}`} data-group={g.key}>
+          <button type="button" class="chip" aria-pressed="true" data-value="">{g.any}</button>
+          {chipsFor(g.key).map((t) => <button type="button" class="chip" aria-pressed="false" data-value={slug(t)}>{t} ({count(g.key, t)})</button>)}
+        </div>
+      </div>
+    ))}
     <p class="ch-shown" aria-live="polite"></p>
 
     <div class="grid ch-list">
@@ -61,7 +72,7 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
         const listing = listingFor(o);
         const facts = [o.since && `Since ${o.since}`, o.size && `${o.size} charity`, `${town} ${o.district}`].filter(Boolean);
         return (
-          <article class="card ch-item" data-type={o.type} data-topics={o.topics.map(slug).join(' ')} data-text={`${o.name} ${o.about}`.toLowerCase()}>
+          <article class="card ch-item" data-type={o.type} data-who={(o.who ?? []).map(slug).join(' ')} data-how={(o.how ?? []).map(slug).join(' ')} data-topics={o.topics.map(slug).join(' ')} data-text={`${o.name} ${o.about}`.toLowerCase()}>
             <h3>{listing ? <a href={`/listing/${listing}/`}>{o.name}</a> : o.name}</h3>
             <div class="ch-badge"><a href={registerUrl(o)} rel="noopener">{o.type === 'cic' ? `CIC, company ${o.number}` : `Registered charity ${o.number}`}</a></div>
             {o.about && <p class="ch-about">{o.about}</p>}
@@ -80,7 +91,7 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
 
     <p class="ch-foot">
       Taken from the Charity Commission register and Companies House (Open Government Licence), updated {updated}.
-      CICs describe themselves only by their official business type, so their entries are brief.
+      "Who they help" and "how they help" come from each charity's register entry. CICs describe themselves only by their official business type, so their entries are brief and their filters are our best guess.
       Run one of these and want to add more, or spotted a mistake? <a href="/contact/">Contact us</a>.
       Not a registered charity? <a href="/community-groups/add/">List your community group</a> for free.
     </p>
@@ -89,34 +100,36 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
 <script>
   const items = [...document.querySelectorAll<HTMLElement>('.ch-item')];
   const typeChips = [...document.querySelectorAll<HTMLButtonElement>('[data-type].chip')];
-  const topicChips = [...document.querySelectorAll<HTMLButtonElement>('[data-topic].chip')];
+  const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
   const input = document.querySelector<HTMLInputElement>('.ch-search input')!;
   const shown = document.querySelector('.ch-shown')!;
   const none = document.querySelector<HTMLElement>('.ch-none')!;
-  const state = { type: '', topic: '', q: '' };
+  const keys = ['who', 'how', 'topics'] as const;
+  const state: Record<string, string> = { type: '', q: '', who: '', how: '', topics: '' };
   function apply() {
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     let n = 0;
     for (const it of items) {
       const on = (!state.type || it.dataset.type === state.type)
-        && (!state.topic || (it.dataset.topics ?? '').split(' ').includes(state.topic))
+        && keys.every((k) => !state[k] || (it.dataset[k] ?? '').split(' ').includes(state[k]))
         && words.every((w) => (it.dataset.text ?? '').includes(w));
       it.hidden = !on; if (on) n++;
     }
     typeChips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.type ?? '') === state.type)));
-    topicChips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.topic ?? '') === state.topic)));
+    for (const g of groups) g.querySelectorAll<HTMLButtonElement>('.chip').forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.value ?? '') === state[g.dataset.group!])));
     shown.textContent = n === items.length ? '' : `Showing ${n} of ${items.length}`;
     none.hidden = n > 0;
     const u = new URL(location.href);
-    for (const [k, v] of [['type', state.type], ['topic', state.topic], ['q', state.q]]) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+    for (const k of ['type', 'q', ...keys]) state[k] ? u.searchParams.set(k === 'topics' ? 'topic' : k, state[k]) : u.searchParams.delete(k === 'topics' ? 'topic' : k);
     history.replaceState(null, '', u);
   }
   typeChips.forEach((c) => c.addEventListener('click', () => { state.type = c.dataset.type ?? ''; apply(); }));
-  topicChips.forEach((c) => c.addEventListener('click', () => { state.topic = c.dataset.topic ?? ''; apply(); }));
+  for (const g of groups) g.querySelectorAll<HTMLButtonElement>('.chip').forEach((c) => c.addEventListener('click', () => { state[g.dataset.group!] = c.dataset.value ?? ''; apply(); }));
   input.addEventListener('input', () => { state.q = input.value.trim(); apply(); });
   const p = new URL(location.href).searchParams;
-  state.type = p.get('type') ?? ''; state.topic = p.get('topic') ?? ''; state.q = p.get('q') ?? ''; input.value = state.q;
-  if (state.type || state.topic || state.q) apply();
+  for (const k of ['type', 'q', ...keys]) state[k] = p.get(k === 'topics' ? 'topic' : k) ?? '';
+  input.value = state.q;
+  if (Object.values(state).some(Boolean)) apply();
 </script>
 <style>
   .ch { padding-bottom: 48px; }
@@ -125,6 +138,8 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
   .ch-search { flex: 1 1 280px; max-width: 460px; }
   .ch-search input { width: 100%; font: inherit; padding: 10px 14px; border: 1px solid var(--line, #d9d2c3); border-radius: 10px; background: #fff; }
   .ch-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0; }
+  .ch-row { display: grid; grid-template-columns: 9.5em 1fr; gap: 4px 12px; align-items: start; margin-top: 6px; }
+  .ch-label { font-weight: 700; padding-top: 7px; font-size: 0.95rem; }
   .chip { font: inherit; font-size: 0.92rem; padding: 6px 12px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line, #d9d2c3); background: #fff; color: var(--ink); cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
   .ch-shown { min-height: 1.2em; margin: 8px 0; color: #555; font-size: 0.9rem; }
@@ -136,6 +151,8 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
   .card-links { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
   .card-links .linkbtn { margin-top: 8px; font-size: 0.88rem; min-height: 32px; display: inline-flex; align-items: center; }
   @media (max-width: 700px) {
+    .ch-row { grid-template-columns: 1fr; }
+    .ch-label { padding-top: 4px; }
     .ch-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
     .ch-chips .chip { flex: none; }
   }

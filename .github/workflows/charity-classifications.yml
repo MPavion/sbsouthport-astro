@@ -1,0 +1,40 @@
+name: Charity classifications
+# Fills "who they help" / "how they help" on /charities/ from the Charity Commission register extract.
+# Monthly (the register extract is refreshed daily), on demand, and once when this file or the
+# script changes on a claude/ branch so a pull request gets real data before review.
+on:
+  schedule:
+    - cron: '0 5 2 * *' # 05:00 UTC on the 2nd of each month
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - .github/workflows/charity-classifications.yml
+      - scripts/charity_classifications.mjs
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/charity_classifications.mjs
+      - name: Commit to this branch (claude/ branch push)
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add src/data/charities.json
+          git diff --cached --quiet || (git commit -m "Charity classifications from the Charity Commission register" && git push)
+      - uses: peter-evans/create-pull-request@v7
+        if: github.event_name != 'push'
+        with:
+          branch: auto/charity-classifications
+          title: Charity classifications (who they help, how they help)
+          commit-message: Charity classifications from the Charity Commission register
+          body: Refreshed "who they help" and "how they help" on /charities/ from the Charity Commission register extract.
+          add-paths: src/data/charities.json

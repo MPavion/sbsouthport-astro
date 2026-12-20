@@ -1,0 +1,38 @@
+{
+  "name": "Southport Hospital",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "Southport And Formby General D, Town Lane Kew, Southport, Merseyside",
+  "postcode": "PR8 6PN",
+  "lat": "53.633674621582",
+  "lng": "-2.97844696044922",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1064158,
+  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+}

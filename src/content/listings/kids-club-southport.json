@@ -1,0 +1,36 @@
+{
+  "name": "Kids Club Southport",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "after-school-program"
+  ],
+  "address": "Holy Trinity C of E Primary School, Manchester Road, SOUTHPORT",
+  "postcode": "PR9 9AZ",
+  "lat": "53.649743",
+  "lng": "-2.994808",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "ofsted",
+  "lastChecked": "2026-12-16"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "The Mix and Munch Box",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "restaurants"
+  ],
+  "address": "207 Heathfield Road, Birkdale, Merseyside",
+  "postcode": "PR8 3HE",
+  "lat": "53.60555",
+  "lng": "-3.025343",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 90330,
+  "fsaBusinessType": "Takeaway/sandwich shop"
+}

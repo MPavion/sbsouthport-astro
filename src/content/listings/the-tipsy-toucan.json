@@ -1,0 +1,38 @@
+{
+  "name": "The Tipsy Toucan",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "bars"
+  ],
+  "address": "72 Station Road, Ainsdale, Merseyside",
+  "postcode": "PR8 3HW",
+  "lat": "53.6023301",
+  "lng": "-3.0391791",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "food-standards-agency",
+  "lastChecked": "2026-12-14",
+  "fhrsId": 1833669,
+  "fsaBusinessType": "Pub/bar/nightclub"
+}
