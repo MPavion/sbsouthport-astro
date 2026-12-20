@@ -13,7 +13,7 @@ import Base from '../../layouts/Base.astro';
   </div>
   <script is:inline>
     addEventListener('DOMContentLoaded', () => {
-      const ui = new PagefindUI({ element: '#search', showSubResults: false, showImages: false, resetStyles: false });
+      const ui = new PagefindUI({ element: '#search', bundlePath: '/pagefind-strict/', showSubResults: false, showImages: false, resetStyles: false });
       const q = new URLSearchParams(location.search).get('q');
       if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search'), q); }
     });
