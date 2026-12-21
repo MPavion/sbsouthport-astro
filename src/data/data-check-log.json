@@ -1,6 +1,256 @@
 {
   "entries": [
     {
+      "date": "2026-12-21",
+      "listing": "white-noise-studio",
+      "name": "White Noise Studio",
+      "field": "description",
+      "before": "",
+      "after": "The studio offers recording, mixing, mastering, rehearsal spaces, session players, audio restoration, and live gig PA hire services.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "western-union-6",
+      "name": "Western Union",
+      "field": "description",
+      "before": "",
+      "after": "Send and receive money transfers from the United States with Western Union.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "where-theres-a-will",
+      "name": "Where Theres A Will",
+      "field": "description",
+      "before": "",
+      "after": "Provides will writing, trusts, and probate services to individuals and businesses in Southport and Merseyside.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "whittakers-schoolwear",
+      "name": "Whittakers Schoolwear",
+      "field": "description",
+      "before": "",
+      "after": "School uniforms are sold from retail outlets across Lancashire and surrounding boroughs.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wheelwrights-shop",
+      "name": "Wheelwrights Shop",
+      "field": "description",
+      "before": "",
+      "after": "The business builds, repairs, and restores wooden wheels, carts, wagons, and historic vehicles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wild-root",
+      "name": "Wild Root",
+      "field": "description",
+      "before": "",
+      "after": "They sell plant-based food, including cultured cashew cheeses with various flavours.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "willerby-caravans",
+      "name": "Willerby Caravans",
+      "field": "description",
+      "before": "",
+      "after": "Manufacturer of Holiday Homes, Luxury Lodges, and Park Homes in the UK.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wilson-healy-automobile-engineering",
+      "name": "Wilson Healy Automobile Engineering",
+      "field": "description",
+      "before": "",
+      "after": "They design, build, and modify wheelchair-accessible vehicles based on various models, including VW and Renault.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "willowbank-caravan-park",
+      "name": "Willowbank Caravan park",
+      "field": "description",
+      "before": "",
+      "after": "The park offers static caravans and welcomes tourers, with a dog walk and woodland, beaches, and cycle paths nearby.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "willetts-co",
+      "name": "Willetts & Co",
+      "field": "description",
+      "before": "",
+      "after": "Specialises in family law, including divorce, civil partnership, children, financial matters, cohabitation and inheritance.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wobbly-tree-yoga",
+      "name": "Wobbly Tree Yoga",
+      "field": "description",
+      "before": "",
+      "after": "Therapeutic yoga classes are offered in Birkdale and the surrounding Southport area.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wine-rack",
+      "name": "Wine Rack",
+      "field": "description",
+      "before": "",
+      "after": "Sells wine, champagne, single malts, and other spirits, as well as cocktail mixes and bottles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wolf-comics",
+      "name": "Wolf Comics",
+      "field": "description",
+      "before": "",
+      "after": "Sells back issue comic books featuring Marvel, DC, and independent titles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "wolfenden-badminton-academy",
+      "name": "Wolfenden Badminton Academy",
+      "field": "description",
+      "before": "",
+      "after": "Group coaching, 1 to 1 coaching, and stringing services for players of all badminton levels.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "woodvale-badminton-club",
+      "name": "Woodvale Badminton Club",
+      "field": "description",
+      "before": "",
+      "after": "The club offers adult and junior badminton coaching from age 6 upwards.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "woodlands",
+      "name": "Woodlands",
+      "field": "description",
+      "before": "",
+      "after": "Provides specialist care for people with learning disabilities and various mental health conditions.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "woodlands-manor-care-home",
+      "name": "Woodlands Manor Care Home",
+      "field": "description",
+      "before": "",
+      "after": "Provides person-centred care in a family and homely environment for elderly residents.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yanktanx",
+      "name": "Yanktanx",
+      "field": "description",
+      "before": "",
+      "after": "Supplies gas cylinders for various applications.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yoga-teacher",
+      "name": "Yoga Teacher",
+      "field": "description",
+      "before": "",
+      "after": "Provides private yoga sessions and movement therapy for recovery from injury and surgery, and breaking persistent pain cycles.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "woolleys-internet-pharmacy",
+      "name": "Woolleys Internet Pharmacy",
+      "field": "description",
+      "before": "",
+      "after": "They provide electronic repeat prescriptions and emergency repeat medications.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yesss-electrical-southport",
+      "name": "YESSS Electrical Southport",
+      "field": "description",
+      "before": "",
+      "after": "A wholesaler supplying electrical products to trade customers.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yaffe-photography",
+      "name": "Yaffe Photography",
+      "field": "description",
+      "before": "",
+      "after": "They create bespoke portraits of families, children, newborns, couples, and individuals.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yorkshire-building-society",
+      "name": "Yorkshire Building Society",
+      "field": "description",
+      "before": "",
+      "after": "Provides building society services and offers information about branch opening times.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "zetland-hotel",
+      "name": "Zetland Hotel",
+      "field": "description",
+      "before": "",
+      "after": "A sports pub showing live sports on huge screens and offering drinks and entertainment.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
+      "date": "2026-12-21",
+      "listing": "yourparkingspace",
+      "name": "YourParkingSpace",
+      "field": "description",
+      "before": "",
+      "after": "Parking spaces are available for vehicles up to the size of a Large (4x4) at Tesco Extra in Southport.",
+      "reason": "Written by AI from the business’s own website",
+      "undo": false
+    },
+    {
       "date": "2026-12-20",
       "listing": "t-f-mayers-son-painters-and-decorators",
       "name": "T F Mayers & Son Painters and Decorators",
