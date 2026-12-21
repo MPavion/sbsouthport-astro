@@ -1,0 +1,36 @@
+{
+  "name": "Sefton Street",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "132 Sefton Street, Southport",
+  "postcode": "PR8 5DB",
+  "lat": "",
+  "lng": "",
+  "phone": "01704530329",
+  "email": "",
+  "website": "https://www.autisminitiatives.org",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

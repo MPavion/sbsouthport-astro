@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-21",
   "listings": {
     "34384": {
       "ward": "North Meols & Hesketh Bank"
@@ -14,7 +14,18 @@
       "ward": "Ainsdale"
     },
     "10-dental": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-23406162625",
+          "name": "10 Dental",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-23406162625",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "156-the-box": {
       "ward": "Kew"
@@ -89,7 +100,18 @@
       "ward": "Birkdale"
     },
     "a-holly-bank-nursing-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-14963897534",
+          "name": "Holly Bank Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2020-02-15",
+          "url": "https://www.cqc.org.uk/location/1-14963897534",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "a-j-shaw": {
       "ward": "Norwood"
@@ -143,7 +165,18 @@
       "ward": "Norwood"
     },
     "abbendon-nursing-home": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-6504503481",
+          "name": "Abbendon Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2024-02-29",
+          "url": "https://www.cqc.org.uk/location/1-6504503481",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "abbey-flooring-carpets": {
       "ward": "Ainsdale"
@@ -155,7 +188,18 @@
       "ward": "Kew"
     },
     "abbotsbury-care-centre": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-11420974543",
+          "name": "Abbotsbury",
+          "rating": "Good",
+          "ratingDate": "2022-09-27",
+          "url": "https://www.cqc.org.uk/location/1-11420974543",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "abc-global-go-local": {
       "ward": "Duke's"
@@ -182,7 +226,18 @@
       "ward": "Kew"
     },
     "acacia-court-care-centre-bloomcare": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-11421212266",
+          "name": "Acacia Court",
+          "rating": "Good",
+          "ratingDate": "2024-02-02",
+          "url": "https://www.cqc.org.uk/location/1-11421212266",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "acacia-veterinary-clinic": {
       "ward": "Norwood"
@@ -290,7 +345,18 @@
       "ward": "Ainsdale"
     },
     "ainsdale-dental-practice": {
-      "ward": "Ainsdale"
+      "ward": "Ainsdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-23208535365",
+          "name": "Ainsdale Dental Practice",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-23208535365",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "ainsdale-discovery-centre": {
       "ward": "Ainsdale"
@@ -311,7 +377,18 @@
       "ward": "Ainsdale"
     },
     "ainsdale-medical-centre": {
-      "ward": "Ainsdale"
+      "ward": "Ainsdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-584911439",
+          "name": "Ainsdale Medical Centre",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-584911439",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "ainsdale-medical-centre-2": {
       "ward": "Ainsdale"
@@ -359,7 +436,18 @@
       "ward": "Ainsdale"
     },
     "ainsdale-village-surgery": {
-      "ward": "Ainsdale"
+      "ward": "Ainsdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-680343612",
+          "name": "Ainsdale Village Surgery",
+          "rating": "Good",
+          "ratingDate": "2017-02-28",
+          "url": "https://www.cqc.org.uk/location/1-680343612",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "ainsdale-village-surgery-2": {
       "ward": "Ainsdale"
@@ -563,7 +651,18 @@
       "ward": "Duke's"
     },
     "anchor-thomas-henshaw-court-care-home": {
-      "ward": "Norwood"
+      "ward": "Norwood",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-126242259",
+          "name": "Thomas Henshaw Court",
+          "rating": "Good",
+          "ratingDate": "2018-10-31",
+          "url": "https://www.cqc.org.uk/location/1-126242259",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "andersons-watch-repairs": {
       "ward": "Duke's"
@@ -752,7 +851,18 @@
       "ward": "Duke's"
     },
     "argyle-park": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-10758956126",
+          "name": "Argyle Park Care",
+          "rating": "Good",
+          "ratingDate": "2021-08-25",
+          "url": "https://www.cqc.org.uk/location/1-10758956126",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "armed-forces-community-hub": {
       "ward": "Duke's"
@@ -794,7 +904,18 @@
       "ward": "Norwood"
     },
     "ascot-lodge-nursing-home": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-14533438471",
+          "name": "Ascot Lodge Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2023-11-22",
+          "url": "https://www.cqc.org.uk/location/1-14533438471",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "asda-cafe": {
       "ward": "Duke's"
@@ -1346,7 +1467,18 @@
       "ward": "Birkdale"
     },
     "birch-abbey": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-10758956076",
+          "name": "Birch Abbey",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-10758956076",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "birch-contracting-services": {
       "ward": "Ainsdale"
@@ -1409,7 +1541,18 @@
       "ward": "Duke's"
     },
     "birkdale-park-nursing-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-19417589027",
+          "name": "Birkdale Park Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2018-06-02",
+          "url": "https://www.cqc.org.uk/location/1-19417589027",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "birkdale-physiotherapy-centre": {
       "ward": "Birkdale"
@@ -1433,7 +1576,18 @@
       "ward": "Duke's"
     },
     "birkdale-village-care-home": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-120627396",
+          "name": "Birkdale Village Care Home",
+          "rating": "Requires improvement",
+          "ratingDate": "2021-07-14",
+          "url": "https://www.cqc.org.uk/location/1-120627396",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "birkdale-wellness-clinic": {
       "ward": "Birkdale"
@@ -1484,7 +1638,18 @@
       "ward": "Duke's"
     },
     "blair-house-care-home": {
-      "ward": "Norwood"
+      "ward": "Norwood",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-511137011",
+          "name": "Blair House Care Home",
+          "rating": "Good",
+          "ratingDate": "2020-02-22",
+          "url": "https://www.cqc.org.uk/location/1-511137011",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "blair-packaging": {
       "ward": "Duke's"
@@ -1625,7 +1790,18 @@
       "ward": "Duke's"
     },
     "boscobel-care-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-4043919517",
+          "name": "Boscobel",
+          "rating": "Good",
+          "ratingDate": "2019-04-17",
+          "url": "https://www.cqc.org.uk/location/1-4043919517",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "botaneco-trees-and-gardens": {
       "ward": "Meols"
@@ -1846,13 +2022,35 @@
       "ward": "Norwood"
     },
     "bupa-dental-care": {
-      "ward": "Meols"
+      "ward": "Meols",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-423938540",
+          "name": "Bupa Dental Care Churchtown",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-423938540",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "burgess-maintenance-and-gardening": {
       "ward": "Norwood"
     },
     "burgess-manor": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-118825208",
+          "name": "Burgess Manor",
+          "rating": "Good",
+          "ratingDate": "2020-01-23",
+          "url": "https://www.cqc.org.uk/location/1-118825208",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "burns-boilers": {
       "ward": "Ainsdale"
@@ -1908,7 +2106,18 @@
       "ward": "Duke's"
     },
     "byng-house-nursing-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-10551577036",
+          "name": "Byng House",
+          "rating": "Good",
+          "ratingDate": "2023-08-16",
+          "url": "https://www.cqc.org.uk/location/1-10551577036",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "byrom-thomas-chartered-surveyors": {
       "ward": "Ainsdale"
@@ -2045,10 +2254,32 @@
       "ward": "Kew"
     },
     "care-concern": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-122667251",
+          "name": "Care Concern (NW)",
+          "rating": "Good",
+          "ratingDate": "2022-07-30",
+          "url": "https://www.cqc.org.uk/location/1-122667251",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "caremark-sefton": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-623008557",
+          "name": "Caremark (Sefton)",
+          "rating": "Good",
+          "ratingDate": "2018-12-20",
+          "url": "https://www.cqc.org.uk/location/1-623008557",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "careplus-chemist-health-clinic": {
       "ward": "Kew"
@@ -2141,7 +2372,18 @@
       "ward": "Meols"
     },
     "cedar-grange-care-centre": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-140658188",
+          "name": "Cedar Grange Ltd",
+          "rating": "Good",
+          "ratingDate": "2019-09-20",
+          "url": "https://www.cqc.org.uk/location/1-140658188",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "cemetery-road-post-office": {
       "ward": "Kew"
@@ -2207,7 +2449,18 @@
       "ward": "Meols"
     },
     "chase-heys": {
-      "ward": "Meols"
+      "ward": "Meols",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-118713793",
+          "name": "Sefton New Directions Limited - Chase Heys Resource Centre",
+          "rating": "Good",
+          "ratingDate": "2018-07-31",
+          "url": "https://www.cqc.org.uk/location/1-118713793",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "chase-menswear": {
       "ward": "Duke's"
@@ -2335,7 +2588,18 @@
       "ward": "Birkdale"
     },
     "christiana-hartley-medical-practice": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-2700125911",
+          "name": "Christiana Hartley Medical Practice",
+          "rating": "Outstanding",
+          "ratingDate": "2017-11-14",
+          "url": "https://www.cqc.org.uk/location/1-2700125911",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "christinas-beauty-salon": {
       "ward": "Kew"
@@ -2383,7 +2647,18 @@
       "ward": "Cambridge"
     },
     "churchtown-medical-centre": {
-      "ward": "Meols"
+      "ward": "Meols",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-584804511",
+          "name": "Churchtown Medical Centre",
+          "rating": "Good",
+          "ratingDate": "2023-07-14",
+          "url": "https://www.cqc.org.uk/location/1-584804511",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "churchtown-music-studio": {
       "ward": "Meols"
@@ -2584,7 +2859,18 @@
       "ward": "Rural West"
     },
     "community-care-direct": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-11860593101",
+          "name": "Community Care Direct Ltd",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-11860593101",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "community-church": {
       "ward": "Kew"
@@ -2862,7 +3148,18 @@
       "ward": "Duke's"
     },
     "crown-dental-surgery": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-5785388988",
+          "name": "Crown Dental Surgery",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-5785388988",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "crown-world": {
       "ward": "Duke's"
@@ -2892,7 +3189,18 @@
       "ward": "Duke's"
     },
     "cumberland-house-surgery": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-543861555",
+          "name": "Cumberland House Surgery",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-543861555",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "cumfy-bus-southport-depot": {
       "ward": "Norwood"
@@ -2964,13 +3272,35 @@
       "ward": "Norwood"
     },
     "daffodil-lodge-care-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-4806860570",
+          "name": "Daffodil Lodge",
+          "rating": "Good",
+          "ratingDate": "2022-11-26",
+          "url": "https://www.cqc.org.uk/location/1-4806860570",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "daily-stop": {
       "ward": "Norwood"
     },
     "dale-park-care-home": {
-      "ward": "Norwood"
+      "ward": "Norwood",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-28588134885",
+          "name": "Dale Park",
+          "rating": "Good",
+          "ratingDate": "2023-03-31",
+          "url": "https://www.cqc.org.uk/location/1-28588134885",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "dale-stone-nw": {
       "ward": "Norwood"
@@ -3093,7 +3423,18 @@
       "ward": "Kew"
     },
     "delta-care": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-420932103",
+          "name": "Delta Care Ltd",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-420932103",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "deluxe-images-by-helen": {
       "ward": "Meols"
@@ -3114,7 +3455,18 @@
       "ward": "Duke's"
     },
     "dental-surgery": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-211316415",
+          "name": "Kew Dental Surgery",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-211316415",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "dermal-essence": {
       "ward": "North Meols & Hesketh Bank"
@@ -3477,7 +3829,18 @@
       "ward": "Cambridge"
     },
     "edge-hall": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-141432128",
+          "name": "Edge Hall Care Home",
+          "rating": "Good",
+          "ratingDate": "2018-12-11",
+          "url": "https://www.cqc.org.uk/location/1-141432128",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "edinburgh-woollen-mill": {
       "ward": "Duke's"
@@ -3558,10 +3921,32 @@
       "ward": "Cambridge"
     },
     "ellerslie-court": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-2796285581",
+          "name": "Ellerslie Court",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-2796285581",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "elm-house-nursing-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-169811271",
+          "name": "Elm House Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2024-01-09",
+          "url": "https://www.cqc.org.uk/location/1-169811271",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "elmore-electrical-services": {
       "ward": "Duke's"
@@ -4587,7 +4972,18 @@
       "ward": "Duke's"
     },
     "hampton-court-care-centre": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-11420974511",
+          "name": "Hampton Court",
+          "rating": "Requires improvement",
+          "ratingDate": "2023-03-08",
+          "url": "https://www.cqc.org.uk/location/1-11420974511",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "hampton-road-clinic": {
       "ward": "Kew"
@@ -4626,7 +5022,18 @@
       "ward": "Ainsdale"
     },
     "hartley-hospital": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "RW40A",
+          "name": "Hartley Hospital",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/RW40A",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "hartwood": {
       "ward": "Cambridge"
@@ -4758,7 +5165,18 @@
       "ward": "Cambridge"
     },
     "hesketh-park-lodge": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-30458895993",
+          "name": "Hesketh Park Lodge",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-30458895993",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "hesketh-park-pharmacy": {
       "ward": "Cambridge"
@@ -4845,7 +5263,18 @@
       "ward": "Duke's"
     },
     "hoghton-street-dental-practice": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-2111078635",
+          "name": "Hoghton Street Dental Practice",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-2111078635",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "holdsworth-hair": {
       "ward": "Norwood"
@@ -4890,7 +5319,18 @@
       "ward": "Duke's"
     },
     "home-instead": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-121914631",
+          "name": "Home Instead",
+          "rating": "Good",
+          "ratingDate": "2018-06-20",
+          "url": "https://www.cqc.org.uk/location/1-121914631",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "home-maintenance": {
       "ward": "Cambridge"
@@ -5010,7 +5450,18 @@
       "ward": "Birkdale"
     },
     "hyslop-dental-and-implant-clinic": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-17120676726",
+          "name": "Hyslop Dental & Implant Clinic",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-17120676726",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "i-do-images": {
       "ward": "Kew"
@@ -5256,7 +5707,18 @@
       "ward": "Duke's"
     },
     "isight-clinic": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-155228160",
+          "name": "iSight Limited",
+          "rating": "Good",
+          "ratingDate": "2017-09-26",
+          "url": "https://www.cqc.org.uk/location/1-155228160",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "isis-sexual-health-family-planning-clinic": {
       "ward": "Kew"
@@ -6008,7 +6470,18 @@
       "ward": "Duke's"
     },
     "lakeside-view-nursing-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-2474535171",
+          "name": "Lakeside View Nursing Home",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-2474535171",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "lal-qila": {
       "ward": "Norwood"
@@ -6318,7 +6791,18 @@
       "ward": "Birkdale"
     },
     "locharwoods-of-birkdale": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-125606568",
+          "name": "Valmar Care t/a Locharwoods of Birkdale",
+          "rating": "Good",
+          "ratingDate": "2018-09-28",
+          "url": "https://www.cqc.org.uk/location/1-125606568",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "locks-co": {
       "ward": "Duke's"
@@ -6505,7 +6989,18 @@
       "ward": "Birkdale"
     },
     "lyndale-nursing-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-124058714",
+          "name": "Lyndale Nursing Home",
+          "rating": "Good",
+          "ratingDate": "2023-03-11",
+          "url": "https://www.cqc.org.uk/location/1-124058714",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "lynn-thompson-lettings": {
       "ward": "Duke's"
@@ -6604,7 +7099,18 @@
       "ward": "Cambridge"
     },
     "manchester-house": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-10757168826",
+          "name": "Manchester House Nursing Home",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-10757168826",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "manchester-real-estate": {
       "ward": "Duke's"
@@ -6652,7 +7158,18 @@
       "ward": "Kew"
     },
     "marina-care-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-217690226",
+          "name": "Marina Care Home",
+          "rating": "Good",
+          "ratingDate": "2023-08-01",
+          "url": "https://www.cqc.org.uk/location/1-217690226",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "marine-dr-parking": {
       "ward": "Duke's"
@@ -6979,10 +7496,32 @@
       "ward": "Duke's"
     },
     "mha-connell-court-residential-care-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-19885127197",
+          "name": "Connell Court",
+          "rating": "Good",
+          "ratingDate": "2020-03-25",
+          "url": "https://www.cqc.org.uk/location/1-19885127197",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "mha-hatherlow-house": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-923652827",
+          "name": "Hatherlow House",
+          "rating": "Good",
+          "ratingDate": "2019-07-02",
+          "url": "https://www.cqc.org.uk/location/1-923652827",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "mhr-construction": {
       "ward": "Cambridge"
@@ -7055,7 +7594,18 @@
       "ward": "Norwood"
     },
     "millbrook-house": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-22159976124",
+          "name": "Millbrook House",
+          "rating": "Good",
+          "ratingDate": "2023-01-28",
+          "url": "https://www.cqc.org.uk/location/1-22159976124",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "miller-carter-ainsdale": {
       "ward": "Ainsdale"
@@ -7337,7 +7887,18 @@
       "ward": "Birkdale"
     },
     "mydentist-roe-lane-southport": {
-      "ward": "Meols"
+      "ward": "Meols",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-6354335695",
+          "name": "MyDentist - Roe Lane - Southport",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-6354335695",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "n-2-r": {
       "ward": "Cambridge"
@@ -7597,7 +8158,18 @@
       "ward": "Kew"
     },
     "norwood-dental-practice": {
-      "ward": "Norwood"
+      "ward": "Norwood",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-3183291769",
+          "name": "Norwood Dental Practice",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-3183291769",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "norwood-primary-school": {
       "ward": "Norwood"
@@ -8022,7 +8594,18 @@
       "ward": "Meols"
     },
     "peacehaven-house": {
-      "ward": "Meols"
+      "ward": "Meols",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-112822510",
+          "name": "Peacehaven",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-112822510",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "peacocks-ainsdale": {
       "ward": "Ainsdale"
@@ -8490,19 +9073,52 @@
       "ward": "Duke's"
     },
     "priory-arbour-street": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-13421912525",
+          "name": "Arbour Street",
+          "rating": "Good",
+          "ratingDate": "2019-05-15",
+          "url": "https://www.cqc.org.uk/location/1-13421912525",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "priory-court": {
       "ward": "Duke's"
     },
     "priory-dinorwic-road": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-13422655884",
+          "name": "Dinorwic Road",
+          "rating": "Good",
+          "ratingDate": "2019-11-07",
+          "url": "https://www.cqc.org.uk/location/1-13422655884",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "priory-education-childrens-services": {
       "ward": "Duke's"
     },
     "priory-york-road": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-13422655921",
+          "name": "York Road",
+          "rating": "Good",
+          "ratingDate": "2019-04-27",
+          "url": "https://www.cqc.org.uk/location/1-13422655921",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "pro-design-group": {
       "ward": "Cambridge"
@@ -8544,7 +9160,18 @@
       "ward": "Cambridge"
     },
     "promenade-care-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-111186087",
+          "name": "Promenade Care Home",
+          "rating": "Requires improvement",
+          "ratingDate": "2023-08-01",
+          "url": "https://www.cqc.org.uk/location/1-111186087",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "promenade-on-street-car-parking": {
       "ward": "Duke's"
@@ -8646,7 +9273,18 @@
       "ward": "Cambridge"
     },
     "queenscourt-hospice": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-114940819",
+          "name": "Queenscourt Hospice",
+          "rating": "Good",
+          "ratingDate": "2016-07-16",
+          "url": "https://www.cqc.org.uk/location/1-114940819",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "queenscourt-hospice-bispham-road-charity-shop": {
       "ward": "Norwood"
@@ -8757,7 +9395,18 @@
       "ward": "Birkdale"
     },
     "rb-clinical": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-20397869783",
+          "name": "R & B Clinical Ltd",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-20397869783",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "rccg-fellowship-centre-southport": {
       "ward": "Duke's"
@@ -9412,7 +10061,18 @@
       "ward": "Duke's"
     },
     "secrets-medical-centre": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-4386713423",
+          "name": "Secrets Medical Ltd",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-4386713423",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "section-one-computers": {
       "ward": "Kew"
@@ -9854,7 +10514,18 @@
       "ward": "Kew"
     },
     "southport-and-formby-district-general-hospital": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "RBN05",
+          "name": "Southport and Formby District General Hospital",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/RBN05",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "southport-and-formby-health": {
       "ward": "Kew"
@@ -10112,7 +10783,18 @@
       "ward": "Kew"
     },
     "southport-house-dental-practice": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-20629606515",
+          "name": "Southport House Dental Practice",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-20629606515",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "southport-household-waste-recycling-centre": {
       "ward": "Norwood"
@@ -10180,7 +10862,18 @@
       "ward": "Meols"
     },
     "southport-orthodontics": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-188156354",
+          "name": "Southport Orthodontics",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-188156354",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "southport-painters-and-decorators": {
       "ward": "Kew"
@@ -10225,7 +10918,18 @@
       "ward": "Rural West"
     },
     "southport-rest-home": {
-      "ward": "Cambridge"
+      "ward": "Cambridge",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-123302970",
+          "name": "Southport Rest Home Limited",
+          "rating": "Requires improvement",
+          "ratingDate": "2023-07-12",
+          "url": "https://www.cqc.org.uk/location/1-123302970",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "southport-restart-humankind": {
       "ward": "Duke's"
@@ -10534,7 +11238,18 @@
       "ward": "Norwood"
     },
     "st-marks-medical-centre": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-582558053",
+          "name": "St Mark's Medical Centre",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-582558053",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "st-marks-medical-centre-2": {
       "ward": "Duke's"
@@ -11025,7 +11740,18 @@
       "ward": "Duke's"
     },
     "the-ann-slade-care-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-20294118846",
+          "name": "Ann Slade Care Home",
+          "rating": "Good",
+          "ratingDate": "2021-07-16",
+          "url": "https://www.cqc.org.uk/location/1-20294118846",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "the-arch-recording-studio": {
       "ward": "Meols"
@@ -11106,7 +11832,18 @@
       "ward": "Duke's"
     },
     "the-brunswick": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-10758838098",
+          "name": "The Brunswick",
+          "rating": "Good",
+          "ratingDate": "2023-08-18",
+          "url": "https://www.cqc.org.uk/location/1-10758838098",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "the-business-arena": {
       "ward": "Duke's"
@@ -11223,7 +11960,18 @@
       "ward": "Birkdale"
     },
     "the-family-surgery": {
-      "ward": "Birkdale"
+      "ward": "Birkdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-2920437855",
+          "name": "The Family Surgery",
+          "rating": "Good",
+          "ratingDate": "2017-08-10",
+          "url": "https://www.cqc.org.uk/location/1-2920437855",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "the-farmhouse-kitchen": {
       "ward": "Norwood"
@@ -11315,7 +12063,18 @@
       "ward": "Meols"
     },
     "the-glade-residential-care-home": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-142842115",
+          "name": "The Glade Residential Care Home",
+          "rating": "Good",
+          "ratingDate": "2018-12-07",
+          "url": "https://www.cqc.org.uk/location/1-142842115",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "the-good-hood": {
       "ward": "Duke's"
@@ -11719,7 +12478,18 @@
       "ward": "Duke's"
     },
     "the-village-dental-practice": {
-      "ward": "Ainsdale"
+      "ward": "Ainsdale",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-15842978543",
+          "name": "Village Dental Practice",
+          "rating": null,
+          "ratingDate": null,
+          "url": "https://www.cqc.org.uk/location/1-15842978543",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "the-vincent-hotel": {
       "ward": "Duke's"
@@ -12007,7 +12777,18 @@
       "ward": "Cambridge"
     },
     "tudor-bank": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-118357029",
+          "name": "Tudor Bank Nursing Home",
+          "rating": "Outstanding",
+          "ratingDate": "2020-03-06",
+          "url": "https://www.cqc.org.uk/location/1-118357029",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "tudor-mansions": {
       "ward": "Duke's"
@@ -12091,7 +12872,18 @@
       "ward": "Duke's"
     },
     "unite-professionals": {
-      "ward": "Norwood"
+      "ward": "Norwood",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-9959950198",
+          "name": "Unite Professionals Ltd",
+          "rating": "Good",
+          "ratingDate": "2022-06-08",
+          "url": "https://www.cqc.org.uk/location/1-9959950198",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "united-automation": {
       "ward": "Kew"
@@ -12519,7 +13311,18 @@
       "ward": "Duke's"
     },
     "westcliffe-manor": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-22159976045",
+          "name": "Westcliffe Manor",
+          "rating": "Good",
+          "ratingDate": "2023-07-19",
+          "url": "https://www.cqc.org.uk/location/1-22159976045",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "westcoast-workwear": {
       "ward": "Norwood"
@@ -12675,10 +13478,32 @@
       "ward": "Duke's"
     },
     "woodlands": {
-      "ward": "Duke's"
+      "ward": "Duke's",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-139110574",
+          "name": "Woodlands",
+          "rating": "Good",
+          "ratingDate": "2019-02-14",
+          "url": "https://www.cqc.org.uk/location/1-139110574",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "woodlands-manor-care-home": {
-      "ward": "Kew"
+      "ward": "Kew",
+      "registers": [
+        {
+          "register": "cqc",
+          "ref": "1-143889828",
+          "name": "Woodlands Manor",
+          "rating": "Good",
+          "ratingDate": "2019-02-26",
+          "url": "https://www.cqc.org.uk/location/1-143889828",
+          "checkedAt": "2026-12-21"
+        }
+      ]
     },
     "woodlands-retreat-beauty": {
       "ward": "Ainsdale"
@@ -12817,6 +13642,55 @@
       "EY489937",
       "EY551363",
       "EY562283"
+    ],
+    "cqc": [
+      "1-111537320",
+      "1-112507840",
+      "1-114014936",
+      "1-115922914",
+      "1-118713749",
+      "1-120311785",
+      "1-120388047",
+      "1-12062253434",
+      "1-121516851",
+      "1-121516869",
+      "1-121516977",
+      "1-121944878",
+      "1-126014095",
+      "1-12886737245",
+      "1-14527376853",
+      "1-15935408540",
+      "1-17862456445",
+      "1-18417675163",
+      "1-1898651461",
+      "1-19800665107",
+      "1-201943659",
+      "1-2159752184",
+      "1-22155359480",
+      "1-22159976098",
+      "1-22752561273",
+      "1-2295422858",
+      "1-23460306855",
+      "1-23876820561",
+      "1-23876820588",
+      "1-24796703205",
+      "1-24980914388",
+      "1-24993008799",
+      "1-26952895355",
+      "1-28811162368",
+      "1-3075600129",
+      "1-331846497",
+      "1-4351141632",
+      "1-4603868334",
+      "1-497450543",
+      "1-556793966",
+      "1-568213540",
+      "1-571367531",
+      "1-6846848596",
+      "1-7661660505",
+      "1-798844616",
+      "1-8786691386",
+      "1-9371577812"
     ]
   }
 }

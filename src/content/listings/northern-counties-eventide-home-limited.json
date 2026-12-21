@@ -1,0 +1,36 @@
+{
+  "name": "Northern Counties Eventide Home Limited",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "36 Lancaster Road, Birkdale, Southport",
+  "postcode": "PR8 2LE",
+  "lat": "",
+  "lng": "",
+  "phone": "01704568019",
+  "email": "",
+  "website": "https://www.eventidehome.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

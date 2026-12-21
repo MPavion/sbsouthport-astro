@@ -1,0 +1,36 @@
+{
+  "name": "Gentle Shores Care",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "home-health-care-service"
+  ],
+  "address": "Suite 17a, The Shakespeare Centre, Shakespeare Street, Southport",
+  "postcode": "PR8 5AB",
+  "lat": "",
+  "lng": "",
+  "phone": "01253923699",
+  "email": "",
+  "website": "https://www.gentleshorescare.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}
