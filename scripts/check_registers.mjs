@@ -42,7 +42,7 @@ async function getJson(url, headers = {}, { tries = 3, method = 'GET', body } = 
       });
       if (r.status === 404) return null;
       if ((r.status === 429 || r.status >= 500) && i < tries) { await sleep(i * 15_000); continue; }
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      if (!r.ok) throw new Error(`HTTP ${r.status}${r.status < 500 ? `: ${(await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 200)}` : ''}`);
       return await r.json();
     } catch (e) {
       if (i >= tries) throw new Error(`${e.message} (${new URL(url).host})`);
@@ -105,7 +105,7 @@ async function cqc() {
   const locs = [];
   for (const council of councils) {
     for (let page = 1, pages = 1; page <= pages; page++) {
-      const res = await getJson(`${base}/locations?localAuthority=${encodeURIComponent(council)}&registrationStatus=Registered&perPage=1000&page=${page}`, h);
+      const res = await getJson(`${base}/locations?localAuthority=${encodeURIComponent(council)}&perPage=500&page=${page}`, h);
       pages = res?.totalPages ?? 1;
       for (const l of res?.locations ?? []) if (isLocal(l.postalCode)) locs.push(l);
     }
