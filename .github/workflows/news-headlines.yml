@@ -1,0 +1,34 @@
+name: News headlines
+# Refreshes the town news headlines (src/data/news-snapshot.json) from the FreshRSS feed a few
+# times a day, and commits only when they changed. Cloudflare Pages then rebuilds the site.
+# Needs the repository secret NEWS_FEED_URL (the FreshRSS "SB Southport site feed" query, RSS).
+# Does nothing until that secret exists. Four runs a day keeps well inside Cloudflare's 500
+# builds a month.
+on:
+  schedule:
+    - cron: '10 6,10,14,18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: news-headlines
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/refresh_news.mjs
+        env:
+          NEWS_FEED_URL: ${{ secrets.NEWS_FEED_URL }}
+      - name: Commit if the headlines changed
+        run: |
+          if git diff --quiet -- src/data/news-snapshot.json; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/news-snapshot.json
+          git commit -m "Update town news headlines"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
