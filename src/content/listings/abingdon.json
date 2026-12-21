@@ -1,0 +1,36 @@
+{
+  "name": "Abingdon",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "48 Alexandra Road, Southport",
+  "postcode": "PR9 9HH",
+  "lat": "",
+  "lng": "",
+  "phone": "01704533135",
+  "email": "",
+  "website": "https://www.lifeways.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}
