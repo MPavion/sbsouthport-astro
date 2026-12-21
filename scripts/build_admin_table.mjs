@@ -34,6 +34,8 @@ for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.json'))) {
     t: d.soleTrader ? 'sole-trader' : d.organisationType && d.organisationType !== 'not-found' ? d.organisationType : '',
     co: d.companyNumber ?? '',
     f: d.featured || d.paidUntil ? 1 : 0,
+    src: d.source ?? '',
+    ad: d.basedIn ? `Based in ${d.basedIn}` : d.address ?? '',
   };
   rows.push(Object.fromEntries(Object.entries(row).filter(([, v]) => v !== '' && v !== 0 && !(Array.isArray(v) && !v.length))));
 }
