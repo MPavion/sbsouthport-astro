@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 const host = new URL(site.siteUrl).host;
 const contact = operator.email ? `email ${operator.email} or use our contact page` : 'use our contact page';
 // Change this date whenever the policy changes.
-const updated = '13 December 2026';
+const updated = '21 December 2026';
 ---
 <Base title="Privacy policy" description={`How ${site.siteName} collects, uses and protects personal data, including business listings, messages and forms, and how to ask us to change or remove it.`}>
   <div class="wrap prose">
@@ -32,7 +32,7 @@ const updated = '13 December 2026';
     <p>Events and groups are published with the public contact email or phone you choose to give for them. Your own name and email are not published.</p>
 
     <h2>Messages you send to businesses</h2>
-    <p>When you use "Send a message" to contact one or more listed businesses, we pass your name, email, phone number (if you give one), postcode and message to the businesses you chose, so they can reply to you. We send these emails through Resend, our email provider. We keep a copy of each message for 12 months to stop the service being misused, then delete it. We never use these messages, or your details, for marketing. Our lawful basis is taking steps you have asked for and our legitimate interest in running the service safely. Once a business has your message, it handles your details under its own privacy policy.</p>
+    <p>When you use "Send a message" to contact one or more listed businesses, we pass your name, email, phone number (if you give one), postcode and message to the businesses you chose, so they can reply to you. We send these emails from our own mailbox, hosted by MXroute, our email provider. We keep a copy of each message for 12 months to stop the service being misused, then delete it. We never use these messages, or your details, for marketing. Our lawful basis is taking steps you have asked for and our legitimate interest in running the service safely. Once a business has your message, it handles your details under its own privacy policy.</p>
 
     <h2>Emails to businesses</h2>
     <p>We may email limited companies and other incorporated businesses listed in the directory about their listing and related services, under legitimate interests. Every email says who we are and has an unsubscribe link, and we stop when asked. Sole traders and partnerships are treated as individuals under PECR, so they only receive a single email asking them to check their free listing, with no offers, unless they have given consent to marketing.</p>
@@ -52,7 +52,7 @@ const updated = '13 December 2026';
       <li><strong>Cloudflare</strong> hosts the site and handles form submissions.</li>
       <li><strong>Google</strong> runs Google Analytics, if you agree to it.</li>
       <li><strong>GitHub</strong> stores the site's content, including listings and events waiting for approval (but not the name or email of the person who sent them).</li>
-      <li>Our <strong>form handling and email tools</strong> receive form submissions, store them and send our emails. Messages to businesses are sent through <strong>Resend</strong>.</li>
+      <li>Our <strong>form handling and email tools</strong> receive form submissions, store them and send our emails. Messages to businesses are sent through <strong>MXroute</strong>.</li>
       <li>Email checking services may be used to check that a business email address works.</li>
     </ul>
     <p>Some of these providers are based in, or use servers in, the United States. Where data leaves the UK, it is protected by the UK's adequacy rules (including the UK-US data bridge) or the UK's standard contract clauses.</p>

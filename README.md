@@ -67,6 +67,7 @@ npm run build      # static site + search index in dist/
    - `LEAD_WEBHOOK_URL`: where form submissions go.
    - `NEWS_FEED_URL`: an RSS feed of the town's news headlines (for Southport, the FreshRSS user query URL ending `&f=rss`). Read at build time only.
    - `LEAD_WEBHOOK_SECRET`: sent in the `X-Webhook-Secret` header with every submission; make the webhook refuse requests without it (in n8n: Webhook node, Authentication: Header Auth).
+   - `MAIL_WEBHOOK_URL`: the n8n webhook that sends the site's emails (visitor messages, claim codes) from a dedicated mailbox. Import `n8n/send-emails.json`. Uses `LEAD_WEBHOOK_SECRET` as its password, or `MAIL_WEBHOOK_SECRET` if you set one.
    - `GITHUB_CONTENT_TOKEN` (optional): fine-grained token with Contents read/write on this repo. What's On events and community groups sent in through the site are then saved as "Waiting for approval" in Keystatic. Without it they only go to the webhook.
    - Keystatic GitHub sign-in: `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Run `npm run dev`, open `/keystatic` and follow the "Connect GitHub" wizard once to create the GitHub App and get these values. Then add them in Cloudflare.
 4. Point the sbsouthport.com DNS at the Pages project.
