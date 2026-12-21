@@ -6,8 +6,9 @@
 // enclosure). We never copy article text, and pictures are shown from the source's own address
 // (not saved here), with the source named and linked.
 //
-// With no NEWS_FEED_URL (or if the feed is down) the build uses src/data/news-snapshot.json, a small
-// saved copy of headlines, so the site still builds.
+// With no NEWS_FEED_URL (or if the feed is down) the build uses src/data/news-snapshot.json, the
+// saved copy of headlines. On Cloudflare Pages the build cannot see dashboard secrets (wrangler.toml
+// is in use), so the GitHub workflow news-headlines.yml keeps that file fresh a few times a day.
 import site from '../../site.config.json';
 import snapshot from '../data/news-snapshot.json';
 import { publishedPosts } from './data';
