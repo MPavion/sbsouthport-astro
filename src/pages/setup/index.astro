@@ -98,6 +98,18 @@ const steps: Step[] = [
     links: [['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
+    title: 'Business accounts',
+    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')) && (has('CLAIMS') || has('MESSAGE_LIMITS')),
+    body: 'Businesses sign in at /account/ with an emailed code and send changes to their own listing. This works once "Claim checks by emailed code" is done. You approve their changes at /admin/updates/.',
+    links: [['See waiting updates', '/admin/updates/']],
+  },
+  {
+    title: 'Social media announcements for Featured listings (optional)',
+    done: has('YEUK_URL') && has('YEUK_KEY') && has('YEUK_BRAND'),
+    body: "Lets Featured businesses send their details and photos to YEUK, the marketing planner, which drafts posts for you to approve. 1) Add this site as a brand in YEUK. 2) On its Campaigns page make a key for this site. 3) In Cloudflare add YEUK_URL (the planner's address), YEUK_KEY as a secret, and YEUK_BRAND (the brand's short name). Until this is done, businesses see \"coming soon\".",
+    links: [['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
     title: 'Sponsor banner click counts',
     done: (has('SPONSOR_CLICKS') || has('MESSAGE_LIMITS')) && has('SPONSOR_STATS_PASSWORD'),
     body: 'Banners are added in the admin under Sponsors. Each click goes through /go/ and is counted per month. 1) Create a KV namespace (for example "sponsor-clicks") and bind it to the Pages project as SPONSOR_CLICKS (Settings → Bindings). The MESSAGE_LIMITS binding works too. 2) Add SPONSOR_STATS_PASSWORD as a secret. Then redeploy and open /sponsor-stats/ (any user name, that password).',

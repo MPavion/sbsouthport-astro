@@ -166,7 +166,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
         </div>}
       </div>
       <aside class="card">
-        {!d.publicPlace && d.claimed && <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business</p>}
+        {!d.publicPlace && d.claimed && <p style="margin:0 0 12px;color:var(--teal-dark);font-weight:600;font-size:.9rem" data-pagefind-ignore>✓ Claimed by the business. <a href="/account/" rel="nofollow">Is it yours? Sign in</a></p>}
         <dl class="info">
           {address && <><dt data-pagefind-ignore>{d.basedIn ? 'Area' : 'Address'}</dt><dd>{address}{directions && <><br /><a href={directions} target="_blank" rel="nofollow noopener" data-pagefind-ignore>Directions</a></>}</dd></>}
           {ward && <><dt data-pagefind-ignore>Council ward</dt><dd>{ward}</dd></>}

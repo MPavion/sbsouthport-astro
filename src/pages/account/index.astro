@@ -1,0 +1,328 @@
+---
+// Business accounts: sign in with an emailed code, update your own listings and, with Featured, send us what we
+// need for your social media posts. The page is static; everything personal comes from /api/account/ once signed in.
+import Base from '../../layouts/Base.astro';
+import { site } from '../../lib/site';
+import { FIELDS, DAYS } from '../../lib/listingEdits.mjs';
+import { MAX_PHOTOS, RIGHTS_TEXT, USE_TEXT } from '../../lib/announcement.mjs';
+import { OFFERS_TEXT } from '../../lib/accountServer';
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
+const long = new Set(['description']);
+const links = new Set(['website', 'facebook', 'instagram', 'twitter', 'linkedin', 'youtube']);
+---
+<Base title="Your business account" description={`Sign in to update your listing on ${site.siteName}.`} noindex>
+  <div class="wrap account" data-key={siteKey}>
+    <h1>Your business account</h1>
+    <noscript><p class="notice">This page needs JavaScript. You can also <a href="/contact/">contact us</a> with your changes.</p></noscript>
+    <p class="msg" role="status" hidden></p>
+    <p class="muted" id="loading">One moment…</p>
+
+    <section id="off" hidden><p>Accounts aren't open yet. For now, <a href="/contact/">contact us</a> with any changes to your listing.</p></section>
+
+    <section id="signin" hidden>
+      <p>Sign in or open a free account. Type your email address and we'll send you a 6-digit code. There's no password to remember.</p>
+      <form id="f-start" class="lead">
+        <input type="text" name="company_website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true" />
+        <label>Email<input type="email" name="email" required maxlength="120" autocomplete="email" />
+          <span class="hint">Use the address on your listing, or one at your own website, and we'll find your business for you.</span></label>
+        {siteKey && <div id="human"></div>}
+        <button class="btn" type="submit">Email me a code</button>
+      </form>
+      <form id="f-code" class="lead" hidden>
+        <p>We've sent a code to <strong id="code-to"></strong>. It works for 30 minutes.</p>
+        <label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required /></label>
+        <button class="btn" type="submit">Continue</button>
+        <button type="button" class="linkish" id="other-email">Use a different email</button>
+      </form>
+    </section>
+
+    <section id="setup" hidden>
+      <h2>Open your account</h2>
+      <form id="f-setup" class="lead">
+        <label>Your name<input name="name" required maxlength="120" autocomplete="name" /></label>
+        <label class="check"><input type="checkbox" name="terms" required />
+          <span>I agree to the {site.siteName} <a href="/terms/" target="_blank">terms of use</a>, including emails about my account and listing.</span></label>
+        <label class="check"><input type="checkbox" name="offers" />
+          <span>{OFFERS_TEXT} (optional)</span></label>
+        <button class="btn" type="submit">Open my account</button>
+        <p class="hint">Our <a href="/privacy/">privacy policy</a> explains how we use your details.</p>
+      </form>
+    </section>
+
+    <section id="home" hidden>
+      <p class="muted">Signed in as <span id="me"></span>. <button type="button" class="linkish" id="signout">Sign out</button></p>
+      <div id="found" class="notice" hidden><h2>Is this your business?</h2><ul class="plain"></ul></div>
+      <div id="mine"></div>
+      <p id="find"><a href="/search/">Find your business</a> and choose “Claim this listing” to add it here. Not on the site yet? <a href="/add-business/">Add your business</a>.</p>
+      <h2>Offers by email</h2>
+      <label class="check"><input type="checkbox" id="offers" /><span>{OFFERS_TEXT}</span></label>
+      <p class="hint">Turning this off doesn't affect your listing. To close your account, <a href="/contact/">contact us</a>.</p>
+    </section>
+
+    <section id="edit" hidden>
+      <p><button type="button" class="linkish back">← Back to your account</button></p>
+      <h2>Update <span class="biz-name"></span></h2>
+      <p class="muted">We check changes before they show on the site, usually within a couple of working days.</p>
+      <p class="notice" id="waiting" hidden>You have changes waiting for us to check. They're included below, and sending the form again replaces them.</p>
+      <form id="f-edit" class="lead">
+        {Object.entries(FIELDS).map(([k, f]) => (
+          <label>{f.label}{long.has(k)
+            ? <textarea name={k} rows="6" maxlength={f.max} />
+            : <input name={k} maxlength={f.max} inputmode={links.has(k) ? 'url' : k === 'phone' ? 'tel' : k === 'email' ? 'email' : undefined} />}
+          </label>
+        ))}
+        <fieldset class="extras"><legend>Opening hours</legend>
+          <p class="hint">For example 09:00 AM - 05:00 PM, Closed or 24 hours open.</p>
+          {DAYS.map((d) => <label class="day"><span>{d}</span><input name={`hours-${d}`} maxlength="60" /></label>)}
+        </fieldset>
+        <label>Photo <span class="hint" id="photo-now"></span><input type="file" name="photo" accept="image/*" /></label>
+        <label class="check" id="photo-ok" hidden><input type="checkbox" name="photoOk" /><span>This photo is mine to share, and everyone who can be recognised has agreed (for a child, their parent or guardian).</span></label>
+        <label>Anything else to change?<textarea name="note" rows="3" maxlength="1000" /><span class="hint">Such as your name, address, categories, news or team.</span></label>
+        <button class="btn" type="submit">Send changes</button>
+      </form>
+    </section>
+
+    <section id="announce" hidden>
+      <p><button type="button" class="linkish back">← Back to your account</button></p>
+      <h2>Announce <span class="biz-name"></span></h2>
+      <p>Tell us about your business and we'll make pictures and a short video for our social media pages. We check everything before it's posted.</p>
+      <form id="f-announce" class="lead">
+        <label>What do you do?<textarea name="what" rows="3" required minlength="15" maxlength="600" /></label>
+        <label>What would you like people to know?<textarea name="special" rows="3" required minlength="15" maxlength="600" />
+          <span class="hint">Something new, what you're known for, or who you help. Only include what you could back up if asked.</span></label>
+        <label>An offer <span class="hint">(optional)</span><input name="offer" maxlength="300" /></label>
+        <label>When does the offer end? <span class="hint">(optional)</span><input type="date" name="offerEnds" /></label>
+        <label>Where should people go? <span class="hint">(optional, we'll use your listing if you leave this empty)</span><input name="link" inputmode="url" maxlength="300" /></label>
+        <label>Anything we shouldn't mention? <span class="hint">(optional)</span><input name="avoid" maxlength="300" /></label>
+        <label>Photos, up to {MAX_PHOTOS}<input type="file" name="photos" accept="image/*" multiple required />
+          <span class="hint">Your shopfront or your work, for example. Clear, bright photos work well.</span></label>
+        <label>Logo <span class="hint">(optional)</span><input type="file" name="logo" accept="image/*" /></label>
+        <label class="check"><input type="checkbox" name="mayUse" required /><span>{USE_TEXT(site.siteName)}</span></label>
+        <label class="check"><input type="checkbox" name="rights" required /><span>{RIGHTS_TEXT}</span></label>
+        <button class="btn" type="submit">Send my announcement</button>
+      </form>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { MAX_PHOTOS } from '../../lib/announcement.mjs';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const root = $('.account');
+  const siteKey = root.dataset.key ?? '';
+  const claimId = new URLSearchParams(location.search).get('claim') ?? '';
+  const sections = ['off', 'signin', 'setup', 'home', 'edit', 'announce'];
+  let email = '', codeId = '', slug = '', claimTried = false, widget: string | undefined;
+
+  const say = (text = '', bad = false) => {
+    const m = $('.msg');
+    m.textContent = text; m.hidden = !text; m.classList.toggle('bad', bad);
+    if (text) m.scrollIntoView({ block: 'center' });
+  };
+  const show = (id: string) => { for (const s of sections) $(`#${s}`).hidden = s !== id; $('#loading').hidden = true; };
+  const el = (tag: string, props: Record<string, any> = {}, ...kids: (Node | string)[]) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+  async function call(url: string, init: RequestInit = {}) {
+    let r: Response;
+    try { r = await fetch(url, init); } catch { throw new Error('We could not reach the site. Please check your connection and try again.'); }
+    const d = await r.json().catch(() => ({}));
+    if (r.status === 401) { show('signin'); throw new Error('Please sign in again.'); }
+    if (d.error === 'not-set-up') { show('off'); throw new Error(''); }
+    if (!r.ok) throw Object.assign(new Error(d.error || 'Something went wrong. Please try again.'), d);
+    return d;
+  }
+  const post = (body: object, url = '/api/account/') => call(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const photo = (url: string, blob: Blob) => call(url, { method: 'PUT', headers: { 'Content-Type': 'image/jpeg' }, body: blob });
+
+  /** Runs a form's work with its button switched off, and shows what went wrong. */
+  function onSubmit(form: string, work: (f: HTMLFormElement, progress: (t: string) => void) => Promise<void>) {
+    const f = $<HTMLFormElement>(form);
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault(); say();
+      const b = f.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      const label = b.textContent;
+      b.disabled = true;
+      try { await work(f, (t) => { b.textContent = t; }); } catch (err) { say((err as Error).message, true); }
+      b.disabled = false; b.textContent = label;
+    });
+  }
+  const val = (f: HTMLFormElement, n: string) => String(new FormData(f).get(n) ?? '');
+  const ticked = (f: HTMLFormElement, n: string) => new FormData(f).has(n);
+
+  /** Redraws a photo as a JPEG no wider or taller than `max`. This also drops hidden details such as where it was taken. */
+  async function jpeg(file: File, max = 2000): Promise<Blob> {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      for (let size = max, q = 0.86; size >= 600; size *= 0.8, q -= 0.05) {
+        const k = Math.min(1, size / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+        const g = c.getContext('2d')!;
+        g.fillStyle = 'white'; g.fillRect(0, 0, c.width, c.height);
+        g.drawImage(img, 0, 0, c.width, c.height);
+        const b = await new Promise<Blob | null>((r) => c.toBlob(r, 'image/jpeg', q));
+        if (b && b.size < 1_450_000) return b;
+      }
+    } catch { /* fall through */ } finally { URL.revokeObjectURL(url); }
+    throw new Error(`We could not read ${file.name}. Please try a JPG or PNG.`);
+  }
+
+  async function render(d: any) {
+    if (!d.signedIn) { show('signin'); loadHuman(); return; }
+    email = d.email;
+    if (!d.account) { show('setup'); return; }
+    if (claimId && !claimTried) {
+      claimTried = true;
+      history.replaceState(null, '', '/account/');
+      try { d = await post({ action: 'link', claimId }); } catch (e) { say((e as Error).message, true); }
+    }
+    $('#me').textContent = d.email;
+    $<HTMLInputElement>('#offers').checked = d.account.offers;
+    const found = $('#found');
+    found.hidden = !d.suggestions.length;
+    found.querySelector('ul')!.replaceChildren(...d.suggestions.map((s: any) => {
+      const b = el('button', { type: 'button', className: 'btn', textContent: 'Yes, add it' }) as HTMLButtonElement;
+      b.onclick = async () => { b.disabled = true; try { await render(await post({ action: 'link', slug: s.slug })); } catch (e) { b.disabled = false; say((e as Error).message, true); } };
+      return el('li', {}, el('a', { href: `/listing/${s.slug}/`, textContent: s.name }), b);
+    }));
+    $('#mine').replaceChildren(...d.listings.map((l: any) => {
+      const edit = el('button', { type: 'button', className: 'btn', textContent: 'Update listing', onclick: () => openEdit(l.slug) });
+      const card = el('div', { className: 'card' }, el('h2', {}, el('a', { href: `/listing/${l.slug}/`, textContent: l.name })));
+      if (l.featured) card.append(el('p', { className: 'muted', textContent: 'Featured listing' }));
+      if (l.waiting) card.append(el('p', { className: 'muted', textContent: 'Your changes are waiting for us to check.' }));
+      if (l.live) card.append(edit); else card.append(el('p', { textContent: 'This listing is not on the site at the moment. Please contact us.' }));
+      if (l.announcement === 'open') card.append(' ', el('button', { type: 'button', className: 'btn secondary', textContent: 'Announce my business', onclick: () => openAnnounce(l.slug, l.name) }));
+      if (l.announcement === 'sent') card.append(el('p', { textContent: 'We have your announcement and are working on your posts.' }));
+      if (l.announcement === 'soon') card.append(el('p', { className: 'muted', textContent: 'Social media posts for Featured listings are coming soon.' }));
+      if (l.announcement === 'featured-only') card.append(el('p', { className: 'muted' }, 'With a ', el('a', { href: '/for-businesses/', textContent: 'Featured listing' }), ' we also announce your business on our social media pages.'));
+      return card;
+    }));
+    show('home');
+  }
+
+  function loadHuman() {
+    if (!siteKey || widget !== undefined) return;
+    const draw = () => { widget = (window as any).turnstile.render('#human', { sitekey: siteKey, size: 'flexible' }); };
+    (window as any).onHuman = draw;
+    document.head.append(el('script', { src: 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onHuman', async: true }));
+  }
+
+  async function home(text = '') { await render(await call('/api/account/')); say(text); }
+
+  onSubmit('#f-start', async (f) => {
+    email = val(f, 'email').trim();
+    try {
+      codeId = (await post({ action: 'start', email, company_website: val(f, 'company_website'), turnstile: val(f, 'cf-turnstile-response') })).id;
+    } finally { if (widget !== undefined) (window as any).turnstile.reset(widget); }
+    $('#code-to').textContent = email;
+    f.hidden = true; $('#f-code').hidden = false;
+    $<HTMLInputElement>('#f-code input').focus();
+  });
+  const backToEmail = () => { $<HTMLFormElement>('#f-code').reset(); $('#f-code').hidden = true; $('#f-start').hidden = false; };
+  $('#other-email').onclick = () => { say(); backToEmail(); };
+  onSubmit('#f-code', async (f) => {
+    try { const d = await post({ action: 'verify', id: codeId, email, code: val(f, 'code') }); backToEmail(); await render(d); }
+    catch (e) { if ((e as any).expired) backToEmail(); throw e; }
+  });
+  onSubmit('#f-setup', async (f) => render(await post({ action: 'setup', name: val(f, 'name'), terms: ticked(f, 'terms'), offers: ticked(f, 'offers') })));
+  $('#signout').onclick = async () => { try { await post({ action: 'signout' }); show('signin'); loadHuman(); say('You are signed out.'); } catch (e) { say((e as Error).message, true); } };
+  $<HTMLInputElement>('#offers').onchange = async (e) => {
+    const box = e.target as HTMLInputElement;
+    try { say((await post({ action: 'offers', on: box.checked })).offers ? 'Offers are on.' : 'Offers are off. We won\'t email you any more of them.'); }
+    catch (err) { box.checked = !box.checked; say((err as Error).message, true); }
+  };
+  document.querySelectorAll<HTMLButtonElement>('.back').forEach((b) => { b.onclick = () => home().catch((e) => say(e.message, true)); });
+
+  async function openEdit(s: string) {
+    say();
+    try {
+      const d = await call(`/api/account/?listing=${encodeURIComponent(s)}`);
+      slug = s;
+      const f = $<HTMLFormElement>('#f-edit');
+      f.reset();
+      const set = (n: string, v: string) => { (f.elements.namedItem(n) as HTMLInputElement).value = v; };
+      for (const [k, v] of Object.entries(d.fields)) set(k, String(v));
+      for (const [k, v] of Object.entries(d.hours)) set(`hours-${k}`, String(v));
+      set('note', d.note);
+      $('#photo-ok').hidden = true;
+      $('#photo-now').textContent = d.waiting?.photo ? '(your new photo is waiting; choose another to replace it)' : d.image ? '(choose one to replace the photo you have now)' : '(optional)';
+      $('#waiting').hidden = !d.waiting;
+      $('#edit .biz-name').textContent = d.name;
+      show('edit');
+      window.scrollTo(0, 0);
+    } catch (e) { say((e as Error).message, true); }
+  }
+  $<HTMLInputElement>('#f-edit [name=photo]').onchange = (e) => {
+    const on = !!(e.target as HTMLInputElement).files?.length;
+    $('#photo-ok').hidden = !on;
+    $<HTMLInputElement>('#photo-ok input').required = on;
+  };
+  onSubmit('#f-edit', async (f, progress) => {
+    const d = new FormData(f);
+    const body: Record<string, any> = { action: 'save', slug, hours: {}, photoOk: d.has('photoOk') };
+    for (const [k, v] of d) if (typeof v === 'string' && k !== 'photoOk') { if (k.startsWith('hours-')) body.hours[k.slice(6)] = v; else body[k] = v; }
+    const file = d.get('photo') as File;
+    if (file?.size) {
+      progress('Sending photo…');
+      body.photo = (await photo(`/api/account/?listing=${encodeURIComponent(slug)}`, await jpeg(file, 1600))).photo;
+    }
+    progress('Sending…');
+    await post(body);
+    await home('Thanks. We\'ll check your changes and email you when they\'re on the site.');
+  });
+
+  function openAnnounce(s: string, name: string) {
+    say(); slug = s;
+    $('#announce .biz-name').textContent = name;
+    show('announce');
+    window.scrollTo(0, 0);
+  }
+  onSubmit('#f-announce', async (f, progress) => {
+    const d = new FormData(f);
+    const files = (d.getAll('photos') as File[]).filter((x) => x.size);
+    if (files.length > MAX_PHOTOS) throw new Error(`Please choose up to ${MAX_PHOTOS} photos.`);
+    const logo = d.get('logo') as File;
+    progress('Getting your photos ready…');
+    const ready: [string, Blob][] = [];
+    for (const [i, x] of files.entries()) ready.push([`photo-${i + 1}`, await jpeg(x)]);
+    if (logo?.size) ready.push(['logo', await jpeg(logo, 1000)]);
+    const url = '/api/announcement/';
+    const text = Object.fromEntries(['what', 'special', 'offer', 'offerEnds', 'link', 'avoid'].map((k) => [k, val(f, k)]));
+    await post({ action: 'start', slug, ...text, photos: files.length, logo: !!logo?.size, mayUse: d.has('mayUse'), rights: d.has('rights') }, url);
+    for (const [i, [role, blob]] of ready.entries()) {
+      progress(`Sending photo ${i + 1} of ${ready.length}…`);
+      await photo(`${url}?listing=${encodeURIComponent(slug)}&role=${role}`, blob);
+    }
+    progress('Finishing…');
+    await post({ action: 'finish', slug }, url);
+    f.reset();
+    await home('Thanks, we have everything we need. We\'ll make your posts and check them before they go out.');
+  });
+
+  call('/api/account/').then(render).catch((e) => say(e.message, true));
+</script>
+
+<style is:global>
+  .account { max-width: 760px; }
+  .account [hidden] { display: none !important; }
+  .account .hp { position: absolute; left: -9999px; }
+  .account .check { display: flex; gap: 8px; align-items: flex-start; max-width: 620px; }
+  .account .check input { margin-top: 4px; flex: none; }
+  .account .hint { font-weight: 400; font-size: .85rem; color: var(--muted); }
+  .account .linkish { background: none; border: 0; padding: 8px 0; color: var(--teal); text-decoration: underline; cursor: pointer; font: inherit; }
+  .account .btn:disabled { opacity: .6; cursor: wait; }
+  .account .msg { padding: 10px 14px; border-radius: var(--radius); background: var(--card); border-left: 4px solid var(--teal); }
+  .account .msg.bad { border-left-color: var(--amber); font-weight: 600; }
+  .account .card { margin: 16px 0; }
+  .account .card .btn { margin: 4px 8px 4px 0; }
+  .account .card h2, .account .notice h2 { margin: 0 0 8px; font-size: 1.2rem; }
+  .account ul.plain { list-style: none; margin: 0; padding: 0; }
+  .account ul.plain li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 0; }
+  .account form.lead, .account form.lead label { grid-template-columns: minmax(0, 1fr); }
+  .account form.lead fieldset { min-width: 0; }
+  .account form.lead label.day { grid-template-columns: 96px minmax(0, 1fr); align-items: center; }
+  .account form.lead label.check { grid-template-columns: none; }
+</style>

@@ -6,7 +6,7 @@ import { liveListings } from '../../lib/data';
 const names = new Map((await liveListings()).map((l) => [l.id, l.data.name]));
 const photos = guidePhotos().filter((p) => names.has(p.listing));
 // Change this date whenever the terms change.
-const updated = '13 December 2026';
+const updated = '22 December 2026';
 const ad = (site as any).advertising ?? {};
 const price = Number(ad.pricePerMonth ?? 29.99).toFixed(2);
 const months = Number(ad.minimumMonths ?? 3);
@@ -27,8 +27,15 @@ const months = Number(ad.minimumMonths ?? 3);
     <p>Anyone can add a business, event or community group free. We check every entry and may edit, decline or remove it. If you send us details or photos, you confirm they are accurate, that you're allowed to share them, and that anyone named or shown has agreed. You give us permission to publish them on the site and in our listings. You can ask us to change or remove them at any time.</p>
     <p>Don't send anything unlawful, misleading, offensive or that belongs to someone else without permission.</p>
 
+    <h2 id="accounts">Business accounts</h2>
+    <p>You can open a free account to look after your own listing. You sign in with a code we email you, so keep that email address safe and only add businesses you own or are allowed to act for. We check the changes you send before they show on the site, and may decline them. We may close an account that's misused. You can close yours at any time by <a href="/contact/">contacting us</a>.</p>
+
+    <h2 id="announcements">Social media posts for Featured listings</h2>
+    <p>If you have a Featured listing, you can send us details, photos and a logo so we can announce your business on our social media pages. By sending them you confirm that what you say is true and that the photos and logo are yours to share. Everyone who can be recognised must have agreed. You give us permission to use them in our posts and videos, and to crop or edit them to fit. You still own them.</p>
+    <p>The posts are marked as adverts. We choose how they look and when they go out, and we may decline anything misleading or unsuitable. We can't promise how many people will see a post. Ask us to take one down and we will, though we can't recall copies other people have already shared.</p>
+
     <h2>Emails about your listing</h2>
-    <p>When you add or claim a listing, you agree that we may email you about that listing: for example to check your details are still correct, to tell you about changes to how listings work, or when your listing is about to expire. These emails never contain offers or advertising. Marketing emails are separate and only sent if you tick the optional box on the form. You can unsubscribe from either at any time.</p>
+    <p>When you add or claim a listing, or open an account, you agree that we may email you about it: for example to check your details are still correct, to tell you about changes to how listings work, or when your listing is about to expire. These emails never contain offers or advertising. Marketing emails are separate and only sent if you tick the optional box on the form or in your account. You can unsubscribe from either at any time.</p>
 
     <h2>Town news and links to other sites</h2>
     <p>Our news pages show headlines from other local news websites, each linking to the full story on the publisher's own site. The headlines, pictures and stories belong to their publishers; we show only the headline, date, source and, where the publisher's own feed supplies one, its picture, credited to the publisher. If you publish one of these and would like it changed or removed, <a href="/contact/">contact us</a> and we'll do it promptly.</p>

@@ -15,14 +15,14 @@ export function withStatus(text, status) {
   return JSON.stringify(d, null, 2) + '\n';
 }
 
-function b64(s) {
+export function b64(s) {
   const bytes = new TextEncoder().encode(s);
   let bin = '';
   for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
   return btoa(bin);
 }
 
-async function gql(token, query, variables) {
+export async function gql(token, query, variables) {
   const res = await fetch('https://api.github.com/graphql', {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'site-admin-table' },

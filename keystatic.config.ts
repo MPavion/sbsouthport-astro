@@ -239,6 +239,7 @@ export default config({
           maxItems: fields.integer({ label: 'Most headlines on the News page', defaultValue: 120 }),
         }, { label: 'Town news headlines', description: 'Headlines come from the feed in the NEWS_FEED_URL setting in Cloudflare. Only the headline, date, source and (when the source supplies one in its feed) a picture are shown, each linking to the source.' }),
         marketingOptInText: fields.text({ label: 'Marketing tick-box wording on forms', multiline: true }),
+        accountOffersText: fields.text({ label: 'Offers tick-box wording on business accounts', description: 'Always optional and never ticked for them. The wording they saw is kept with their account. If you change it, people who already ticked have only agreed to the old wording.', multiline: true }),
         areas: fields.array(
           fields.object({
             name: fields.text({ label: 'Area name', description: 'As it appears in addresses, e.g. Birkdale' }),

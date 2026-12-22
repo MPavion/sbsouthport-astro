@@ -61,6 +61,7 @@
     "dailyLimit": 250
   },
   "marketingOptInText": "Email me occasional offers that could save my business money, such as energy, phone and broadband deals. I can unsubscribe at any time.",
+  "accountOffersText": "Email me offers from SB Southport and Cut My Utility Bills that could cut my business energy costs, or what I pay for phone and broadband. I can stop these at any time.",
   "areas": [
     {
       "name": "Town centre",

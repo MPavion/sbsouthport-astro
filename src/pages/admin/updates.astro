@@ -1,0 +1,81 @@
+---
+// Changes businesses have sent from their accounts, waiting for approval. Only for people signed in to the admin (/keystatic).
+import Base from '../../layouts/Base.astro';
+import { adminToken } from '../../lib/admin';
+import { currentListing, settings } from '../../lib/accountServer';
+import { DAYS, FIELDS, listEdits } from '../../lib/listingEdits.mjs';
+export const prerender = false;
+
+Astro.response.headers.set('Cache-Control', 'no-store');
+Astro.response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+const { env, kv } = settings(Astro.locals);
+const allowed = !!(await adminToken(Astro.cookies));
+if (!allowed) Astro.response.status = 401;
+const edits = allowed && kv ? await listEdits(kv) : [];
+const rows = await Promise.all(edits.map(async (e: any) => {
+  const now = await currentListing(env, e.slug).catch(() => null);
+  const changes = Object.entries(e.changes).flatMap(([k, v]: [string, any]) => k === 'hours'
+    ? DAYS.filter((d) => (now?.hours?.[d] ?? '') !== v[d]).map((d) => ({ label: d, was: now?.hours?.[d] ?? '', now: v[d] }))
+    : [{ label: (FIELDS as any)[k]?.label ?? k, was: now?.[k] ?? '', now: v }]);
+  return { ...e, name: now?.name ?? e.slug, image: now?.image ?? '', changes };
+}));
+const when = (s: string) => new Date(s).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/London' });
+---
+<Base title="Listing updates (admin)" noindex>
+  <div class="wrap updates">
+    <h1>Listing updates</h1>
+    {!allowed ? (
+      <p>Please <a href="/keystatic">sign in to the admin</a> first, then come back to this page.</p>
+    ) : !rows.length ? <p>Nothing is waiting.</p> : (
+      <>
+        <p class="muted">Approving saves the changes to the listing and emails the business. The site updates a few minutes later.</p>
+        <p id="msg" role="status" hidden></p>
+        {rows.map((e) => (
+          <section class="card" data-slug={e.slug} data-id={e.id}>
+            <h2><a href={`/listing/${e.slug}/`} target="_blank">{e.name}</a></h2>
+            <p class="muted">From {e.by}, {when(e.at)}</p>
+            {e.changes.length > 0 && (
+              <div class="scroll"><table>
+                <thead><tr><th></th><th>Now</th><th>New</th></tr></thead>
+                <tbody>{e.changes.map((c: any) => <tr><th>{c.label}</th><td>{c.was || <span class="muted">empty</span>}</td><td><strong>{c.now || 'Removed'}</strong></td></tr>)}</tbody>
+              </table></div>
+            )}
+            {e.photo && <p>New photo{e.image ? ' (replaces the one there now)' : ''}:<br /><img src={`/api/admin/listing-update/?listing=${e.slug}&photo=${e.photo}`} alt={`New photo for ${e.name}`} /></p>}
+            {e.note && <p class="notice">They also wrote: “{e.note}”<br /><a href={`/keystatic/branch/main/collection/listings/item/${e.slug}`} target="_blank">Edit the listing</a> to do this part yourself.</p>}
+            <p class="actions"><button type="button" class="btn" data-do="approve">Approve</button>
+              <button type="button" class="linkish" data-do="decline">Decline</button></p>
+          </section>
+        ))}
+      </>
+    )}
+  </div>
+  <script>
+    const msg = document.getElementById('msg');
+    const say = (t: string) => { if (msg) { msg.textContent = t; msg.hidden = !t; msg.scrollIntoView({ block: 'center' }); } };
+    document.querySelectorAll<HTMLButtonElement>('[data-do]').forEach((b) => b.addEventListener('click', async () => {
+      const card = b.closest<HTMLElement>('[data-slug]')!;
+      const name = card.querySelector('h2')!.textContent;
+      let reason: string | null = '';
+      if (b.dataset.do === 'decline') { reason = prompt('What should we tell them? (optional)'); if (reason === null) return; }
+      const all = card.querySelectorAll('button');
+      all.forEach((x) => { x.disabled = true; });
+      const r = await fetch('/api/admin/listing-update/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: b.dataset.do, slug: card.dataset.slug, id: card.dataset.id, reason }) }).catch(() => null);
+      const d = await r?.json().catch(() => ({})) ?? {};
+      if (!r?.ok) { all.forEach((x) => { x.disabled = false; }); return say(d.error || 'Could not save. Please try again.'); }
+      card.remove();
+      say(`${name}: ${b.dataset.do === 'approve' ? 'approved' : 'declined'}.${d.emailed ? '' : ' We could not email them, so please let them know.'}`);
+    }));
+  </script>
+</Base>
+
+<style>
+  .updates { max-width: 900px; }
+  .updates .card { margin: 16px 0; }
+  .updates h2 { margin: 0; font-size: 1.2rem; }
+  .updates .scroll { overflow-x: auto; }
+  .updates table { width: 100%; border-collapse: collapse; }
+  .updates th, .updates td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; white-space: pre-line; }
+  .updates tbody th { width: 130px; }
+  .updates img { max-width: 320px; border-radius: var(--radius); }
+  .updates .linkish { background: none; border: 0; text-decoration: underline; cursor: pointer; font: inherit; min-height: 44px; }
+</style>
