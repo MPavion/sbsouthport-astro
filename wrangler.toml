@@ -6,3 +6,9 @@ compatibility_flags = ["nodejs_compat"]
 # Workers AI for the search help (/api/suggest). Free plan: 10,000 neurons a day.
 [ai]
 binding = "AI"
+
+# Daily limits for visitor messages, claim codes and banner click counts (free plan).
+# For a new town, create a KV namespace called message-limits in Cloudflare and put its id here.
+[[kv_namespaces]]
+binding = "MESSAGE_LIMITS"
+id = "78b1b921fba44454baa0ad1c163e17d9"
