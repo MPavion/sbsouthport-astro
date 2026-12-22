@@ -1,0 +1,36 @@
+{
+  "name": "Acorn Dentistry",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "dental-clinic"
+  ],
+  "address": "54 Eastbank Street, Southport",
+  "postcode": "PR8 1ES",
+  "lat": "",
+  "lng": "",
+  "phone": "07766115425",
+  "email": "",
+  "website": "https://Www.Acorndentistry.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

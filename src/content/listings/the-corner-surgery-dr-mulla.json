@@ -1,0 +1,36 @@
+{
+  "name": "The Corner Surgery - Dr Mulla",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "doctor"
+  ],
+  "address": "The Corner Surgery, 117 Fylde Road, Marshside, Southport",
+  "postcode": "PR9 9XL",
+  "lat": "",
+  "lng": "",
+  "phone": "01704506055",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

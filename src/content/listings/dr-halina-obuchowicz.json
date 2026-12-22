@@ -1,0 +1,36 @@
+{
+  "name": "Dr Halina Obuchowicz",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "doctor"
+  ],
+  "address": "85 Town Lane, Southport",
+  "postcode": "PR8 6RG",
+  "lat": "",
+  "lng": "",
+  "phone": "01704546800",
+  "email": "",
+  "website": "https://www.kewsurgery-southport.nhs.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

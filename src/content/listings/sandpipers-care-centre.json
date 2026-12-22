@@ -1,0 +1,36 @@
+{
+  "name": "Sandpipers Care Centre",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "Sandpipers Centre, Fairway, Southport",
+  "postcode": "PR9 0LA",
+  "lat": "",
+  "lng": "",
+  "phone": "01704548652",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

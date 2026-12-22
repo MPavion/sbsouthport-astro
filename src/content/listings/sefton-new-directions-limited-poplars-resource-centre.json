@@ -1,0 +1,36 @@
+{
+  "name": "Sefton New Directions Limited - Poplars Resource Centre",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "2 Poplar Street, Southport",
+  "postcode": "PR8 6DX",
+  "lat": "",
+  "lng": "",
+  "phone": "01704535118",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}

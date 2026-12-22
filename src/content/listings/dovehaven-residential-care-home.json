@@ -1,0 +1,36 @@
+{
+  "name": "Dovehaven Residential Care Home",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [
+    "nursing-home"
+  ],
+  "address": "22 Albert Road, Southport",
+  "postcode": "PR9 0LG",
+  "lat": "",
+  "lng": "",
+  "phone": "01704548880",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "featured": false,
+  "source": "cqc",
+  "lastChecked": "2026-12-21"
+}
