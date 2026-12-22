@@ -1,7 +1,9 @@
 import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { leadWebhook } from '../../lib/leadWebhook';
+import { contentEnv } from '../../lib/githubContent';
 import { mailer } from '../../lib/mailer.mjs';
+import { markClaimed } from '../../lib/markClaimed';
 import index from '../../data/claim-index.json';
 import { maskEmail, emailAtDomain, isEmail, newCode } from '../../../scripts/lib/claim.mjs';
 
@@ -77,9 +79,9 @@ export const POST: APIRoute = async ({ request, locals }) => {
     await kv.put(`claim:ok:${id}`, JSON.stringify({ slug: c.slug, method: c.method, email: c.to, at }), { expirationTtl: 2 * 86400 });
 
     let marked = false;
-    const token = env.GITHUB_CONTENT_TOKEN;
-    if (token) {
-      try { marked = await markClaimed(token, env.GITHUB_CONTENT_BRANCH ?? 'main', c.slug, c.method, at.slice(0, 10)); }
+    const g = contentEnv(env);
+    if (g) {
+      try { marked = await markClaimed(g, c.slug, c.method, at.slice(0, 10)); }
       catch (err) { console.log('Could not mark listing claimed', String(err).slice(0, 300)); }
     }
     const send = leadWebhook(env);
@@ -89,22 +91,3 @@ export const POST: APIRoute = async ({ request, locals }) => {
 
   return json({ error: 'Bad request.' }, 400);
 };
-
-/** Sets claimed, claimVerifiedBy and claimedAt on the listing file in GitHub. */
-async function markClaimed(token: string, branch: string, slug: string, method: string, date: string) {
-  const url = `https://api.github.com/repos/${site.githubRepo}/contents/src/content/listings/${slug}.json`;
-  const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'sb-directory-forms', 'X-GitHub-Api-Version': '2022-11-28' };
-  const cur = await fetch(`${url}?ref=${branch}`, { headers });
-  if (!cur.ok) throw new Error(`GitHub ${cur.status}`);
-  const file = await cur.json() as { content: string; sha: string };
-  const bytes = Uint8Array.from(atob(file.content.replace(/\n/g, '')), (ch) => ch.charCodeAt(0));
-  const d = JSON.parse(new TextDecoder().decode(bytes));
-  if (d.claimed) return true;
-  Object.assign(d, { claimed: true, claimVerifiedBy: method, claimedAt: date });
-  const out = new TextEncoder().encode(JSON.stringify(d, null, 2) + '\n');
-  let bin = '';
-  for (const b of out) bin += String.fromCharCode(b);
-  const res = await fetch(url, { method: 'PUT', headers, body: JSON.stringify({ message: `Listing claimed: ${d.name} (verified by ${method})`, content: btoa(bin), sha: file.sha, branch }) });
-  if (!res.ok) throw new Error(`GitHub ${res.status}: ${await res.text()}`);
-  return true;
-}

@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 const host = new URL(site.siteUrl).host;
 const contact = operator.email ? `email ${operator.email} or use our contact page` : 'use our contact page';
 // Change this date whenever the policy changes.
-const updated = '21 December 2026';
+const updated = '22 December 2026';
 ---
 <Base title="Privacy policy" description={`How ${site.siteName} collects, uses and protects personal data, including business listings, messages and forms, and how to ask us to change or remove it.`}>
   <div class="wrap prose">
@@ -31,6 +31,11 @@ const updated = '21 December 2026';
     </ul>
     <p>Events and groups are published with the public contact email or phone you choose to give for them. Your own name and email are not published.</p>
 
+    <h2 id="accounts">Business accounts</h2>
+    <p>When you open an account we keep your name, email address, the listings you look after, and what you agreed to and when. We email you a 6-digit code each time you sign in. We also keep the changes and photos you send until we've checked them. Changes we approve are published on your listing. Our lawful basis is providing the account you asked for.</p>
+    <p>Offers are separate. Only if you tick the optional box do we email you offers from us and Cut My Utility Bills, such as energy deals, or phone and broadband ones. Our lawful basis is your consent. You can turn offers off in your account whenever you like.</p>
+    <p>If you have a Featured listing and send us an announcement, we use what you send, including your photos, to make posts for our social media pages, with your permission. An AI service helps us write the first draft from your answers, and a person checks every post. We leave your own name and email address out of what we send to it. The finished posts are public.</p>
+
     <h2>Messages you send to businesses</h2>
     <p>When you use "Send a message" to contact one or more listed businesses, we pass your name, email, phone number (if you give one), postcode and message to the businesses you chose, so they can reply to you. First we email you a 6-digit code to check the address is yours; the code is deleted after 30 minutes and your browser remembers the check for a day. We send these emails from our own mailbox, hosted by MXroute, our email provider. We keep a copy of each message for 12 months to stop the service being misused, then delete it. We never use these messages, or your details, for marketing. Our lawful basis is taking steps you have asked for and our legitimate interest in running the service safely. Once a business has your message, it handles your details under its own privacy policy.</p>
 
@@ -43,7 +48,7 @@ const updated = '21 December 2026';
     <h2 id="cookies">Cookies and analytics</h2>
     <p>We use Google Analytics to see how many people visit, which pages they read and how they found us. It sets cookies (their names start with <code>_ga</code>), so it only loads if you pick "That's fine" on the cookie notice. If you pick "No thanks", or ignore the notice, it doesn't load at all. You can change your mind whenever you like with the <a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a> link at the bottom of every page.</p>
     <p>Google Analytics records the pages you view, your rough location (town or region), your device and browser, and the site that sent you here. It doesn't keep your IP address. Google's advertising features are switched off, so none of this is used to show you ads. The detailed records are deleted after two months. Our lawful basis is your consent.</p>
-    <p>We also use Cloudflare Web Analytics, which counts visits without cookies and without identifying you. Cloudflare, which hosts the site, may set a strictly necessary security cookie to tell people from bots. The site admin area, used only by us, uses a sign-in cookie.</p>
+    <p>We also use Cloudflare Web Analytics, which counts visits without cookies and without identifying you. Cloudflare, which hosts the site, may set a strictly necessary security cookie to tell people from bots. If you sign in to a business account we set one necessary cookie that keeps you signed in for 30 days. The site admin area, used only by us, uses a sign-in cookie.</p>
     <p>Maps use map tiles from OpenStreetMap and a map script from unpkg.com, so your browser connects to those services when you view a map.</p>
 
     <h2>Who we share data with</h2>
@@ -53,6 +58,7 @@ const updated = '21 December 2026';
       <li><strong>Google</strong> runs Google Analytics, if you agree to it.</li>
       <li><strong>GitHub</strong> stores the site's content, including listings and events waiting for approval (but not the name or email of the person who sent them).</li>
       <li>Our <strong>form handling and email tools</strong> receive form submissions, store them and send our emails. Messages to businesses are sent through <strong>MXroute</strong>.</li>
+      <li>If you send us an announcement, our <strong>marketing planner</strong> stores your answers and photos, an <strong>AI service</strong> helps draft the wording, <strong>Publer</strong> schedules the posts, and they appear on social networks such as <strong>Facebook</strong>, <strong>LinkedIn</strong> and <strong>YouTube</strong>.</li>
       <li>Email checking services may be used to check that a business email address works.</li>
     </ul>
     <p>Some of these providers are based in, or use servers in, the United States. Where data leaves the UK, it is protected by the UK's adequacy rules (including the UK-US data bridge) or the UK's standard contract clauses.</p>
@@ -61,6 +67,7 @@ const updated = '21 December 2026';
     <h2>How long we keep it</h2>
     <ul>
       <li>Form messages and consent records: for as long as the listing, event or group is on the site, then up to two years, so we can show what was agreed.</li>
+      <li>Business accounts: until you ask us to close yours, or your listing leaves the site. Changes waiting to be checked are deleted once dealt with, and after 180 days at the latest.</li>
       <li>Marketing consent: until you withdraw it. We keep a note of anyone who unsubscribes so we don't email them again.</li>
       <li>Business details from public sources: while the business is listed. When a business closes we mark the listing as closed and stop using the contact details we hold for it.</li>
     </ul>

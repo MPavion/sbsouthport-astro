@@ -32,6 +32,10 @@ To run it now: GitHub → Actions → Enrich listings → Run workflow.
 
 **Town news.** The home page and `/news/` show the latest headlines from the RSS feed in `NEWS_FEED_URL` (Martin's FreshRSS "SB Southport site feed" user query, which gathers the Southport news sites). Each headline shows its source and date and links to the story on the source's own site; no article text is copied. A picture is shown only when the source's own feed supplies one for that story, loaded from the source's address (not copied here) and credited. Otherwise a plain placeholder with the source's name is shown. Headlines refresh on every build, so the nightly rebuild keeps them current. Source names and sources to leave out are under **Site settings → Town news headlines**. Without `NEWS_FEED_URL` the build uses the saved copy in `src/data/news-snapshot.json`.
 
+**Business accounts.** Owners sign in at `/account/` with an emailed 6-digit code (no password) and update their own listing. Their changes wait at `/admin/updates/` until you approve them. Accounts, waiting changes and photos are kept in the private KV store (`CLAIMS` or `MESSAGE_LIMITS`), never in this repository. The offers box is optional and starts unticked; its wording is under **Site settings**, and each choice is sent to the lead webhook as `account` or `account-offers` with the wording and date. Anything that sends offers must stop when it gets `marketing_consent: no`.
+
+**Announcements.** Featured businesses can send answers and photos from their account to YEUK, the marketing planner, which drafts social posts for you to approve there. Set `YEUK_URL`, `YEUK_KEY` and `YEUK_BRAND` in Cloudflare to switch it on. One set of posts for each paid year.
+
 **Forms.** The Add your business, Claim and Contact forms send each submission to the webhook in `LEAD_WEBHOOK_URL`, for example an n8n or Zapier webhook that emails you and adds a row to a sheet.
 
 ## How it's built

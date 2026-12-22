@@ -1,7 +1,7 @@
 import { site } from '../lib/site';
 
 // Pages that are for people, not search engines.
-const PRIVATE = ['/keystatic/', '/api/', '/setup/', '/go/', '/sponsor-stats/'];
+const PRIVATE = ['/keystatic/', '/api/', '/setup/', '/go/', '/sponsor-stats/', '/account/', '/admin/'];
 
 // Search engines and AI assistants are welcome: being found in ChatGPT, Claude, Perplexity,
 // Gemini and Copilot answers helps local businesses. They get the same rules as everyone else,

@@ -1,7 +1,7 @@
 ---
 // /claim/<listing>/: a claim page for one listing, so outreach emails can link straight to it.
 // Step 1 checks the claimant belongs to the business (a code emailed to the listing's address or to
-// an address at the business's own website). Step 2 is the usual claim form, marked as verified.
+// an address at the business's own website), then they open an account to edit the listing themselves.
 // Anyone who can't get a code can still send the form; it is then checked by hand.
 import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
@@ -25,7 +25,7 @@ const address = displayAddress(d);
     <h1>Claim {d.name}</h1>
     {address && <p class="muted">{address}</p>}
     {d.claimed ? (
-      <div class="notice"><strong>This listing has already been claimed.</strong> If that wasn't you, or you need to change something, <a href="/contact/">contact us</a>.</div>
+      <div class="notice"><strong>This listing has already been claimed.</strong> If it's yours, <a href="/account/">sign in to update it</a>. If that wasn't you, or you need to change something, <a href="/contact/">contact us</a>.</div>
     ) : (
       <>
         <p>Claiming is free for small businesses (not VAT registered). Other businesses can claim with <a href="/for-businesses/">Featured</a>. Once we know you're from the business, you can correct your details and add a photo, opening hours, news and your team.</p>
@@ -67,7 +67,7 @@ const address = displayAddress(d);
 
         <section class="card step" id="step-details">
           <h2>2. Your details and changes</h2>
-          <p class="verified-note notice" hidden><strong>Thanks, you're confirmed.</strong> We've marked the listing as claimed. Tell us anything to change below.</p>
+          <p class="verified-note notice" hidden><strong>Thanks, you're confirmed.</strong> Open a free account to update the listing yourself: your details, opening hours and photo.<br /><a class="btn" id="open-account" href="/account/">Open my account</a></p>
           <LeadForm kind="claim" listing={d.name} listingSlug={listing.id} />
         </section>
       </>
@@ -106,7 +106,8 @@ const address = displayAddress(d);
       e.preventDefault(); show('');
       const r = await post({ action: 'verify', id, code: new FormData(verify).get('code') });
       if (!r.ok) { show(r.data.error ?? 'Something went wrong. Please try again.'); return; }
-      document.querySelector<HTMLInputElement>('#step-details form.lead input[name=claim_id]')!.value = id;
+      document.querySelector<HTMLAnchorElement>('#open-account')!.href = `/account/?claim=${encodeURIComponent(id)}`;
+      document.querySelector<HTMLElement>('#step-details form.lead')!.hidden = true;
       verify.hidden = true;
       document.querySelector<HTMLElement>('.verified-note')!.hidden = false;
       document.querySelector('#step-details')?.scrollIntoView({ behavior: 'smooth' });
