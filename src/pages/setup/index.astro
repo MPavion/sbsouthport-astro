@@ -38,10 +38,16 @@ const steps: Step[] = [
     links: [['Stripe API keys', 'https://dashboard.stripe.com/apikeys'], ['Stripe webhooks', 'https://dashboard.stripe.com/webhooks'], ['Stripe customer portal', 'https://dashboard.stripe.com/settings/billing/portal'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
-    title: 'Visitor messages to businesses (Resend, free plan)',
-    done: has('RESEND_API_KEY') && has('MESSAGE_LIMITS') && has('TURNSTILE_SECRET_KEY') && has('PUBLIC_TURNSTILE_SITE_KEY'),
-    body: 'Lets visitors tick up to 10 businesses on a category page and send them one message. Until this is set up, visitors are shown phone numbers instead. 1) Sign up at Resend (free: 100 emails a day), add your domain and copy the DNS records it gives you into Cloudflare DNS. 2) Create an API key and add it in Cloudflare as RESEND_API_KEY (and optionally MESSAGE_FROM, for example "SB Southport &lt;messages@sbsouthport.com&gt;"). 3) Create a KV namespace called message-limits and bind it to the Pages project as MESSAGE_LIMITS (Settings → Bindings). It keeps the limit of 10 businesses per sender per day; without it nothing is sent. 4) Create a Turnstile widget for your domain and add PUBLIC_TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY. Then redeploy.',
-    links: [['Resend', 'https://resend.com/signup'], ['Turnstile', 'https://dash.cloudflare.com/?to=/:account/turnstile'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+    title: 'Sending emails (n8n and your own mailbox)',
+    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')),
+    body: 'Used for visitor messages to businesses and for claim codes. 1) Create a mailbox just for the site, for example messages@sbsouthport.com, with an email host that allows website emails (MXroute allows 400 an hour per address). Add its SPF and DKIM records in Cloudflare DNS, keeping one SPF record that lists every sender. 2) In n8n, import n8n/send-emails.json from the repository, change the sender address in its "Check request" step for a new town, then choose the mailbox SMTP login and the webhook secret as credentials and publish it. 3) Add the webhook address in Cloudflare as MAIL_WEBHOOK_URL. It uses LEAD_WEBHOOK_SECRET as its password unless you add a separate MAIL_WEBHOOK_SECRET. Then redeploy.',
+    links: [['Workflow file', `${repo}/blob/main/n8n/send-emails.json`], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: 'Visitor messages to businesses',
+    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')) && has('MESSAGE_LIMITS') && has('TURNSTILE_SECRET_KEY') && has('PUBLIC_TURNSTILE_SITE_KEY'),
+    body: 'Lets visitors tick up to 10 businesses on a category page and send them one message. Until this is set up, visitors are shown phone numbers instead. 1) Finish "Sending emails" above. 2) Create a KV namespace called message-limits and bind it to the Pages project as MESSAGE_LIMITS (Settings → Bindings). It keeps the limit of 10 businesses per sender per day; without it nothing is sent. 3) Create a Turnstile widget for your domain and add PUBLIC_TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY. Then redeploy.',
+    links: [['Turnstile', 'https://dash.cloudflare.com/?to=/:account/turnstile'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
     title: "What's On submissions straight into the admin (optional)",
@@ -86,10 +92,10 @@ const steps: Step[] = [
     links: [['Open Enrich listings', `${repo}/actions/workflows/enrich-listings.yml`]],
   },
   {
-    title: 'Claim checks by emailed code (Resend, free plan)',
-    done: has('RESEND_API_KEY') && (has('CLAIMS') || has('MESSAGE_LIMITS')),
-    body: 'When someone claims a listing, we email a 6-digit code to the address we hold for the business, or to an address at its own website, so only the business can claim it. 1) In Resend, add and verify your domain (DNS records go in Cloudflare DNS), create an API key and add it in Cloudflare as RESEND_API_KEY. Optionally set CLAIM_FROM, for example "SB Southport &lt;verify@sbsouthport.com&gt;". 2) Create a KV namespace (for example "claims") and bind it to the Pages project as CLAIMS (Settings → Bindings). If visitor messages are set up, their MESSAGE_LIMITS binding works too. 3) With GITHUB_CONTENT_TOKEN set, a confirmed claim ticks "Claimed by owner" on the listing by itself. Until this is done, claims arrive by the form and you check them by hand.',
-    links: [['Resend', 'https://resend.com/signup'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+    title: 'Claim checks by emailed code',
+    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')) && (has('CLAIMS') || has('MESSAGE_LIMITS')),
+    body: 'When someone claims a listing, we email a 6-digit code to the address we hold for the business, or to an address at its own website, so only the business can claim it. 1) Finish "Sending emails" above. 2) Create a KV namespace (for example "claims") and bind it to the Pages project as CLAIMS (Settings → Bindings). If visitor messages are set up, their MESSAGE_LIMITS binding works too. 3) With GITHUB_CONTENT_TOKEN set, a confirmed claim ticks "Claimed by owner" on the listing by itself. Until this is done, claims arrive by the form and you check them by hand.',
+    links: [['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
     title: 'Sponsor banner click counts',

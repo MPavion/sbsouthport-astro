@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { leadWebhook } from '../../lib/leadWebhook';
+import { mailer } from '../../lib/mailer.mjs';
 import index from '../../data/claim-index.json';
 import { maskEmail, emailAtDomain, isEmail, newCode } from '../../../scripts/lib/claim.mjs';
 
@@ -9,7 +10,7 @@ export const prerender = false;
 // Checks that someone claiming a listing belongs to the business, by emailing a 6-digit code to
 //  - the email address we hold for the listing ("listing-email"), or
 //  - an address they give at the business's own website domain ("domain-email").
-// Needs RESEND_API_KEY and a KV namespace bound as CLAIMS (or the MESSAGE_LIMITS one).
+// Needs the mail webhook (MAIL_WEBHOOK_URL, see src/lib/mailer.mjs) and a KV namespace bound as CLAIMS (or the MESSAGE_LIMITS one).
 // When a code is right, the listing is marked claimed (if GITHUB_CONTENT_TOKEN is set) and
 // LEAD_WEBHOOK_URL is told. The claimant's name and email are never saved in the repository.
 type Entry = { n: string; e: string; d: string; o: string; p: string };
@@ -23,7 +24,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
   let body: Record<string, string> = {};
   try { body = await request.json(); } catch { return json({ error: 'Bad request.' }, 400); }
   if (body.company_website) return json({ error: 'Bad request.' }, 400); // honeypot
-  if (!kv || !env.RESEND_API_KEY) return json({ error: 'not-set-up' }, 503);
+  const sendEmails = mailer(env, site.siteName);
+  if (!kv || !sendEmails) return json({ error: 'not-set-up' }, 503);
 
   if (body.action === 'start') {
     const slug = String(body.slug ?? '');
@@ -50,15 +52,9 @@ export const POST: APIRoute = async ({ request, locals }) => {
     const id = crypto.randomUUID();
     const code = newCode();
     await kv.put(`claim:code:${id}`, JSON.stringify({ slug, method, to, code, tries: 0, name: String(body.name ?? '').slice(0, 120) }), { expirationTtl: CODE_TTL });
-    const from = env.CLAIM_FROM ?? env.MESSAGE_FROM ?? `${site.siteName} <verify@${new URL(site.siteUrl).hostname.replace(/^www\./, '')}>`;
     const text = `Your ${site.siteName} code is ${code}\n\nSomeone asked to claim the free listing for ${l.n} on ${site.siteName} (${site.siteUrl}/listing/${slug}/). Type this code on the claim page to confirm it is you. It works for 30 minutes.\n\nIf this wasn't you or someone at your business, you can ignore this email. Nothing changes without the code.\n\n${site.siteName}, ${site.siteUrl}`;
-    const res = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from, to: [to], subject: `${code} is your ${site.siteName} code`, text }),
-    });
-    if (!res.ok) {
-      console.log('Resend error', res.status, await res.text());
+    const sent = await sendEmails([{ id, to, subject: `${code} is your ${site.siteName} code`, text }]);
+    if (!sent.has(id)) {
       return json({ error: 'We could not send the code just now. Please try again later or ask us to check by hand.' }, 502);
     }
     return json({ id, sentTo: maskEmail(to) });

@@ -1,0 +1,140 @@
+{
+  "name": "SB sites: send site emails (visitor messages, claim codes)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sb-site-send-email",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "mail-hook",
+      "name": "Site asks to send",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "sb-site-send-email"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Change these two lines for another town.\nconst FROM_ADDRESS = 'messages@sbsouthport.com';\nconst SITE = 'SB Southport';\n\n// Only the site's server knows the webhook secret, but check everything again anyway.\nconst MAX_EMAILS = 11; // 10 businesses, plus one spare\nconst body = $input.first().json.body ?? {};\nconst emails = Array.isArray(body.emails) ? body.emails : [];\nconst address = /^[^\\s@<>\"',;]+@[^\\s@<>\"',;]+\\.[a-z]{2,}$/i;\nconst line = (v, max) => String(v ?? '').replace(/[\\r\\n]+/g, ' ').trim().slice(0, max);\n\nif (body.site !== SITE) throw new Error('Unknown site');\nif (!emails.length || emails.length > MAX_EMAILS) throw new Error('Wrong number of emails');\n\nreturn emails.map((e, i) => {\n  const to = String(e.to ?? '').trim();\n  const replyTo = String(e.replyTo ?? '').trim();\n  const subject = line(e.subject, 200);\n  const text = String(e.text ?? '').slice(0, 6000);\n  if (!e.id || !address.test(to) || (replyTo && !address.test(replyTo)) || !subject || !text) throw new Error('Email not valid');\n  return { json: { id: String(e.id), from: `${SITE} <${FROM_ADDRESS}>`, to, replyTo, subject, text }, pairedItem: 0 };\n});"
+      },
+      "id": "mail-check",
+      "name": "Check request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $json.from }}",
+        "toEmail": "={{ $json.to }}",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "text",
+        "text": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false,
+          "replyTo": "={{ $json.replyTo }}"
+        }
+      },
+      "id": "mail-send",
+      "name": "Send from site mailbox",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        300
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// One line per email: did the mail server accept it?\nconst asked = $('Check request').all();\nconst sent = $input.all();\nreturn [{ json: { results: asked.map((a, i) => {\n  const r = sent[i]?.json ?? {};\n  return { id: a.json.id, ok: !r.error && Array.isArray(r.accepted) && r.accepted.length > 0 };\n}) } }];"
+      },
+      "id": "mail-result",
+      "name": "List what was sent",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "mail-answer",
+      "name": "Tell the site",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Site asks to send": {
+      "main": [
+        [
+          {
+            "node": "Check request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check request": {
+      "main": [
+        [
+          {
+            "node": "Send from site mailbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send from site mailbox": {
+      "main": [
+        [
+          {
+            "node": "List what was sent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List what was sent": {
+      "main": [
+        [
+          {
+            "node": "Tell the site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 60,
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "none",
+    "timezone": "Europe/London"
+  },
+  "active": false
+}

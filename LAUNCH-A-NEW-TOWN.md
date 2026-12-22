@@ -52,7 +52,7 @@ Companies House only lists registered companies. Shops, trades and sole traders 
 
 ## 4. Put it live
 
-Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new domain, and set up the Keystatic GitHub sign-in for the new repo. Set `LEAD_WEBHOOK_URL` so the new town's forms reach you, and tag them with the town in n8n. Set `NEWS_FEED_URL` to an RSS feed of the town's news (for example a FreshRSS user query for a category of local news feeds; see the README) so the home page and /news/ show local headlines.
+Follow "Hosting (Cloudflare Pages)" in the README with the new repo. Use the new domain, and set up the Keystatic GitHub sign-in for the new repo. Set `LEAD_WEBHOOK_URL` so the new town's forms reach you, and tag them with the town in n8n. To send visitor messages and claim codes, create a mailbox for the new town, copy the n8n workflow in `n8n/send-emails.json` with that town's sender address, and set `MAIL_WEBHOOK_URL`. Set `NEWS_FEED_URL` to an RSS feed of the town's news (for example a FreshRSS user query for a category of local news feeds; see the README) so the home page and /news/ show local headlines.
 
 ## Keeping towns in step
 
