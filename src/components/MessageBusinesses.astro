@@ -46,6 +46,14 @@ const CONSENT = consentText(site.siteName);
     <p id="msg-error" class="msg-error" role="alert" hidden></p>
     <button type="submit" class="btn" id="msg-send">Send message</button>
   </form>
+  <form id="msg-code" method="dialog" novalidate hidden>
+    <h2>Check your email</h2>
+    <p>We sent a 6-digit code to <strong id="msg-code-to"></strong>. Type it here to send your message.</p>
+    <label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required /></label>
+    <p id="msg-code-error" class="msg-error" role="alert" hidden></p>
+    <button type="submit" class="btn" id="msg-code-send">Send message</button>
+    <p class="msg-code-more"><button type="button" class="linkbtn" id="msg-code-again">Send a new code</button> <button type="button" class="linkbtn" id="msg-code-back">Change my details</button></p>
+  </form>
   <div id="msg-done" hidden tabindex="-1"></div>
 </dialog>
 
@@ -55,6 +63,13 @@ const CONSENT = consentText(site.siteName);
   const tray = document.getElementById('msg-tray')!;
   const done = document.getElementById('msg-done')!;
   const errorEl = document.getElementById('msg-error')!;
+  const codeForm = document.getElementById('msg-code') as HTMLFormElement;
+  const codeInput = codeForm.elements.namedItem('code') as HTMLInputElement;
+  const codeErrorEl = document.getElementById('msg-code-error')!;
+  const codeSendBtn = document.getElementById('msg-code-send') as HTMLButtonElement;
+  const codeAgainBtn = document.getElementById('msg-code-again') as HTMLButtonElement;
+  const VERIFIED = 'msg-verified'; // this browser's proof that the address was confirmed (good for a day)
+  let codeId = '';
   const sendBtn = document.getElementById('msg-send') as HTMLButtonElement;
   const max = Number(dialog.dataset.max);
   const siteKey = dialog.dataset.sitekey ?? '';
@@ -103,6 +118,7 @@ const CONSENT = consentText(site.siteName);
     if (!single && !chosen.length) return;
     renderTo();
     form.hidden = false;
+    codeForm.hidden = true;
     done.hidden = true;
     errorEl.hidden = true;
     opened = Date.now();
@@ -126,6 +142,7 @@ const CONSENT = consentText(site.siteName);
     html += '<button type="button" class="btn secondary" id="msg-finish">Done</button>';
     done.innerHTML = html;
     form.hidden = true;
+    codeForm.hidden = true;
     done.hidden = false;
     done.focus();
     document.getElementById('msg-finish')!.addEventListener('click', () => dialog.close());
@@ -135,33 +152,60 @@ const CONSENT = consentText(site.siteName);
     }
   }
 
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    errorEl.hidden = true;
-    if (!form.reportValidity()) return;
+  // Sends the form, with the code once there is one. The first answer is usually "we have emailed you a code".
+  async function send(errorBox: HTMLElement, btn: HTMLButtonElement, code?: string) {
+    errorBox.hidden = true;
+    const label = btn.textContent;
     const f = new FormData(form);
     const body = {
       ...Object.fromEntries(f),
       businesses: (single ? [single] : chosen).map((c) => c.slug),
       started: opened,
       turnstile: siteKey ? String(f.get('cf-turnstile-response') ?? '') : '',
+      verified: localStorage.getItem(VERIFIED) ?? '',
+      ...(code === undefined ? {} : { codeId, code }),
     };
-    sendBtn.disabled = true;
-    sendBtn.textContent = 'Sending…';
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
     try {
       const res = await fetch('/api/message/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       const r = await res.json();
       if (!r.ok) throw new Error(r.error || 'Something went wrong. Please try again.');
+      if (r.needCode) {
+        codeId = r.codeId;
+        document.getElementById('msg-code-to')!.textContent = String(f.get('email'));
+        codeForm.reset();
+        form.hidden = true;
+        codeForm.hidden = false;
+        codeInput.focus();
+        return;
+      }
+      if (r.verified) localStorage.setItem(VERIFIED, r.verified);
       form.reset();
       showResult(r);
     } catch (err) {
-      errorEl.textContent = err instanceof Error && err.message !== 'Failed to fetch' ? err.message : 'We could not reach the server. Please check your connection and try again.';
-      errorEl.hidden = false;
+      errorBox.textContent = err instanceof Error && err.message !== 'Failed to fetch' ? err.message : 'We could not reach the server. Please check your connection and try again.';
+      errorBox.hidden = false;
     } finally {
-      sendBtn.disabled = false;
-      sendBtn.textContent = 'Send message';
+      btn.disabled = false;
+      btn.textContent = label;
       if (turnstileId !== undefined) (window as any).turnstile?.reset(turnstileId);
     }
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (form.reportValidity()) send(errorEl, sendBtn);
+  });
+  codeForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (codeForm.reportValidity()) send(codeErrorEl, codeSendBtn, codeInput.value);
+  });
+  codeAgainBtn.addEventListener('click', () => send(codeErrorEl, codeAgainBtn));
+  document.getElementById('msg-code-back')!.addEventListener('click', () => {
+    codeForm.hidden = true;
+    form.hidden = false;
+    (form.elements.namedItem('email') as HTMLInputElement).focus();
   });
 
   document.getElementById('msg-to')!.addEventListener('click', (e) => {
@@ -206,10 +250,14 @@ const CONSENT = consentText(site.siteName);
   .msg-to-label { margin: 0; font-weight: 600; }
   .msg-to { margin: 4px 0 16px; padding-left: 20px; }
   .msg-to li { margin: 2px 0; }
-  #msg-form label { display: grid; gap: 4px; font-weight: 600; margin-bottom: 12px; }
-  #msg-form input:not([type='checkbox']), #msg-form textarea { font: inherit; font-weight: 400; padding: 10px 12px; min-height: 44px; border: 1px solid #c9d2d8; border-radius: 8px; width: 100%; box-sizing: border-box; }
+  #msg-form label, #msg-code label { display: grid; gap: 4px; font-weight: 600; margin-bottom: 12px; }
+  #msg-form input:not([type='checkbox']), #msg-form textarea, #msg-code input { font: inherit; font-weight: 400; padding: 10px 12px; min-height: 44px; border: 1px solid #c9d2d8; border-radius: 8px; width: 100%; box-sizing: border-box; }
   #msg-form label.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 0.92rem; }
   #msg-form label.check input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--teal); }
+  #msg-code h2 { margin: 0; font-size: 1.3rem; }
+  #msg-code input { max-width: 180px; letter-spacing: 0.2em; }
+  .msg-code-more { display: flex; gap: 20px; margin-bottom: 0; }
+  .msg-code-more .linkbtn { background: none; border: 0; padding: 0; min-height: 44px; font: inherit; color: var(--teal); text-decoration: underline; cursor: pointer; }
   .msg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
   @media (max-width: 560px) { .msg-row { grid-template-columns: 1fr; } .msg-dialog { padding: 16px; } }
   .msg-hp { position: absolute; left: -9999px; }
