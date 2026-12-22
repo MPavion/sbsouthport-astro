@@ -38,7 +38,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 | `news` | Names of the town's news websites, and any sources to leave out | `{"sources":[{"host":"liverpoolecho.co.uk","name":"Liverpool Echo"}]}` |
 | `marketingOptInText` | Wording of the optional marketing box on forms | as is, or your own |
 
-Also change `name` in `wrangler.toml` to the new site name, and rewrite the About page (`src/content/pages/about.mdoc`, or **Pages → About page** in the admin), which names the town. Replace `src/data/news-snapshot.json` with `[]` so the new town doesn't show Southport headlines before its feed is set.
+Also change `name` in `wrangler.toml` to the new site name and the `MESSAGE_LIMITS` id to a new KV namespace in the new town's Cloudflare account, and rewrite the About page (`src/content/pages/about.mdoc`, or **Pages → About page** in the admin), which names the town. Replace `src/data/news-snapshot.json` with `[]` so the new town doesn't show Southport headlines before its feed is set.
 
 ## 3. Add the Companies House key and seed listings
 
