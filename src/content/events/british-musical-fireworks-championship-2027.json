@@ -1,0 +1,29 @@
+{
+  "status": "live",
+  "group": null,
+  "organiser": null,
+  "startTime": null,
+  "endTime": null,
+  "endDate": "2027-09-26",
+  "repeat": "none",
+  "repeatUntil": null,
+  "skipDates": [],
+  "address": null,
+  "postcode": "PR8 1RX",
+  "cost": null,
+  "contactEmail": null,
+  "contactPhone": null,
+  "source": "admin",
+  "submittedAt": null,
+  "description": null,
+  "title": "British Musical Fireworks Championship 2027",
+  "category": "outdoors",
+  "audience": [
+    "everyone",
+    "families"
+  ],
+  "summary": "Firework teams compete with displays set to music, over two nights.",
+  "date": "2027-09-25",
+  "venue": "Victoria Park",
+  "website": "https://www.visitsouthport.com/whats-on/top-events/british-musical-fireworks-championship/"
+}
