@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { slugify } from '../../lib/recurrence.mjs';
 import { leadWebhook } from '../../lib/leadWebhook';
+import { formGuard } from '../../lib/formGuard';
 import { contentEnv, createFile, textToB64, bytesToB64 } from '../../lib/githubContent';
 import { stripeEnv, stripe } from '../../lib/stripe';
 
@@ -56,6 +57,8 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   if (!pics.banner && !pics.logo && !f.headline) return bad('Please upload a banner or a logo, or write a headline.');
 
   const env = (locals as any).runtime?.env ?? {};
+  const refused = await formGuard(request, env, form, f.email);
+  if (refused) return refused;
   const gh = contentEnv(env);
   const { key } = stripeEnv(env);
   const base = slugify(f.business) || 'advertiser';

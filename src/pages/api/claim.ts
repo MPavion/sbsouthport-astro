@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { leadWebhook } from '../../lib/leadWebhook';
 import { contentEnv } from '../../lib/githubContent';
+import { human } from '../../lib/turnstile';
 import { mailer } from '../../lib/mailer.mjs';
 import { markClaimed } from '../../lib/markClaimed';
 import index from '../../data/claim-index.json';
@@ -44,6 +45,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
 
     // Limits: 3 codes a day per listing, 10 a day per visitor, so nobody can flood a business with emails.
     const ip = request.headers.get('cf-connecting-ip') ?? 'unknown';
+    if ((await human(env, String(body.turnstile ?? ''), ip === 'unknown' ? '' : ip)) === false) return json({ error: 'The "are you human" check did not work. Please try again.' }, 400);
     const day = new Date().toISOString().slice(0, 10);
     for (const [key, max] of [[`claim:n:${slug}:${day}`, 3], [`claim:ip:${ip}:${day}`, 10]] as const) {
       const n = Number((await kv.get(key)) ?? 0);

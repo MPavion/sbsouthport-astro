@@ -4,6 +4,7 @@
 // so those steps link to the right GitHub pages instead.
 import Base from '../../layouts/Base.astro';
 import { site } from '../../lib/site';
+import { turnstileSiteKey } from '../../lib/turnstile';
 export const prerender = false;
 
 const env = { ...(import.meta.env ?? {}), ...((Astro.locals as any).runtime?.env ?? {}) } as Record<string, string | undefined>;
@@ -45,9 +46,15 @@ const steps: Step[] = [
   },
   {
     title: 'Visitor messages to businesses',
-    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')) && has('MESSAGE_LIMITS') && has('TURNSTILE_SECRET_KEY') && has('PUBLIC_TURNSTILE_SITE_KEY'),
-    body: 'Lets visitors tick up to 10 businesses on a category page and send them one message. Until this is set up, visitors are shown phone numbers instead. 1) Finish "Sending emails" above. 2) Create a KV namespace called message-limits in Cloudflare and put its id in wrangler.toml, under MESSAGE_LIMITS. It keeps the limit of 10 businesses per sender per day; without it nothing is sent. 3) Create a Turnstile widget for your domain and add PUBLIC_TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY. Then redeploy.',
-    links: [['Turnstile', 'https://dash.cloudflare.com/?to=/:account/turnstile'], ['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+    done: has('MAIL_WEBHOOK_URL') && (has('MAIL_WEBHOOK_SECRET') || has('LEAD_WEBHOOK_SECRET')) && has('MESSAGE_LIMITS'),
+    body: 'Lets visitors tick up to 10 businesses on a category page and send them one message. Until this is set up, visitors are shown phone numbers instead. 1) Finish "Sending emails" above. 2) Create a KV namespace called message-limits in Cloudflare and put its id in wrangler.toml, under MESSAGE_LIMITS. It keeps the limit of 10 businesses per sender per day; without it nothing is sent. 3) Set up "Spam protection" below. Then redeploy.',
+    links: [['KV namespaces', 'https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
+  },
+  {
+    title: 'Spam protection ("are you human" check)',
+    done: !!turnstileSiteKey && has('TURNSTILE_SECRET_KEY'),
+    body: 'Checks that people sending the forms, or asking for a code, are not bots. Create a Turnstile widget for your domain in Cloudflare. Put its site key in Site settings first, and once that is live add its secret key in Cloudflare as TURNSTILE_SECRET_KEY and redeploy. Daily limits on the forms work without it, using the MESSAGE_LIMITS storage.',
+    links: [['Turnstile', 'https://dash.cloudflare.com/?to=/:account/turnstile'], ['Site settings', '/keystatic/singleton/settings'], ['Cloudflare dashboard', 'https://dash.cloudflare.com/?to=/:account/workers-and-pages']],
   },
   {
     title: "What's On submissions straight into the admin (optional)",

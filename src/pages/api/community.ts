@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { site } from '../../lib/site';
 import { slugify, EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../../lib/recurrence.mjs';
 import { leadWebhook } from '../../lib/leadWebhook';
+import { formGuard } from '../../lib/formGuard';
 
 export const prerender = false;
 
@@ -67,6 +68,8 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   } : null;
 
   const env = (locals as any).runtime?.env ?? {};
+  const refused = await formGuard(request, env, form, f.email);
+  if (refused) return refused;
   const send = leadWebhook(env);
   const token = env.GITHUB_CONTENT_TOKEN ?? import.meta.env.GITHUB_CONTENT_TOKEN;
   const branch = env.GITHUB_CONTENT_BRANCH ?? import.meta.env.GITHUB_CONTENT_BRANCH ?? 'main';

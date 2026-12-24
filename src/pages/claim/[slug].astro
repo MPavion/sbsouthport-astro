@@ -5,6 +5,7 @@
 // Anyone who can't get a code can still send the form; it is then checked by hand.
 import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
+import HumanCheck from '../../components/HumanCheck.astro';
 import { liveListings, displayAddress } from '../../lib/data';
 import { isOwnSite } from '../../../scripts/lib/enrich-core.mjs';
 import { maskEmail, claimDomain, isEmail } from '../../../scripts/lib/claim.mjs';
@@ -50,6 +51,7 @@ const address = displayAddress(d);
                   <label class="domain-email" hidden={!!masked}>Your email at {domain}
                     <input type="email" name="email" placeholder={`you@${domain}`} autocomplete="email" /></label>
                 )}
+                <HumanCheck />
                 <button class="btn" type="submit">Email me a code</button>
               </form>
               <form id="code-verify" class="lead code-form" hidden>
@@ -92,7 +94,8 @@ const address = displayAddress(d);
       e.preventDefault(); show('');
       const f = new FormData(start);
       const btn = start.querySelector('button')!; btn.disabled = true;
-      const r = await post({ action: 'start', slug: root.dataset.slug, method: f.get('method'), email: f.get('email'), name: f.get('name'), company_website: f.get('company_website') });
+      const r = await post({ action: 'start', slug: root.dataset.slug, method: f.get('method'), email: f.get('email'), name: f.get('name'), company_website: f.get('company_website'), turnstile: f.get('cf-turnstile-response') });
+      start.dispatchEvent(new Event('human-check-used'));
       btn.disabled = false;
       if (r.status === 503) { show('Email codes are not switched on yet, so please send the form below and we will check by hand.'); return; }
       if (!r.ok) { show(r.data.error ?? 'Something went wrong. Please try again.'); return; }

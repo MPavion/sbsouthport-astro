@@ -1,0 +1,74 @@
+---
+// The "are you human" check (Cloudflare Turnstile) for a form. Put it just above the submit button.
+// Shows nothing until the site key is set (see src/lib/turnstile.ts).
+import { turnstileSiteKey } from '../lib/turnstile';
+import { operator } from '../lib/site';
+---
+{turnstileSiteKey && (
+  <div class="human-check" data-sitekey={turnstileSiteKey} data-contact={operator.email}>
+    <div class="human-box"></div>
+    <p class="human-note" role="status" hidden></p>
+    <noscript><p>This form needs JavaScript.{operator.email && <> You can email us instead: <a href={`mailto:${operator.email}`}>{operator.email}</a></>}</p></noscript>
+  </div>
+)}
+
+<script>
+  // Holds the form until the check has passed, then sends it. Usually that is instant and needs no click.
+  const checks = [...document.querySelectorAll<HTMLElement>('.human-check')].map((box) => {
+    const form = box.closest('form')!;
+    const note = box.querySelector<HTMLElement>('.human-note')!;
+    const say = (t = '') => { note.textContent = t; note.hidden = !t; };
+    const c = { box, form, id: undefined as string | undefined, token: '', failed: false, waiting: null as null | { by: HTMLElement | null }, say };
+    form.addEventListener('submit', (e) => {
+      if (c.token) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      c.waiting = { by: (e as SubmitEvent).submitter };
+      say(c.failed ? problem(c) : 'Checking you\'re human. This form will send itself in a moment.');
+    }, true);
+    return c;
+  });
+  type Check = (typeof checks)[number];
+
+  function problem(c: Check) {
+    const mail = c.box.dataset.contact;
+    return `The "are you human" check could not load. Please reload the page and try again${mail ? `, or email us at ${mail}` : ''}.`;
+  }
+  function fail(c: Check) {
+    c.failed = true;
+    if (c.waiting) c.say(problem(c));
+  }
+
+  function draw() {
+    for (const c of checks) {
+      c.id = (window as any).turnstile.render(c.box.querySelector('.human-box'), {
+        sitekey: c.box.dataset.sitekey, size: 'flexible',
+        callback: (token: string) => {
+          c.token = token; c.failed = false; c.say();
+          if (c.waiting) { const { by } = c.waiting; c.waiting = null; c.form.requestSubmit(by); }
+        },
+        'expired-callback': () => { c.token = ''; },
+        'error-callback': () => { c.token = ''; fail(c); },
+      });
+    }
+  }
+  /** Each pass can be used once, so ask for a new one after sending. */
+  const reset = (c: Check) => { c.token = ''; if (c.id !== undefined) (window as any).turnstile.reset(c.id); };
+
+  if (checks.length) {
+    (window as any).onHumanCheck = draw;
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onHumanCheck';
+    s.async = true;
+    s.onerror = () => checks.forEach(fail);
+    document.head.append(s);
+    for (const c of checks) c.form.addEventListener('human-check-used', () => reset(c));
+    // Coming back to the form with the browser's Back button.
+    window.addEventListener('pageshow', (e) => { if (e.persisted) checks.forEach(reset); });
+  }
+</script>
+
+<style>
+  .human-check { margin: 4px 0; }
+  .human-note { margin: 8px 0 0; font-weight: 600; }
+</style>

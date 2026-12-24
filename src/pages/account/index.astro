@@ -3,10 +3,10 @@
 // need for your social media posts. The page is static; everything personal comes from /api/account/ once signed in.
 import Base from '../../layouts/Base.astro';
 import { site } from '../../lib/site';
+import { turnstileSiteKey as siteKey } from '../../lib/turnstile';
 import { FIELDS, DAYS } from '../../lib/listingEdits.mjs';
 import { MAX_PHOTOS, RIGHTS_TEXT, USE_TEXT } from '../../lib/announcement.mjs';
 import { OFFERS_TEXT } from '../../lib/accountServer';
-const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
 const long = new Set(['description']);
 const links = new Set(['website', 'facebook', 'instagram', 'twitter', 'linkedin', 'youtube']);
 ---
