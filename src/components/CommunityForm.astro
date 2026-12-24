@@ -1,5 +1,6 @@
 ---
 import { site } from '../lib/site';
+import HumanCheck from './HumanCheck.astro';
 import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from '../lib/recurrence.mjs';
 interface Props { kind: 'event' | 'group'; }
 const { kind } = Astro.props;
@@ -91,6 +92,7 @@ const CONSENT_VERSION = '2026-12-12-community';
   <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
   <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
     <span>{MARKETING_TEXT} (optional)</span></label>
+  <HumanCheck />
   <button class="btn" type="submit">Send for checking</button>
   <p class="muted" style="font-size:.85rem">We check every entry before it goes live. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>

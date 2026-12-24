@@ -3,8 +3,8 @@
 // write one message, and it is emailed to each business separately through /api/message/.
 // On a listing page, a button with data-message-one does the same for one business.
 import { site } from '../lib/site';
+import { turnstileSiteKey as siteKey } from '../lib/turnstile';
 import { MAX_RECIPIENTS, EMAIL_DAILY_LIMIT, MAX_MESSAGE, consentText, CONSENT_VERSION } from '../lib/messaging.mjs';
-const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
 const CONSENT = consentText(site.siteName);
 ---
 <div id="msg-tray" class="msg-tray" hidden role="region" aria-label="Businesses you have chosen to message">

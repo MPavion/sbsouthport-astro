@@ -6,6 +6,7 @@
   "siteUrl": "https://sbsouthport.com",
   "githubRepo": "MPavion/sbsouthport-astro",
   "googleAnalyticsId": "G-KLK6QQCWW0",
+  "turnstileSiteKey": "0x4AAAAAAG_kFHIxShODIDv4",
   "postcodeDistricts": [
     "PR8",
     "PR9"

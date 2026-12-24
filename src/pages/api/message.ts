@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { leadWebhook } from '../../lib/leadWebhook';
 import { site } from '../../lib/site';
 import { mailer } from '../../lib/mailer.mjs';
+import { human, turnstileSiteKey } from '../../lib/turnstile';
 import { startCode, checkCode, isVerified, codeEmail } from '../../lib/emailCheck.mjs';
 import recipients from '../../data/message-recipients.json';
 import { validateMessage, businessEmail, visitorEmail, consentText, CONSENT_VERSION, EMAIL_DAILY_LIMIT, remainingToday } from '../../lib/messaging.mjs';
@@ -16,7 +17,7 @@ export const prerender = false;
 // Settings (Cloudflare → Pages project → Settings → Variables and secrets):
 //   MAIL_WEBHOOK_URL      the n8n webhook that sends the emails (see src/lib/mailer.mjs). Without it, or without its
 //                         secret, nothing is emailed and the visitor is shown phone numbers instead.
-//   TURNSTILE_SECRET_KEY  with PUBLIC_TURNSTILE_SITE_KEY at build time: the "are you human" check, before a code is emailed. Optional.
+//   TURNSTILE_SECRET_KEY  with turnstileSiteKey in site.config.json: the "are you human" check, before a code is emailed. Optional.
 //   MESSAGE_LIMITS        KV namespace binding (free plan is fine). Counts business emails per sender address
 //                         (EMAIL_DAILY_LIMIT a day) and per IP. Required: without it no emails are sent.
 //   LEAD_WEBHOOK_URL      every enquiry is logged here (who, which businesses, the consent wording), like the other forms.
@@ -29,20 +30,6 @@ const list = recipients as Record<string, Recipient>;
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
-
-async function turnstileOk(secret: string, token: string, ip: string) {
-  if (!token) return false;
-  const body = new FormData();
-  body.append('secret', secret);
-  body.append('response', token);
-  if (ip) body.append('remoteip', ip);
-  try {
-    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body });
-    return !!((await r.json()) as { success?: boolean }).success;
-  } catch {
-    return false;
-  }
-}
 
 // Daily counts of business emails sent, per sender email and per IP. KV is eventually consistent,
 // so two sends in the same second could both pass; that is fine for a limit of this size.
@@ -76,8 +63,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
   const ip = request.headers.get('CF-Connecting-IP') ?? '';
   // The check belongs to the step that asks for a code; a typed code already followed it.
   const codeId = String(input.codeId ?? '');
-  const human = env.TURNSTILE_SECRET_KEY && !codeId ? await turnstileOk(env.TURNSTILE_SECRET_KEY, String(input.turnstile ?? ''), ip) : null;
-  if (human === false) return json({ ok: false, error: 'The "are you human" check did not work. Please tick it again and resend.' }, 400);
+  const passed = codeId ? null : await human(env, String(input.turnstile ?? ''), ip);
+  if (passed === false) return json({ ok: false, error: 'The "are you human" check did not work. Please tick it again and resend.' }, 400);
 
   const siteUrl = String(site.siteUrl).replace(/\/$/, '');
   const chosen = data.slugs.filter((s) => list[s]).map((slug) => ({ slug, ...list[slug] }));
@@ -148,7 +135,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     name: data.name, email: data.email, phone: data.phone, postcode: data.postcode, message: data.message,
     businesses: chosen.map((b) => ({ slug: b.slug, name: b.name, sent: sent.includes(b) })),
     sent_count: sent.length, terms_consent: 'yes', terms_consent_at: received, terms_text: consentText(site.siteName),
-    consent_version: CONSENT_VERSION, marketing_consent: 'no', human_check: env.TURNSTILE_SECRET_KEY ? 'passed' : 'not set up', email_checked: verified ? 'yes' : 'no',
+    consent_version: CONSENT_VERSION, marketing_consent: 'no', human_check: env.TURNSTILE_SECRET_KEY && turnstileSiteKey ? 'passed' : 'not set up', email_checked: verified ? 'yes' : 'no',
   };
   if (send) {
     await send(lead).catch(() => {});

@@ -176,6 +176,7 @@ export default config({
         siteUrl: fields.url({ label: 'Website address', description: 'With https:// and no slash at the end', validation: { isRequired: true } }),
         githubRepo: fields.text({ label: 'GitHub repository (owner/name)', description: 'Where this site lives, e.g. MPavion/sbsouthport-astro. Only change this if the repository moves.' }),
         googleAnalyticsId: fields.text({ label: 'Google Analytics ID', description: 'The GA4 measurement ID, e.g. G-XXXXXXXXXX. Leave empty to turn analytics off. It only runs once a visitor accepts cookies.' }),
+        turnstileSiteKey: fields.text({ label: 'Spam check: Turnstile site key', description: 'Turns on the "are you human" check on the forms. This is the public site key from Cloudflare Turnstile, never the secret key. Add the secret key in Cloudflare as TURNSTILE_SECRET_KEY after this one is live. Leave empty for no check.' }),
         postcodeDistricts: fields.array(fields.text({ label: 'Postcode district' }), {
           label: 'Local postcode districts', description: 'e.g. PR8 and PR9. New companies are only added if their address is in one of these.', itemLabel: (p) => p.value,
         }),

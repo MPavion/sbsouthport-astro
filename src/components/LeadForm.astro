@@ -1,5 +1,6 @@
 ---
 import { site, town } from '../lib/site';
+import HumanCheck from './HumanCheck.astro';
 interface Props { kind: 'add' | 'claim' | 'contact'; listing?: string; listingSlug?: string; }
 const { kind, listing = '', listingSlug = '' } = Astro.props;
 // Exact wording is sent with each submission so the consent record shows what the person agreed to.
@@ -67,6 +68,7 @@ const CONSENT_VERSION = '2026-12-11';
   <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
   <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
     <span>{MARKETING_TEXT} (optional)</span></label>
+  <HumanCheck />
   <button class="btn" type="submit">Send</button>
   <p class="muted" style="font-size:.85rem">We use these details to update the directory and reply to you. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>

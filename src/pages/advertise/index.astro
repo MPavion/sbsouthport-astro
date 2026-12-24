@@ -3,6 +3,7 @@
 // for approval and sends the advertiser to Stripe to pay. Price and minimum term are in site settings.
 import { site, town } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
+import HumanCheck from '../../components/HumanCheck.astro';
 import { SLOTS } from '../../lib/sponsors';
 const ad = (site as any).advertising ?? {};
 const price = Number(ad.pricePerMonth ?? 29.99).toFixed(2);
@@ -65,6 +66,7 @@ const cancelled = Astro.url.searchParams.has('cancelled');
       <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
       <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
         <span>{MARKETING_TEXT} (optional)</span></label>
+      <HumanCheck />
       <button class="btn" type="submit">Continue to payment</button>
       <p class="muted" style="font-size:.85rem">Payment is taken by Stripe. We never see your card details. See our <a href="/privacy/">privacy policy</a>.</p>
     </form>

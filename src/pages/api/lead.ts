@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import index from '../../data/claim-index.json';
 import { officerMatch } from '../../../scripts/lib/claim.mjs';
 import { leadWebhook } from '../../lib/leadWebhook';
+import { formGuard } from '../../lib/formGuard';
 
 export const prerender = false;
 
@@ -31,6 +32,8 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   if (lead.marketing_consent !== 'yes') lead.marketing_text = '';
 
   const env = (locals as any).runtime?.env ?? {};
+  const refused = await formGuard(request, env, form, lead.email);
+  if (refused) return refused;
   // Claims: was the claimant checked by an emailed code (/api/claim/)? If not, give a hint for a check by hand.
   if (lead.kind === 'claim') {
     const kv = env.CLAIMS ?? env.MESSAGE_LIMITS;
