@@ -40,7 +40,7 @@ import { operator } from '../lib/site';
       e.stopImmediatePropagation();
       waiting = true;
       button = (e as SubmitEvent).submitter;
-      say(failed ? problem : 'Checking you\'re human. This form will send itself in a moment.');
+      say(failed ? problem : 'Checking you\'re human. If there is a box to tick above, please tick it. Your form will then send itself.');
     }, true);
     form.addEventListener('human-check-used', reset);
     // Coming back to the form with the browser's Back button.
