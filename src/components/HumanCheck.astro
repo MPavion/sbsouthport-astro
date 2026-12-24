@@ -14,57 +14,60 @@ import { operator } from '../lib/site';
 
 <script>
   // Holds the form until the check has passed, then sends it. Usually that is instant and needs no click.
-  const checks = [...document.querySelectorAll<HTMLElement>('.human-check')].map((box) => {
+  // Keep the state in plain variables: as properties of an object, the production build wrongly
+  // treated the token as always empty and removed the line that lets the form through.
+  const turnstile = () => (window as any).turnstile;
+
+  function setUp(box: HTMLElement) {
     const form = box.closest('form')!;
     const note = box.querySelector<HTMLElement>('.human-note')!;
+    const mail = box.dataset.contact;
+    const problem = `The "are you human" check could not load. Please reload the page and try again${mail ? `, or email us at ${mail}` : ''}.`;
+    let id: string | undefined;
+    let token = '';
+    let failed = false;
+    let waiting = false;
+    let button: HTMLElement | null = null;
+
     const say = (t = '') => { note.textContent = t; note.hidden = !t; };
-    const c = { box, form, id: undefined as string | undefined, token: '', failed: false, waiting: null as null | { by: HTMLElement | null }, say };
+    const fail = () => { token = ''; failed = true; if (waiting) say(problem); };
+    /** Each pass can be used once, so ask for a new one after sending. */
+    const reset = () => { token = ''; if (id !== undefined) turnstile().reset(id); };
+
     form.addEventListener('submit', (e) => {
-      if (c.token) return;
+      if (token) return;
       e.preventDefault();
       e.stopImmediatePropagation();
-      c.waiting = { by: (e as SubmitEvent).submitter };
-      say(c.failed ? problem(c) : 'Checking you\'re human. This form will send itself in a moment.');
+      waiting = true;
+      button = (e as SubmitEvent).submitter;
+      say(failed ? problem : 'Checking you\'re human. This form will send itself in a moment.');
     }, true);
-    return c;
-  });
-  type Check = (typeof checks)[number];
+    form.addEventListener('human-check-used', reset);
+    // Coming back to the form with the browser's Back button.
+    window.addEventListener('pageshow', (e) => { if (e.persisted) reset(); });
 
-  function problem(c: Check) {
-    const mail = c.box.dataset.contact;
-    return `The "are you human" check could not load. Please reload the page and try again${mail ? `, or email us at ${mail}` : ''}.`;
-  }
-  function fail(c: Check) {
-    c.failed = true;
-    if (c.waiting) c.say(problem(c));
-  }
-
-  function draw() {
-    for (const c of checks) {
-      c.id = (window as any).turnstile.render(c.box.querySelector('.human-box'), {
-        sitekey: c.box.dataset.sitekey, size: 'flexible',
-        callback: (token: string) => {
-          c.token = token; c.failed = false; c.say();
-          if (c.waiting) { const { by } = c.waiting; c.waiting = null; c.form.requestSubmit(by); }
+    const draw = () => {
+      id = turnstile().render(box.querySelector('.human-box'), {
+        sitekey: box.dataset.sitekey, size: 'flexible',
+        callback: (t: string) => {
+          token = t; failed = false; say();
+          if (waiting) { waiting = false; form.requestSubmit(button); }
         },
-        'expired-callback': () => { c.token = ''; },
-        'error-callback': () => { c.token = ''; fail(c); },
+        'expired-callback': () => { token = ''; },
+        'error-callback': fail,
       });
-    }
+    };
+    return { draw, fail };
   }
-  /** Each pass can be used once, so ask for a new one after sending. */
-  const reset = (c: Check) => { c.token = ''; if (c.id !== undefined) (window as any).turnstile.reset(c.id); };
 
+  const checks = [...document.querySelectorAll<HTMLElement>('.human-check')].map(setUp);
   if (checks.length) {
-    (window as any).onHumanCheck = draw;
+    (window as any).onHumanCheck = () => checks.forEach((c) => c.draw());
     const s = document.createElement('script');
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onHumanCheck';
     s.async = true;
-    s.onerror = () => checks.forEach(fail);
+    s.onerror = () => checks.forEach((c) => c.fail());
     document.head.append(s);
-    for (const c of checks) c.form.addEventListener('human-check-used', () => reset(c));
-    // Coming back to the form with the browser's Back button.
-    window.addEventListener('pageshow', (e) => { if (e.persisted) checks.forEach(reset); });
   }
 </script>
 
