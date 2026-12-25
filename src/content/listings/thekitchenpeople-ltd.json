@@ -1,0 +1,41 @@
+{
+  "name": "Thekitchenpeople Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "18 Carneghie Court Weld Parade, Southport",
+  "postcode": "PR8 2DT",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17652325",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2026-12-25",
+  "sicCodes": [
+    "43210",
+    "43220",
+    "43290",
+    "43310"
+  ],
+  "registeredOfficeOnly": true
+}

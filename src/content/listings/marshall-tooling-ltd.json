@@ -1,0 +1,38 @@
+{
+  "name": "Marshall Tooling Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "4a Bold Street, Southport",
+  "postcode": "PR9 0DD",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17609722",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2026-12-25",
+  "sicCodes": [
+    "24200"
+  ],
+  "registeredOfficeOnly": true
+}

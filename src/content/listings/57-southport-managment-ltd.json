@@ -1,0 +1,38 @@
+{
+  "name": "57 Southport Managment Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "57 King Street, Southport",
+  "postcode": "PR8 1LG",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17576002",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2026-12-25",
+  "sicCodes": [
+    "98000"
+  ],
+  "registeredOfficeOnly": true
+}
