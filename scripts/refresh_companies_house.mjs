@@ -1,5 +1,6 @@
 // Monthly data refresh from Companies House (free API, Open Government Licence).
-// 1. Marks listings whose company is dissolved/liquidated as "closed".
+// 1. Marks listings whose company is dissolved/liquidated as "closed". If the listing's website still
+//    works, the place may be trading under another company, so it stays live and is named in the summary.
 // 2. Adds companies incorporated in the last 45 days with a registered address in the site's
 //    postcode districts (site.config.json) as HIDDEN listings for review in the admin.
 // Needs COMPANIES_HOUSE_API_KEY (create one free at developer.company-information.service.gov.uk).
@@ -31,6 +32,7 @@ async function ch(url) {
 const files = fs.readdirSync(DIR).filter((f) => f.endsWith('.json'));
 const known = new Set();
 let closed = 0, added = 0;
+const toCheck = [];
 
 // 1. status check for listings that carry a company number
 for (const f of files) {
@@ -41,6 +43,7 @@ for (const f of files) {
   if (d.status !== 'live') continue;
   const co = await ch(`/company/${d.companyNumber}`);
   if (co && ['dissolved', 'liquidation', 'converted-closed', 'removed'].includes(co.company_status)) {
+    if (d.website && d.websiteStatus === 'ok') { toCheck.push(d.name); continue; }
     d.status = 'closed'; d.lastChecked = today; closed++;
     fs.writeFileSync(p, JSON.stringify(d, null, 2) + '\n');
   }
@@ -80,6 +83,7 @@ for (const loc of site.companiesHouseLocations) {
     if (!items.length || start >= (res.hits ?? 0)) break;
   }
 }
-const summary = `Companies House refresh ${today}: ${closed} listings marked closed, ${added} new companies added as hidden for review.`;
+const summary = `Companies House refresh ${today}: ${closed} listings marked closed, ${added} new companies added as hidden for review.`
+  + (toCheck.length ? ` Left live because the website still works, please check they are open: ${toCheck.join(', ')}.` : '');
 console.log(summary);
 fs.writeFileSync('refresh-summary.txt', summary + '\n');
