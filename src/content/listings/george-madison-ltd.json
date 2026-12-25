@@ -1,0 +1,38 @@
+{
+  "name": "George Madison Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "37 Hesketh Road, Southport",
+  "postcode": "PR9 9PB",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17623843",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2026-12-25",
+  "sicCodes": [
+    "70229"
+  ],
+  "registeredOfficeOnly": true
+}

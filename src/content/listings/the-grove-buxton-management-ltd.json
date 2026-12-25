@@ -1,0 +1,38 @@
+{
+  "name": "The Grove Buxton Management Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "Office 7 37-39 Shakespeare Street, Southport",
+  "postcode": "PR8 5AB",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17641586",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2026-12-25",
+  "sicCodes": [
+    "98000"
+  ],
+  "registeredOfficeOnly": true
+}
