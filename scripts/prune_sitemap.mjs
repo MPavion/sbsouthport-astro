@@ -1,6 +1,8 @@
 // Removes every page marked noindex (claim forms, thank-you pages, search, setup, past events...)
 // from the built sitemap, so the sitemap only lists pages we want in search results.
 // Runs after `astro build`, reading the built HTML, so it never drifts from the pages themselves.
+// Also removes addresses that _redirects sends elsewhere, and the sign-in pages robots.txt blocks:
+// Google reports both as sitemap pages it cannot index.
 import { readdirSync, readFileSync, writeFileSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 const dist = new URL('../dist/', import.meta.url).pathname;
@@ -20,10 +22,15 @@ const walk = (dir) => {
   }
 };
 walk(dist);
+const redirected = new Set(
+  readFileSync(join(dist, '_redirects'), 'utf8').split('\n').map((l) => l.trim().split(/\s+/)[0]).filter((from) => from.startsWith('/') && !/[*:]/.test(from))
+);
+const PRIVATE = ['/admin/', '/account/', '/sponsor-stats/'];
+const unwanted = (path) => noindex.has(path) || redirected.has(path) || PRIVATE.some((p) => path.startsWith(p));
 let removed = 0;
 for (const f of readdirSync(dist).filter((n) => /^sitemap-\d+\.xml$/.test(n))) {
   const xml = readFileSync(join(dist, f), 'utf8');
-  const kept = xml.replace(/<url><loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>.*?<\/url>/g, (m, path) => (noindex.has(path) ? (removed++, '') : m));
+  const kept = xml.replace(/<url><loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>.*?<\/url>/g, (m, path) => (unwanted(path) ? (removed++, '') : m));
   writeFileSync(join(dist, f), kept);
 }
-console.log(`sitemap: removed ${removed} noindex pages`);
+console.log(`sitemap: removed ${removed} noindex, redirected and sign-in pages`);
