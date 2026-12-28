@@ -18,6 +18,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Shows town news as headlines that link to the original source.
 - Offers paid options for businesses, such as featured listings and advertising.
 - Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
+- Gives the site owner a table of every business at `/admin/businesses/`, linked from the editing screen. Ticked businesses can be changed together: status, categories, featured, paid date, visitor messages, sole trader badge, public place and last checked date. Details that differ for each business, and ones that need their own check (claimed, old photo, registered office), are edited one at a time.
 
 ## How it works
 

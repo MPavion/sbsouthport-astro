@@ -14,6 +14,7 @@ Go to **sbsouthport.com/keystatic** and sign in with GitHub.
 
 - **Businesses**: add, edit or hide a listing. Set *Status* to Hidden or Closed instead of deleting.
 - **Categories**: rename a category or add intro text for its page.
+- **Many businesses at once**: open `/admin/businesses/` (or the **Edit many at once** button in the admin), filter, tick, then pick the change in the bar at the bottom. Each save is one commit per 100 businesses, so it can be undone in GitHub.
 - **News posts**: write your own post. Tick *Draft* to keep it off the site. Your posts appear in the news alongside the town headlines.
 - **Pages → About page**: the words on /about/.
 - **Site settings → Owner details**: the company name, number, address and email shown in the footer, contact page, privacy policy and terms.
