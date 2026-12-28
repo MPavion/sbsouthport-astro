@@ -6,7 +6,7 @@ import { plural } from '../../../lib/plural';
 import ListingCard from '../../../components/ListingCard.astro';
 import MessageBusinesses from '../../../components/MessageBusinesses.astro';
 import { canMessage, MAX_RECIPIENTS } from '../../../lib/messaging.mjs';
-import { isPaid } from '../../../lib/paid.mjs';
+import { categoryOrder, isPaid } from '../../../lib/paid.mjs';
 import { liveListings, categoriesWithCounts, categoryMap } from '../../../lib/data';
 import { areaFor, compactHours } from '../../../lib/listing-filters.mjs';
 import { categoryArt } from '../../../lib/categoryArt';
@@ -29,8 +29,8 @@ const visitor = id === guideCategory;
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const areas = (site as { areas?: { name: string; lat: number; lng: number }[] }).areas ?? [];
 
-// Paid listings first (keeping A to Z within each group), then everyone else.
-const sorted = [...items].sort((a, b) => Number(isPaid(b.data)) - Number(isPaid(a.data)));
+// Paid listings first, then confirmed small traders, then a gap and everyone else.
+const { sorted, top } = categoryOrder(items);
 const rows = sorted.map((l) => {
   const d = l.data;
   const hasPin = !!(Number(d.lat) && Number(d.lng));
@@ -159,7 +159,7 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     )}
 
     <h2 class="visually-hidden">{name} in {town}, A to Z</h2>
-    <div class="grid" id="results" style="margin-top:20px">{rows.map((r) => <ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} status={!!r.attrs['data-hours'] && !r.listing.data.publicPlace && !(visitor && guidePlace(r.listing.id))} why={visitor ? guidePlace(r.listing.id)?.why : undefined} photo={visitor && !listingPhoto(r.listing.data) ? guidePlace(r.listing.id)?.photo?.url : undefined} />)}</div>
+    <div class="grid" id="results" style="margin-top:20px">{rows.map((r, i) => <>{top > 0 && i === top && <div class="group-gap" id="group-gap" aria-hidden="true" />}<ListingCard listing={r.listing} catNames={catNames} attrs={r.attrs} mapButton={pinned > 0} pickable={r.attrs['data-msg'] === '1'} paid={r.paid} status={!!r.attrs['data-hours'] && !r.listing.data.publicPlace && !(visitor && guidePlace(r.listing.id))} why={visitor ? guidePlace(r.listing.id)?.why : undefined} photo={visitor && !listingPhoto(r.listing.data) ? guidePlace(r.listing.id)?.photo?.url : undefined} /></>)}</div>
     <p id="noresults" class="notice" hidden>No {name.toLowerCase()} match these filters. Try another area, or <button type="button" class="linkbtn" id="freset2">clear the filters</button> to see all {items.length}.</p>
     <SponsorBanners page="categories" />
   </div>
@@ -245,6 +245,9 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   const results = document.getElementById('results');
   const nearBox = document.getElementById('near');
   const nearStatus = document.getElementById('near-status');
+  // The gap between small traders and everyone else: remember which cards come before it.
+  const gap = document.getElementById('group-gap');
+  const topCount = gap ? items.filter((it) => it.el.compareDocumentPosition(gap) & Node.DOCUMENT_POSITION_FOLLOWING).length : 0;
   let origin: { lat: number; lng: number; label: string } | null = null;
 
   function miles(a: { lat: number; lng: number }, lat: number, lng: number) {
@@ -275,7 +278,14 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
     } else {
       for (const tag of results.querySelectorAll('.dist')) tag.remove();
     }
-    results.append(...order.map((it) => it.el));
+    const els: HTMLElement[] = order.map((it) => it.el);
+    if (gap) {
+      // No gap when sorted by distance, or when the filters leave only one side of it.
+      const shown = (list: Item[]) => list.some((it) => !it.el.hidden);
+      gap.hidden = order !== items || !shown(items.slice(0, topCount)) || !shown(items.slice(topCount));
+      els.splice(topCount, 0, gap);
+    }
+    results.append(...els);
   }
 
   function setOrigin(lat: number, lng: number, label: string) {
@@ -445,6 +455,8 @@ const anyFilter = showArea || showPhone || showWeb || showHours || showName || s
   :global(.linkbtn) { background: none; border: 0; padding: 0; font: inherit; color: var(--teal); text-decoration: underline; cursor: pointer; }
   :global(.card .linkbtn) { margin-top: 8px; font-size: 0.88rem; min-height: 32px; }
   :global(.linkbtn:focus-visible), .filters :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+  .group-gap { grid-column: 1 / -1; height: 24px; }
+  .group-gap[hidden] { display: none; }
   #noresults { margin-top: 20px; }
   .near { flex-basis: 100%; }
   .near-row { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: flex-end; }

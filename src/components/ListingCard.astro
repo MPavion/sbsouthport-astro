@@ -4,15 +4,17 @@ interface Props { listing: Listing; catNames?: Map<string, string>; attrs?: Reco
 const { listing, catNames, attrs = {}, mapButton = false, pickable = false, paid = false, why, photo, status = false } = Astro.props;
 const d = listing.data;
 const address = displayAddress(d);
+const claimed = d.claimed && !d.publicPlace;
 const directions = directionsUrl(d);
 const cats = d.categories.filter(Boolean).slice(0, 2).map((c) => catNames?.get(c!) ?? c);
 ---
 <article class="card listing-card" {...attrs}>
   {photo && <img class="card-photo" src={photo} alt="" loading="lazy" decoding="async" width="480" height="320" />}
-  {(paid || d.soleTrader) && (
+  {(paid || d.soleTrader || claimed) && (
     <div class="tags">
       {paid && <span class="featured-tag">Featured</span>}
-      {d.soleTrader && <span class="sole-tag" title="The owner told us they are a sole trader">Sole trader</span>}
+      {d.soleTrader && <span class="sole-tag" title="Small trader, confirmed by the owner">Small trader</span>}
+      {claimed && <span class="claimed-tag" title="The business has claimed this listing">Claimed</span>}
     </div>
   )}
   <h3><a href={`/listing/${listing.id}/`}>{d.name}</a></h3>

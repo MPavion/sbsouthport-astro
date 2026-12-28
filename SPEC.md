@@ -13,12 +13,13 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 ## What it does
 
 - Lists businesses by category, with search, maps and food hygiene ratings.
+- Puts paid (Featured) listings first on a category page, then confirmed small traders, then a gap and everyone else, each group A to Z. "Nearest first" sorts everyone by distance with no gap. The "Small trader" badge is for owners who told us they are a sole trader (`soleTrader` in the listing), never a guess. The "Claimed" badge is for listings whose owner proved it is theirs (`claimed`); a listing the owner only sent in does not get it.
 - Lets owners add a business, claim a listing, and sign in with an emailed code to update it. Their changes wait for approval.
 - Shows events and community groups. Visitors can send one in, and it waits for approval.
 - Shows town news as headlines that link to the original source.
 - Offers paid options for businesses, such as featured listings and advertising.
 - Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
-- Gives the site owner a table of every business at `/admin/businesses/`, linked from the editing screen. Ticked businesses can be changed together: status, categories, featured, paid date, visitor messages, sole trader badge, public place and last checked date. Details that differ for each business, and ones that need their own check (claimed, old photo, registered office), are edited one at a time.
+- Gives the site owner a table of every business at `/admin/businesses/`, linked from the editing screen. Ticked businesses can be changed together: status, categories, featured, paid date, visitor messages, small trader badge, public place and last checked date. Details that differ for each business, and ones that need their own check (claimed, old photo, registered office), are edited one at a time.
 
 ## How it works
 
