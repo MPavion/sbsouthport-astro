@@ -7,3 +7,15 @@ export function isPaid(d, now = new Date()) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(until)) return false;
   return until >= now.toISOString().slice(0, 10);
 }
+
+/**
+ * Category page order: paid listings, then confirmed small traders (soleTrader ticked), then everyone
+ * else, keeping the incoming A to Z within each group. `top` is how many come before the gap;
+ * 0 means no gap, because there are no small traders or nobody else to separate them from.
+ */
+export function categoryOrder(listings, now = new Date()) {
+  const paid = [], small = [], rest = [];
+  for (const l of listings) (isPaid(l.data, now) ? paid : l.data.soleTrader ? small : rest).push(l);
+  const anySmall = small.length > 0 || paid.some((l) => l.data.soleTrader);
+  return { sorted: [...paid, ...small, ...rest], top: anySmall && rest.length ? paid.length + small.length : 0 };
+}

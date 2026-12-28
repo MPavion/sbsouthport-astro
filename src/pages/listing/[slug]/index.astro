@@ -103,7 +103,8 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
       {catList[0] ? <a href={`/listing-category/${catList[0].id}/`}>{catList[0].name}</a> : <a href="/categories/">Categories</a>}
     </div>
     {isPaid(d) && <span class="featured-tag">Featured</span>}
-    {d.soleTrader && <span class="sole-tag" title="The owner told us they are a sole trader">Sole trader</span>}
+    {d.soleTrader && <span class="sole-tag" title="Small trader, confirmed by the owner">Small trader</span>}
+    {d.claimed && !d.publicPlace && <span class="claimed-tag" title="The business has claimed this listing">Claimed</span>}
     <h1 data-pagefind-meta="title">{d.name}</h1>
     {d.tagline && <p class="muted">{d.tagline}</p>}
     {guide?.why && !d.description && <p class="why-go">{guide.why}</p>}

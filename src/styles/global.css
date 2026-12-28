@@ -294,8 +294,11 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .listing-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 color-mix(in srgb, var(--canopy) 45%, transparent); }
 @media (prefers-reduced-motion: reduce) { .listing-card { transition: none; } .listing-card:hover { transform: none; } }
 
-/* "Sole trader" badge: only for owners who told us (soleTrader in the listing), never guessed. */
+/* "Small trader" badge: only for owners who told us (soleTrader in the listing), never guessed. */
 .sole-tag { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--sun); color: var(--ink); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; transform: rotate(-1.5deg); }
+/* "Claimed" badge: the business proved the listing is theirs (claimed in the listing). Sending in a listing is not enough. */
+.claimed-tag { display: inline-flex; align-items: center; padding: 2px 9px; border: 1.5px solid var(--teal-dark); border-radius: 999px; background: #fff; color: var(--teal-dark); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.02em; }
+.claimed-tag::before { content: "✓"; content: "✓" / ""; margin-right: 4px; }
 .detail-head .sole-tag, h1 + .sole-tag { margin-top: 8px; }
 
 /* Home "Popular in ..." as a rough pile of sticky notes (Martin chose this, Dec 2026).

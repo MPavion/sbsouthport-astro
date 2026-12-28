@@ -18,7 +18,7 @@ export const BULK_FIELDS = {
   featured: { type: 'yesno', label: 'Featured on home page' },
   paidUntil: { type: 'date', label: 'Paid listing until', clear: true },
   messagesOptOut: { type: 'yesno', label: 'No messages from visitors' },
-  soleTrader: { type: 'yesno', label: 'Sole trader badge' },
+  soleTrader: { type: 'yesno', label: 'Small trader badge' },
   publicPlace: { type: 'yesno', label: 'Public place, not a business' },
   lastChecked: { type: 'date', label: 'Last checked' },
 };

@@ -373,7 +373,7 @@ export default config({
         claimedAt: fields.date({ label: 'Claimed on' }),
         claimed: fields.checkbox({ label: 'Claimed by owner', defaultValue: false }),
         soleTrader: fields.checkbox({
-          label: 'Sole trader (shows a badge)',
+          label: 'Small trader (shows a badge and comes first in its categories)',
           defaultValue: false,
           description: 'Tick only when the owner told us they are a sole trader (the claim or add-business form asks "How is the business set up?") or you checked yourself. Never tick it just because Companies House has no match.',
         }),
