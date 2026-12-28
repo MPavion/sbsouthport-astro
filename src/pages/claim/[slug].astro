@@ -122,6 +122,6 @@ const address = displayAddress(d);
   .claim .step { margin: 20px 0; }
   .claim .step h2 { margin-top: 0; font-size: 1.2rem; }
   .claim .code-form { max-width: 520px; }
-  .claim [hidden] { display: none !important; }
+  .claim :global([hidden]) { display: none !important; } /* global: the details form comes from LeadForm */
   .claim .error { color: #b3261e; font-weight: 600; }
 </style>
