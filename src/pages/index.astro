@@ -5,6 +5,7 @@ import Base from '../layouts/Base.astro';
 import mentalHealth from '../data/mental-health.json';
 import ListingCard from '../components/ListingCard.astro';
 import { liveListings, categoriesWithCounts, categoryMap } from '../lib/data';
+import { newestListings } from '../lib/newest.mjs';
 import { allNews, pickForHome } from '../lib/news';
 import NewsCard from '../components/NewsCard.astro';
 import { art, categoryArt } from '../lib/categoryArt';
@@ -24,6 +25,7 @@ const features = (((site as { featuredCategories?: FeatureCfg[] }).featuredCateg
   .map((f) => ({ ...f, href: f.href ?? `/listing-category/${f.id}/`, count: countOf.get(f.id)!, art: (f.art && art(f.art)) || categoryArt(f.id) }));
 const catNames = new Map([...(await categoryMap()).values()].map((c) => [c.id, c.data.name]));
 const featured = listings.filter((l) => l.data.featured).slice(0, 6);
+const newest = newestListings(listings) as typeof listings;
 // Bigger screens: only headlines whose source gave a picture (Martin, Dec 2026), newest first.
 // Phones: no pictures, just the 3 newest headlines as a short list (no one source taking all 3 where others exist).
 const allItems = await allNews();
@@ -82,6 +84,19 @@ const n = (x: number) => x.toLocaleString('en-GB');
     {featured.length > 0 && (<>
       <h2>Featured businesses</h2>
       <div class="grid">{featured.map((l) => <ListingCard listing={l} catNames={catNames} />)}</div>
+    </>)}
+    {newest.length > 0 && (<>
+      <h2 id="newest-h">Newest listings</h2>
+      <ul class="newest" aria-labelledby="newest-h">
+        {newest.map((l) => (
+          <li>
+            <a href={`/listing/${l.id}/`}>
+              <span class="newest-name">{l.data.name}</span>
+              <span class="newest-cat">{catNames.get(l.data.categories.find(Boolean) ?? '')}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </>)}
     <SponsorBanners page="home" />
   </div>

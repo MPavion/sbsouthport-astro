@@ -180,6 +180,15 @@ h1, h2, h3, .logo { font-family: 'Bricolage Grotesque Variable', system-ui, sans
 .cat-tiles a.cat-all { justify-content: flex-end; color: var(--teal); }
 .cat-tiles a.cat-all .cat-name { text-decoration: underline; text-underline-offset: 4px; }
 
+/* Home page newest listings: one short row, hidden until there are enough (src/lib/newest.mjs) */
+.newest { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 24px; }
+.newest li { border-top: 1px solid var(--line); }
+.newest a { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 0; color: var(--ink); text-decoration: none; }
+.newest a:hover .newest-name { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
+.newest-name { font-weight: 600; line-height: 1.25; }
+.newest-cat { font-size: 0.875rem; color: var(--muted); }
+@media (max-width: 480px) { .newest { grid-template-columns: 1fr; } }
+
 /* Home page news: dated list */
 /* News headlines: cards with the source's own feed picture, or a plain placeholder naming the source */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }

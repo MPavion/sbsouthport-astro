@@ -12,6 +12,13 @@ test('applyChange keeps the Keystatic layout and only changes what was asked', (
   assert.deepEqual(applyChange(file('live'), { field: 'status', value: 'live' }), {});
 });
 
+test('a business that asked to be listed is dated the first time it goes live', () => {
+  const live = (more) => JSON.parse(applyChange(make({ status: 'hidden', ...more }), { field: 'status', value: 'live' }, '2027-01-05').text).addedAt;
+  assert.equal(live({ source: 'owner' }), '2027-01-05');
+  assert.equal(live({ source: 'owner', addedAt: '2026-12-28' }), '2026-12-28');
+  assert.equal(live({ source: 'companies-house' }), undefined);
+});
+
 test('categories: add keeps the first one first, replace leaves one, nothing is added twice', () => {
   const c = (op, value, from = {}) => { const { text } = applyChange(make(from), { field: 'categories', op, value }); return text && JSON.parse(text).categories; };
   assert.deepEqual(c('add', 'bars'), ['cafes', 'bars']);

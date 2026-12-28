@@ -40,12 +40,15 @@ export function changeError(change, categories) {
   return change.op === 'remove' || categories.has(v) ? '' : 'That category is no longer in use.';
 }
 
+/** Today's date in the UK, as YYYY-MM-DD. */
+const ukToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+
 /**
  * Makes the change in a listing file's JSON text, keeping Keystatic's layout (2 spaces, newline at end).
  * Returns { text } when something changed, {} when it was already so, or { skipped: true } when it
  * would take away the listing's only category (it would then be on no category page).
  */
-export function applyChange(text, { field, value, op }) {
+export function applyChange(text, { field, value, op }, today = ukToday()) {
   const d = JSON.parse(text);
   if (field === 'categories') {
     const was = (d.categories ?? []).filter(Boolean);
@@ -60,6 +63,8 @@ export function applyChange(text, { field, value, op }) {
     if ((d[field] ?? '') === value) return {};
     if (value === '') delete d[field]; // Keystatic leaves an empty date out of the file
     else d[field] = value;
+    // A business that asked to be listed gets its "Went live on" date the first time only.
+    if (field === 'status' && value === 'live' && d.source === 'owner' && !d.addedAt) d.addedAt = today;
   }
   return { text: JSON.stringify(d, null, 2) + '\n' };
 }
