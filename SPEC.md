@@ -1,0 +1,54 @@
+# SB Southport: spec
+
+Last updated: 2026-12-28
+
+## Purpose
+
+A directory of small businesses in Southport, with local news, events and community groups. The code is also a template for the same kind of directory in other towns.
+
+## Status
+
+Live at sbsouthport.com. It holds about 4,700 listing files, including hidden and closed ones.
+
+## What it does
+
+- Lists businesses by category, with search, maps and food hygiene ratings.
+- Lets owners add a business, claim a listing, and sign in with an emailed code to update it. Their changes wait for approval.
+- Shows events and community groups. Visitors can send one in, and it waits for approval.
+- Shows town news as headlines that link to the original source.
+- Offers paid options for businesses, such as featured listings and advertising.
+- Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
+
+## How it works
+
+- Astro site on Cloudflare Pages, edited through Keystatic. Every listing is a file in `src/content/listings/`.
+- Everything specific to the town is in `site.config.json`.
+- Accounts, waiting changes and uploaded photos are kept in private Cloudflare storage, not in this repository.
+- Forms are sent to a webhook, and emails go out through n8n.
+- Scheduled GitHub jobs keep the data current:
+  - town headlines four times a day, and a site rebuild every night
+  - listing descriptions daily
+  - food hygiene ratings every Monday, and a data check every Tuesday
+  - Companies House on the 1st of the month, charity types on the 2nd, listing checks on the 8th and official registers on the 15th.
+- Search uses Pagefind. Maps use OpenStreetMap.
+
+## Updating and releasing
+
+- Everyday edits are made at `/keystatic` and go live by themselves in about three minutes.
+- Code changes go on a branch and through a pull request. Merging to `main` updates the live site.
+- Some monthly jobs open a pull request instead of changing the site. Review the new listings, then merge it.
+- For a new town, follow `LAUNCH-A-NEW-TOWN.md`.
+- Don't change job schedules, redirects or live listing data without asking Martin.
+
+## Known limits
+
+- The scheduled jobs run on GitHub Actions, so they stop if Actions is unavailable or over its limit.
+- The first listings came from older data, so some details may be out of date until checked or claimed.
+- Imported photos stay unpublished until the owner claims the listing and agrees to the photo.
+- The 369 imported news posts are drafts and must not be republished, because they were copied from other sites.
+- An event or group sent in is only saved for approval when `GITHUB_CONTENT_TOKEN` is set. Otherwise it only goes to the webhook.
+
+## What's next
+
+- Other towns can be started from this template. No date is recorded.
+- Anything else planned isn't recorded in the repository.
