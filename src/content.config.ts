@@ -38,6 +38,7 @@ const listings = defineCollection({
     featured: z.boolean().default(false),
     source: opt,
     lastChecked: opt,
+    addedAt: opt,
     organisationType: opt,
     emailSource: opt,
     emailStatus: opt,

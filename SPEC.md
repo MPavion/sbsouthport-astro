@@ -13,6 +13,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 ## What it does
 
 - Lists businesses by category, with search, maps and food hygiene ratings.
+- Shows the five newest businesses that asked to be listed on the home page. The section stays hidden until there are at least three.
 - Lets owners add a business, claim a listing, and sign in with an emailed code to update it. Their changes wait for approval.
 - Shows events and community groups. Visitors can send one in, and it waits for approval.
 - Shows town news as headlines that link to the original source.

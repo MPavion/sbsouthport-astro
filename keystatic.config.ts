@@ -400,6 +400,10 @@ export default config({
           defaultValue: 'admin',
         }),
         lastChecked: fields.date({ label: 'Last checked' }),
+        addedAt: fields.date({
+          label: 'Went live on',
+          description: 'For businesses that asked to be listed: decides the order of "Newest listings" on the home page. Filled in for you when you set the listing Live in the business table.',
+        }),
         organisationType: fields.text({
           label: 'Organisation type (filled in automatically)',
           description: 'company, cic, coop or charity = incorporated (full email campaign allowed). not-found = probably a sole trader or partnership (listing check email only).',
