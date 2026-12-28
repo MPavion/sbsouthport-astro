@@ -1,7 +1,7 @@
 {
   "source": "Food Standards Agency, Food Hygiene Rating Scheme API v2. Contains public sector information licensed under the Open Government Licence v3.0.",
-  "fetched": "2026-12-14",
-  "fsaExtractDate": "2026-12-14",
+  "fetched": "2026-12-28",
+  "fsaExtractDate": "2026-12-28",
   "localAuthorities": [
     {
       "id": 185,
@@ -423,7 +423,7 @@
       "fhrsId": 110750,
       "name": "Birkdale Primary School",
       "rating": "5",
-      "ratingDate": "2024-12-05",
+      "ratingDate": "2026-12-17",
       "businessType": "School/college/university",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -443,7 +443,7 @@
       "fhrsId": 61214,
       "name": "Birkdale Village Care Home",
       "rating": "5",
-      "ratingDate": "2025-06-18",
+      "ratingDate": "2026-12-17",
       "businessType": "Caring Premises",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -577,7 +577,7 @@
       "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
-      "how": "nearby"
+      "how": "postcode"
     },
     "brunlees-court": {
       "fhrsId": 908573,
@@ -1433,7 +1433,7 @@
       "fhrsId": 131444,
       "name": "Garswood Christadelphian Care Home",
       "rating": "5",
-      "ratingDate": "2025-06-26",
+      "ratingDate": "2026-12-10",
       "businessType": "Caring Premises",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -2859,16 +2859,6 @@
       "scheme": "FHRS",
       "how": "postcode"
     },
-    "poundstretcher": {
-      "fhrsId": 619703,
-      "name": "Poundstretcher Limited",
-      "rating": "5",
-      "ratingDate": "2024-01-10",
-      "businessType": "Retailers - other",
-      "newRatingPending": false,
-      "scheme": "FHRS",
-      "how": "postcode"
-    },
     "premier": {
       "fhrsId": 1627656,
       "name": "Duke Street Superstore (Premier)",
@@ -2992,8 +2982,8 @@
     "remedy-churchtown": {
       "fhrsId": 939460,
       "name": "Remedy",
-      "rating": "AwaitingInspection",
-      "ratingDate": "1901-01-01",
+      "rating": "5",
+      "ratingDate": "2026-12-09",
       "businessType": "Restaurant/Cafe/Canteen",
       "newRatingPending": false,
       "scheme": "FHRS",
@@ -3287,7 +3277,7 @@
       "businessType": "School/college/university",
       "newRatingPending": false,
       "scheme": "FHRS",
-      "how": "nearby"
+      "how": "postcode"
     },
     "sicily-pizza": {
       "fhrsId": 108990,
