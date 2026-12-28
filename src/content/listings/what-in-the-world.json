@@ -31,7 +31,7 @@
   },
   "image": null,
   "companyNumber": "",
-  "claimed": false,
+  "claimed": true,
   "soleTrader": true,
   "featured": false,
   "source": "owner",
@@ -41,5 +41,7 @@
       "site": "Google",
       "url": "https://g.page/r/CRXLojpwi_MaEBM"
     }
-  ]
+  ],
+  "claimVerifiedBy": "domain-email",
+  "claimedAt": "2026-12-28"
 }
