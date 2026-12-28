@@ -10,7 +10,9 @@
   "email": "hello@sbsouthport.com",
   "website": "",
   "image": null,
-  "claimed": false,
+  "claimed": true,
   "featured": false,
-  "source": "claim-test"
+  "source": "claim-test",
+  "claimVerifiedBy": "listing-email",
+  "claimedAt": "2026-12-28"
 }
