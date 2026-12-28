@@ -3,8 +3,9 @@
 // it reads the admin sign-in cookie and asks GitHub whether that person can edit the site's repo.
 // The rows come from src/data/admin-table.json (scripts/build_admin_table.mjs, built before each
 // deploy), so the table shows the site as last deployed. "Edit" opens the listing in Keystatic.
-// Tick boxes set many listings to Live, Hidden or Closed at once (/api/admin/listing-status/), in one
-// commit made with the admin's own GitHub sign-in.
+// Tick boxes change many listings at once (/api/admin/listings-bulk/): status, categories, featured and
+// the other details in BULK_FIELDS (src/lib/listingBulk.mjs), in one commit made with the admin's own
+// GitHub sign-in.
 import Base from '../../layouts/Base.astro';
 import { site } from '../../lib/site';
 import data from '../../data/admin-table.json';
@@ -43,12 +44,13 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
         </div>
         <form id="f" class="filters" onsubmit="return false">
           <input type="search" name="q" placeholder="Name, email, phone, website or company number" aria-label="Search" />
-          <select name="cat" aria-label="Category"><option value="">All categories</option></select>
+          <select name="cat" aria-label="Category"><option value="">All categories</option><option value="-">No category</option></select>
           <select name="area" aria-label="Area"><option value="">All areas</option></select>
           <select name="st" aria-label="Status">
             <option value="">Any status</option><option value="live">Live</option><option value="hidden">Hidden</option><option value="closed">Closed</option>
           </select>
           <select name="cl" aria-label="Claimed"><option value="">Claimed or not</option><option value="1">Claimed</option><option value="0">Not claimed</option></select>
+          <select name="fe" aria-label="Featured"><option value="">Featured or not</option><option value="f">Featured on home page</option><option value="pu">Has a paid date</option></select>
           <select name="e" aria-label="Email"><option value="">Email: any</option><option value="1">Has email</option><option value="0">No email</option></select>
           <select name="p" aria-label="Phone"><option value="">Phone: any</option><option value="1">Has phone</option><option value="0">No phone</option></select>
           <select name="w" aria-label="Website"><option value="">Website: any</option><option value="1">Has website</option><option value="0">No website</option></select>
@@ -56,14 +58,33 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
           <select name="t" aria-label="Type"><option value="">Type: any</option></select>
           <select name="src" aria-label="Added from"><option value="">Added from: any</option></select>
           <select name="en" aria-label="Enriched"><option value="">Enriched or not</option><option value="1">Enriched</option><option value="0">Not enriched</option></select>
-          <button type="button" id="reset" class="linkish">Clear</button>
+          <button type="button" id="clear" class="linkish">Clear</button>
         </form>
+        <p class="hint">To change several at once, tick them (or the box at the top to tick all shown), then choose what to change in the bar that appears.</p>
         <p class="count"><b id="count"></b> <a href="#" id="csv">Download these as CSV</a></p>
         <div id="bulk" class="bulk" hidden>
           <b id="ticked"></b>
           <button type="button" class="btn" data-set="live">Set Live</button>
           <button type="button" class="btn btn-quiet" data-set="hidden">Hide</button>
           <button type="button" class="btn btn-quiet" data-set="closed">Mark closed</button>
+          <form id="change" class="change">
+            <select name="what" aria-label="Change something else">
+              <option value="">Change something else...</option>
+              <option value="categories:add">Add a category</option>
+              <option value="categories:remove">Remove a category</option>
+              <option value="categories:replace">Replace all categories with one</option>
+              <option value="featured">Featured on home page</option>
+              <option value="paidUntil">Paid listing until</option>
+              <option value="messagesOptOut">No messages from visitors</option>
+              <option value="soleTrader">Sole trader badge</option>
+              <option value="publicPlace">Public place, not a business</option>
+              <option value="lastChecked">Last checked on</option>
+            </select>
+            <select name="cat" aria-label="Which category" hidden></select>
+            <select name="yes" aria-label="Yes or no" hidden><option value="1">Yes</option><option value="0">No</option></select>
+            <input type="date" name="date" aria-label="Date" hidden />
+            <button class="btn" hidden>Save</button>
+          </form>
           <button type="button" id="untick" class="linkish">Untick all</button>
         </div>
         <p id="msg" class="msg" role="status" hidden></p>
@@ -81,7 +102,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
         <p><button type="button" id="more" class="btn" hidden>Show more</button></p>
         <script type="application/json" id="data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
         <script define:vars={{ editBase }}>
-          const { cats, rows } = JSON.parse(document.getElementById('data').textContent);
+          const { cats, merged, rows } = JSON.parse(document.getElementById('data').textContent);
           const f = document.getElementById('f');
           const tbody = document.getElementById('rows');
           const more = document.getElementById('more');
@@ -111,7 +132,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
             const q = v.q.trim().toLowerCase();
             list = rows.filter((r) =>
               (!q || [r.n, r.e, r.p, r.w, r.co, r.s].some((x) => x && String(x).toLowerCase().includes(q))) &&
-              (!v.cat || (r.c || []).includes(v.cat)) && (!v.area || r.a === v.area) && (!v.st || r.st === v.st) &&
+              (!v.cat || (v.cat === '-' ? !r.c?.length : (r.c || []).includes(v.cat))) && (!v.fe || r[v.fe]) && (!v.area || r.a === v.area) && (!v.st || r.st === v.st) &&
               yes(v.cl, r.cl) && yes(v.e, r.e) && yes(v.p, r.p) && yes(v.w, r.w) && yes(v.en, r.en) &&
               (!v.v || (r.v || 'not checked') === v.v) && (!v.t || (r.t || 'unknown') === v.t) && (!v.src || r.src === v.src));
             const val = (r) => { const x = r[sortKey]; return Array.isArray(x) ? x.map(catName).join(', ') : x ?? ''; };
@@ -119,11 +140,14 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
             shown = PAGE;
             render();
           }
+          const day = (d) => d.split('-').reverse().join('/');
+          const tags = (r) => [r.f && 'home page', r.pu && `paid until ${day(r.pu)}`, r.mo && 'no messages', r.pp && 'public place']
+            .filter(Boolean).map((t) => ` <span class="tag">${esc(t)}</span>`).join('');
           function render() {
             document.getElementById('count').textContent = `${list.length.toLocaleString()} of ${rows.length.toLocaleString()} businesses`;
             tbody.innerHTML = list.slice(0, shown).map((r) => `<tr${ticked.has(r.s) ? ' class="on"' : ''}>
               <td class="tick"><input type="checkbox" data-s="${esc(r.s)}" aria-label="Tick ${esc(r.n)}"${ticked.has(r.s) ? ' checked' : ''} /></td>
-              <td><a href="/listing/${esc(r.s)}/" target="_blank" rel="noopener">${esc(r.n)}</a>${r.f ? ' <span class="tag">featured</span>' : ''} <a class="edit" href="${editBase}${encodeURIComponent(r.s)}" target="_blank">Edit</a>${r.ad ? `<br><small class="muted">${esc(r.ad)}</small>` : ''}</td>
+              <td><a href="/listing/${esc(r.s)}/" target="_blank" rel="noopener">${esc(r.n)}</a>${tags(r)} <a class="edit" href="${editBase}${encodeURIComponent(r.s)}" target="_blank">Edit</a>${r.ad ? `<br><small class="muted">${esc(r.ad)}</small>` : ''}</td>
               <td>${esc((r.c || []).map(catName).join(', '))}</td><td>${esc(r.a)}</td>
               <td><span class="st st-${esc(r.st)}">${esc(label(r.st))}</span></td><td>${r.cl ? 'Yes' : ''}</td>
               <td>${r.e ? `<a href="mailto:${esc(r.e)}">${esc(r.e)}</a>${r.es === 'invalid' ? ' <span class="tag">bad</span>' : ''}` : ''}</td>
@@ -142,6 +166,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
             document.getElementById('ticked').textContent = `${ticked.size} ticked`;
             all.checked = list.length > 0 && list.every((r) => ticked.has(r.s));
             all.indeterminate = !all.checked && list.some((r) => ticked.has(r.s));
+            if (change.elements.what.value === 'categories:remove') fillCats();
           }
           const say = (text, bad = false) => { msg.hidden = !text; msg.textContent = text; msg.classList.toggle('bad', bad); };
           tbody.addEventListener('change', (ev) => {
@@ -156,36 +181,96 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
             render();
           });
           document.getElementById('untick').onclick = () => { ticked.clear(); render(); };
-          const NAMES = { live: 'Live', hidden: 'Hidden', closed: 'Closed' };
-          bulk.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', async () => {
-            const status = b.dataset.set;
-            const slugs = [...ticked].filter((s) => rows.find((r) => r.s === s)?.st !== status);
-            if (!slugs.length) return say(`All ticked businesses are already ${NAMES[status]}.`);
-            if (status !== 'live' && !confirm(`Set ${slugs.length} businesses to ${NAMES[status]}? They will disappear from the site.`)) return;
-            bulk.querySelectorAll('button').forEach((x) => (x.disabled = true));
-            let done = 0;
+          // The "Change something else" form in the bar: shows the box that fits what was picked.
+          const change = document.getElementById('change');
+          const catIds = Object.keys(cats);
+          const sameName = (id) => catIds.some((x) => x !== id && cats[x] === cats[id]);
+          function fillCats() {
+            const sel = change.elements.cat;
+            const was = sel.value;
+            const ids = change.elements.what.value === 'categories:remove'
+              ? [...new Set(rows.filter((r) => ticked.has(r.s)).flatMap((r) => r.c || []))]
+              : catIds.filter((id) => !merged.includes(id));
+            sel.replaceChildren(new Option('Pick a category', ''), ...ids.sort((a, b) => catName(a).localeCompare(catName(b)))
+              .map((id) => new Option(sameName(id) ? `${catName(id)} (${id})` : catName(id), id)));
+            if (ids.includes(was)) sel.value = was;
+          }
+          function showChange() {
+            const el = change.elements;
+            const what = el.what.value;
+            const isCat = what.startsWith('categories:'), isDate = what === 'paidUntil' || what === 'lastChecked';
+            el.cat.hidden = !isCat;
+            el.date.hidden = !isDate;
+            el.yes.hidden = !what || isCat || isDate;
+            change.querySelector('button').hidden = !what;
+            if (isCat) fillCats();
+            if (isDate) el.date.value = what === 'lastChecked' ? new Date().toLocaleDateString('en-CA') : '';
+          }
+          change.elements.what.addEventListener('change', showChange);
+
+          const businesses = (n) => `${n} business${n === 1 ? '' : 'es'}`;
+          /** Saves one change to every ticked business, 100 at a time. `what` says it in words, e.g. "set to Live". */
+          async function save(edit, what) {
+            const slugs = [...ticked];
+            const controls = bulk.querySelectorAll('button, select, input');
+            controls.forEach((x) => (x.disabled = true));
+            const n = { changed: 0, unchanged: 0, skipped: 0, missing: 0 };
+            let error = '';
             try {
               for (let i = 0; i < slugs.length; i += MAX) {
                 say(`Saving ${Math.min(i + MAX, slugs.length)} of ${slugs.length}...`);
-                const res = await fetch('/api/admin/listing-status/', {
+                const res = await fetch('/api/admin/listings-bulk/', {
                   method: 'POST', headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ slugs: slugs.slice(i, i + MAX), status }),
+                  body: JSON.stringify({ slugs: slugs.slice(i, i + MAX), change: edit }),
                 });
                 const out = await res.json().catch(() => ({}));
                 if (res.status === 401) throw new Error('Your admin sign-in has run out. Open the admin (/keystatic) in another tab, then try again.');
                 if (!res.ok) throw new Error(out.error || `Could not save (${res.status}).`);
-                [...out.changed, ...out.unchanged].forEach((s) => { const r = rows.find((x) => x.s === s); if (r) r.st = status; ticked.delete(s); });
-                done += out.changed.length;
+                for (const k in n) n[k] += out[k].length;
+                out.rows.forEach((row) => { const at = rows.findIndex((x) => x.s === row.s); if (at >= 0) rows[at] = row; });
+                [...out.changed, ...out.unchanged].forEach((s) => ticked.delete(s)); // what is left ticked still needs a look
               }
-              say(`Done: ${done} set to ${NAMES[status]}. The public site updates after the next deploy, in a few minutes.`);
-            } catch (e) {
-              say(`${done ? `${done} saved, then: ` : ''}${e.message}`, true);
-            }
-            bulk.querySelectorAll('button').forEach((x) => (x.disabled = false));
+            } catch (e) { error = e.message; }
+            const parts = [`${businesses(n.changed)} ${what}.`];
+            if (n.unchanged) parts.push(`${n.unchanged} needed no change.`);
+            if (n.skipped) parts.push(`${n.skipped} left alone, because it is their only category. They are still ticked: add another category first, or use Replace.`);
+            if (n.missing) parts.push(`${n.missing} could not be found.`);
+            if (n.changed) parts.push('The public site updates in a few minutes.');
+            say(error ? `${n.changed ? `${businesses(n.changed)} saved, then: ` : ''}${error}` : parts.join(' '), !!error || !!n.skipped || !!n.missing);
+            controls.forEach((x) => (x.disabled = false));
             apply();
+          }
+
+          const NAMES = { live: 'Live', hidden: 'Hidden', closed: 'Closed' };
+          bulk.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => {
+            const value = b.dataset.set;
+            const todo = rows.filter((r) => ticked.has(r.s) && r.st !== value).length;
+            if (value !== 'live' && todo && !confirm(`Set ${businesses(todo)} to ${NAMES[value]}? They will disappear from the site.`)) return;
+            save({ field: 'status', value }, `set to ${NAMES[value]}`);
           }));
+          change.addEventListener('submit', (ev) => {
+            ev.preventDefault();
+            const el = change.elements;
+            const [field, op] = el.what.value.split(':');
+            const title = el.what.selectedOptions[0].text;
+            if (field === 'categories') {
+              const value = el.cat.value;
+              if (!value) return say('Pick a category first.', true);
+              const name = catName(value);
+              if (op === 'replace' && !confirm(`Replace every category on ${businesses(ticked.size)} with ${name}?`)) return;
+              return save({ field, op, value }, { add: `added to ${name}`, remove: `taken out of ${name}`, replace: `now only in ${name}` }[op]);
+            }
+            if (!el.date.hidden) {
+              const value = el.date.value;
+              if (!value && field !== 'paidUntil') return say('Pick a date first.', true);
+              if (!value && !confirm(`Clear the paid date on ${businesses(ticked.size)}? They go back to free listings.`)) return;
+              return save({ field, value }, value ? `changed: ${title} ${day(value)}` : 'changed: paid date cleared');
+            }
+            const value = el.yes.value === '1';
+            save({ field, value }, `changed: ${title}, ${value ? 'yes' : 'no'}`);
+          });
           f.addEventListener('input', apply);
-          document.getElementById('reset').onclick = () => { f.reset(); apply(); };
+          document.getElementById('clear').onclick = () => { f.reset(); apply(); };
           more.onclick = () => { shown += PAGE; render(); };
           document.querySelectorAll('th[data-k]').forEach((th) => th.addEventListener('click', () => {
             sortDir = sortKey === th.dataset.k ? -sortDir : 1;
@@ -196,7 +281,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
           }));
           document.getElementById('csv').onclick = (ev) => {
             ev.preventDefault();
-            const cols = [['id', 's'], ['name', 'n'], ['categories', 'c'], ['area', 'a'], ['status', 'st'], ['claimed', 'cl'], ['email', 'e'], ['phone', 'p'], ['website', 'w'], ['vat', 'v'], ['vat_number', 'vn'], ['type', 't'], ['company_number', 'co'], ['enriched', 'en']];
+            const cols = [['id', 's'], ['name', 'n'], ['categories', 'c'], ['area', 'a'], ['status', 'st'], ['claimed', 'cl'], ['email', 'e'], ['phone', 'p'], ['website', 'w'], ['vat', 'v'], ['vat_number', 'vn'], ['type', 't'], ['company_number', 'co'], ['featured_home', 'f'], ['paid_until', 'pu'], ['enriched', 'en']];
             const cell = (x) => { const s = Array.isArray(x) ? x.join('; ') : String(x ?? ''); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
             const csv = [cols.map((c) => c[0]).join(','), ...list.map((r) => cols.map((c) => cell(r[c[1]])).join(','))].join('\n');
             const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([csv], { type: 'text/csv' })), download: 'businesses.csv' });
@@ -236,8 +321,12 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
   .admin-table tr.on td { background: #fbf6e3; }
   .admin-table .bulk { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 1000; max-width: calc(100% - 24px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 8px 12px; background: #fff; border: 1px solid #e5e0d6; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.15); }
   .admin-table .bulk .btn { padding: 6px 14px; }
+  .admin-table .change { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; }
+  .admin-table .change select, .admin-table .change input { padding: 6px 8px; font: inherit; font-size: 0.9rem; max-width: 260px; }
+  .admin-table .change [hidden] { display: none; }
+  .admin-table .hint { margin: 4px 0; font-size: 0.9rem; }
   .admin-table .btn-quiet, .admin-table .btn-quiet:hover { background: #fff; color: inherit; border: 1px solid #cfc7b6; }
   .admin-table .bulk .btn:disabled { opacity: .5; cursor: wait; }
-  .admin-table .msg { padding: 8px 12px; background: #eef6ee; border-radius: 6px; }
+  .admin-table .msg { position: sticky; top: 100px; z-index: 5; padding: 8px 12px; background: #eef6ee; border-radius: 6px; }
   .admin-table .msg.bad { background: #fbeaea; }
 </style>

@@ -2,7 +2,7 @@
 // approves them on /admin/updates/, which saves them to the listing file in one commit.
 //   acct:e:<listing>      { id, slug, by, at, changes, note, photo }   the newest set replaces the one before
 //   acct:p:<listing>:<id> a new photo (JPEG), while it waits
-import { gql, b64 } from './listingStatus.mjs';
+import { gql, b64 } from './listingBulk.mjs';
 import { isEmail } from '../../scripts/lib/claim.mjs';
 
 export const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
