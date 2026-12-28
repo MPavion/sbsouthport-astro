@@ -76,7 +76,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
               <option value="featured">Featured on home page</option>
               <option value="paidUntil">Paid listing until</option>
               <option value="messagesOptOut">No messages from visitors</option>
-              <option value="soleTrader">Sole trader badge</option>
+              <option value="soleTrader">Small trader badge</option>
               <option value="publicPlace">Public place, not a business</option>
               <option value="lastChecked">Last checked on</option>
             </select>
@@ -111,7 +111,7 @@ const editBase = import.meta.env.DEV ? '/keystatic/collection/listings/item/' : 
           const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
           const catName = (id) => cats[id] || id;
           const LABELS = { 'none-found': 'None found', 'number-on-website': 'Number on website', registered: 'Registered', 'not-at-hmrc': 'Not at HMRC',
-            'not checked': 'Not checked', company: 'Company', 'sole-trader': 'Sole trader', 'not-found': 'Unknown', unknown: 'Unknown',
+            'not checked': 'Not checked', company: 'Company', 'sole-trader': 'Small trader', 'not-found': 'Unknown', unknown: 'Unknown',
             'food-standards-agency': 'Food hygiene register', ofsted: 'Ofsted', cqc: 'CQC', 'import-2024': 'Old site (2024)', 'manual-2026-12': 'Added by hand', 'companies-house': 'Companies House' };
           const label = (v) => LABELS[v] || (v ? v[0].toUpperCase() + v.slice(1).replace(/-/g, ' ') : '');
           const fill = (name, values, label = (v) => v) => {
