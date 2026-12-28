@@ -1,0 +1,45 @@
+{
+  "name": "What in the World",
+  "status": "hidden",
+  "tagline": "",
+  "description": "An independent gift shop in Wayfarers Arcade selling books, cards and gifts from small makers. It also sells its own maps of lost railways and canals. Closed on New Year's Day.",
+  "categories": [
+    "gift-shop",
+    "book-shop",
+    "greeting-card-shop"
+  ],
+  "address": "Units 28-30, Wayfarers Arcade, Lord Street, Southport PR8 1NT",
+  "postcode": "PR8 1NT",
+  "lat": "53.6487693",
+  "lng": "-3.0068027",
+  "phone": "",
+  "email": "",
+  "website": "https://whatintheworld.shop",
+  "facebook": "",
+  "instagram": "https://www.instagram.com/whatintheworldshop",
+  "twitter": "https://x.com/witwshop",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 04:30 PM",
+    "Tuesday": "10:00 AM - 04:30 PM",
+    "Wednesday": "10:00 AM - 04:30 PM",
+    "Thursday": "10:00 AM - 04:30 PM",
+    "Friday": "10:00 AM - 04:30 PM",
+    "Saturday": "09:00 AM - 04:30 PM",
+    "Sunday": "10:00 AM - 04:30 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "soleTrader": true,
+  "featured": false,
+  "source": "owner",
+  "lastChecked": "2026-12-28",
+  "reviewLinks": [
+    {
+      "site": "Google",
+      "url": "https://g.page/r/CRXLojpwi_MaEBM"
+    }
+  ]
+}
