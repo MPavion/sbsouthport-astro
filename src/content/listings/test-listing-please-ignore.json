@@ -1,0 +1,16 @@
+{
+  "name": "TEST listing, please ignore",
+  "status": "live",
+  "tagline": "",
+  "description": "A temporary entry used to test claiming. It is not a business and will be removed.",
+  "categories": [],
+  "address": "",
+  "postcode": "",
+  "phone": "",
+  "email": "hello@sbsouthport.com",
+  "website": "",
+  "image": null,
+  "claimed": false,
+  "featured": false,
+  "source": "claim-test"
+}
