@@ -1,6 +1,6 @@
 {
   "name": "New Look",
-  "status": "live",
+  "status": "closed",
   "tagline": "",
   "description": "",
   "categories": [
@@ -32,7 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30",
+  "lastChecked": "2026-12-29",
   "importedPhoto": "new-look.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "unreachable",
