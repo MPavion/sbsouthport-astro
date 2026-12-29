@@ -2,7 +2,7 @@
   "name": "Zetland Hotel",
   "status": "live",
   "tagline": "",
-  "description": "A sports pub showing live sports on huge screens and offering drinks and entertainment.",
+  "description": "A Marston's 'Grandstand' sports pub with big screens, tiered seating, darts, pool and a beer garden. Refurbished in December 2026.",
   "categories": [
     "bars"
   ],
@@ -32,7 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "import-2024",
-  "lastChecked": "2024-08-30",
+  "lastChecked": "2026-12-29",
   "importedPhoto": "zetland-hotel.webp",
   "importedPhotoApproved": false,
   "websiteStatus": "ok",

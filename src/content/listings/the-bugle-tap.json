@@ -1,8 +1,8 @@
 {
   "name": "The Bugle Tap",
-  "status": "hidden",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "A small, dog-friendly micropub serving cask and craft ales, German and Belgian beers, small-batch spirits and single malts.",
   "categories": [
     "bars"
   ],
@@ -13,26 +13,26 @@
   "phone": "",
   "email": "",
   "website": "",
-  "facebook": "",
-  "instagram": "",
+  "facebook": "https://www.facebook.com/p/The-Bugle-Tap-Southport-61581150322686/",
+  "instagram": "https://www.instagram.com/bugletapsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "Closed",
+    "Tuesday": "Closed",
+    "Wednesday": "01:00 PM - 09:00 PM",
+    "Thursday": "01:00 PM - 09:00 PM",
+    "Friday": "01:00 PM - 10:00 PM",
+    "Saturday": "01:00 PM - 10:00 PM",
+    "Sunday": "Closed"
   },
   "image": null,
   "companyNumber": "",
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 1051537,
   "fsaBusinessType": "Pub/bar/nightclub"
 }

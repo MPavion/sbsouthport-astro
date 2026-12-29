@@ -1,20 +1,20 @@
 {
-  "name": "Saucy Bird Social",
-  "status": "hidden",
+  "name": "Saucy Bird",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "An independent restaurant serving rotisserie chicken and Sunday roasts, overlooking London Square. The first floor can be hired for private events. The kitchen is open noon to 8:30pm every day and the bar stays open later.",
   "categories": [
     "restaurants"
   ],
-  "address": "377 - 385 Lord Street, Southport",
+  "address": "377-385 Lord Street, Southport",
   "postcode": "PR9 0AG",
   "lat": "53.6491128",
   "lng": "-3.0047277",
-  "phone": "",
+  "phone": "+44 1704 828249",
   "email": "",
-  "website": "",
-  "facebook": "",
-  "instagram": "",
+  "website": "https://saucybird.co.uk/",
+  "facebook": "https://www.facebook.com/profile.php?id=61594803535655",
+  "instagram": "https://www.instagram.com/saucybirdsouthport/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,7 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 1025202,
   "fsaBusinessType": "Restaurant/Cafe/Canteen"
 }

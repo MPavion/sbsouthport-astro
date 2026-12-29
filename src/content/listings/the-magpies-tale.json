@@ -1,0 +1,37 @@
+{
+  "name": "The Magpie's Tale",
+  "status": "live",
+  "tagline": "",
+  "description": "An independent bookshop selling new books. It can order books in for free, takes National Book Tokens and has a loyalty card.",
+  "categories": [
+    "book-shop"
+  ],
+  "address": "76 Botanic Road, Churchtown, Southport PR9 7NE",
+  "postcode": "PR9 7NE",
+  "lat": "53.6592696",
+  "lng": "-2.9629724",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "https://www.facebook.com/profile.php?id=61591654424269",
+  "instagram": "https://www.instagram.com/themagpiestale/",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "10:00 AM - 04:00 PM",
+    "Thursday": "10:00 AM - 04:00 PM",
+    "Friday": "10:00 AM - 04:00 PM",
+    "Saturday": "10:00 AM - 04:00 PM",
+    "Sunday": "10:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "soleTrader": false,
+  "featured": false,
+  "source": "admin",
+  "lastChecked": "2026-12-29"
+}

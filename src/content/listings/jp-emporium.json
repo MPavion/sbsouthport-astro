@@ -1,0 +1,38 @@
+{
+  "name": "JP Emporium",
+  "status": "live",
+  "tagline": "",
+  "description": "New and pre-loved clothes, shoes, accessories, toys, books and homeware. The shop raises money for the charity MWSC.",
+  "categories": [
+    "second-hand-shop",
+    "clothing-shop"
+  ],
+  "address": "54 King Street, Southport PR8 1JX",
+  "postcode": "PR8 1JX",
+  "lat": "53.6454252",
+  "lng": "-3.0083491",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "https://www.facebook.com/profile.php?id=61594854607165",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "soleTrader": false,
+  "featured": false,
+  "source": "admin",
+  "lastChecked": "2026-12-29"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "VS Jewels & Workshop",
+  "status": "live",
+  "tagline": "",
+  "description": "Jewellery and watch repairs, ring resizing, watch batteries and straps, and jewellery made to order. Also sells silver jewellery.",
+  "categories": [
+    "jeweller",
+    "watch-repairs"
+  ],
+  "address": "321 Lord Street, Southport PR8 1NH",
+  "postcode": "PR8 1NH",
+  "lat": "53.6483799",
+  "lng": "-3.005824",
+  "phone": "+44 1704 443450",
+  "email": "enquiries@vsjewelsltd.co.uk",
+  "website": "https://www.vsjewelsltd.co.uk/",
+  "facebook": "",
+  "instagram": "https://www.instagram.com/vsjewelsltd/",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "10:00 AM - 05:00 PM",
+    "Tuesday": "10:00 AM - 05:00 PM",
+    "Wednesday": "10:00 AM - 05:00 PM",
+    "Thursday": "10:00 AM - 05:00 PM",
+    "Friday": "10:00 AM - 05:00 PM",
+    "Saturday": "10:00 AM - 05:00 PM",
+    "Sunday": "11:00 AM - 04:00 PM"
+  },
+  "image": null,
+  "companyNumber": "",
+  "claimed": false,
+  "soleTrader": false,
+  "featured": false,
+  "source": "admin",
+  "lastChecked": "2026-12-29",
+  "emailSource": "website"
+}

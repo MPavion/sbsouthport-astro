@@ -1,8 +1,8 @@
 {
-  "name": "THE SNUG",
-  "status": "hidden",
+  "name": "The Snug",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "A cosy bar for live music and live sport, next to Baby Love.",
   "categories": [
     "bars"
   ],
@@ -32,7 +32,7 @@
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 1564291,
   "fsaBusinessType": "Pub/bar/nightclub"
 }
