@@ -1,9 +1,10 @@
 {
   "name": "Clay & Crust",
-  "status": "hidden",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Paint your own pottery and eat pizza in the same place. Also serves small plates, antipasti and drinks, and runs pottery parties.",
   "categories": [
+    "pottery-classes",
     "restaurants"
   ],
   "address": "3-5 Stanley Street, Southport",
@@ -12,9 +13,9 @@
   "lng": "-3.0046984",
   "phone": "",
   "email": "",
-  "website": "",
+  "website": "https://www.claycrust.com",
   "facebook": "",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/clay_and_crust/",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
@@ -32,7 +33,7 @@
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 129271,
   "fsaBusinessType": "Restaurant/Cafe/Canteen"
 }

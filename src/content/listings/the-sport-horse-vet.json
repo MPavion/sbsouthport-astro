@@ -1,0 +1,38 @@
+{
+  "name": "The Sport Horse Vet",
+  "status": "live",
+  "tagline": "",
+  "description": "A mobile horse vet who comes to you, across the North West. Covers lameness, poor performance, routine care, acupuncture and pre-purchase checks. There are no consultations at the Southport address.",
+  "categories": [
+    "veterinarian"
+  ],
+  "address": "19 Church Street, Southport PR9 0QT",
+  "postcode": "PR9 0QT",
+  "lat": "53.6487411",
+  "lng": "-2.9965047",
+  "phone": "+44 7494 295509",
+  "email": "",
+  "website": "https://thesporthorsevet.co.uk",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17023605",
+  "claimed": false,
+  "soleTrader": false,
+  "featured": false,
+  "source": "admin",
+  "lastChecked": "2026-12-29",
+  "registeredOfficeOnly": true
+}

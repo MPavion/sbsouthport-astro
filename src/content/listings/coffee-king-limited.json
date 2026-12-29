@@ -1,10 +1,11 @@
 {
-  "name": "Coffee King Limited",
-  "status": "hidden",
+  "name": "Coffee King",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "A family-owned coffee shop serving coffee, food and ice cream, with seats inside and out.",
   "categories": [
-    "restaurants"
+    "coffee-shops",
+    "cafes"
   ],
   "address": "365 Lord Street, Southport",
   "postcode": "PR8 1NH",
@@ -32,7 +33,7 @@
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 1003052,
   "fsaBusinessType": "Restaurant/Cafe/Canteen"
 }

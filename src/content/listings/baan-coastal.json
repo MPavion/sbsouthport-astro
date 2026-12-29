@@ -1,38 +1,40 @@
 {
   "name": "Baan Coastal",
-  "status": "hidden",
+  "status": "live",
   "tagline": "",
-  "description": "",
+  "description": "Thai food, fresh sushi and hot stone cooking at your table.",
   "categories": [
-    "restaurants"
+    "restaurants",
+    "sushi-restaurant"
   ],
-  "address": "20 Cambridge Walks, Southport",
+  "address": "20 Cambridge Walks, Cambridge Arcade, Southport",
   "postcode": "PR8 1EN",
   "lat": "53.6471374",
   "lng": "-3.0054268",
-  "phone": "",
-  "email": "",
-  "website": "",
-  "facebook": "",
-  "instagram": "",
+  "phone": "+44 1704 616400",
+  "email": "reservations@baancoastal.com",
+  "website": "https://baancoastal.co.uk/",
+  "facebook": "https://www.facebook.com/people/Baan-Coastal/61590861830952/",
+  "instagram": "https://www.instagram.com/baancoastal",
   "twitter": "",
   "linkedin": "",
   "youtube": "",
   "hours": {
-    "Monday": "",
-    "Tuesday": "",
-    "Wednesday": "",
-    "Thursday": "",
-    "Friday": "",
-    "Saturday": "",
-    "Sunday": ""
+    "Monday": "Closed",
+    "Tuesday": "12:00 PM - 03:00 PM, 05:00 PM - 09:30 PM",
+    "Wednesday": "12:00 PM - 03:00 PM, 05:00 PM - 09:30 PM",
+    "Thursday": "12:00 PM - 03:00 PM, 05:00 PM - 09:30 PM",
+    "Friday": "12:00 PM - 10:30 PM",
+    "Saturday": "12:00 PM - 10:30 PM",
+    "Sunday": "12:00 PM - 03:00 PM, 05:00 PM - 09:00 PM"
   },
   "image": null,
   "companyNumber": "",
   "claimed": false,
   "featured": false,
   "source": "food-standards-agency",
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-29",
   "fhrsId": 135661,
-  "fsaBusinessType": "Restaurant/Cafe/Canteen"
+  "fsaBusinessType": "Restaurant/Cafe/Canteen",
+  "emailSource": "website"
 }
