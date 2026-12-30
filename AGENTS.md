@@ -3,7 +3,7 @@
 Read CLAUDE.md and README.md first. They hold the Graphify setup and the site rules.
 
 ## Stack
-Astro 5 static site on Cloudflare Pages, React islands, Keystatic admin at /keystatic, Pagefind search. Node version is in `.nvmrc`.
+Astro 7 static site on Cloudflare Pages (through the small adapter in `adapter/`), React islands, Keystatic admin at /keystatic, Pagefind search. Node version is in `.nvmrc`.
 
 ## Commands
 - `npm install`
@@ -16,6 +16,7 @@ Astro 5 static site on Cloudflare Pages, React islands, Keystatic admin at /keys
 - Editing model: `keystatic.config.ts`
 - Pages and components: `src/`
 - Build and data scripts: `scripts/`
+- Cloudflare Pages adapter: `adapter/` (the official `@astrojs/cloudflare` one no longer supports Pages)
 - Redirects: `public/_redirects`
 - Monthly jobs: `.github/workflows/`
 
