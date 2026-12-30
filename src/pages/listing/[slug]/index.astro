@@ -3,7 +3,7 @@ import { site, town } from '../../../lib/site';
 import Base from '../../../layouts/Base.astro';
 import FoodHygiene from '../../../components/FoodHygiene.astro';
 import { listingPhoto } from '../../../../scripts/lib/photos.mjs';
-import { liveListings, categoryMap, DAYS, telHref, hostOf, displayAddress, directionsUrl } from '../../../lib/data';
+import { liveListings, categoryMap, DAYS, telHref, hostOf, cleanUrl, displayAddress, directionsUrl } from '../../../lib/data';
 import OfficialRegisters from '../../../components/OfficialRegisters.astro';
 import MessageBusinesses from '../../../components/MessageBusinesses.astro';
 import { canMessage } from '../../../lib/messaging.mjs';
@@ -89,7 +89,7 @@ const jsonld = {
   ...(photo && { image: abs(photo) }),
   ...(d.lat && d.lng && { geo: { '@type': 'GeoCoordinates', latitude: Number(d.lat), longitude: Number(d.lng) } }),
   ...(d.lat && d.lng && !d.registeredOfficeOnly && { hasMap: `https://www.openstreetmap.org/?mlat=${d.lat}&mlon=${d.lng}#map=17/${d.lat}/${d.lng}` }),
-  ...(socials.length > 0 && { sameAs: socials.map((k) => d[k]!) }),
+  ...(socials.length > 0 && { sameAs: socials.map((k) => cleanUrl(d[k]!)) }),
   ...(catList.length > 0 && { keywords: catList.map((c) => c.name).join(', ') }),
   ...(d.companyNumber && { identifier: { '@type': 'PropertyValue', propertyID: 'Companies House number', value: d.companyNumber } }),
   mainEntityOfPage: pageUrl,
@@ -151,7 +151,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
             ))}
             {latestNews.length > 0 && (
               <ul style="padding-left:18px">
-                {latestNews.map((n) => <li><a href={n.url} rel="nofollow noopener" target="_blank">{n.title}</a>{n.date && <span class="muted" style="font-size:.85rem"> · {fmtDate(n.date)}</span>}</li>)}
+                {latestNews.map((n) => <li><a href={cleanUrl(n.url)} rel="nofollow noopener" target="_blank">{n.title}</a>{n.date && <span class="muted" style="font-size:.85rem"> · {fmtDate(n.date)}</span>}</li>)}
               </ul>
             )}
           </section>
@@ -172,7 +172,7 @@ const crumbs = [{ name: 'Home', href: '/' }, catList[0] ? { name: catList[0].nam
           {d.website && !isCompaniesHouse && <><dt data-pagefind-ignore>Website</dt><dd><a href={d.website} rel="nofollow noopener" target="_blank">{hostOf(d.website)}</a></dd></>}
           {d.companyNumber && <><dt data-pagefind-ignore>Company number</dt><dd><a href={`https://find-and-update.company-information.service.gov.uk/company/${d.companyNumber}`} rel="nofollow">{d.companyNumber}</a></dd></>}
           {isCompaniesHouse && !d.companyNumber && <><dt data-pagefind-ignore>Company record</dt><dd><a href={d.website} rel="nofollow">Companies House</a></dd></>}
-          {socials.length > 0 && <><dt data-pagefind-ignore>Social</dt><dd>{socials.map((k) => <a href={d[k]!} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
+          {socials.length > 0 && <><dt data-pagefind-ignore>Social</dt><dd>{socials.map((k) => <a href={cleanUrl(d[k]!)} rel="nofollow noopener" target="_blank" style="margin-right:10px;text-transform:capitalize">{k}</a>)}</dd></>}
         </dl>
         {canMessage(d) && (
           <button type="button" class="btn" style="width:100%;margin-top:12px" data-message-one={listing.id} data-name={d.name} hidden data-pagefind-ignore>Send a message</button>

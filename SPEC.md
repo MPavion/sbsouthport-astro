@@ -1,6 +1,6 @@
 # SB Southport: spec
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Purpose
 
@@ -24,7 +24,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 
 ## How it works
 
-- Astro site on Cloudflare Pages, edited through Keystatic. Every listing is a file in `src/content/listings/`.
+- Astro 7 site on Cloudflare Pages, edited through Keystatic. Every listing is a file in `src/content/listings/`.
 - Everything specific to the town is in `site.config.json`.
 - Accounts, waiting changes and uploaded photos are kept in private Cloudflare storage, not in this repository.
 - Forms are sent to a webhook, and emails go out through n8n.
@@ -45,6 +45,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 
 ## Known limits
 
+- Astro's own Cloudflare adapter stopped supporting Cloudflare Pages, so the site uses a small one of its own in `adapter/`. Check it after each big Astro upgrade. Moving the site to Cloudflare Workers would let it use the official one again.
 - The scheduled jobs run on GitHub Actions, so they stop if Actions is unavailable or over its limit.
 - The first listings came from older data, so some details may be out of date until checked or claimed.
 - Imported photos stay unpublished until the owner claims the listing and agrees to the photo.

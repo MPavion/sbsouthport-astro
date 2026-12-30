@@ -1,6 +1,6 @@
 # Copilot instructions: SB Southport
 
-Astro 5 static site on Cloudflare Pages with React islands and a Keystatic admin. Full rules are in AGENTS.md and CLAUDE.md; read them before changing anything.
+Astro 7 static site on Cloudflare Pages with React islands and a Keystatic admin. Full rules are in AGENTS.md and CLAUDE.md; read them before changing anything.
 
 - Install: `npm install`. Run: `npm run dev`. Build: `npm run build`. Test: `npm test`.
 - Town settings are in `site.config.json`. Content models are in `keystatic.config.ts`. Scripts are in `scripts/`.

@@ -10,8 +10,9 @@ let _cats: Map<string, Category> | null = null;
 
 export async function liveListings() {
   if (!_listings) {
+    // Same name: in file order ("waterfields-2.json" before "waterfields.json"), so pages come out the same every build.
     _listings = (await getCollection('listings', (l) => l.data.status === 'live')).sort((a, b) =>
-      a.data.name.localeCompare(b.data.name)
+      a.data.name.localeCompare(b.data.name) || (`${a.id}.json` < `${b.id}.json` ? -1 : 1)
     );
   }
   return _listings;
@@ -52,6 +53,11 @@ export const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Sa
 
 export function telHref(phone: string) {
   return 'tel:' + phone.replace(/[^\d+]/g, '');
+}
+
+/** Some imported web addresses hold "&" written as HTML code ("&#038;"), which breaks the link. */
+export function cleanUrl(url: string) {
+  return url.replace(/&(?:amp|#0*38);/g, '&');
 }
 
 export function hostOf(url: string) {
