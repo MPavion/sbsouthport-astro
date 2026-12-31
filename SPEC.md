@@ -18,7 +18,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Lets owners add a business, claim a listing, and sign in with an emailed code to update it. Their changes wait for approval.
 - Has a contact form. The sender has to tick a box saying they aren't using AI to look for business or selling anything, and the server refuses a message without it.
 - Shows events and community groups. Visitors can send one in, and it waits for approval.
-- Lists registered charities and CICs at `/charities/`, filtered by who they help, how they help and topic. It covers PR8 and PR9 registered offices, plus organisations from elsewhere that are named in `alsoInclude` in `src/data/charities.json`. Those show as "Based in X".
+- Lists registered charities and CICs at `/charities/`, filtered by who they help, how they help and topic. It covers PR8 and PR9 registered offices, plus organisations from elsewhere that are named in `alsoInclude` in `src/data/charities.json`. Those show as "Based in X". Hand-added ones that aren't registered yet, such as a CIC still being set up, go under `manual` in the same file.
 - Shows town news as headlines that link to the original source.
 - Offers paid options for businesses, such as featured listings and advertising.
 - Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
