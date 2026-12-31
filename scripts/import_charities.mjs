@@ -79,42 +79,60 @@ const rows = parseCsv(fs.readFileSync(file, 'utf8'));
 const previous = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')) : { organisations: [] };
 const kept = new Map(previous.organisations.map((o) => [`${o.type}:${o.number}`, o]));
 const skipped = { otherPlace: 0, notLocal: 0, dormant: 0 };
+// Organisations registered outside the town that people asked us to include, keyed by register
+// number: { "basedIn": "Formby", "name"?, "about"?, "website"? }. Edit in src/data/charities.json.
+const alsoInclude = previous.alsoInclude ?? {};
+// Organisations added by hand that aren't on either register yet (e.g. a CIC being set up).
+// They keep their place on every re-import; edit them under "manual" in src/data/charities.json.
+const manual = previous.manual ?? [];
 
 const organisations = [];
 for (const r of rows) {
   const pc = (r['Registered Postcode'] ?? '').toUpperCase().replace(/\s+/g, ' ');
-  if (!localPostcode.test(pc)) { skipped.notLocal++; continue; }
   const type = r['Org Type'] === 'CIC' ? 'cic' : 'charity';
+  const number = type === 'cic' ? r['Company Number'] : r['Reg Number'];
+  const extra = alsoInclude[number];
+  if (!localPostcode.test(pc) && !extra) { skipped.notLocal++; continue; }
   if (type === 'cic' && /DORMANT/i.test(r['Size Band'])) { skipped.dormant++; continue; }
   // Charities registered at a local accountant's or solicitor's office that work elsewhere.
   if (type === 'charity' && /contact postcode only/i.test(r['NW Location Basis']) && !r['NW Areas']) { skipped.otherPlace++; continue; }
-  const name = cleanName(r['Name']);
-  const number = type === 'cic' ? r['Company Number'] : r['Reg Number'];
+  const name = extra?.name ?? cleanName(r['Name']);
   let about = type === 'cic' ? cicAbout(r['What They Do']) : r['What They Do'].replace(/\s+/g, ' ').trim();
   if (/^(n\/?a\b|none|tbc|-|\.)/i.test(about) || about.length < 4) about = ''; // "N/A for now" and similar
-  const text = `${name} ${about}`;
+  // "Social work activities without accommodation" is a business type, not a housing service.
+  const text = `${name} ${extra?.about ?? about}`.replace(/without accommodation/gi, '');
   const prev = kept.get(`${type}:${number}`);
   organisations.push({
     name: /^[A-Z0-9 .,'&()\-/]+$/.test(name) ? cleanName(titleCase(name)) : name,
     type,
     number,
-    about: prev?.about ?? about,
+    about: prev?.about ?? extra?.about ?? about,
     who: prev?.who ?? match(WHO, text),
     how: prev?.how ?? match(HOW, text),
     topics: prev?.topics ?? match(TOPICS, text),
     since: (r['Date Established'] ?? '').slice(0, 4),
     size: type === 'charity' ? (r['Size Band'].match(/^(Micro|Small|Medium|Large|Major)/)?.[1] ?? '') : '',
-    district: district(pc),
+    district: extra ? '' : district(pc),
+    ...(extra?.basedIn ? { basedIn: extra.basedIn } : {}),
     phone: r['Phone'] ?? '',
     email: r['Email'] ?? '',
-    website: tidyUrl(r['Website']),
+    website: tidyUrl(r['Website']) || extra?.website || '',
+    ...(prev?.whoHowSource ? { whoHowSource: prev.whoHowSource } : {}),
     ...(prev?.hidden ? { hidden: true } : {}),
   });
 }
+organisations.push(...manual);
 organisations.sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 
 const source = [...new Set(rows.map((r) => r['Source']).filter(Boolean))];
-fs.writeFileSync(out, `${JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), town: site.town, source, who: WHO.map(([t]) => t), how: HOW.map(([t]) => t), topics: TOPICS.map(([t]) => t), organisations }, null, 2)}\n`);
+// Chip lists: keep the register labels the classification script added, then our keyword labels.
+const chips = (old, list) => [...new Set([...(old ?? []), ...list.map(([t]) => t)])].filter((t) => organisations.some((o) => (o.who ?? []).includes(t) || (o.how ?? []).includes(t) || (o.topics ?? []).includes(t)));
+fs.writeFileSync(out, `${JSON.stringify({
+  updatedAt: new Date().toISOString().slice(0, 10), town: site.town, source,
+  ...(previous.classifiedAt ? { classifiedAt: previous.classifiedAt } : {}),
+  who: chips(previous.who, WHO), how: chips(previous.how, HOW), topics: chips(previous.topics, TOPICS),
+  alsoInclude, manual, organisations,
+}, null, 2)}\n`);
 const n = (t) => organisations.filter((o) => o.type === t).length;
 console.log(`${organisations.length} organisations (${n('charity')} charities, ${n('cic')} CICs) written to src/data/charities.json.`);
 console.log(`Skipped: ${skipped.notLocal} outside ${site.postcodeDistricts.join('/')}, ${skipped.dormant} dormant CICs, ${skipped.otherPlace} charities only administered here.`);

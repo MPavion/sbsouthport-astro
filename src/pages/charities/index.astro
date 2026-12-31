@@ -11,7 +11,7 @@ import { town } from '../../lib/site';
 
 type Org = {
   name: string; type: 'charity' | 'cic'; number: string; about: string; who: string[]; how: string[]; topics: string[];
-  since?: string; size?: string; district: string; phone?: string; email?: string; website?: string; hidden?: boolean;
+  since?: string; size?: string; district: string; basedIn?: string; status?: string; phone?: string; email?: string; website?: string; hidden?: boolean;
 };
 const orgs = (data.organisations as Org[]).filter((o) => !o.hidden);
 
@@ -35,10 +35,10 @@ const groups: { key: Key; label: string; any: string }[] = [
 const chipsFor = (k: Key) => ((data as Record<string, unknown>)[k] as string[] ?? []).filter((t) => orgs.some((o) => (o[k] ?? []).includes(t)));
 const count = (k: Key, t: string) => orgs.filter((o) => (o[k] ?? []).includes(t)).length;
 const nCharity = orgs.filter((o) => o.type === 'charity').length;
-const nCic = orgs.length - nCharity;
+const nCic = orgs.filter((o) => o.type === 'cic' && o.number).length;
 const updated = new Date(data.updatedAt).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
 const title = `Charities and CICs in ${town}`;
-const intro = `${nCharity} registered charities and ${nCic} community interest companies based in ${town}: what they do and how to get in touch.`;
+const intro = `${nCharity} registered charities and ${nCic} community interest companies based in and around ${town}: what they do and how to get in touch.`;
 ---
 <Base title={title} description={intro} breadcrumbs={[{ name: 'Home', href: '/' }]}>
   <div class="wrap ch">
@@ -53,7 +53,7 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
       <div class="ch-chips" role="group" aria-label="Type">
         <button type="button" class="chip" aria-pressed="true" data-type="">All ({orgs.length})</button>
         <button type="button" class="chip" aria-pressed="false" data-type="charity">Charities ({nCharity})</button>
-        <button type="button" class="chip" aria-pressed="false" data-type="cic">CICs ({nCic})</button>
+        <button type="button" class="chip" aria-pressed="false" data-type="cic">CICs ({orgs.length - nCharity})</button>
       </div>
     </div>
     {groups.map((g) => (
@@ -70,11 +70,13 @@ const intro = `${nCharity} registered charities and ${nCic} community interest c
     <div class="grid ch-list">
       {orgs.map((o) => {
         const listing = listingFor(o);
-        const facts = [o.since && `Since ${o.since}`, o.size && `${o.size} charity`, `${town} ${o.district}`].filter(Boolean);
+        const facts = [o.since && `Since ${o.since}`, o.size && `${o.size} charity`, o.basedIn ? `Based in ${o.basedIn}` : `${town} ${o.district}`].filter(Boolean);
         return (
           <article class="card ch-item" data-type={o.type} data-who={(o.who ?? []).map(slug).join(' ')} data-how={(o.how ?? []).map(slug).join(' ')} data-topics={o.topics.map(slug).join(' ')} data-text={`${o.name} ${o.about}`.toLowerCase()}>
             <h3>{listing ? <a href={`/listing/${listing}/`}>{o.name}</a> : o.name}</h3>
-            <div class="ch-badge"><a href={registerUrl(o)} rel="noopener">{o.type === 'cic' ? `CIC, company ${o.number}` : `Registered charity ${o.number}`}</a></div>
+            <div class="ch-badge">{o.number
+              ? <a href={registerUrl(o)} rel="noopener">{o.type === 'cic' ? `CIC, company ${o.number}` : `Registered charity ${o.number}`}</a>
+              : <span>{o.status ?? 'Not registered yet'}</span>}</div>
             {o.about && <p class="ch-about">{o.about}</p>}
             <div class="meta">{facts.join(' · ')}</div>
             {o.phone && <div class="meta"><a href={telHref(o.phone)}>{o.phone}</a></div>}
