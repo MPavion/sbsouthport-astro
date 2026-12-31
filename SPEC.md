@@ -1,6 +1,6 @@
 # SB Southport: spec
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## Purpose
 
@@ -16,6 +16,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Shows the five newest businesses that asked to be listed on the home page. The section stays hidden until there are at least three.
 - Puts paid (Featured) listings first on a category page, then confirmed small traders, then a gap and everyone else, each group A to Z. "Nearest first" sorts everyone by distance with no gap. The "Small trader" badge is for owners who told us they are a sole trader (`soleTrader` in the listing), never a guess. The "Claimed" badge is for listings whose owner proved it is theirs (`claimed`); a listing the owner only sent in does not get it.
 - Lets owners add a business, claim a listing, and sign in with an emailed code to update it. Their changes wait for approval.
+- Has a contact form. The sender has to tick a box saying they aren't using AI to look for business or selling anything, and the server refuses a message without it.
 - Shows events and community groups. Visitors can send one in, and it waits for approval.
 - Shows town news as headlines that link to the original source.
 - Offers paid options for businesses, such as featured listings and advertising.

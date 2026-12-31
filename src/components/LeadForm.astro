@@ -65,6 +65,10 @@ const CONSENT_VERSION = '2026-12-11';
     <label class="check"><input type="checkbox" name="terms_consent" value="yes" required />
       <span>I agree to the {site.siteName} <a href="/terms/" target="_blank">terms of use</a>, including emails about my listing (for example to check my details are correct).</span></label>
   </>)}
+  {kind === 'contact' && (
+    <label class="check"><input type="checkbox" name="not_selling" value="yes" required />
+      <span>I'm not using AI to look for business, and I'm not trying to sell anything.</span></label>
+  )}
   <input type="hidden" name="marketing_text" value={MARKETING_TEXT} />
   <label class="check"><input type="checkbox" name="marketing_consent" value="yes" />
     <span>{MARKETING_TEXT} (optional)</span></label>

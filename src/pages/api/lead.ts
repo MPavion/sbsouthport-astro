@@ -16,6 +16,8 @@ export const POST: APIRoute = async ({ request, locals, redirect }) => {
   const lead: Record<string, string> = { received: new Date().toISOString(), page: request.headers.get('referer') ?? '' };
   for (const f of FIELDS) lead[f] = String(form.get(f) ?? '').slice(0, 2000).trim();
   if (!lead.email || !lead.name) return new Response('Please fill in your name and email.', { status: 400 });
+  // Only the contact form has this box: the other forms are for businesses adding or claiming a listing.
+  if (lead.kind === 'contact' && form.get('not_selling') !== 'yes') return new Response("This form isn't for sales messages. Please go back and tick the box to confirm you're not selling anything.", { status: 400 });
   if (lead.kind !== 'contact' && lead.terms_consent !== 'yes') return new Response('Please agree to the terms to submit your listing.', { status: 400 });
   if ((lead.news || lead.team) && lead.publish_consent !== 'yes') return new Response('Please tick the box confirming we may show your news and team on the listing.', { status: 400 });
   // Consent record: what was agreed, when, and the exact wording shown.
