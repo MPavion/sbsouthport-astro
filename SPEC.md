@@ -35,6 +35,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
   - food hygiene ratings every Monday, and a data check every Tuesday
   - Companies House on the 1st of the month, charity types on the 2nd, listing checks on the 8th and official registers on the 15th.
 - Search uses Pagefind. Maps use OpenStreetMap.
+- The footer copyright year is written at build time, then moved on in the visitor's browser when the year changes in the UK (`src/layouts/Base.astro`), so nobody edits it in January.
 
 ## Updating and releasing
 

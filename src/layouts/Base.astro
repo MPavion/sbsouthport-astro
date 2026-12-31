@@ -165,7 +165,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         </nav>
       </div>
       <div class="wrap foot-legal">
-        <span>&copy; {new Date().getFullYear()} {site.siteName}, run by {operatorLine}</span>
+        <span>&copy; <span data-copyright-year>{new Date().getFullYear()}</span> {site.siteName}, run by {operatorLine}</span>
         <ul>
           <li><a href="/privacy/">Privacy</a></li>
           <li><a href="/terms/">Terms</a></li>
@@ -174,6 +174,14 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         </ul>
       </div>
     </footer>
+    <script is:inline>
+      // The page is built ahead of time, so move the year on in the browser (UK time). Never backwards.
+      (function () {
+        var el = document.querySelector('[data-copyright-year]');
+        var year = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric' }).format(new Date()));
+        if (el && year > Number(el.textContent)) el.textContent = String(year);
+      })();
+    </script>
     <Analytics
       id={(site as { googleAnalyticsId?: string }).googleAnalyticsId}
       domain={site.siteUrl}
