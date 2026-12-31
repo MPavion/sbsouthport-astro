@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-31",
   "town": "Southport",
   "source": [
     "Companies House basic company data 2026-11-01",
     "Charity Commission register extract 2026-11-14"
   ],
+  "classifiedAt": "2026-12-20",
   "who": [
     "Children and young people",
     "Older people",
@@ -37,6 +38,43 @@
     "Armed forces",
     "Community"
   ],
+  "alsoInclude": {
+    "10008657": {
+      "basedIn": "Ormskirk",
+      "name": "Ormskirk Civic Hall CIC",
+      "about": "Runs Ormskirk Civic Hall, an arts and community venue."
+    },
+    "12341734": {
+      "basedIn": "Manchester",
+      "name": "The A World UK CIC (The A World Southport)",
+      "about": "Raises money for the autistic community and puts on events for autistic families, including through its Southport group."
+    },
+    "13039718": {
+      "basedIn": "Wigan",
+      "name": "Familykind CIC",
+      "about": "Runs the Quiet Chapters Book Club at MeCycle Café and Bike Workshop in Southport."
+    },
+    "13369335": {
+      "basedIn": "Rufford",
+      "name": "Carousel Music & Movement CIC",
+      "about": "Music and movement sessions."
+    },
+    "16096200": {
+      "basedIn": "Formby",
+      "name": "The Hearth Network CIC"
+    },
+    "16945288": {
+      "basedIn": "Tarleton",
+      "name": "Wren & Bramble CIC",
+      "about": "A calm, low-pressure creative space for all kinds of crafts, from LEGO and painting to textiles, mosaics and clay, where the process matters more than the result."
+    },
+    "17103814": {
+      "basedIn": "Formby",
+      "name": "The ND Hub CIC",
+      "about": "Supports neurodiverse people, families and those who support them, with free weekly activities, support and programmes on workplace skills.",
+      "website": "https://thendhub.org/"
+    }
+  },
   "organisations": [
     {
       "name": "121 Active C.I.C.",
@@ -213,7 +251,6 @@
         "Services"
       ],
       "topics": [
-        "Poverty, housing and food",
         "Armed forces",
         "Community"
       ],
@@ -369,7 +406,6 @@
         "Services"
       ],
       "topics": [
-        "Poverty, housing and food",
         "Education and skills",
         "Arts, music and heritage"
       ],
@@ -687,6 +723,26 @@
       "email": "info@canningroad.co.uk",
       "website": "https://canningroad.co.uk/",
       "whoHowSource": "register"
+    },
+    {
+      "name": "Carousel Music & Movement CIC",
+      "type": "cic",
+      "number": "13369335",
+      "about": "Music and movement sessions.",
+      "who": [],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Arts, music and heritage"
+      ],
+      "since": "2021",
+      "size": "",
+      "district": "",
+      "basedIn": "Rufford",
+      "phone": "",
+      "email": "",
+      "website": ""
     },
     {
       "name": "Changing Together CIC",
@@ -1049,6 +1105,24 @@
       "email": "",
       "website": "https://www.theEAFA.co.uk",
       "whoHowSource": "register"
+    },
+    {
+      "name": "Familykind CIC",
+      "type": "cic",
+      "number": "13039718",
+      "about": "Runs the Quiet Chapters Book Club at MeCycle Café and Bike Workshop in Southport.",
+      "who": [],
+      "how": [
+        "Services"
+      ],
+      "topics": [],
+      "since": "2020",
+      "size": "",
+      "district": "",
+      "basedIn": "Wigan",
+      "phone": "",
+      "email": "",
+      "website": ""
     },
     {
       "name": "Farnborough Road Infant School Parent Teacher And Friends Association",
@@ -1762,8 +1836,7 @@
         "Services"
       ],
       "topics": [
-        "Health and wellbeing",
-        "Poverty, housing and food"
+        "Health and wellbeing"
       ],
       "since": "2017",
       "size": "",
@@ -2107,9 +2180,7 @@
       "how": [
         "Services"
       ],
-      "topics": [
-        "Poverty, housing and food"
-      ],
+      "topics": [],
       "since": "2026",
       "size": "",
       "district": "PR9",
@@ -2144,7 +2215,6 @@
         "Services"
       ],
       "topics": [
-        "Poverty, housing and food",
         "Community"
       ],
       "since": "2026",
@@ -2252,6 +2322,27 @@
       "since": "2018",
       "size": "",
       "district": "PR8",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
+      "name": "Ormskirk Civic Hall CIC",
+      "type": "cic",
+      "number": "10008657",
+      "about": "Runs Ormskirk Civic Hall, an arts and community venue.",
+      "who": [],
+      "how": [
+        "Buildings and open spaces"
+      ],
+      "topics": [
+        "Arts, music and heritage",
+        "Community"
+      ],
+      "since": "2016",
+      "size": "",
+      "district": "",
+      "basedIn": "Ormskirk",
       "phone": "",
       "email": "",
       "website": ""
@@ -2692,7 +2783,6 @@
         "Services"
       ],
       "topics": [
-        "Poverty, housing and food",
         "Education and skills",
         "Arts, music and heritage"
       ],
@@ -2786,8 +2876,7 @@
         "Advice and information"
       ],
       "topics": [
-        "Health and wellbeing",
-        "Poverty, housing and food"
+        "Health and wellbeing"
       ],
       "since": "2017",
       "size": "",
@@ -3591,6 +3680,27 @@
       "whoHowSource": "register"
     },
     {
+      "name": "The A World UK CIC (The A World Southport)",
+      "type": "cic",
+      "number": "12341734",
+      "about": "Raises money for the autistic community and puts on events for autistic families, including through its Southport group.",
+      "who": [
+        "Disabled people"
+      ],
+      "how": [],
+      "topics": [
+        "Health and wellbeing",
+        "Community"
+      ],
+      "since": "2019",
+      "size": "",
+      "district": "",
+      "basedIn": "Manchester",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "The Ainsdale Horticultural Society",
       "type": "charity",
       "number": "514064",
@@ -3806,6 +3916,24 @@
       "whoHowSource": "register"
     },
     {
+      "name": "The Hearth Network CIC",
+      "type": "cic",
+      "number": "16096200",
+      "about": "Public relations and communications activities; other social work activities without accommodation",
+      "who": [],
+      "how": [
+        "Services"
+      ],
+      "topics": [],
+      "since": "2024",
+      "size": "",
+      "district": "",
+      "basedIn": "Formby",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "The Hub @ Banks Volunteers",
       "type": "charity",
       "number": "1210782",
@@ -3890,7 +4018,6 @@
       ],
       "topics": [
         "Health and wellbeing",
-        "Poverty, housing and food",
         "Education and skills"
       ],
       "since": "2013",
@@ -3965,6 +4092,26 @@
       "email": "Mark.Robinson@hhlegal.co.uk",
       "website": "",
       "whoHowSource": "register"
+    },
+    {
+      "name": "The ND Hub CIC",
+      "type": "cic",
+      "number": "17103814",
+      "about": "Supports neurodiverse people, families and those who support them, with free weekly activities, support and programmes on workplace skills.",
+      "who": [],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Education and skills"
+      ],
+      "since": "2026",
+      "size": "",
+      "district": "",
+      "basedIn": "Formby",
+      "phone": "",
+      "email": "",
+      "website": "https://thendhub.org/"
     },
     {
       "name": "The Parochial Church Council Of The Ecclesiastical Parish Of Ainsdale St John",
@@ -4491,7 +4638,6 @@
         "Services"
       ],
       "topics": [
-        "Poverty, housing and food",
         "Community"
       ],
       "since": "2012",
@@ -4511,8 +4657,7 @@
         "Services"
       ],
       "topics": [
-        "Health and wellbeing",
-        "Poverty, housing and food"
+        "Health and wellbeing"
       ],
       "since": "2026",
       "size": "",
@@ -4691,6 +4836,24 @@
       "whoHowSource": "register"
     },
     {
+      "name": "Wren & Bramble CIC",
+      "type": "cic",
+      "number": "16945288",
+      "about": "A calm, low-pressure creative space for all kinds of crafts, from LEGO and painting to textiles, mosaics and clay, where the process matters more than the result.",
+      "who": [],
+      "how": [],
+      "topics": [
+        "Arts, music and heritage"
+      ],
+      "since": "2026",
+      "size": "",
+      "district": "",
+      "basedIn": "Tarleton",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Wyre River Trust",
       "type": "charity",
       "number": "1161776",
@@ -4712,6 +4875,5 @@
       "website": "https://www.wyreriverstrust.org.uk",
       "whoHowSource": "register"
     }
-  ],
-  "classifiedAt": "2026-12-20"
+  ]
 }
