@@ -82,6 +82,9 @@ const skipped = { otherPlace: 0, notLocal: 0, dormant: 0 };
 // Organisations registered outside the town that people asked us to include, keyed by register
 // number: { "basedIn": "Formby", "name"?, "about"?, "website"? }. Edit in src/data/charities.json.
 const alsoInclude = previous.alsoInclude ?? {};
+// Organisations added by hand that aren't on either register yet (e.g. a CIC being set up).
+// They keep their place on every re-import; edit them under "manual" in src/data/charities.json.
+const manual = previous.manual ?? [];
 
 const organisations = [];
 for (const r of rows) {
@@ -118,6 +121,7 @@ for (const r of rows) {
     ...(prev?.hidden ? { hidden: true } : {}),
   });
 }
+organisations.push(...manual);
 organisations.sort((a, b) => a.name.localeCompare(b.name, 'en-GB'));
 
 const source = [...new Set(rows.map((r) => r['Source']).filter(Boolean))];
@@ -127,7 +131,7 @@ fs.writeFileSync(out, `${JSON.stringify({
   updatedAt: new Date().toISOString().slice(0, 10), town: site.town, source,
   ...(previous.classifiedAt ? { classifiedAt: previous.classifiedAt } : {}),
   who: chips(previous.who, WHO), how: chips(previous.how, HOW), topics: chips(previous.topics, TOPICS),
-  alsoInclude, organisations,
+  alsoInclude, manual, organisations,
 }, null, 2)}\n`);
 const n = (t) => organisations.filter((o) => o.type === t).length;
 console.log(`${organisations.length} organisations (${n('charity')} charities, ${n('cic')} CICs) written to src/data/charities.json.`);

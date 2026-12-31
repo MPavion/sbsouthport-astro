@@ -39,11 +39,6 @@
     "Community"
   ],
   "alsoInclude": {
-    "10008657": {
-      "basedIn": "Ormskirk",
-      "name": "Ormskirk Civic Hall CIC",
-      "about": "Runs Ormskirk Civic Hall, an arts and community venue."
-    },
     "12341734": {
       "basedIn": "Manchester",
       "name": "The A World UK CIC (The A World Southport)",
@@ -63,11 +58,6 @@
       "basedIn": "Formby",
       "name": "The Hearth Network CIC"
     },
-    "16945288": {
-      "basedIn": "Tarleton",
-      "name": "Wren & Bramble CIC",
-      "about": "A calm, low-pressure creative space for all kinds of crafts, from LEGO and painting to textiles, mosaics and clay, where the process matters more than the result."
-    },
     "17103814": {
       "basedIn": "Formby",
       "name": "The ND Hub CIC",
@@ -75,6 +65,32 @@
       "website": "https://thendhub.org/"
     }
   },
+  "manual": [
+    {
+      "name": "Grounded Happiness CIC",
+      "type": "cic",
+      "number": "",
+      "status": "Being set up as a CIC in 2027",
+      "about": "A positive-psychology wellbeing community for Southport and Liverpool: practical, evidence-based ways to learn happiness together, in real life.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Community"
+      ],
+      "since": "",
+      "size": "",
+      "district": "",
+      "basedIn": "Southport and Liverpool",
+      "phone": "",
+      "email": "",
+      "website": ""
+    }
+  ],
   "organisations": [
     {
       "name": "121 Active C.I.C.",
@@ -1562,6 +1578,30 @@
       "whoHowSource": "register"
     },
     {
+      "name": "Grounded Happiness CIC",
+      "type": "cic",
+      "number": "",
+      "status": "Being set up as a CIC in 2027",
+      "about": "A positive-psychology wellbeing community for Southport and Liverpool: practical, evidence-based ways to learn happiness together, in real life.",
+      "who": [
+        "Everyone"
+      ],
+      "how": [
+        "Services"
+      ],
+      "topics": [
+        "Health and wellbeing",
+        "Community"
+      ],
+      "since": "",
+      "size": "",
+      "district": "",
+      "basedIn": "Southport and Liverpool",
+      "phone": "",
+      "email": "",
+      "website": ""
+    },
+    {
       "name": "Growing Hearts And Minds CIC",
       "type": "cic",
       "number": "16991866",
@@ -2322,27 +2362,6 @@
       "since": "2018",
       "size": "",
       "district": "PR8",
-      "phone": "",
-      "email": "",
-      "website": ""
-    },
-    {
-      "name": "Ormskirk Civic Hall CIC",
-      "type": "cic",
-      "number": "10008657",
-      "about": "Runs Ormskirk Civic Hall, an arts and community venue.",
-      "who": [],
-      "how": [
-        "Buildings and open spaces"
-      ],
-      "topics": [
-        "Arts, music and heritage",
-        "Community"
-      ],
-      "since": "2016",
-      "size": "",
-      "district": "",
-      "basedIn": "Ormskirk",
       "phone": "",
       "email": "",
       "website": ""
@@ -4834,24 +4853,6 @@
       "email": "DARREN@HCCFOODS.CO.UK",
       "website": "https://workspot.org.uk",
       "whoHowSource": "register"
-    },
-    {
-      "name": "Wren & Bramble CIC",
-      "type": "cic",
-      "number": "16945288",
-      "about": "A calm, low-pressure creative space for all kinds of crafts, from LEGO and painting to textiles, mosaics and clay, where the process matters more than the result.",
-      "who": [],
-      "how": [],
-      "topics": [
-        "Arts, music and heritage"
-      ],
-      "since": "2026",
-      "size": "",
-      "district": "",
-      "basedIn": "Tarleton",
-      "phone": "",
-      "email": "",
-      "website": ""
     },
     {
       "name": "Wyre River Trust",
