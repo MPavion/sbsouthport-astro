@@ -9,7 +9,7 @@ This repo is a template: everything specific to one town lives in **`site.config
    ```sh
    git clone https://github.com/MPavion/sbsouthport-astro sbliverpool-astro
    cd sbliverpool-astro
-   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/* photos/imported/*
+   rm -rf .git src/content/listings/* src/content/categories/* src/content/posts/* public/images/listings/* photos/imported/* public/brand public/favicon.ico
    touch src/content/listings/.gitkeep src/content/categories/.gitkeep src/content/posts/.gitkeep
    echo "" > public/_redirects
    git init && git add -A && git commit -m "New town from SB template"
@@ -24,6 +24,7 @@ Once the admin sign-in works you can change all of these under **Site settings**
 |---|---|---|
 | `siteName` | Full name of the site | `SB Liverpool` |
 | `logoFirst`, `logoSecond` | The two halves of the logo | `SB`, `Liverpool` |
+| `brand`, `shareImage` | The town's own logo files. Remove both to start with a text logo and a share picture made from the banner photo | *(removed)* |
 | `town` | Town name used in page titles and text | `Liverpool` |
 | `siteUrl` | The domain, with https:// and no slash at the end | `https://sbliverpool.com` |
 | `githubRepo` | The new repo, owner/name | `MPavion/sbliverpool-astro` |

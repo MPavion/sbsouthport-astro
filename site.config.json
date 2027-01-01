@@ -2,6 +2,15 @@
   "siteName": "SB Southport",
   "logoFirst": "SB",
   "logoSecond": "Southport",
+  "brand": {
+    "logo": "/brand/logo-dark-bg.svg",
+    "logoWidth": 945,
+    "logoHeight": 300,
+    "icon": "/brand/icon.svg",
+    "touchIcon": "/brand/apple-touch-icon.png",
+    "square": "/brand/square.png"
+  },
+  "shareImage": "/brand/share.jpg",
   "town": "Southport",
   "siteUrl": "https://sbsouthport.com",
   "githubRepo": "MPavion/sbsouthport-astro",
