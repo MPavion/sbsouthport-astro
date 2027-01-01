@@ -105,6 +105,8 @@ test('takes recent headlines only, newest first', () => {
   ]);
   const atom = '<feed><entry><title>Hello</title><link href="https://acme.co.uk/hello"/><updated>2026-11-20T09:00:00Z</updated></entry></feed>';
   assert.equal(headlinesFromFeed(atom, 3, now)[0].url, 'https://acme.co.uk/hello');
+  const coded = atom.replaceAll('https://acme.co.uk/hello', 'https://acme.co.uk/hello?a=1&#038;b=2').replace(/<link[^>]*>/, '<link>https://acme.co.uk/hello?a=1&#038;b=2</link>');
+  assert.equal(headlinesFromFeed(coded, 3, now)[0].url, 'https://acme.co.uk/hello?a=1&b=2');
 });
 
 test('ignores empty or broken mailto links', () => {

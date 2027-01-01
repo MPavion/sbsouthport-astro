@@ -1474,6 +1474,8 @@
 /blog/ /news/ 301
 /listing-author/ /claim/ 301
 /edit-listing/ /claim/ 301
+# Listing renamed (its old address held broken characters)
+/listing/%25c2%258akoda-approved-accident-repair/ /listing/skoda-approved-accident-repair/ 301
 /pricing-plan/ /for-businesses/ 301
 /payment-success/ /for-businesses/ 301
 /payment-fail/ /for-businesses/ 301
