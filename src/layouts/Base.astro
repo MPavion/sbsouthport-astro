@@ -31,7 +31,10 @@ const withBrand = title.includes(site.siteName) ? title : `${title} | ${site.sit
 // Keep titles to about 60 characters so search results don't cut them: drop the brand first.
 const fullTitle = withBrand.length > 60 && !title.includes(site.siteName) ? title : withBrand;
 const metaDescription = clip(description, 158);
-const shareDefault = (site as { shareImage?: string }).shareImage || '/images/share.jpg';
+// A town with its own drawn logo lists the files under "brand" in site.config.json; without them the name is set as text.
+const brand = (site as { brand?: { logo?: string; logoWidth?: number; logoHeight?: number; icon?: string; touchIcon?: string; square?: string } }).brand ?? {};
+const ownShare = (site as { shareImage?: string }).shareImage;
+const shareDefault = ownShare || '/images/share.jpg';
 const shareImage = abs(image || shareDefault);
 const isHome = Astro.url.pathname === '/';
 const ld: object[] = [];
@@ -51,7 +54,7 @@ if (isHome) {
     '@id': abs('/#organization'),
     name: site.siteName,
     url: abs('/'),
-    logo: abs('/favicon.svg'),
+    logo: abs(brand.square || '/favicon.svg'),
     ...(operator.email && { email: operator.email }),
     areaServed: { '@type': 'City', name: town },
     parentOrganization: { '@type': 'Organization', name: operator.name, ...(operator.companyNumber && { identifier: operator.companyNumber }) },
@@ -80,13 +83,15 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     <meta property="og:image" content={shareImage} />
     {!image && <meta property="og:image:width" content="1200" />}
     {!image && <meta property="og:image:height" content="630" />}
-    <meta property="og:image:alt" content={image ? title : `A view of ${town}`} />
+    <meta property="og:image:alt" content={image ? title : ownShare ? `${site.siteName} logo` : `A view of ${town}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={shareImage} />
     <style set:html={themeCss}></style>
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {brand.icon && <link rel="icon" href="/favicon.ico" sizes="32x32" />}
+    <link rel="icon" href={brand.icon || '/favicon.svg'} type="image/svg+xml" />
+    {brand.touchIcon && <link rel="apple-touch-icon" href={brand.touchIcon} />}
     <link rel="alternate" type="application/rss+xml" title={`${site.siteName} news`} href="/rss.xml" />
     {ld.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u003c')} />}
     <slot name="head" />
@@ -96,7 +101,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
   <body>
     <header class="site">
       <div class="wrap">
-        <a href="/" class="logo"><span class="logo-main">{site.logoFirst} <span>{site.logoSecond}</span></span>{tagline && <span class="logo-tag">{tagline}</span>}</a>
+        <a href="/" class:list={['logo', { 'has-pic': brand.logo }]}>{brand.logo ? <img src={brand.logo} alt={site.siteName} width={brand.logoWidth} height={brand.logoHeight} /> : <span class="logo-main">{site.logoFirst} <span>{site.logoSecond}</span></span>}{tagline && <span class="logo-tag">{tagline}</span>}</a>
         <nav class="main" aria-label="Main">
           <div class="nav-links">
             <a href="/categories/">Businesses</a>
@@ -145,7 +150,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     <footer class="site">
       <div class="wrap foot-top">
         <div class="foot-brand">
-          <a href="/" class="foot-logo">{site.logoFirst} <span>{site.logoSecond}</span></a>
+          <a href="/" class="foot-logo">{brand.logo ? <img src={brand.logo} alt={site.siteName} width={brand.logoWidth} height={brand.logoHeight} /> : <>{site.logoFirst} <span>{site.logoSecond}</span></>}</a>
           <p>The free directory of {town}'s small businesses, and what's on in town.</p>
           <svg class="foot-gulls" viewBox="0 0 120 48" aria-hidden="true" focusable="false"><path d="M8 22c6-7 12-7 16 0 4-7 10-7 16 0M64 10c5-6 10-6 13 0 3-6 8-6 13 0M84 38c4-5 8-5 10 0 2-5 6-5 10 0" /></svg>
         </div>
