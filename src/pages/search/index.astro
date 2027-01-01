@@ -14,6 +14,7 @@ import Base from '../../layouts/Base.astro';
   <script is:inline>
     addEventListener('DOMContentLoaded', () => {
       const ui = new PagefindUI({ element: '#search', bundlePath: '/pagefind-strict/', showSubResults: false, showImages: false, resetStyles: false });
+      document.querySelector('#search .pagefind-ui__search-input')?.setAttribute('aria-label', 'Search businesses');
       const q = new URLSearchParams(location.search).get('q');
       if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search'), q); }
     });
