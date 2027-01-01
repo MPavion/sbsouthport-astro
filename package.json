@@ -11,7 +11,8 @@
     "enrich": "node scripts/enrich_listings.mjs",
     "prebuild": "node scripts/build_claim_index.mjs && node scripts/build_search_categories.mjs && node scripts/build_admin_table.mjs",
     "predev": "node scripts/build_claim_index.mjs && node scripts/build_search_categories.mjs && node scripts/build_admin_table.mjs",
-    "export:outreach": "node scripts/export_outreach.mjs"
+    "export:outreach": "node scripts/export_outreach.mjs",
+    "a11y": "node scripts/accessibility.mjs"
   },
   "dependencies": {
     "@astrojs/markdoc": "^2.1.7",
@@ -30,8 +31,10 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@resvg/resvg-js": "^2.6.2",
     "pagefind": "^1.6.0",
+    "playwright": "^1.66.1",
     "turndown": "^7.2.5",
     "vite": "^8.4.6",
     "wrangler": "^4.177.0"

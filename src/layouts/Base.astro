@@ -100,6 +100,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
     {ai.enabled && ct?.enabled && ct.location && <script src="/js/checkatrade-link.js" defer is:inline></script>}
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site">
       <div class="wrap">
         <a href="/" class:list={['logo', { 'has-pic': brand.logo }]}>{brand.logo ? <img src={brand.logo} alt={site.siteName} width={brand.logoWidth} height={brand.logoHeight} /> : <span class="logo-main">{site.logoFirst} <span>{site.logoSecond}</span></span>}{tagline && <span class="logo-tag">{tagline}</span>}</a>
@@ -116,7 +117,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
         </nav>
       </div>
     </header>
-    <main><slot /></main>
+    <main id="main" tabindex="-1"><slot /></main>
     <dialog id="search-dialog" class="search-dialog" aria-label="Search businesses">
       <div class="search-dialog-head">
         <h2>Search {town}</h2>
@@ -139,6 +140,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
           dlg.showModal();
           await load();
           if (!ui) ui = new PagefindUI({ element: '#search-pop', bundlePath: '/pagefind-strict/', showSubResults: false, showImages: false, resetStyles: false, autofocus: true });
+          dlg.querySelector('.pagefind-ui__search-input')?.setAttribute('aria-label', 'Search businesses');
           if (q) { ui.triggerSearch(q); window.sbAiSearch?.(document.getElementById('search-pop'), q); }
           dlg.querySelector('input')?.focus();
         };
@@ -168,6 +170,7 @@ const themeCss = `:root{--teal:${c.primary};--teal-dark:${c.primaryDark};--teal-
             <li><a href="/advertise/">Advertise with us</a></li>
             <li><a href="/about/">About us</a></li>
             <li><a href="/contact/">Contact us</a></li>
+            <li><a href="/accessibility/">Accessibility</a></li>
           </ul>
         </nav>
       </div>

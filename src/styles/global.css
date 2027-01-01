@@ -19,6 +19,12 @@ a { color: var(--teal); }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+/* The button colour can't be seen on the dark header and footer, so the keyboard highlight is white there. */
+header.site :focus-visible, footer.site :focus-visible { outline-color: #fff; }
+main:focus { outline: none; }
+/* First stop for keyboard users: jumps past the header links. Hidden until focused. */
+.skip { position: fixed; left: 8px; top: 8px; z-index: 1200; padding: 10px 16px; border-radius: 6px; background: #fff; color: var(--teal-dark); font-weight: 700; transform: translateY(-200%); }
+.skip:focus { transform: none; }
 /* Header stays on screen while scrolling, so the footer need not repeat its links.
    It never changes height (no jump on phones); a soft shadow appears once the page moves. */
 header.site { position: sticky; top: 0; z-index: 1100; background: var(--teal); color: #fff; }
@@ -114,6 +120,8 @@ table.hours td:last-child { text-align: right; }
 form.lead { display: grid; gap: 12px; max-width: 560px; }
 form.lead label { display: grid; gap: 4px; font-weight: 600; font-size: 0.92rem; }
 form.lead input, form.lead textarea, form.lead select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-weight: 400; }
+form.lead > *, form.lead label, form.lead fieldset { min-width: 0; }
+form.lead label > input:not([type=checkbox], [type=radio]), form.lead textarea, form.lead select { width: 100%; min-width: 0; }
 form.lead .check { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; }
 form.lead fieldset.extras { border: 1px solid #dde3e6; border-radius: 8px; padding: 12px 14px; display: grid; gap: 12px; }
 form.lead .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -416,3 +424,4 @@ header.site { view-transition-name: site-header; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--dur-2); animation-timing-function: var(--ease-out); }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+.leaflet-container .leaflet-control-attribution a { color: var(--teal-dark); text-decoration: underline; }

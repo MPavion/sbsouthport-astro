@@ -146,7 +146,7 @@ const slug = (k: string) => k.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   .mh { padding-bottom: 48px; }
   .mh .lead { font-size: 1.1rem; max-width: 720px; }
   .mh-urgent { background: #fdf3e7; border-left: 4px solid var(--amber); border-radius: 10px; padding: 4px 16px 16px; margin: 24px 0 8px; }
-  .mh-urgent-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .mh-urgent-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
   .mh-urgent-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; background: #fff; border-radius: 8px; padding: 10px 12px; }
   .mh-urgent-list strong { flex-basis: 100%; }
   .mh-note { flex-basis: 100%; font-size: 0.92rem; color: #444; }

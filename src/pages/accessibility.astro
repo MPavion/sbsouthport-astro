@@ -1,0 +1,25 @@
+---
+import { site, town } from '../lib/site';
+import Base from '../layouts/Base.astro';
+---
+<Base title="Accessibility" description={`How ${site.siteName} is built so everyone can use it, and how to tell us if something gets in your way.`}>
+  <div class="wrap prose">
+    <h1>Accessibility</h1>
+    <p>We want everyone in {town} to be able to use {site.siteName}. We aim to meet level AA of the Web Content Accessibility Guidelines (WCAG) 2.2, the same standard UK public services work to.</p>
+
+    <h2>What we do</h2>
+    <ul>
+      <li>You can get around with a keyboard, and the first link on each page skips straight to the content.</li>
+      <li>Text and buttons have strong contrast, and nothing relies on colour alone.</li>
+      <li>You can zoom in, or use a small screen, without losing anything.</li>
+      <li>Moving pictures and effects stop if your device is set to reduce motion.</li>
+    </ul>
+    <p>We check pages with automated tools and a keyboard. We haven't tested every page with a screen reader yet, so there may be problems we don't know about.</p>
+
+    <h2>What may be harder to use</h2>
+    <p>Maps can be awkward with a keyboard or screen reader. The businesses on a map are also in the list on the same page. Links to other organisations' websites take you to pages we don't control.</p>
+
+    <h2>Tell us about a problem</h2>
+    <p>Please <a href="/contact/">contact us</a> and say which page you were on and what happened. We'll try to fix it, or get you the information another way.</p>
+  </div>
+</Base>

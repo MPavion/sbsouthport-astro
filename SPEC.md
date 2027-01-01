@@ -26,6 +26,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
 - `npm test` checks that the editing screen can open every entry. A field or value missing from `keystatic.config.ts` stops that entry opening, so add new fields there as well.
 - Gives the site owner a table of every business at `/admin/businesses/`, linked from the editing screen. Ticked businesses can be changed together: status, categories, featured, paid date, visitor messages, small trader badge, public place and last checked date. Details that differ for each business, and ones that need their own check (claimed, old photo, registered office), are edited one at a time.
+- Says how accessible the site is, and how to report a problem, at `/accessibility/`.
 
 ## How it works
 
@@ -49,6 +50,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Some monthly jobs open a pull request instead of changing the site. Review the new listings, then merge it.
 - For a new town, follow `LAUNCH-A-NEW-TOWN.md`.
 - Don't change job schedules, redirects or live listing data without asking Martin.
+- Accessibility: pages aim for WCAG 2.2 AA. `npm run a11y` (after `npm run build`) opens one page of each kind in Chromium and fails on any axe-core problem or sideways scrolling at 320px. It runs on every pull request. Add new kinds of page to the list in `scripts/accessibility.mjs`. It can't replace a screen reader test, which is still to do.
 
 ## Known limits
 
