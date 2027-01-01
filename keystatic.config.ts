@@ -1,7 +1,11 @@
 import { config, collection, singleton, fields } from '@keystatic/core';
 import visitorGuideData from './src/data/visitor-guide.json';
+import daysOutNearbyData from './src/data/days-out-nearby.json';
 import site from './site.config.json';
 import { EVENT_CATEGORIES, REPEAT_OPTIONS, AUDIENCES } from './src/lib/recurrence.mjs';
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 const url = (label: string) => fields.url({ label, validation: { isRequired: false } });
 const day = (label: string) =>
@@ -35,7 +39,7 @@ export default config({
     navigation: {
       Settings: ['settings'],
       Pages: ['about', 'mentalHealth'],
-      Directory: ['listings', 'categories', 'visitorGuide', 'dataCheckLog'],
+      Directory: ['listings', 'categories', 'visitorGuide', 'daysOutNearby', 'dataCheckLog'],
       News: ['posts'],
       "What's On": ['events', 'groups'],
       Advertisers: ['sponsors'],
@@ -148,6 +152,72 @@ export default config({
             linkText: fields.text({ label: 'Link wording' }),
           }), { label: 'Good to know', itemLabel: (p) => p.fields.title.value }),
         }, { label: 'A day out page (/day-out/)' }),
+        planner: fields.object({
+          start: fields.object({
+            name: fields.text({ label: 'Starting point for people on foot', description: 'e.g. Southport station' }),
+            lat: fields.number({ label: 'Latitude', step: 0.0001 }),
+            lng: fields.number({ label: 'Longitude', step: 0.0001 }),
+          }, { label: 'Start' }),
+          walkMiles: fields.number({ label: 'Furthest place to suggest to people on foot (miles)', defaultValue: 1.3, step: 0.1 }),
+          stops: fields.array(fields.object({
+            listing: fields.relationship({ label: 'Place', collection: 'listings' }),
+            minutes: fields.integer({ label: 'How long to allow (minutes)', defaultValue: 60 }),
+            months: fields.multiselect({ label: 'Open in these months', description: 'Leave empty if it is open all year', options: MONTHS.map((m, i) => ({ label: m, value: String(i + 1) })) }),
+            closedDays: fields.multiselect({ label: 'Closed on', options: WEEKDAYS.map((d, i) => ({ label: d, value: String(i) })) }),
+            tags: fields.multiselect({ label: 'Good for', description: 'Only needed for a place that is not in the Places list above', options: visitorGuideData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+            childrenOnly: fields.checkbox({ label: 'Only for families with children', description: 'e.g. soft play' }),
+            note: fields.text({ label: 'Worth knowing', description: 'e.g. Closed on Sundays' }),
+          }), { label: 'Places the planner can suggest', itemLabel: (p) => p.fields.listing.value ?? 'Pick a place' }),
+        }, { label: '"Plan my day" box on the day out page' }),
+        trains: fields.object({
+          checkUrl: fields.text({ label: 'National Rail page for the station' }),
+          operators: fields.array(fields.text({ label: 'Code' }), { label: 'Train companies', description: 'National Rail codes, e.g. ME for Merseyrail, NT for Northern', itemLabel: (p) => p.value }),
+          words: fields.array(fields.text({ label: 'Word' }), { label: 'Only show news that mentions', itemLabel: (p) => p.value }),
+          notices: fields.array(fields.object({
+            from: fields.date({ label: 'First day' }),
+            to: fields.date({ label: 'Last day' }),
+            text: fields.text({ label: 'What to know', multiline: true }),
+            link: fields.text({ label: 'Link (optional)' }),
+          }), { label: 'Planned works and replacement buses', description: 'Shown to people planning one of these days', itemLabel: (p) => p.fields.text.value }),
+        }, { label: 'Train news' }),
+      },
+    }),
+    // Places outside the town for local people, at /day-out/nearby/. Saved to src/data/days-out-nearby.json.
+    daysOutNearby: singleton({
+      label: 'Days out nearby',
+      path: 'src/data/days-out-nearby',
+      format: { data: 'json' },
+      schema: {
+        title: fields.text({ label: 'Page heading' }),
+        intro: fields.text({ label: 'Opening words', multiline: true }),
+        distances: fields.array(fields.integer({ label: 'Minutes' }), { label: '"How far by car" choices (minutes)', itemLabel: (p) => String(p.value ?? '') }),
+        tags: fields.array(fields.object({
+          id: fields.text({ label: 'Tag id', description: 'Short, lower case, no spaces' }),
+          label: fields.text({ label: 'Button wording' }),
+        }), { label: 'Filter buttons', itemLabel: (p) => p.fields.label.value }),
+        places: fields.array(fields.object({
+          name: fields.text({ label: 'Name' }),
+          where: fields.text({ label: 'Town or village' }),
+          lat: fields.number({ label: 'Latitude', step: 0.0001 }),
+          lng: fields.number({ label: 'Longitude', step: 0.0001 }),
+          miles: fields.number({ label: 'Miles by road', step: 0.1 }),
+          drive: fields.integer({ label: 'Minutes by car' }),
+          train: fields.text({ label: 'By train', description: 'Leave empty if the train is no use' }),
+          why: fields.text({ label: 'Why go (one sentence)', multiline: true }),
+          tags: fields.multiselect({ label: 'Good for', options: daysOutNearbyData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+          cost: fields.text({ label: 'Cost', description: 'e.g. Free to walk in, parking £4' }),
+          opening: fields.text({ label: 'Opening' }),
+          link: fields.text({ label: 'Official website' }),
+          photo: fields.object({
+            url: fields.text({ label: 'Photo address', description: 'Only free-licence photos, e.g. from Wikimedia Commons' }),
+            author: fields.text({ label: 'Photographer' }),
+            licence: fields.text({ label: 'Licence' }),
+            licenceUrl: fields.text({ label: 'Licence link' }),
+            source: fields.text({ label: 'Page the photo came from' }),
+          }, { label: 'Photo' }),
+        }), { label: 'Places', itemLabel: (p) => p.fields.name.value }),
+        footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
+        lastChecked: fields.date({ label: 'Details last checked on' }),
       },
     }),
     // The About page. Edit the words here; the page is at /about/.

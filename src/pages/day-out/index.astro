@@ -8,6 +8,8 @@ import { liveListings } from '../../lib/data';
 import { listingPhoto } from '../../../scripts/lib/photos.mjs';
 import { guidePlace, guideCategory } from '../../lib/visitorGuide';
 import guide from '../../data/visitor-guide.json';
+import nearby from '../../data/days-out-nearby.json';
+import DayPlanner from '../../components/DayPlanner.astro';
 
 type Plan = { title: string; text?: string; places?: string[] };
 type Note = { title: string; text?: string; link?: string; linkText?: string };
@@ -29,6 +31,8 @@ const external = (u?: string) => !!u && /^https?:/.test(u);
     <h1 class="h1-art"><span set:html={art('beachhut')} />{title}</h1>
     {day.intro && <p class="lede">{day.intro}</p>}
 
+    <DayPlanner />
+
     {plans.map((p) => (
       <section class="plan">
         <h2>{p.title}</h2>
@@ -48,6 +52,7 @@ const external = (u?: string) => !!u && /^https?:/.test(u);
     ))}
 
     <p class="all-link"><a href={`/listing-category/${guideCategory}/`}>See every place to visit, with filters</a></p>
+    {nearby.places.length > 0 && <p class="all-link">Live here, or staying longer? <a href="/day-out/nearby/">{nearby.title}</a></p>}
 
     {notes.length > 0 && (
       <section class="good-to-know" aria-labelledby="gtk">
@@ -71,6 +76,7 @@ const external = (u?: string) => !!u && /^https?:/.test(u);
 
 <style>
   .day-out .lede { font-size: 1.1rem; max-width: 62ch; }
+  @media print { .day-out > :global(:not(#planner)) { display: none !important; } }
   .plan { margin-top: 36px; }
   .plan-text { max-width: 62ch; margin: 4px 0 14px; }
   .plan-places { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }

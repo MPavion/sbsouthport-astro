@@ -19,6 +19,8 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Has a contact form. The sender has to tick a box saying they aren't using AI to look for business or selling anything, and the server refuses a message without it.
 - Shows events and community groups. Visitors can send one in, and it waits for approval.
 - Lists registered charities and CICs at `/charities/`, filtered by who they help, how they help and topic. It covers PR8 and PR9 registered offices, plus organisations from elsewhere that are named in `alsoInclude` in `src/data/charities.json`. Those show as "Based in X". Hand-added ones that aren't registered yet, such as a CIC still being set up, go under `manual` in the same file.
+- Plans a day for visitors at `/day-out/`. They pick a date, who is coming, the weather, and walking or driving, and get a timed plan with a lunch stop from the directory, which they can swap, share, print or open in Google Maps. It shows the forecast for the day and picks indoor places if rain is due, and warns people coming by train about planned works. It runs in the browser and visitors' answers aren't stored or sent. The places, how long to allow, open months and closed days are under `planner` in `src/data/visitor-guide.json`. The logic is in `src/lib/dayPlan.mjs`.
+- Lists days out near the town for local people at `/day-out/nearby/`, filtered by driving time, train and interest. Entries are added by hand in `src/data/days-out-nearby.json`, with driving times worked out from OpenStreetMap roads.
 - Shows town news as headlines that link to the original source.
 - Offers paid options for businesses, such as featured listings and advertising.
 - Gives the site owner an editing screen at `/keystatic` and a setup checklist at `/setup/`.
@@ -53,6 +55,9 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 - Astro's own Cloudflare adapter stopped supporting Cloudflare Pages, so the site uses a small one of its own in `adapter/`. Check it after each big Astro upgrade. Moving the site to Cloudflare Workers would let it use the official one again.
 - The scheduled jobs run on GitHub Actions, so they stop if Actions is unavailable or over its limit.
 - The first listings came from older data, so some details may be out of date until checked or claimed.
+- Live train delays in the planner need `RAIL_INCIDENTS_URL` and `RAIL_INCIDENTS_KEY` (free, from the Rail Data Marketplace). Without them only the notices typed under Train news in the visitor guide show. The feed reader follows National Rail's published format but hasn't been run against the live feed.
+- The forecast covers about nine days. If MET Norway can't be reached, the planner assumes a dry day.
+- The day planner doesn't know live opening times. It uses the months and closed days in the visitor guide, so check those each spring. Prices and opening times on the days out nearby page also need a check now and then.
 - Imported photos stay unpublished until the owner claims the listing and agrees to the photo.
 - The 369 imported news posts are drafts and must not be republished, because they were copied from other sites.
 - An event or group sent in is only saved for approval when `GITHUB_CONTENT_TOKEN` is set. Otherwise it only goes to the webhook.

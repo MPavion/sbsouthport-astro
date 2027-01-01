@@ -1,0 +1,115 @@
+---
+// Days out near the town, for local people. Places are kept by hand in the admin under
+// "Days out nearby" (src/data/days-out-nearby.json). Driving times are from the town centre.
+import Base from '../../layouts/Base.astro';
+import { art } from '../../lib/categoryArt';
+import { town } from '../../lib/site';
+import data from '../../data/days-out-nearby.json';
+const places = [...data.places].sort((a, b) => a.drive - b.drive || a.miles - b.miles);
+const tags = data.tags.filter((t) => places.some((p) => (p.tags as string[]).includes(t.id)));
+const far = (m: number) => (m === 60 ? '1 hour' : m > 60 ? `1 hour ${m - 60} minutes` : `${m} minutes`);
+const checked = data.lastChecked && new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(data.lastChecked));
+const maps = (p: { name: string; where: string }) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${p.name}, ${p.where}`)}`;
+---
+<Base title={data.title} description={`${places.length} places to visit within about an hour of ${town}, with driving times, trains, costs and opening times.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Day out', href: '/day-out/' }]}>
+  <div class="wrap nearby">
+    <h1 class="h1-art"><span set:html={art('signpost')} />{data.title}</h1>
+    {data.intro && <p class="lede">{data.intro}</p>}
+
+    <form id="nb-form" hidden onsubmit="return false" aria-label="Filter these places">
+      <label class="nb-far"><span>How far by car</span>
+        <select name="far"><option value="">Any distance</option>{data.distances.map((m) => <option value={m}>Up to {far(m)}</option>)}</select>
+      </label>
+      <fieldset>
+        <legend>Only show</legend>
+        {tags.map((t) => <label class="nb-tag"><input type="checkbox" name="tag" value={t.id} /> {t.label}</label>)}
+        <label class="nb-tag"><input type="checkbox" name="train" value="1" /> By train</label>
+      </fieldset>
+    </form>
+    <p id="nb-count" role="status" class="muted"></p>
+
+    <ul class="nb-list">
+      {places.map((p) => (
+        <li data-drive={p.drive} data-tags={p.tags.join(' ')} data-train={p.train ? '1' : ''}>
+          <figure>
+            {p.photo.url ? <img src={p.photo.url} alt="" loading="lazy" decoding="async" width="480" height="320" /> : <span class="no-photo" set:html={art('signpost')} />}
+            {p.photo.url && <figcaption>Photo: <a href={p.photo.source} rel="nofollow noopener">{p.photo.author}</a>, <a href={p.photo.licenceUrl} rel="license nofollow noopener">{p.photo.licence}</a></figcaption>}
+          </figure>
+          <h2>{p.name}</h2>
+          <p class="nb-time">{far(p.drive)} by car, {Math.round(p.miles)} miles</p>
+          <p>{p.why}</p>
+          <dl>
+            {p.train && <div><dt>Train</dt><dd>{p.train}</dd></div>}
+            {p.cost && <div><dt>Cost</dt><dd>{p.cost}</dd></div>}
+            {p.opening && <div><dt>Open</dt><dd>{p.opening}</dd></div>}
+          </dl>
+          <p class="nb-links"><a href={p.link} target="_blank" rel="noopener" aria-label={`${p.name} website`}>Website</a> <a href={maps(p)} target="_blank" rel="noopener" aria-label={`Directions to ${p.name}`}>Directions</a></p>
+        </li>
+      ))}
+    </ul>
+    <p class="muted small">{data.footnote}{checked && ` Details last checked in ${checked}.`} Driving times use map data &copy; OpenStreetMap contributors.</p>
+    <p class="all-link">Staying in {town}? <a href="/day-out/">Plan a day in town</a></p>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('nb-form') as HTMLFormElement | null;
+  const items = [...document.querySelectorAll<HTMLElement>('.nb-list > li')];
+  if (form) {
+    const far = form.elements.namedItem('far') as HTMLSelectElement;
+    const boxes = [...form.querySelectorAll<HTMLInputElement>('input')];
+    const q = new URLSearchParams(location.search);
+    if ([...far.options].some((o) => o.value === q.get('far'))) far.value = q.get('far')!;
+    for (const b of boxes) b.checked = q.getAll(b.name).includes(b.value);
+    const apply = () => {
+      const f = new FormData(form);
+      const max = Number(far.value) || Infinity;
+      const tags = f.getAll('tag').map(String);
+      let n = 0;
+      for (const li of items) {
+        const d = li.dataset;
+        const show = Number(d.drive) <= max && (!f.has('train') || !!d.train) && tags.every((t) => d.tags!.split(' ').includes(t));
+        li.hidden = !show;
+        if (show) n++;
+      }
+      document.getElementById('nb-count')!.textContent = n ? `${n} place${n === 1 ? '' : 's'}` : 'No places fit all of those. Untick one, or go a bit further.';
+      const s = new URLSearchParams([...f].map(([k, v]) => [k, String(v)]).filter(([, v]) => v)).toString();
+      history.replaceState(null, '', s ? `?${s}` : location.pathname);
+    };
+    form.addEventListener('change', apply);
+    form.hidden = false;
+    apply();
+  }
+</script>
+
+<style>
+  .lede { font-size: 1.1rem; max-width: 62ch; }
+  #nb-form { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: end; margin: 20px 0 12px; }
+  #nb-form[hidden] { display: none; }
+  .nb-far { display: grid; gap: 4px; font-weight: 600; font-size: 0.95rem; }
+  .nb-far select { font: inherit; font-size: 1rem; font-weight: 400; min-height: 44px; padding: 8px 10px; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fff; color: var(--ink); }
+  fieldset { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; padding: 0; }
+  .nb-tag { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; font-weight: 600; cursor: pointer; }
+  .nb-tag input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .nb-tag:has(input:checked) { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .nb-tag:has(input:focus-visible) { outline: 3px solid var(--teal); outline-offset: 2px; }
+  .nb-list { list-style: none; margin: 16px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px 24px; }
+  .nb-list li[hidden] { display: none; }
+  figure { margin: 0 0 10px; }
+  figure img, .no-photo { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border: 1.5px solid var(--ink); border-radius: 4px; background: #fffdf7; }
+  .no-photo { display: grid; place-items: center; }
+  .no-photo :global(svg) { width: 72px; height: 72px; }
+  figcaption { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+  figcaption a { color: inherit; }
+  .nb-list h2 { font-size: 1.2rem; margin: 0; }
+  .nb-list p { margin: 4px 0; }
+  .nb-time { font-weight: 600; color: var(--teal-dark); }
+  dl { margin: 8px 0; font-size: 0.92rem; }
+  dl div { display: grid; grid-template-columns: 52px 1fr; gap: 8px; padding: 2px 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  .nb-links a { display: inline-flex; align-items: center; min-height: 44px; margin-right: 16px; }
+  .small { font-size: 0.9rem; max-width: 70ch; }
+  .all-link { font-weight: 600; }
+</style>

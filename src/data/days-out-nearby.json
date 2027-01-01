@@ -1,0 +1,436 @@
+{
+  "title": "Days out near Southport",
+  "intro": "Somewhere different for the day, all within about an hour of home. Pick how far you want to go and what you fancy.",
+  "distances": [
+    20,
+    30,
+    45,
+    60
+  ],
+  "tags": [
+    {
+      "id": "family",
+      "label": "For families"
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors"
+    },
+    {
+      "id": "history",
+      "label": "History"
+    },
+    {
+      "id": "rainy-day",
+      "label": "Rainy day"
+    },
+    {
+      "id": "free",
+      "label": "Free to get in"
+    },
+    {
+      "id": "dogs",
+      "label": "Dog friendly"
+    }
+  ],
+  "footnote": "Driving times are from Southport town centre on clear roads, rounded up, so allow longer at busy times. Opening times and prices change, so check the official website before you set off.",
+  "lastChecked": "2027-01-01",
+  "places": [
+    {
+      "name": "Formby beach and red squirrels",
+      "where": "Formby",
+      "lat": 53.5663,
+      "lng": -3.0692,
+      "miles": 8.4,
+      "drive": 20,
+      "train": "Direct to Freshfield, then a short walk",
+      "why": "National Trust woods where you may spot red squirrels, then high dunes and a huge sandy beach.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "cost": "Free to walk in, parking £9.60",
+      "opening": "The beach and woods are open all day. Car parks open from 9am to 4pm.",
+      "link": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/formby",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Formby_squirrel.jpg/960px-Formby_squirrel.jpg",
+        "author": "Peter from Liverpool, UK",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Formby_squirrel.jpg"
+      }
+    },
+    {
+      "name": "Ormskirk Market",
+      "where": "Ormskirk",
+      "lat": 53.5668,
+      "lng": -2.8829,
+      "miles": 8.6,
+      "drive": 20,
+      "train": "",
+      "why": "Street market around the clock tower, in a small town with independent shops and cafés.",
+      "tags": [
+        "free",
+        "history"
+      ],
+      "cost": "Free",
+      "opening": "Thursdays and Saturdays, 8am to 4.30pm",
+      "link": "https://www.westlancs.gov.uk/market",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ormskirk%2C_clock_tower.jpg/960px-Ormskirk%2C_clock_tower.jpg",
+        "author": "Uli Harder",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ormskirk,_clock_tower.jpg"
+      }
+    },
+    {
+      "name": "Farmer Ted's Adventure Farm",
+      "where": "Downholland",
+      "lat": 53.5494,
+      "lng": -2.976,
+      "miles": 9.8,
+      "drive": 20,
+      "train": "",
+      "why": "Farm animals and play areas for younger children.",
+      "tags": [
+        "family"
+      ],
+      "cost": "Paid entry",
+      "opening": "Closed in winter. Check the dates before you go.",
+      "link": "https://www.farmerteds.com/",
+      "photo": {
+        "url": "",
+        "author": "",
+        "licence": "",
+        "licenceUrl": "",
+        "source": ""
+      }
+    },
+    {
+      "name": "Martin Mere Wetland Centre",
+      "where": "Burscough",
+      "lat": 53.6184,
+      "lng": -2.8688,
+      "miles": 9,
+      "drive": 25,
+      "train": "Burscough Bridge, 15 minutes, then a 40 minute signposted walk",
+      "why": "Wetland reserve with thousands of wild swans and geese in winter, plus ducklings and play areas the rest of the year.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "cost": "Paid entry",
+      "opening": "Every day except Christmas Day, from 9.30am",
+      "link": "https://www.wwt.org.uk/wetland-centres/martin-mere/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg/960px-Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg",
+        "author": "David Dixon",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg"
+      }
+    },
+    {
+      "name": "Windmill Animal Farm",
+      "where": "Burscough",
+      "lat": 53.6327,
+      "lng": -2.8696,
+      "miles": 10.2,
+      "drive": 25,
+      "train": "",
+      "why": "Animals to meet and feed, a play area and a miniature railway.",
+      "tags": [
+        "family"
+      ],
+      "cost": "Paid entry",
+      "opening": "Check which days it is open, especially in winter",
+      "link": "https://windmillanimalfarm.co.uk/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Path_through_the_animal_enclosures%2C_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg/960px-Path_through_the_animal_enclosures%2C_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg",
+        "author": "Christine Johnstone",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Path_through_the_animal_enclosures,_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg"
+      }
+    },
+    {
+      "name": "Rufford Old Hall",
+      "where": "Rufford",
+      "lat": 53.6378,
+      "lng": -2.8134,
+      "miles": 12.3,
+      "drive": 25,
+      "train": "",
+      "why": "Tudor timbered hall with a carved great hall, gardens and a tea-room.",
+      "tags": [
+        "history",
+        "dogs",
+        "rainy-day"
+      ],
+      "cost": "Paid entry, free for National Trust members",
+      "opening": "The house closes for part of the winter. Dogs on leads in the garden only.",
+      "link": "https://nationaltrust.org.uk/visit/liverpool-lancashire/rufford-old-hall",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rufford_Old_Hall_Exterior.jpg/960px-Rufford_Old_Hall_Exterior.jpg",
+        "author": "Michael D Beckwith",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rufford_Old_Hall_Exterior.jpg"
+      }
+    },
+    {
+      "name": "Mere Sands Wood",
+      "where": "Rufford",
+      "lat": 53.6356,
+      "lng": -2.8362,
+      "miles": 10.6,
+      "drive": 25,
+      "train": "",
+      "why": "Easy woodland trails around lakes, with bird hides and a café.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "cost": "Free to walk in, parking £4",
+      "opening": "Trails are always open. Café open Wednesday to Sunday, 10am to 4pm. Dogs on leads.",
+      "link": "https://www.lancswt.org.uk/nature-reserves/mere-sands-wood-nature-reserve",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mere_Sands_Wood_-_the_main_lake.JPG/960px-Mere_Sands_Wood_-_the_main_lake.JPG",
+        "author": "Andy Mabbett",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mere_Sands_Wood_-_the_main_lake.JPG"
+      }
+    },
+    {
+      "name": "Lunt Meadows",
+      "where": "Near Thornton",
+      "lat": 53.5122,
+      "lng": -2.9889,
+      "miles": 12.5,
+      "drive": 25,
+      "train": "",
+      "why": "Quiet wetland walks on the site of a 9,000 year old Stone Age settlement.",
+      "tags": [
+        "outdoors",
+        "free",
+        "dogs",
+        "history"
+      ],
+      "cost": "Free to walk in, parking £4",
+      "opening": "Open all the time. Dogs on leads.",
+      "link": "https://www.lancswt.org.uk/node/377",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg/960px-Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg",
+        "author": "Gary Rogers",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg"
+      }
+    },
+    {
+      "name": "Another Place",
+      "where": "Crosby beach",
+      "lat": 53.4833,
+      "lng": -3.0434,
+      "miles": 14.5,
+      "drive": 30,
+      "train": "Direct to Hall Road, then a 5 minute walk",
+      "why": "Antony Gormley's 100 iron figures looking out to sea along Crosby beach.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free"
+      ],
+      "cost": "Free",
+      "opening": "Check the tide times first. Stay near the prom, as there is soft mud further out.",
+      "link": "https://www.sefton.gov.uk/around-sefton/another-place-by-antony-gormley/plan-your-visit",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Another_Place3_edit2.jpg/960px-Another_Place3_edit2.jpg",
+        "author": "Chris Howells",
+        "licence": "CC BY 2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Another_Place3_edit2.jpg"
+      }
+    },
+    {
+      "name": "British Commercial Vehicle Museum",
+      "where": "Leyland",
+      "lat": 53.6937,
+      "lng": -2.6947,
+      "miles": 17.4,
+      "drive": 35,
+      "train": "",
+      "why": "Historic lorries, buses and fire engines in the town that built Leyland trucks.",
+      "tags": [
+        "family",
+        "history",
+        "rainy-day"
+      ],
+      "cost": "Paid entry",
+      "opening": "Wednesday to Sunday and bank holiday Mondays, 10am to 4.30pm",
+      "link": "https://www.britishcommercialvehiclemuseum.com/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/British_Commercial_Vehicle_Museum%2C_Leyland_-_geograph.org.uk_-_7003188.jpg/960px-British_Commercial_Vehicle_Museum%2C_Leyland_-_geograph.org.uk_-_7003188.jpg",
+        "author": "M J Richardson",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Commercial_Vehicle_Museum,_Leyland_-_geograph.org.uk_-_7003188.jpg"
+      }
+    },
+    {
+      "name": "Liverpool waterfront",
+      "where": "Liverpool",
+      "lat": 53.4001,
+      "lng": -2.9925,
+      "miles": 20.7,
+      "drive": 45,
+      "train": "Direct to Liverpool Central, about 45 minutes",
+      "why": "The Three Graces, the Royal Albert Dock and the free Museum of Liverpool, all in one walk by the river.",
+      "tags": [
+        "family",
+        "history",
+        "rainy-day",
+        "free"
+      ],
+      "cost": "The waterfront and museum are free",
+      "opening": "Check museum opening days before you go",
+      "link": "https://www.liverpoolmuseums.org.uk/museum-of-liverpool",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg/960px-Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg",
+        "author": "Richard Hoare",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg"
+      }
+    },
+    {
+      "name": "Brockholes",
+      "where": "Near Preston",
+      "lat": 53.7718,
+      "lng": -2.6303,
+      "miles": 24.2,
+      "drive": 45,
+      "train": "",
+      "why": "Nature reserve with a visitor village that floats on a lake.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free"
+      ],
+      "cost": "Free to walk in, parking £6",
+      "opening": "Visitor village open daily, 10am to 4pm. No dogs.",
+      "link": "https://www.lancswt.org.uk/node/382",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg/960px-Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg",
+        "author": "Ian Greig",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg"
+      }
+    },
+    {
+      "name": "Speke Hall",
+      "where": "Speke",
+      "lat": 53.3368,
+      "lng": -2.8742,
+      "miles": 31.6,
+      "drive": 50,
+      "train": "",
+      "why": "Black and white Tudor house with woodland, a maze and play areas.",
+      "tags": [
+        "family",
+        "history",
+        "dogs"
+      ],
+      "cost": "Paid entry, free for National Trust members",
+      "opening": "The house closes for part of the winter. Dogs on leads in most of the grounds.",
+      "link": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/speke-hall",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Speke_Hall_front_2017.jpg/960px-Speke_Hall_front_2017.jpg",
+        "author": "Rodhullandemu",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Speke_Hall_front_2017.jpg"
+      }
+    },
+    {
+      "name": "Knowsley Safari",
+      "where": "Prescot",
+      "lat": 53.4425,
+      "lng": -2.8096,
+      "miles": 25,
+      "drive": 50,
+      "train": "",
+      "why": "Drive among rhinos, lions and baboons, then see more animals on foot.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "cost": "Paid entry",
+      "opening": "Check opening times and book ahead",
+      "link": "https://www.knowsleysafariexperience.co.uk/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/At_Knowsley_Safari_Park_2006_124.jpg/960px-At_Knowsley_Safari_Park_2006_124.jpg",
+        "author": "Mike Peel (www.mikepeel.net)",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Knowsley_Safari_Park_2006_124.jpg"
+      }
+    },
+    {
+      "name": "Lytham and its windmill",
+      "where": "Lytham",
+      "lat": 53.7357,
+      "lng": -2.9555,
+      "miles": 28.9,
+      "drive": 55,
+      "train": "",
+      "why": "Wide seafront green with a white windmill, and a smart little town for lunch.",
+      "tags": [
+        "outdoors",
+        "free",
+        "history"
+      ],
+      "cost": "Free",
+      "opening": "The windmill opens in season, Wednesday to Sunday, 10.30am to 4.30pm",
+      "link": "https://www.visitlancashire.com/things-to-do/lytham-windmill-p5860",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lytham_Green_and_Windmill_%286743519617%29.jpg/960px-Lytham_Green_and_Windmill_%286743519617%29.jpg",
+        "author": "Andy Hay",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lytham_Green_and_Windmill_(6743519617).jpg"
+      }
+    },
+    {
+      "name": "Blackpool",
+      "where": "Blackpool",
+      "lat": 53.8159,
+      "lng": -3.0552,
+      "miles": 36.9,
+      "drive": 60,
+      "train": "",
+      "why": "The Tower, three piers and the Golden Mile, for a full-on seaside day.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "cost": "Free to walk around, attractions are paid",
+      "opening": "Piers and rides vary by season",
+      "link": "https://www.visitblackpool.com/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg/960px-Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg",
+        "author": "Steve Daniels",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg"
+      }
+    }
+  ]
+}
