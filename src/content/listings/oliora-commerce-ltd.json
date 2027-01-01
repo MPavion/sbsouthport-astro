@@ -1,0 +1,38 @@
+{
+  "name": "Oliora Commerce Ltd",
+  "status": "hidden",
+  "tagline": "",
+  "description": "",
+  "categories": [],
+  "address": "Unit 17 Dalweb Industrial Estate Gravel Lane, Banks, Southport",
+  "postcode": "PR9 8DE",
+  "lat": "",
+  "lng": "",
+  "phone": "",
+  "email": "",
+  "website": "",
+  "facebook": "",
+  "instagram": "",
+  "twitter": "",
+  "linkedin": "",
+  "youtube": "",
+  "hours": {
+    "Monday": "",
+    "Tuesday": "",
+    "Wednesday": "",
+    "Thursday": "",
+    "Friday": "",
+    "Saturday": "",
+    "Sunday": ""
+  },
+  "image": null,
+  "companyNumber": "17659613",
+  "claimed": false,
+  "featured": false,
+  "source": "companies-house",
+  "lastChecked": "2027-01-01",
+  "sicCodes": [
+    "47910"
+  ],
+  "registeredOfficeOnly": true
+}
