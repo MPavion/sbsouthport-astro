@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 5
+    open-pull-requests-limit: 2
+    groups: # one pull request a week, so GitHub minutes stay low
+      updates:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    ignore: # a big jump can need changes in the code: the brain tells Martin, and Claude does it
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
