@@ -31,7 +31,7 @@ Live at sbsouthport.com. It holds about 4,700 listing files, including hidden an
 
 - Astro 7 site on Cloudflare Pages, edited through Keystatic. Every listing is a file in `src/content/listings/`.
 - Everything specific to the town is in `site.config.json`.
-- The logo is a hanging shop sign. Its files are in `public/brand/` and are named under `brand` in `site.config.json`. A town without them gets its name as text. Emails and invoices load `/brand/logo-email.png`, so don't move or rename it.
+- The logo is a hanging shop sign. Its files are in `public/brand/` and are named under `brand` in `site.config.json`. A town without them gets its name as text. Emails and invoices load `/brand/logo-email.png`, so don't move or rename it. On phones the logo shrinks to fit, so search and "Add business" always stay beside it.
 - Accounts, waiting changes and uploaded photos are kept in private Cloudflare storage, not in this repository.
 - Forms are sent to a webhook, and emails go out through n8n.
 - Scheduled GitHub jobs keep the data current:
