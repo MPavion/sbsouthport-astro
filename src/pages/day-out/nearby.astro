@@ -1,0 +1,210 @@
+---
+// Days out for local people: the town's own attractions first (from the visitor guide, so they link
+// to their listings), then places nearby checked by hand, then more places from OpenStreetMap.
+// Each part is grouped by kind of place. The last two lists are kept in the admin under
+// "Days out nearby" (src/data/days-out-nearby.json). Driving times are from the town centre.
+import Base from '../../layouts/Base.astro';
+import { art } from '../../lib/categoryArt';
+import { town } from '../../lib/site';
+import { liveListings } from '../../lib/data';
+import { guideSlugs, guidePlace } from '../../lib/visitorGuide';
+import { listingPhoto } from '../../../scripts/lib/photos.mjs';
+import data from '../../data/days-out-nearby.json';
+
+const byId = new Map((await liveListings()).map((l) => [l.id, l]));
+const inTown = guideSlugs().filter((id) => byId.has(id)).map((id) => {
+  const g = guidePlace(id)!;
+  const l = byId.get(id)!;
+  return { name: l.data.name, href: `/listing/${id}/`, why: g.why, category: g.category, tags: g.tags ?? [], photo: listingPhoto(l.data) ?? g.photo?.url };
+}).sort((a, b) => a.name.localeCompare(b.name));
+const byDrive = (a: { drive: number; miles: number }, b: { drive: number; miles: number }) => a.drive - b.drive || a.miles - b.miles;
+const near = [...data.places].sort(byDrive);
+const more = [...data.more].sort(byDrive);
+const group = <T extends { category?: string }>(list: T[]) =>
+  data.categories.map((c) => ({ ...c, items: list.filter((p) => (p.category ?? data.categories[0].id) === c.id) })).filter((c) => c.items.length);
+const total = inTown.length + near.length + more.length;
+const used = new Set([...inTown, ...near, ...more].flatMap((p) => p.tags as string[]));
+const tags = data.tags.filter((t) => used.has(t.id));
+const far = (m: number) => (m === 60 ? '1 hour' : m > 60 ? `1 hour ${m - 60} minutes` : `${m} minutes`);
+const checked = data.lastChecked && new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(data.lastChecked));
+const maps = (p: { name: string; where: string }) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${p.name}, ${p.where}`)}`;
+---
+<Base title={data.title} description={`${total} places to visit in ${town} and within about an hour, grouped by kind, with driving times.`} breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Day out', href: '/day-out/' }]}>
+  <div class="wrap nearby">
+    <h1 class="h1-art"><span set:html={art('signpost')} />{data.title}</h1>
+    {data.intro && <p class="lede">{data.intro}</p>}
+
+    <form id="nb-form" hidden onsubmit="return false" aria-label="Filter these places">
+      <label class="nb-far"><span>Kind of place</span>
+        <select name="kind"><option value="">Everything</option>{data.categories.map((c) => <option value={c.id}>{c.label}</option>)}</select>
+      </label>
+      <label class="nb-far"><span>How far by car</span>
+        <select name="far"><option value="">Any distance</option><option value="0">In {town}</option>{data.distances.map((m) => <option value={m}>Up to {far(m)}</option>)}<option value="out">Outside {town}</option></select>
+      </label>
+      <fieldset>
+        <legend>Only show</legend>
+        {tags.map((t) => <label class="nb-tag"><input type="checkbox" name="tag" value={t.id} /> {t.label}</label>)}
+      </fieldset>
+    </form>
+    <p id="nb-count" role="status" class="muted"></p>
+
+    <div id="nb-all" data-per-page={data.perPage}>
+      <section>
+        <h2>In {town}</h2>
+        {group(inTown).map((c) => (
+          <div class="nb-group">
+            <h3>{c.label}</h3>
+            <ul class="nb-list nb-town">
+              {c.items.map((p) => (
+                <li data-drive="0" data-kind={c.id} data-tags={p.tags.join(' ')}>
+                  <figure>{p.photo ? <img src={p.photo} alt="" loading="lazy" decoding="async" width="480" height="320" /> : <span class="no-photo" set:html={art('signpost')} />}</figure>
+                  <h4><a href={p.href}>{p.name}</a></h4>
+                  {p.why && <p>{p.why}</p>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+      <section>
+        <h2>A short trip away</h2>
+        {group(near).map((c) => (
+          <div class="nb-group">
+            <h3>{c.label}</h3>
+            <ul class="nb-list">
+              {c.items.map((p) => (
+                <li data-drive={p.drive} data-kind={c.id} data-tags={p.tags.join(' ')}>
+                  <figure>
+                    {p.photo.url ? <img src={p.photo.url} alt="" loading="lazy" decoding="async" width="480" height="320" /> : <span class="no-photo" set:html={art('signpost')} />}
+                    {p.photo.url && <figcaption>Photo: <a href={p.photo.source} rel="nofollow noopener">{p.photo.author}</a>, <a href={p.photo.licenceUrl} rel="license nofollow noopener">{p.photo.licence}</a></figcaption>}
+                  </figure>
+                  <h4>{p.name}</h4>
+                  <p class="nb-time">{far(p.drive)} by car, {Math.round(p.miles)} miles</p>
+                  <p>{p.why}</p>
+                  <dl>
+                    {p.train && <div><dt>Train</dt><dd>{p.train}</dd></div>}
+                    {p.cost && <div><dt>Cost</dt><dd>{p.cost}</dd></div>}
+                    {p.opening && <div><dt>Open</dt><dd>{p.opening}</dd></div>}
+                  </dl>
+                  <p class="nb-links"><a href={p.link} target="_blank" rel="noopener" aria-label={`${p.name} website`}>Website</a> <a href={maps(p)} target="_blank" rel="noopener" aria-label={`Directions to ${p.name}`}>Directions</a></p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+      {more.length > 0 && (
+        <section>
+          <h2>More places within an hour</h2>
+          <p class="muted">From <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. We haven't checked their prices or opening times, so look at the website first.</p>
+          {group(more).map((c) => (
+            <div class="nb-group">
+              <h3>{c.label}</h3>
+              <ul class="nb-list nb-short">
+                {c.items.map((p) => (
+                  <li data-drive={p.drive} data-kind={c.id} data-tags={p.tags.join(' ')}>
+                    <h4>{p.name}</h4>
+                    <p class="nb-time">{p.where}, {far(p.drive)} by car</p>
+                    <p class="nb-links"><a href={p.link} target="_blank" rel="noopener" aria-label={`${p.name} website`}>Website</a> <a href={`https://www.openstreetmap.org/${p.osm}`} target="_blank" rel="noopener" aria-label={`${p.name} on the map`}>Map</a> <a href={maps(p)} target="_blank" rel="noopener" aria-label={`Directions to ${p.name}`}>Directions</a></p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>
+      )}
+    </div>
+    <p><button id="nb-more" type="button" class="btn secondary" hidden></button></p>
+    <p class="muted small">{data.footnote}{checked && ` Details last checked in ${checked}.`} Driving times use map data &copy; OpenStreetMap contributors.</p>
+    <p class="all-link">Want a timed plan? <a href="/day-out/">Plan a day in {town}</a></p>
+  </div>
+</Base>
+
+<script>
+  const form = document.getElementById('nb-form') as HTMLFormElement | null;
+  const all = document.getElementById('nb-all');
+  const more = document.getElementById('nb-more') as HTMLButtonElement | null;
+  if (form && all && more) {
+    const items = [...all.querySelectorAll<HTMLElement>('.nb-list > li')];
+    const wraps = [...all.querySelectorAll<HTMLElement>('.nb-group'), ...all.querySelectorAll<HTMLElement>('section')];
+    const step = Number(all.dataset.perPage) || 16;
+    let limit = step;
+    const q = new URLSearchParams(location.search);
+    const selects = [...form.querySelectorAll<HTMLSelectElement>('select')];
+    const boxes = [...form.querySelectorAll<HTMLInputElement>('input')];
+    for (const s of selects) if ([...s.options].some((o) => o.value === q.get(s.name))) s.value = q.get(s.name)!;
+    for (const b of boxes) b.checked = q.getAll(b.name).includes(b.value);
+    const draw = () => {
+      const f = new FormData(form);
+      const far = String(f.get('far'));
+      const kind = String(f.get('kind'));
+      const tags = f.getAll('tag').map(String);
+      const fits = items.filter(({ dataset: d }) => {
+        const drive = Number(d.drive);
+        return (!kind || d.kind === kind) && (far === 'out' ? drive > 0 : far === '' || drive <= Number(far)) && tags.every((t) => d.tags!.split(' ').includes(t));
+      });
+      const shown = new Set(fits.slice(0, limit));
+      for (const li of items) li.hidden = !shown.has(li);
+      for (const w of wraps) w.hidden = !w.querySelector('li:not([hidden])');
+      const n = fits.length;
+      const left = n - shown.size;
+      document.getElementById('nb-count')!.textContent = !n ? 'No places fit all of those. Untick one, or go a bit further.' : left ? `Showing ${shown.size} of ${n} places` : `${n} place${n === 1 ? '' : 's'}`;
+      more.hidden = !left;
+      more.textContent = `Show ${Math.min(step, left)} more`;
+      const s = new URLSearchParams([...f].map(([k, v]) => [k, String(v)]).filter(([, v]) => v)).toString();
+      history.replaceState(null, '', s ? `?${s}` : location.pathname);
+      return fits;
+    };
+    form.addEventListener('change', () => { limit = step; draw(); });
+    more.addEventListener('click', () => {
+      const from = limit;
+      limit += step;
+      // Move keyboard users to the first place that has just appeared.
+      draw()[from]?.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+    });
+    form.hidden = false;
+    draw();
+  }
+</script>
+
+<style>
+  .lede { font-size: 1.1rem; max-width: 62ch; }
+  #nb-form { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: end; margin: 20px 0 12px; }
+  #nb-form[hidden] { display: none; }
+  .nb-far { display: grid; gap: 4px; font-weight: 600; font-size: 0.95rem; }
+  .nb-far select { font: inherit; font-size: 1rem; font-weight: 400; min-height: 44px; padding: 8px 10px; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fff; color: var(--ink); }
+  fieldset { display: flex; flex-wrap: wrap; gap: 8px; border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; padding: 0; }
+  .nb-tag { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; font-weight: 600; cursor: pointer; }
+  .nb-tag input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .nb-tag:has(input:checked) { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .nb-tag:has(input:focus-visible) { outline: 3px solid var(--teal); outline-offset: 2px; }
+  .nb-list { list-style: none; margin: 16px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 32px 24px; }
+  .nb-list li[hidden], .nb-group[hidden], section[hidden], #nb-more[hidden] { display: none; }
+  section > h2 { margin: 28px 0 0; padding-top: 16px; border-top: 1.5px solid var(--ink); }
+  .nb-group h3 { margin: 20px 0 0; }
+  .nb-short { gap: 8px 24px; }
+  .nb-short li { padding: 8px 0; }
+  figure { margin: 0 0 10px; }
+  figure img, .no-photo { display: block; width: 100%; aspect-ratio: 3 / 2; height: auto; object-fit: cover; border: 1.5px solid var(--ink); border-radius: 4px; background: #fffdf7; }
+  .no-photo { display: grid; place-items: center; }
+  .no-photo :global(svg) { width: 72px; height: 72px; }
+  figcaption { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+  figcaption a { color: inherit; }
+  .nb-list h4 { font-size: 1.2rem; margin: 0; }
+  .nb-list p { margin: 4px 0; }
+  .nb-time { font-weight: 600; color: var(--teal-dark); }
+  dl { margin: 8px 0; font-size: 0.92rem; }
+  dl div { display: grid; grid-template-columns: 52px 1fr; gap: 8px; padding: 2px 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  .nb-links a { display: inline-flex; align-items: center; min-height: 44px; margin-right: 16px; }
+  .small { font-size: 0.9rem; max-width: 70ch; }
+  .all-link { font-weight: 600; }
+  /* On phones the town's own places sit beside a small photo, so 16 of them stay a quick scroll. */
+  @media (max-width: 620px) {
+    .nb-town { gap: 18px; }
+    .nb-town li { display: grid; grid-template-columns: 112px 1fr; column-gap: 14px; align-content: start; }
+    .nb-town figure { grid-row: 1 / span 2; margin: 0; }
+  }
+</style>

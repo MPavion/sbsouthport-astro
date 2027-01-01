@@ -3,11 +3,12 @@
 // Every place in the guide is shown on the guide's category page (Attractions), with a
 // one-line "why go" and tags such as "For families" that visitors can filter by.
 import guide from '../data/visitor-guide.json';
+import { miles } from './dayPlan.mjs';
 
 export type VisitorTag = { id: string; label: string };
 // A photo from a free source such as Wikimedia Commons, shown with its credit as the licence requires.
 export type GuidePhoto = { url: string; author?: string; licence?: string; licenceUrl?: string; source?: string };
-export type GuidePlace = { listing: string; why?: string; tags?: string[]; photo?: GuidePhoto | null };
+export type GuidePlace = { listing: string; why?: string; category?: string; tags?: string[]; photo?: GuidePhoto | null };
 
 export const guideCategory: string = (guide as { category?: string }).category ?? 'attractions';
 export const visitorTags: VisitorTag[] = (guide.tags ?? []) as VisitorTag[];
@@ -26,8 +27,13 @@ type NearbyFood = { categories: string[]; maxMiles: number; count: number };
 export const nearbyFood: NearbyFood = { categories: [], maxMiles: 0.6, count: 4, ...((guide as { nearbyFood?: Partial<NearbyFood> }).nearbyFood ?? {}) };
 
 /** Straight-line distance in miles. */
-export function milesBetween(lat1: number, lng1: number, lat2: number, lng2: number) {
-  const r = (x: number) => (x * Math.PI) / 180;
-  const h = Math.sin(r(lat2 - lat1) / 2) ** 2 + Math.cos(r(lat1)) * Math.cos(r(lat2)) * Math.sin(r(lng2 - lng1) / 2) ** 2;
-  return 3958.8 * 2 * Math.asin(Math.sqrt(h));
-}
+export const milesBetween = (lat1: number, lng1: number, lat2: number, lng2: number): number => miles({ lat: lat1, lng: lng1 }, { lat: lat2, lng: lng2 });
+
+// The "Plan my day" box on /day-out/. months and closedDays (0 = Sunday) hold numbers as text, as the admin saves them.
+export type PlannerStop = { listing: string; minutes: number; months?: string[]; closedDays?: string[]; tags?: string[]; childrenOnly?: boolean; note?: string };
+export type Planner = { start: { name: string; lat: number; lng: number }; walkMiles: number; stops: PlannerStop[] };
+export const planner = (guide as { planner?: Planner }).planner;
+
+// Train news beside a plan. checkUrl is the station's National Rail page; operators and words pick out the town's trains.
+export type Trains = { checkUrl: string; operators: string[]; words: string[]; notices: { from: string; to?: string | null; text: string; link?: string }[] };
+export const trains = (guide as { trains?: Trains }).trains;

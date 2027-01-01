@@ -1,0 +1,304 @@
+---
+// "Plan my day": a few questions, then a timed plan built from the visitor guide and the directory's
+// food places. Works in the visitor's browser (src/lib/dayPlan.mjs); no answers are stored or sent.
+// The forecast and train news come from /api/weather and /api/trains.
+// A plan lives in the page address, so it can be shared or bookmarked.
+import { liveListings, categoryMap } from '../lib/data';
+import { planner, guidePlace, nearbyFood, trains } from '../lib/visitorGuide';
+import { compactDay, unsureDays, DAYS } from '../lib/listing-filters.mjs';
+import { miles } from '../lib/dayPlan.mjs';
+import { upcoming } from '../lib/whatson';
+import { spanLabel } from '../lib/recurrence.mjs';
+import { hygieneFor } from '../lib/hygiene';
+
+const listings = await liveListings();
+const byId = new Map(listings.map((l) => [l.id, l]));
+const cats = await categoryMap();
+const stops = (planner?.stops ?? []).flatMap((s) => {
+  const l = byId.get(s.listing);
+  if (!l || !Number(l.data.lat) || !Number(l.data.lng)) return [];
+  const g = guidePlace(s.listing);
+  return [{ id: l.id, name: l.data.name, lat: Number(l.data.lat), lng: Number(l.data.lng), minutes: s.minutes, months: s.months ?? [], closedDays: s.closedDays ?? [], childrenOnly: !!s.childrenOnly, tags: g?.tags ?? s.tags ?? [], why: g?.why ?? '', note: s.note ?? '' }];
+});
+
+// Weekdays (0 = Sunday) a food place is known to be shut at lunchtime. Days we aren't sure about are left in.
+function shutAtLunch(hours: Record<string, string | null> | null | undefined) {
+  if (!hours) return [];
+  const unsure = new Set(unsureDays(hours));
+  return DAYS.flatMap((d, i) => {
+    const v = String(hours[d] ?? '').trim();
+    if (!v || unsure.has(d)) return [];
+    const c = compactDay(v);
+    const [a, b] = c.split('-').map(Number);
+    const shut = /^closed$/i.test(v) || (!!c && (a > 12 * 60 || (b > a && b < 13 * 60 + 30)));
+    return shut ? [(i + 1) % 7] : [];
+  });
+}
+const foodCats = new Set(nearbyFood.categories);
+const allFood = listings
+  .filter((l) => Number(l.data.lat) && Number(l.data.lng) && !l.data.basedIn && !l.data.registeredOfficeOnly && l.data.categories.some((c) => c && foodCats.has(c)))
+  .filter((l) => { const h = hygieneFor(l.id); return !h?.numeric || Number(h.rating) >= 3; })
+  .map((l) => ({ id: l.id, name: l.data.name, lat: Number(l.data.lat), lng: Number(l.data.lng), what: cats.get(l.data.categories.find((c) => c && foodCats.has(c))!)?.data.name ?? '', shut: shutAtLunch(l.data.hours) }));
+// Only the closest few to each stop, to keep the page light.
+const keep = new Set(stops.flatMap((s) => allFood.map((f) => ({ f, mi: miles(s, f) })).filter((x) => x.mi <= 1).sort((a, b) => a.mi - b.mi).slice(0, 15).map((x) => x.f.id)));
+const food = allFood.filter((f) => keep.has(f.id));
+const events = (await upcoming(366)).map(({ date, event }) => ({ date, end: spanLabel(event.data) ? event.data.endDate : date, title: event.data.title, href: `/whats-on/${event.id}/` }));
+const data = { start: planner?.start, walkMiles: planner?.walkMiles, stops, food, events, trainUrl: trains?.checkUrl ?? '' };
+---
+{planner && stops.length > 2 && (
+  <section id="planner" class="planner" aria-labelledby="planner-h" hidden>
+    <h2 id="planner-h">Plan my day</h2>
+    <form id="pl-form">
+      <label class="pl-field"><span>When</span><input type="date" name="date" /></label>
+      <label class="pl-field"><span>Who's coming</span><select name="who"><option value="any">Anyone</option><option value="family">Family with children</option><option value="grown-ups">Grown-ups only</option></select></label>
+      <label class="pl-field"><span>Weather</span><select name="weather"><option value="auto">Use the forecast</option><option value="dry">Dry</option><option value="wet">Wet</option></select></label>
+      <label class="pl-field"><span>How long</span><select name="length"><option value="full">All day</option><option value="half">Half a day</option></select></label>
+      <label class="pl-field"><span>Getting about</span><select name="by"><option value="foot">On foot from the station</option><option value="car">By car</option></select></label>
+      <div class="pl-ticks">
+        <label class="pl-tick"><input type="checkbox" name="dogs" value="1" /> Bringing a dog</label>
+        <label class="pl-tick"><input type="checkbox" name="free" value="1" /> Free places only</label>
+      </div>
+      <button class="btn" type="submit">Plan my day</button>
+    </form>
+    <div id="pl-out" hidden>
+      <h3 id="pl-title" tabindex="-1"></h3>
+      <p id="pl-weather" hidden></p>
+      <div id="pl-trains" hidden></div>
+      <p id="pl-events" hidden></p>
+      <ol id="pl-rows"></ol>
+      <div class="pl-actions">
+        <button type="button" class="btn secondary" id="pl-again">Try another plan</button>
+        <a class="pl-link" id="pl-route" target="_blank" rel="noopener">Open the route in Google Maps</a>
+        <button type="button" class="pl-link" id="pl-share">Share this plan</button>
+        <button type="button" class="pl-link" id="pl-print">Print</button>
+      </div>
+      <p class="pl-small">Times are a rough guide. Check opening times before you set off. Forecast based on data from <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>).</p>
+    </div>
+    <p id="pl-status" role="status"></p>
+    <script type="application/json" id="pl-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  </section>
+)}
+
+<script>
+  import { suitable, pickStops, schedule, lunchAfter, foodNear, swapFor, openOn, clock, lasts, routeUrl } from '../lib/dayPlan.mjs';
+  import { forecastLine } from '../lib/forecast.mjs';
+  import { newsFor } from '../lib/trainNews.mjs';
+
+  const box = document.getElementById('planner');
+  if (box) {
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const data = JSON.parse($('pl-data').textContent!);
+    const form = $<HTMLFormElement>('pl-form');
+    const date = form.elements.namedItem('date') as HTMLInputElement;
+    const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement & HTMLSelectElement;
+    const ids = new Map<string, any>([...data.stops, ...data.food].map((p: any) => [p.id, p]));
+    let stops: any[] = [];
+    let lunch: any = null;
+    let seed = 1;
+    let seen: string[] = [];
+    let seenFood: string[] = [];
+
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    // Most people plan for a weekend: start on the coming Saturday.
+    const sat = new Date(`${today}T00:00:00Z`);
+    sat.setUTCDate(sat.getUTCDate() + ((6 - sat.getUTCDay() + 7) % 7));
+    date.min = today;
+    date.value = sat.toISOString().slice(0, 10);
+
+    // Asked for once the page is open; a plan waits for the forecast for a few seconds at most.
+    let forecast: any[] = [];
+    let trainNews: any[] = [];
+    const get = (u: string) => fetch(u, { signal: AbortSignal.timeout(4000) }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    const gotWeather = get('/api/weather/').then((d: any) => { forecast = d.days ?? []; });
+    const gotTrains = get('/api/trains/').then((d: any) => { trainNews = d.notes ?? []; });
+    const dayForecast = (d: string) => forecast.find((f) => f.date === d);
+
+    const want = () => {
+      const f = new FormData(form);
+      const day = String(f.get('date') ?? '');
+      const weather = f.get('weather') === 'auto' ? (dayForecast(day)?.wet ? 'wet' : 'dry') : f.get('weather');
+      return { date: day, who: f.get('who'), weather, length: f.get('length'), by: String(f.get('by')), dogs: f.has('dogs'), free: f.has('free'), seed };
+    };
+    const options = () => suitable(data.stops, want(), data.start, data.walkMiles);
+    const el = (tag: string, props: Record<string, any> = {}, ...kids: (Node | string)[]) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+    const say = (t: string) => { $('pl-status').textContent = t; };
+    const pickLunch = () => {
+      const at = lunchAfter(stops, want().by, data.start);
+      const near = at ? foodNear(data.food, at, want().date) : [];
+      lunch = near.find((f: any) => !seenFood.includes(f.id)) ?? near[0] ?? null;
+    };
+
+    function save() {
+      const w = want();
+      const q = new URLSearchParams({ date: w.date, who: String(w.who), weather: field('weather').value, length: String(w.length), by: w.by });
+      if (w.dogs) q.set('dogs', '1');
+      if (w.free) q.set('free', '1');
+      q.set('stops', stops.map((s) => s.id).join(','));
+      if (lunch) q.set('lunch', lunch.id);
+      history.replaceState(null, '', `?${q}#planner`);
+    }
+
+    function draw() {
+      const w = want();
+      const out = $('pl-out');
+      out.hidden = !stops.length;
+      if (!stops.length) return;
+      const nice = w.date ? new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${w.date}T00:00:00Z`)) : '';
+      $('pl-title').textContent = nice ? `Your plan for ${nice}` : 'Your plan';
+
+      const fc = w.date ? dayForecast(w.date) : null;
+      const auto = field('weather').value === 'auto';
+      const we = $('pl-weather');
+      we.hidden = !fc && !auto;
+      we.textContent = fc ? `Weather: ${forecastLine(fc)}${auto && fc.wet ? ' These are all good in the rain.' : ''}` : 'The forecast for that day isn\'t available yet, so this plan is for a dry day.';
+
+      const tr = $('pl-trains');
+      const notes = w.by === 'foot' && w.date ? newsFor(trainNews, w.date, today) : [];
+      tr.hidden = w.by !== 'foot' || !data.trainUrl;
+      tr.replaceChildren(
+        ...notes.map((n: any) => el('p', { className: 'pl-alert' }, `Trains: ${n.text} `, ...(n.link ? [el('a', { href: n.link, target: '_blank', rel: 'noopener', textContent: 'Details' })] : []))),
+        el('p', {}, el('a', { href: data.trainUrl, target: '_blank', rel: 'noopener', textContent: 'Check train times and delays' })),
+      );
+
+      const on = data.events.filter((e: any) => w.date && e.date <= w.date && w.date <= e.end).slice(0, 3);
+      const ev = $('pl-events');
+      ev.hidden = !on.length;
+      ev.replaceChildren('On that day: ', ...on.flatMap((e: any, i: number) => [i ? ', ' : '', el('a', { href: e.href, textContent: e.title })]));
+
+      const rows = schedule(stops, lunch, w.by, data.start);
+      $('pl-rows').replaceChildren(...rows.map((r: any, i: number) => {
+        const p = r.place;
+        const body = el('div', { className: 'pl-body' });
+        if (r.leg) {
+          const how = r.leg.by === 'car' ? 'drive, with parking' : 'walk';
+          body.append(el('p', { className: 'pl-leg', textContent: `About ${r.leg.minutes} minutes' ${how}${i ? '' : ` from ${data.start.name}`}` }));
+        }
+        body.append(el('p', { className: 'pl-name' }, ...(r.kind === 'lunch' ? ['Lunch at '] : []), el('a', { href: `/listing/${p.id}/`, textContent: p.name })));
+        body.append(el('p', { className: 'pl-meta', textContent: r.kind === 'lunch' ? p.what : `Allow ${lasts(r.minutes)}` }));
+        if (p.why) body.append(el('p', { className: 'pl-why', textContent: p.why }));
+        if (p.note) body.append(el('p', { className: 'pl-note', textContent: p.note }));
+        if (r.kind === 'stop' && !openOn(p, w.date)) body.append(el('p', { className: 'pl-note', textContent: 'This is usually closed on the day you picked.' }));
+        const acts = el('p', { className: 'pl-acts' });
+        const swap = el('button', { type: 'button', textContent: 'Swap', onclick: () => change(r, 'swap') });
+        swap.setAttribute('aria-label', `Swap ${p.name}`);
+        acts.append(swap);
+        if (r.kind === 'lunch' || stops.length > 1) {
+          const rm = el('button', { type: 'button', textContent: 'Remove', onclick: () => change(r, 'remove') });
+          rm.setAttribute('aria-label', `Remove ${p.name}`);
+          acts.append(rm);
+        }
+        body.append(acts);
+        return el('li', {}, el('span', { className: 'pl-time', textContent: clock(r.at) }), body);
+      }));
+      $<HTMLAnchorElement>('pl-route').href = routeUrl(rows, w.by, data.start);
+      save();
+    }
+
+    function change(r: any, what: 'swap' | 'remove') {
+      const p = r.place;
+      const hadLunch = !!lunch;
+      let msg = `${p.name} removed.`;
+      if (r.kind === 'lunch') {
+        if (what === 'remove') lunch = null;
+        else { seenFood.push(p.id); pickLunch(); if (lunch?.id === p.id) seenFood = []; msg = lunch ? `Lunch is now at ${lunch.name}.` : msg; }
+      } else if (what === 'remove') stops = stops.filter((s) => s.id !== p.id);
+      else {
+        seen.push(p.id);
+        const next = swapFor(options(), stops, p, seen);
+        if (!next) { say('There is nothing else to swap that for with these choices.'); return; }
+        stops = stops.map((s) => (s.id === p.id ? next : s));
+        msg = `${p.name} swapped for ${next.name}.`;
+      }
+      if (r.kind === 'stop' && hadLunch) pickLunch();
+      draw();
+      say(msg);
+      // The pressed button has gone: keep keyboard users at the same row.
+      const li = [...$('pl-rows').children][0] && ([...document.querySelectorAll<HTMLAnchorElement>('#pl-rows .pl-name a')].find((a) => a.pathname === `/listing/${(r.kind === 'lunch' ? lunch : stops.find((s) => !seen.includes(s.id)))?.id}/`));
+      (li ?? $('pl-title')).focus({ preventScroll: true });
+    }
+
+    async function make() {
+      await gotWeather;
+      seen = []; seenFood = [];
+      stops = pickStops(options(), want(), data.start);
+      if (!stops.length) {
+        $('pl-out').hidden = true;
+        say('Nothing fits all of those choices. Try changing the weather, or untick a box.');
+        return;
+      }
+      pickLunch();
+      draw();
+      say('');
+      $('pl-title').focus({ preventScroll: true });
+      $('pl-title').scrollIntoView({ block: 'start' });
+    }
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); seed = 1 + Math.floor(Math.random() * 1e6); make(); });
+    $('pl-again').addEventListener('click', () => { seed += 1; make(); });
+    $('pl-print').addEventListener('click', () => window.print());
+    $('pl-share').addEventListener('click', async () => {
+      const url = location.href;
+      try {
+        if (navigator.share) await navigator.share({ title: document.title, url });
+        else { await navigator.clipboard.writeText(url); say('Link copied.'); }
+      } catch (e) {
+        if ((e as Error).name !== 'AbortError') say('Copy the address of this page to share the plan.');
+      }
+    });
+
+    // A shared or bookmarked plan.
+    const q = new URLSearchParams(location.search);
+    if (q.has('stops')) {
+      for (const n of ['who', 'weather', 'length', 'by']) if (q.get(n) && [...field(n).options].some((o) => o.value === q.get(n))) field(n).value = q.get(n)!;
+      for (const n of ['dogs', 'free']) field(n).checked = q.get(n) === '1';
+      if (/^\d{4}-\d{2}-\d{2}$/.test(q.get('date') ?? '')) date.value = q.get('date')!;
+      const known = new Set(data.stops.map((s: any) => s.id));
+      stops = [...new Set(q.get('stops')!.split(','))].filter((id) => known.has(id)).slice(0, 8).map((id) => ids.get(id));
+      lunch = data.food.find((f: any) => f.id === q.get('lunch')) ?? null;
+      draw();
+      gotWeather.then(draw);
+    }
+    gotTrains.then(() => { if (stops.length) draw(); });
+    box.hidden = false;
+  }
+</script>
+
+<style is:global>
+  .planner { margin: 24px 0 8px; padding: 20px; background: #fffdf7; border: 1.5px solid var(--ink); border-radius: var(--radius); scroll-margin-top: 80px; }
+  .planner h2 { margin: 0 0 12px; }
+  #pl-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px 16px; align-items: end; }
+  .pl-field { display: grid; gap: 4px; font-weight: 600; font-size: 0.95rem; min-width: 0; }
+  .pl-field input, .pl-field select { font: inherit; font-weight: 400; font-size: 1rem; width: 100%; min-width: 0; min-height: 44px; padding: 8px 10px; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fff; color: var(--ink); }
+  .pl-ticks { display: flex; flex-wrap: wrap; gap: 0 20px; grid-column: 1 / -1; }
+  .pl-tick { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+  .pl-tick input { width: 20px; height: 20px; accent-color: var(--teal); }
+  #pl-form .btn { justify-self: start; }
+  #pl-out { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+  #pl-title { margin: 0 0 8px; font-size: 1.25rem; scroll-margin-top: 120px; }
+  #pl-title:focus { outline: none; }
+  #pl-rows { list-style: none; margin: 16px 0; padding: 0; }
+  #pl-rows li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
+  #pl-rows li:first-child { border-top: 0; }
+  .pl-time { font-weight: 700; color: var(--teal-dark); font-variant-numeric: tabular-nums; }
+  .pl-body p { margin: 0 0 4px; max-width: 62ch; }
+  .pl-leg, .pl-meta, .pl-note, .pl-small { color: var(--muted); font-size: 0.92rem; }
+  .pl-name { font-weight: 700; font-size: 1.08rem; }
+  .pl-note { border-left: 3px solid var(--sun); padding-left: 10px; }
+  .pl-alert { margin: 8px 0; padding: 10px 12px; background: var(--sun); border-radius: var(--radius); max-width: 66ch; }
+  #pl-weather, #pl-trains p, #pl-events { margin: 6px 0; }
+  .pl-acts { display: flex; gap: 16px; }
+  .pl-acts button, .pl-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-size: 0.95rem; color: var(--teal); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .pl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+  #pl-status:empty { display: none; }
+  #pl-status { margin: 12px 0 0; font-weight: 600; }
+  @media (max-width: 480px) {
+    .planner { padding: 16px; }
+    #pl-form { grid-template-columns: 1fr 1fr; }
+    #pl-form .pl-field:nth-of-type(3), #pl-form .pl-field:nth-of-type(5) { grid-column: 1 / -1; }
+    #pl-rows li { grid-template-columns: 70px 1fr; gap: 10px; }
+  }
+  @media print {
+    header.site, footer.site, #pl-form, .pl-actions, .pl-acts, #pl-status, .planner > h2 { display: none !important; }
+    .planner { border: 0; padding: 0; margin: 0; }
+  }
+</style>

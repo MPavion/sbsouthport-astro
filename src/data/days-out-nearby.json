@@ -1,0 +1,878 @@
+{
+  "title": "Days out in and around Southport",
+  "intro": "Start with what is on your doorstep, then go a bit further. Pick how far you want to go and what you fancy.",
+  "distances": [
+    20,
+    30,
+    45,
+    60
+  ],
+  "perPage": 16,
+  "categories": [
+    {
+      "id": "nature",
+      "label": "Beaches and nature"
+    },
+    {
+      "id": "parks",
+      "label": "Parks and gardens"
+    },
+    {
+      "id": "rides",
+      "label": "Rides and family fun"
+    },
+    {
+      "id": "animals",
+      "label": "Animals and farms"
+    },
+    {
+      "id": "museums",
+      "label": "Museums and galleries"
+    },
+    {
+      "id": "history",
+      "label": "Historic places"
+    },
+    {
+      "id": "towns",
+      "label": "Towns and markets"
+    }
+  ],
+  "tags": [
+    {
+      "id": "family",
+      "label": "For families"
+    },
+    {
+      "id": "outdoors",
+      "label": "Outdoors"
+    },
+    {
+      "id": "rainy-day",
+      "label": "Rainy day"
+    },
+    {
+      "id": "free",
+      "label": "Free to get in"
+    },
+    {
+      "id": "dogs",
+      "label": "Dog friendly"
+    },
+    {
+      "id": "train",
+      "label": "By train"
+    }
+  ],
+  "footnote": "Driving times are from Southport town centre on clear roads, rounded up, so allow longer at busy times. Opening times and prices change, so check the official website before you set off.",
+  "lastChecked": "2027-01-01",
+  "places": [
+    {
+      "name": "Formby beach and red squirrels",
+      "category": "nature",
+      "where": "Formby",
+      "lat": 53.5663,
+      "lng": -3.0692,
+      "miles": 8.4,
+      "drive": 20,
+      "train": "Direct to Freshfield, then a short walk",
+      "why": "National Trust woods where you may spot red squirrels, then high dunes and a huge sandy beach.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs",
+        "train"
+      ],
+      "cost": "Free to walk in, parking £9.60",
+      "opening": "The beach and woods are open all day. Car parks open from 9am to 4pm.",
+      "link": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/formby",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Formby_squirrel.jpg/960px-Formby_squirrel.jpg",
+        "author": "Peter from Liverpool, UK",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Formby_squirrel.jpg"
+      }
+    },
+    {
+      "name": "Ormskirk Market",
+      "category": "towns",
+      "where": "Ormskirk",
+      "lat": 53.5668,
+      "lng": -2.8829,
+      "miles": 8.6,
+      "drive": 20,
+      "train": "",
+      "why": "Street market around the clock tower, in a small town with independent shops and cafés.",
+      "tags": [
+        "free"
+      ],
+      "cost": "Free",
+      "opening": "Thursdays and Saturdays, 8am to 4.30pm",
+      "link": "https://www.westlancs.gov.uk/market",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ormskirk%2C_clock_tower.jpg/960px-Ormskirk%2C_clock_tower.jpg",
+        "author": "Uli Harder",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ormskirk,_clock_tower.jpg"
+      }
+    },
+    {
+      "name": "Farmer Ted's Adventure Farm",
+      "category": "animals",
+      "where": "Downholland",
+      "lat": 53.5494,
+      "lng": -2.976,
+      "miles": 9.8,
+      "drive": 20,
+      "train": "",
+      "why": "Farm animals and play areas for younger children.",
+      "tags": [
+        "family"
+      ],
+      "cost": "Paid entry",
+      "opening": "Closed in winter. Check the dates before you go.",
+      "link": "https://www.farmerteds.com/",
+      "photo": {
+        "url": "",
+        "author": "",
+        "licence": "",
+        "licenceUrl": "",
+        "source": ""
+      }
+    },
+    {
+      "name": "Martin Mere Wetland Centre",
+      "category": "nature",
+      "where": "Burscough",
+      "lat": 53.6184,
+      "lng": -2.8688,
+      "miles": 9,
+      "drive": 25,
+      "train": "Burscough Bridge, 15 minutes, then a 40 minute signposted walk",
+      "why": "Wetland reserve with thousands of wild swans and geese in winter, plus ducklings and play areas the rest of the year.",
+      "tags": [
+        "family",
+        "outdoors",
+        "train"
+      ],
+      "cost": "Paid entry",
+      "opening": "Every day except Christmas Day, from 9.30am",
+      "link": "https://www.wwt.org.uk/wetland-centres/martin-mere/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg/960px-Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg",
+        "author": "David Dixon",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Whooper_Swans_at_Martin_Mere_-_geograph.org.uk_-_7413511.jpg"
+      }
+    },
+    {
+      "name": "Windmill Animal Farm",
+      "category": "animals",
+      "where": "Burscough",
+      "lat": 53.6327,
+      "lng": -2.8696,
+      "miles": 10.2,
+      "drive": 25,
+      "train": "",
+      "why": "Animals to meet and feed, a play area and a miniature railway.",
+      "tags": [
+        "family"
+      ],
+      "cost": "Paid entry",
+      "opening": "Check which days it is open, especially in winter",
+      "link": "https://windmillanimalfarm.co.uk/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Path_through_the_animal_enclosures%2C_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg/960px-Path_through_the_animal_enclosures%2C_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg",
+        "author": "Christine Johnstone",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Path_through_the_animal_enclosures,_Windmill_Farm_-_geograph.org.uk_-_2365650.jpg"
+      }
+    },
+    {
+      "name": "Rufford Old Hall",
+      "category": "history",
+      "where": "Rufford",
+      "lat": 53.6378,
+      "lng": -2.8134,
+      "miles": 12.3,
+      "drive": 25,
+      "train": "",
+      "why": "Tudor timbered hall with a carved great hall, gardens and a tea-room.",
+      "tags": [
+        "dogs",
+        "rainy-day"
+      ],
+      "cost": "Paid entry, free for National Trust members",
+      "opening": "The house closes for part of the winter. Dogs on leads in the garden only.",
+      "link": "https://nationaltrust.org.uk/visit/liverpool-lancashire/rufford-old-hall",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Rufford_Old_Hall_Exterior.jpg/960px-Rufford_Old_Hall_Exterior.jpg",
+        "author": "Michael D Beckwith",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rufford_Old_Hall_Exterior.jpg"
+      }
+    },
+    {
+      "name": "Mere Sands Wood",
+      "category": "nature",
+      "where": "Rufford",
+      "lat": 53.6356,
+      "lng": -2.8362,
+      "miles": 10.6,
+      "drive": 25,
+      "train": "",
+      "why": "Easy woodland trails around lakes, with bird hides and a café.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "cost": "Free to walk in, parking £4",
+      "opening": "Trails are always open. Café open Wednesday to Sunday, 10am to 4pm. Dogs on leads.",
+      "link": "https://www.lancswt.org.uk/nature-reserves/mere-sands-wood-nature-reserve",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mere_Sands_Wood_-_the_main_lake.JPG/960px-Mere_Sands_Wood_-_the_main_lake.JPG",
+        "author": "Andy Mabbett",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mere_Sands_Wood_-_the_main_lake.JPG"
+      }
+    },
+    {
+      "name": "Lunt Meadows",
+      "category": "nature",
+      "where": "Near Thornton",
+      "lat": 53.5122,
+      "lng": -2.9889,
+      "miles": 12.5,
+      "drive": 25,
+      "train": "",
+      "why": "Quiet wetland walks on the site of a 9,000 year old Stone Age settlement.",
+      "tags": [
+        "outdoors",
+        "free",
+        "dogs"
+      ],
+      "cost": "Free to walk in, parking £4",
+      "opening": "Open all the time. Dogs on leads.",
+      "link": "https://www.lancswt.org.uk/node/377",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg/960px-Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg",
+        "author": "Gary Rogers",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lunt_Meadows_Nature_Reserve_-_geograph.org.uk_-_5418690.jpg"
+      }
+    },
+    {
+      "name": "Another Place",
+      "category": "nature",
+      "where": "Crosby beach",
+      "lat": 53.4833,
+      "lng": -3.0434,
+      "miles": 14.5,
+      "drive": 30,
+      "train": "Direct to Hall Road, then a 5 minute walk",
+      "why": "Antony Gormley's 100 iron figures looking out to sea along Crosby beach.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free",
+        "train"
+      ],
+      "cost": "Free",
+      "opening": "Check the tide times first. Stay near the prom, as there is soft mud further out.",
+      "link": "https://www.sefton.gov.uk/around-sefton/another-place-by-antony-gormley/plan-your-visit",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Another_Place3_edit2.jpg/960px-Another_Place3_edit2.jpg",
+        "author": "Chris Howells",
+        "licence": "CC BY 2.5",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.5/",
+        "source": "https://commons.wikimedia.org/wiki/File:Another_Place3_edit2.jpg"
+      }
+    },
+    {
+      "name": "British Commercial Vehicle Museum",
+      "category": "museums",
+      "where": "Leyland",
+      "lat": 53.6937,
+      "lng": -2.6947,
+      "miles": 17.4,
+      "drive": 35,
+      "train": "",
+      "why": "Historic lorries, buses and fire engines in the town that built Leyland trucks.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "cost": "Paid entry",
+      "opening": "Wednesday to Sunday and bank holiday Mondays, 10am to 4.30pm",
+      "link": "https://www.britishcommercialvehiclemuseum.com/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/British_Commercial_Vehicle_Museum%2C_Leyland_-_geograph.org.uk_-_7003188.jpg/960px-British_Commercial_Vehicle_Museum%2C_Leyland_-_geograph.org.uk_-_7003188.jpg",
+        "author": "M J Richardson",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:British_Commercial_Vehicle_Museum,_Leyland_-_geograph.org.uk_-_7003188.jpg"
+      }
+    },
+    {
+      "name": "Liverpool waterfront",
+      "category": "towns",
+      "where": "Liverpool",
+      "lat": 53.4001,
+      "lng": -2.9925,
+      "miles": 20.7,
+      "drive": 45,
+      "train": "Direct to Liverpool Central, about 45 minutes",
+      "why": "The Three Graces, the Royal Albert Dock and the free Museum of Liverpool, all in one walk by the river.",
+      "tags": [
+        "family",
+        "rainy-day",
+        "free",
+        "train"
+      ],
+      "cost": "The waterfront and museum are free",
+      "opening": "Check museum opening days before you go",
+      "link": "https://www.liverpoolmuseums.org.uk/museum-of-liverpool",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg/960px-Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg",
+        "author": "Richard Hoare",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liverpool_waterfront_-_geograph.org.uk_-_2898632.jpg"
+      }
+    },
+    {
+      "name": "Brockholes",
+      "category": "nature",
+      "where": "Near Preston",
+      "lat": 53.7718,
+      "lng": -2.6303,
+      "miles": 24.2,
+      "drive": 45,
+      "train": "",
+      "why": "Nature reserve with a visitor village that floats on a lake.",
+      "tags": [
+        "family",
+        "outdoors",
+        "free"
+      ],
+      "cost": "Free to walk in, parking £6",
+      "opening": "Visitor village open daily, 10am to 4pm. No dogs.",
+      "link": "https://www.lancswt.org.uk/node/382",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg/960px-Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg",
+        "author": "Ian Greig",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brockholes_floating_Visitor_Village_-_geograph.org.uk_-_3840009.jpg"
+      }
+    },
+    {
+      "name": "Speke Hall",
+      "category": "history",
+      "where": "Speke",
+      "lat": 53.3368,
+      "lng": -2.8742,
+      "miles": 31.6,
+      "drive": 50,
+      "train": "",
+      "why": "Black and white Tudor house with woodland, a maze and play areas.",
+      "tags": [
+        "family",
+        "dogs"
+      ],
+      "cost": "Paid entry, free for National Trust members",
+      "opening": "The house closes for part of the winter. Dogs on leads in most of the grounds.",
+      "link": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/speke-hall",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Speke_Hall_front_2017.jpg/960px-Speke_Hall_front_2017.jpg",
+        "author": "Rodhullandemu",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Speke_Hall_front_2017.jpg"
+      }
+    },
+    {
+      "name": "Knowsley Safari",
+      "category": "animals",
+      "where": "Prescot",
+      "lat": 53.4425,
+      "lng": -2.8096,
+      "miles": 25,
+      "drive": 50,
+      "train": "",
+      "why": "Drive among rhinos, lions and baboons, then see more animals on foot.",
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "cost": "Paid entry",
+      "opening": "Check opening times and book ahead",
+      "link": "https://www.knowsleysafariexperience.co.uk/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/At_Knowsley_Safari_Park_2006_124.jpg/960px-At_Knowsley_Safari_Park_2006_124.jpg",
+        "author": "Mike Peel (www.mikepeel.net)",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Knowsley_Safari_Park_2006_124.jpg"
+      }
+    },
+    {
+      "name": "Lytham and its windmill",
+      "category": "towns",
+      "where": "Lytham",
+      "lat": 53.7357,
+      "lng": -2.9555,
+      "miles": 28.9,
+      "drive": 55,
+      "train": "",
+      "why": "Wide seafront green with a white windmill, and a smart little town for lunch.",
+      "tags": [
+        "outdoors",
+        "free"
+      ],
+      "cost": "Free",
+      "opening": "The windmill opens in season, Wednesday to Sunday, 10.30am to 4.30pm",
+      "link": "https://www.visitlancashire.com/things-to-do/lytham-windmill-p5860",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lytham_Green_and_Windmill_%286743519617%29.jpg/960px-Lytham_Green_and_Windmill_%286743519617%29.jpg",
+        "author": "Andy Hay",
+        "licence": "CC BY 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lytham_Green_and_Windmill_(6743519617).jpg"
+      }
+    },
+    {
+      "name": "Blackpool",
+      "category": "towns",
+      "where": "Blackpool",
+      "lat": 53.8159,
+      "lng": -3.0552,
+      "miles": 36.9,
+      "drive": 60,
+      "train": "",
+      "why": "The Tower, three piers and the Golden Mile, for a full-on seaside day.",
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "cost": "Free to walk around, attractions are paid",
+      "opening": "Piers and rides vary by season",
+      "link": "https://www.visitblackpool.com/",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg/960px-Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg",
+        "author": "Steve Daniels",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Blackpool_beach_and_Tower_from_Central_Pier_-_geograph.org.uk_-_7218150.jpg"
+      }
+    }
+  ],
+  "more": [
+    {
+      "name": "World Museum",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.4098,
+      "lng": -2.9818,
+      "drive": 45,
+      "miles": 20.3,
+      "tags": [
+        "family",
+        "rainy-day",
+        "free",
+        "train"
+      ],
+      "link": "https://www.liverpoolmuseums.org.uk/world-museum",
+      "osm": "node/34848694"
+    },
+    {
+      "name": "Walker Art Gallery",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.41,
+      "lng": -2.9796,
+      "drive": 45,
+      "miles": 20.5,
+      "tags": [
+        "rainy-day",
+        "free",
+        "train"
+      ],
+      "link": "https://www.liverpoolmuseums.org.uk/walker-art-gallery",
+      "osm": "node/618545413"
+    },
+    {
+      "name": "Museum of Liverpool",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.403,
+      "lng": -2.9956,
+      "drive": 45,
+      "miles": 20.2,
+      "tags": [
+        "family",
+        "rainy-day",
+        "free",
+        "train"
+      ],
+      "link": "https://www.liverpoolmuseums.org.uk/museum-of-liverpool",
+      "osm": "way/84758669"
+    },
+    {
+      "name": "The Beatles Story",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.3993,
+      "lng": -2.9921,
+      "drive": 45,
+      "miles": 20.5,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://www.beatlesstory.com/",
+      "osm": "node/107682851"
+    },
+    {
+      "name": "Liverpool Beatles Museum",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.4065,
+      "lng": -2.9872,
+      "drive": 45,
+      "miles": 20.2,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://liverpoolbeatlesmuseum.com/",
+      "osm": "way/1085218462"
+    },
+    {
+      "name": "British Music Experience",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.4052,
+      "lng": -2.9948,
+      "drive": 45,
+      "miles": 20.1,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://www.britishmusicexperience.com/",
+      "osm": "node/5540412621"
+    },
+    {
+      "name": "Liverpool War Museum (Western Approaches)",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.4075,
+      "lng": -2.9932,
+      "drive": 45,
+      "miles": 19.8,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://liverpoolwarmuseum.co.uk/",
+      "osm": "node/6621463385"
+    },
+    {
+      "name": "LFC Museum",
+      "category": "museums",
+      "where": "Liverpool",
+      "lat": 53.4302,
+      "lng": -2.9619,
+      "drive": 40,
+      "miles": 19.9,
+      "tags": [
+        "rainy-day"
+      ],
+      "link": "https://stadiumtours.liverpoolfc.com/tours",
+      "osm": "node/4069631719"
+    },
+    {
+      "name": "Eureka! Science + Discovery",
+      "category": "museums",
+      "where": "Seacombe",
+      "lat": 53.4094,
+      "lng": -3.0162,
+      "drive": 50,
+      "miles": 23.5,
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "link": "https://discover.eureka.org.uk/",
+      "osm": "node/2439296551"
+    },
+    {
+      "name": "Lady Lever Art Gallery",
+      "category": "museums",
+      "where": "Port Sunlight",
+      "lat": 53.3558,
+      "lng": -2.9993,
+      "drive": 55,
+      "miles": 25.8,
+      "tags": [
+        "rainy-day",
+        "free"
+      ],
+      "link": "https://www.liverpoolmuseums.org.uk/lady-lever-art-gallery",
+      "osm": "way/251735432"
+    },
+    {
+      "name": "World of Glass",
+      "category": "museums",
+      "where": "St Helens",
+      "lat": 53.4501,
+      "lng": -2.735,
+      "drive": 40,
+      "miles": 20.3,
+      "tags": [
+        "rainy-day",
+        "free"
+      ],
+      "link": "https://www.worldofglass.com/",
+      "osm": "way/204874593"
+    },
+    {
+      "name": "North West Museum of Road Transport",
+      "category": "museums",
+      "where": "St Helens",
+      "lat": 53.4542,
+      "lng": -2.7318,
+      "drive": 40,
+      "miles": 19.6,
+      "tags": [
+        "rainy-day"
+      ],
+      "link": "https://www.nwmort.co.uk/",
+      "osm": "way/204875328"
+    },
+    {
+      "name": "The Harris",
+      "category": "museums",
+      "where": "Preston",
+      "lat": 53.7592,
+      "lng": -2.6984,
+      "drive": 40,
+      "miles": 20.1,
+      "tags": [
+        "rainy-day"
+      ],
+      "link": "https://theharris.org.uk/",
+      "osm": "way/73584906"
+    },
+    {
+      "name": "Ribble Steam Railway",
+      "category": "museums",
+      "where": "Preston",
+      "lat": 53.7588,
+      "lng": -2.7538,
+      "drive": 40,
+      "miles": 20.1,
+      "tags": [
+        "family"
+      ],
+      "link": "https://ribblesteam.org.uk/",
+      "osm": "way/56690630"
+    },
+    {
+      "name": "Lytham Hall",
+      "category": "history",
+      "where": "Lytham",
+      "lat": 53.7441,
+      "lng": -2.9768,
+      "drive": 60,
+      "miles": 30.3,
+      "tags": [],
+      "link": "https://www.lythamhall.org.uk/",
+      "osm": "relation/4780865"
+    },
+    {
+      "name": "Liverpool Cathedral",
+      "category": "history",
+      "where": "Liverpool",
+      "lat": 53.3974,
+      "lng": -2.9733,
+      "drive": 45,
+      "miles": 21.3,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://www.liverpoolcathedral.org.uk/",
+      "osm": "way/263988289"
+    },
+    {
+      "name": "Liverpool Metropolitan Cathedral",
+      "category": "history",
+      "where": "Liverpool",
+      "lat": 53.4047,
+      "lng": -2.9686,
+      "drive": 45,
+      "miles": 21.3,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://liverpoolmetrocathedral.org.uk/",
+      "osm": "way/44722328"
+    },
+    {
+      "name": "The Hardmans' House",
+      "category": "history",
+      "where": "Liverpool",
+      "lat": 53.3998,
+      "lng": -2.9737,
+      "drive": 45,
+      "miles": 21.3,
+      "tags": [
+        "rainy-day",
+        "train"
+      ],
+      "link": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/the-hardmans-house",
+      "osm": "node/5871728885"
+    },
+    {
+      "name": "Strawberry Field",
+      "category": "history",
+      "where": "Liverpool",
+      "lat": 53.3799,
+      "lng": -2.8832,
+      "drive": 45,
+      "miles": 27.6,
+      "tags": [],
+      "link": "https://www.strawberryfield.salvationarmy.org.uk/",
+      "osm": "way/949675555"
+    },
+    {
+      "name": "Acorn Farm",
+      "category": "animals",
+      "where": "Kirkby",
+      "lat": 53.4903,
+      "lng": -2.8486,
+      "drive": 35,
+      "miles": 16.4,
+      "tags": [
+        "family"
+      ],
+      "link": "https://www.acornfarm.co.uk/",
+      "osm": "node/14084168901"
+    },
+    {
+      "name": "Croxteth Park Farm",
+      "category": "animals",
+      "where": "Liverpool",
+      "lat": 53.4406,
+      "lng": -2.8924,
+      "drive": 40,
+      "miles": 20.7,
+      "tags": [
+        "family"
+      ],
+      "link": "http://croxtethparkfarm.co.uk/",
+      "osm": "node/14078720101"
+    },
+    {
+      "name": "Blackpool Zoo",
+      "category": "animals",
+      "where": "Blackpool",
+      "lat": 53.8154,
+      "lng": -3.0131,
+      "drive": 60,
+      "miles": 35.8,
+      "tags": [
+        "family",
+        "outdoors"
+      ],
+      "link": "https://www.blackpoolzoo.org.uk/",
+      "osm": "way/111825274"
+    },
+    {
+      "name": "SEA LIFE Blackpool",
+      "category": "animals",
+      "where": "Blackpool",
+      "lat": 53.8129,
+      "lng": -3.0549,
+      "drive": 60,
+      "miles": 36.7,
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "link": "https://www.visitsealife.com/blackpool/",
+      "osm": "way/146615125"
+    },
+    {
+      "name": "Blackpool Pleasure Beach",
+      "category": "rides",
+      "where": "Blackpool",
+      "lat": 53.7907,
+      "lng": -3.0552,
+      "drive": 60,
+      "miles": 36.4,
+      "tags": [
+        "family"
+      ],
+      "link": "https://www.blackpoolpleasurebeach.com/",
+      "osm": "way/162590644"
+    },
+    {
+      "name": "The Blackpool Tower",
+      "category": "rides",
+      "where": "Blackpool",
+      "lat": 53.8159,
+      "lng": -3.0552,
+      "drive": 60,
+      "miles": 36.8,
+      "tags": [
+        "family",
+        "rainy-day"
+      ],
+      "link": "https://www.theblackpooltower.com/",
+      "osm": "way/213940301"
+    },
+    {
+      "name": "Gulliver's World",
+      "category": "rides",
+      "where": "Warrington",
+      "lat": 53.406,
+      "lng": -2.6187,
+      "drive": 50,
+      "miles": 33.2,
+      "tags": [
+        "family"
+      ],
+      "link": "https://www.gulliversworldresort.co.uk/",
+      "osm": "way/26790861"
+    },
+    {
+      "name": "Wheel of Liverpool",
+      "category": "rides",
+      "where": "Liverpool",
+      "lat": 53.3983,
+      "lng": -2.9909,
+      "drive": 45,
+      "miles": 20.5,
+      "tags": [
+        "family",
+        "train"
+      ],
+      "link": "https://thewheelofliverpool.com/",
+      "osm": "way/180729952"
+    }
+  ]
+}

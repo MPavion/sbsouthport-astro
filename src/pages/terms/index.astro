@@ -3,6 +3,7 @@ import { site, town, operator, operatorLine, operatorWhere } from '../../lib/sit
 import Base from '../../layouts/Base.astro';
 import { guidePhotos } from '../../lib/visitorGuide';
 import { liveListings } from '../../lib/data';
+import nearby from '../../data/days-out-nearby.json';
 const names = new Map((await liveListings()).map((l) => [l.id, l.data.name]));
 const photos = guidePhotos().filter((p) => names.has(p.listing));
 // Change this date whenever the terms change.
@@ -58,6 +59,7 @@ const months = Number(ad.minimumMonths ?? 3);
     <h2 id="credits">Data sources and credits</h2>
     <p>Maps and map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, available under the Open Database Licence.</p>
     <p>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a> (Companies House, Care Quality Commission, Ofsted, Charity Commission, Food Standards Agency).</p>
+    <p>Weather forecasts are based on data from <a href="https://www.met.no/en">MET Norway</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Train news comes from National Rail Enquiries.</p>
     {photos.length > 0 && (
       <>
         <p>Photos of public places come from Wikimedia Commons and are used under their free licences:</p>
@@ -68,6 +70,7 @@ const months = Number(ad.minimumMonths ?? 3);
         </ul>
       </>
     )}
+    {nearby.places.some((p) => p.photo.url) && <p>The photos on <a href="/day-out/nearby/">{nearby.title}</a> come from Wikimedia Commons too, and each is credited under the picture.</p>}
 
     <h2>Our content</h2>
     <p>The design, text and arrangement of the directory belong to us. You're welcome to link to any page. Please don't copy the directory in bulk or scrape it. Some listing details are public sector information used under the Open Government Licence, and map data is &copy; OpenStreetMap contributors.</p>

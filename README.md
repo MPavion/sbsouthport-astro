@@ -70,6 +70,7 @@ npm run build      # static site + search index in dist/
 2. Build command `npm run build`, output directory `dist`.
 3. Environment variables:
    - `LEAD_WEBHOOK_URL`: where form submissions go.
+   - `RAIL_INCIDENTS_URL` and `RAIL_INCIDENTS_KEY` (secret): live train delays in the day planner, from the free "Incidents" product on the Rail Data Marketplace (raildata.org.uk). Optional. The weather forecast needs no key.
    - `NEWS_FEED_URL`: an RSS feed of the town's news headlines (for Southport, the FreshRSS user query URL ending `&f=rss`). Read at build time only.
    - `LEAD_WEBHOOK_SECRET`: sent in the `X-Webhook-Secret` header with every submission; make the webhook refuse requests without it (in n8n: Webhook node, Authentication: Header Auth).
    - `MAIL_WEBHOOK_URL`: the n8n webhook that sends the site's emails (visitor messages, claim codes) from a dedicated mailbox. Import `n8n/send-emails.json`. Uses `LEAD_WEBHOOK_SECRET` as its password, or `MAIL_WEBHOOK_SECRET` if you set one.

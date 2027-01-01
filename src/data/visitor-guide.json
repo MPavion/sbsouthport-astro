@@ -34,6 +34,7 @@
     {
       "listing": "ainsdale-beach-southport",
       "why": "Miles of flat sand backed by the Sefton Coast dunes. The tide goes out a very long way.",
+      "category": "nature",
       "tags": [
         "family",
         "outdoors",
@@ -51,6 +52,7 @@
     {
       "listing": "ainsdale-dunes",
       "why": "National nature reserve with high dunes and pine woods, home to rare natterjack toads and sand lizards.",
+      "category": "nature",
       "tags": [
         "outdoors",
         "free"
@@ -66,6 +68,7 @@
     {
       "listing": "botanic-gardens",
       "why": "Victorian gardens in Churchtown with a boating lake, aviary, fernery and café.",
+      "category": "parks",
       "tags": [
         "family",
         "outdoors",
@@ -83,6 +86,7 @@
     {
       "listing": "british-lawnmower-museum",
       "why": "Over 300 restored mowers, including ones that belonged to famous owners. Quirky and much loved.",
+      "category": "museums",
       "tags": [
         "grown-ups",
         "rainy-day"
@@ -98,6 +102,7 @@
     {
       "listing": "hall-of-mirrors",
       "why": "Seaside amusements by the pier, with arcade games, a Victorian carousel and an old-style hall of mirrors.",
+      "category": "rides",
       "tags": [
         "family",
         "rainy-day"
@@ -113,6 +118,7 @@
     {
       "listing": "hesketh-park",
       "why": "Large Victorian park with a lake, rock gardens and an old observatory.",
+      "category": "parks",
       "tags": [
         "family",
         "outdoors",
@@ -130,6 +136,7 @@
     {
       "listing": "kings-gardens",
       "why": "Restored Victorian seafront gardens with listed shelters, the Venetian Bridge, the Model Railway Village and crazy golf.",
+      "category": "parks",
       "tags": [
         "family",
         "outdoors",
@@ -147,6 +154,7 @@
     {
       "listing": "lakeside-miniature-railway",
       "why": "Little trains along Marine Lake, on one of the oldest 15-inch gauge railways still running.",
+      "category": "rides",
       "tags": [
         "family",
         "outdoors"
@@ -162,6 +170,7 @@
     {
       "listing": "marine-lake",
       "why": "Large lake between the town and the sea. Hire a pedalo or powerboat, or walk over Marine Way Bridge.",
+      "category": "parks",
       "tags": [
         "family",
         "outdoors",
@@ -179,6 +188,7 @@
     {
       "listing": "masters-putting-course",
       "why": "Crazy golf in King's Gardens, by the lake.",
+      "category": "rides",
       "tags": [
         "family",
         "outdoors"
@@ -187,6 +197,7 @@
     {
       "listing": "rspb-marshside",
       "why": "Saltmarsh nature reserve with hides. Huge flocks of pink-footed geese arrive every winter.",
+      "category": "nature",
       "tags": [
         "outdoors",
         "free",
@@ -203,6 +214,7 @@
     {
       "listing": "southport-beach",
       "why": "Wide, flat sands by the pier and Marine Drive. The sea goes out a very long way, so check the tide before you walk out.",
+      "category": "nature",
       "tags": [
         "family",
         "outdoors",
@@ -220,6 +232,7 @@
     {
       "listing": "southport-model-railway-village",
       "why": "A miniature town in King's Gardens with model trains running through it. Open from spring to autumn.",
+      "category": "rides",
       "tags": [
         "family",
         "outdoors"
@@ -235,6 +248,7 @@
     {
       "listing": "southport-pleasureland",
       "why": "Rides and rollercoasters on the seafront, formerly Southport Pleasureland. Open on set days from spring to autumn.",
+      "category": "rides",
       "tags": [
         "family",
         "outdoors"
@@ -250,6 +264,7 @@
     {
       "listing": "splash-world",
       "why": "Indoor water park and swimming pool at the Dunes leisure centre on the seafront, with slides and splash areas.",
+      "category": "rides",
       "tags": [
         "family",
         "rainy-day"
@@ -265,6 +280,7 @@
     {
       "listing": "the-atkinson",
       "why": "Arts centre on Lord Street with a free museum and art gallery, a library and a theatre.",
+      "category": "museums",
       "tags": [
         "family",
         "grown-ups",
@@ -282,6 +298,7 @@
     {
       "listing": "victoria-park-southport",
       "why": "Large park by the seafront where the Flower Show, fireworks and many festivals are held.",
+      "category": "parks",
       "tags": [
         "family",
         "outdoors",
@@ -438,6 +455,252 @@
         "text": "Festivals, shows and local events, plus the big events through the year.",
         "link": "/whats-on/",
         "linkText": "What's On in Southport"
+      }
+    ]
+  },
+  "planner": {
+    "start": {
+      "name": "Southport station",
+      "lat": 53.6466,
+      "lng": -3.0021
+    },
+    "walkMiles": 1.3,
+    "stops": [
+      {
+        "listing": "southport-beach",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "marine-lake",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "kings-gardens",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "southport-model-railway-village",
+        "minutes": 60,
+        "months": [
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "closedDays": [],
+        "tags": [],
+        "note": "The 2026 season ran from late April to late September. It closes in bad weather.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "lakeside-miniature-railway",
+        "minutes": 30,
+        "months": [
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "closedDays": [],
+        "tags": [],
+        "note": "Trains run on set days. Check before you go.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "southport-pleasureland",
+        "minutes": 150,
+        "months": [
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "closedDays": [],
+        "tags": [],
+        "note": "Open on set days. Check the calendar before you go.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "splash-world",
+        "minutes": 120,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "Check swim session times before you go.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "the-atkinson",
+        "minutes": 75,
+        "months": [],
+        "closedDays": [
+          "0"
+        ],
+        "tags": [],
+        "note": "The museum and café are closed on Sundays and bank holidays.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "british-lawnmower-museum",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [
+          "0"
+        ],
+        "tags": [],
+        "note": "Saturdays are mornings only, so check the times.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "hall-of-mirrors",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "tenpin-southport",
+        "minutes": 75,
+        "months": [],
+        "closedDays": [],
+        "tags": [
+          "family",
+          "grown-ups",
+          "rainy-day"
+        ],
+        "note": "Worth booking a lane at weekends.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "playtown-southport",
+        "minutes": 90,
+        "months": [],
+        "closedDays": [],
+        "tags": [
+          "family",
+          "rainy-day"
+        ],
+        "note": "",
+        "childrenOnly": true
+      },
+      {
+        "listing": "masters-putting-course",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "Check it is open in winter.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "lord-street-gardens",
+        "minutes": 45,
+        "months": [],
+        "closedDays": [],
+        "tags": [
+          "grown-ups",
+          "outdoors",
+          "free"
+        ],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "hesketh-park",
+        "minutes": 60,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "victoria-park-southport",
+        "minutes": 30,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "botanic-gardens",
+        "minutes": 75,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "rspb-marshside",
+        "minutes": 75,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      },
+      {
+        "listing": "ainsdale-beach-southport",
+        "minutes": 60,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "Check the tide times before you walk out.",
+        "childrenOnly": false
+      },
+      {
+        "listing": "ainsdale-dunes",
+        "minutes": 75,
+        "months": [],
+        "closedDays": [],
+        "tags": [],
+        "note": "",
+        "childrenOnly": false
+      }
+    ]
+  },
+  "trains": {
+    "checkUrl": "https://www.nationalrail.co.uk/stations/southport/",
+    "operators": [
+      "ME",
+      "NT"
+    ],
+    "words": [
+      "Southport",
+      "Northern Line"
+    ],
+    "notices": [
+      {
+        "from": "2027-01-10",
+        "to": "2027-01-10",
+        "text": "Buses replace Merseyrail trains between Moorfields and Waterloo all day. Trains still run between Seaforth & Litherland and Southport.",
+        "link": "https://www.nationalrail.co.uk/engineering-works/merseyrail-northern-line-20270110/"
       }
     ]
   }
