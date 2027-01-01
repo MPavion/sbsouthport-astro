@@ -12,8 +12,12 @@ const BUTTON = `
   setInterval(show, 500);
 })()</script>`;
 
+// The site adds a closing slash to every address, but Keystatic says "Not found" when a screen's address has one
+// (after a refresh, or from an Edit link in the business table). Take it off before Keystatic starts.
+const NO_SLASH = `<script>/^\\/keystatic\\/.+\\/$/.test(location.pathname) && history.replaceState(null, '', location.pathname.replace(/\\/+$/, '') + location.search)</script>`;
+
 export const onRequest = defineMiddleware(async ({ url }, next) => {
   const res = await next();
   if (!/^\/keystatic(\/|$)/.test(url.pathname) || !res.headers.get('Content-Type')?.includes('text/html')) return res;
-  return new Response((await res.text()) + BUTTON, res);
+  return new Response((await res.text()).replace(/^<!doctype html>/i, (d) => d + NO_SLASH) + BUTTON, res);
 });

@@ -220,7 +220,7 @@ export function feedLink(html, base) {
   return null;
 }
 
-const unescapeXml = (t) => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, "'").replace(/&#8211;/g, '–').replace(/\s+/g, ' ').trim();
+const unescapeXml = (t) => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#0*38;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, "'").replace(/&#8211;/g, '–').replace(/\s+/g, ' ').trim();
 
 /** Headlines only (title, link, date) from an RSS or Atom feed: newest first, last 12 months, at most `max`. */
 export function headlinesFromFeed(xml, max = 3, now = Date.now()) {

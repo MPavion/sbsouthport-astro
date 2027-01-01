@@ -33,6 +33,7 @@
     "@resvg/resvg-js": "^2.6.2",
     "pagefind": "^1.6.0",
     "turndown": "^7.2.5",
+    "vite": "^8.4.6",
     "wrangler": "^4.177.0"
   }
 }

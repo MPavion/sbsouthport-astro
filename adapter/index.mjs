@@ -48,6 +48,10 @@ export default function cloudflarePages() {
       'astro:server:setup': async ({ server }) => {
         const { env, cf, caches, ctx, dispose } = await getPlatformProxy({ remoteBindings: false });
         server.httpServer?.on('close', dispose);
+        // The admin asks for its data without the closing slash. Cloudflare adds it, but the local server answers "not found".
+        server.httpServer?.prependListener('request', (req) => {
+          if (/^\/api\/keystatic\/[^?]*[^/?](\?|$)/.test(req.url)) req.url = req.url.replace(/(\?|$)/, '/$1');
+        });
         server.middlewares.use((req, _res, next) => {
           Reflect.set(req, Symbol.for('astro.locals'), { runtime: { env, cf, caches, ctx } });
           next();
