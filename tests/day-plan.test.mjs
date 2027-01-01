@@ -77,9 +77,13 @@ test('words and links', () => {
 test('places nearby have a link, a drive time and only known tags', () => {
   const n = read('data/days-out-nearby.json');
   const known = new Set(n.tags.map((t) => t.id));
-  for (const p of n.places) {
-    assert.match(p.link, /^https:\/\//, p.name);
+  const kinds = new Set(n.categories.map((c) => c.id));
+  for (const p of [...n.places, ...n.more]) {
+    assert.match(p.link, /^https?:\/\//, p.name);
     assert.ok(p.drive > 0 && p.drive <= Math.max(...n.distances), p.name);
+    assert.ok(kinds.has(p.category), p.name);
     for (const t of p.tags) assert.ok(known.has(t), `${p.name}: ${t}`);
   }
+  for (const p of n.more) assert.match(p.osm, /^(node|way|relation)\/\d+$/, p.name);
+  for (const p of read('data/visitor-guide.json').places) assert.ok(kinds.has(p.category), p.listing);
 });

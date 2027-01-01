@@ -8,7 +8,7 @@ import { miles } from './dayPlan.mjs';
 export type VisitorTag = { id: string; label: string };
 // A photo from a free source such as Wikimedia Commons, shown with its credit as the licence requires.
 export type GuidePhoto = { url: string; author?: string; licence?: string; licenceUrl?: string; source?: string };
-export type GuidePlace = { listing: string; why?: string; tags?: string[]; photo?: GuidePhoto | null };
+export type GuidePlace = { listing: string; why?: string; category?: string; tags?: string[]; photo?: GuidePhoto | null };
 
 export const guideCategory: string = (guide as { category?: string }).category ?? 'attractions';
 export const visitorTags: VisitorTag[] = (guide.tags ?? []) as VisitorTag[];

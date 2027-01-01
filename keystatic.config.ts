@@ -116,6 +116,7 @@ export default config({
         places: fields.array(fields.object({
           listing: fields.relationship({ label: 'Place', collection: 'listings' }),
           why: fields.text({ label: 'Why go (one sentence)', multiline: true }),
+          category: fields.select({ label: 'Kind of place', description: 'The heading it goes under on the days out page', options: daysOutNearbyData.categories.map((c) => ({ label: c.label, value: c.id })), defaultValue: daysOutNearbyData.categories[0].id }),
           tags: fields.multiselect({ label: 'Good for', options: visitorGuideData.tags.map((t) => ({ label: t.label, value: t.id })) }),
           photo: fields.object({
             url: fields.text({ label: 'Photo address', description: 'Only free-licence photos, e.g. from Wikimedia Commons. Shown when the place has no photo of its own.' }),
@@ -191,12 +192,18 @@ export default config({
         title: fields.text({ label: 'Page heading' }),
         intro: fields.text({ label: 'Opening words', multiline: true }),
         distances: fields.array(fields.integer({ label: 'Minutes' }), { label: '"How far by car" choices (minutes)', itemLabel: (p) => String(p.value ?? '') }),
+        perPage: fields.integer({ label: 'How many places to show before the "Show more" button', defaultValue: 16 }),
+        categories: fields.array(fields.object({
+          id: fields.text({ label: 'Category id', description: 'Short, lower case, no spaces' }),
+          label: fields.text({ label: 'Heading' }),
+        }), { label: 'Kinds of place', description: 'The headings, in order', itemLabel: (p) => p.fields.label.value }),
         tags: fields.array(fields.object({
           id: fields.text({ label: 'Tag id', description: 'Short, lower case, no spaces' }),
           label: fields.text({ label: 'Button wording' }),
         }), { label: 'Filter buttons', itemLabel: (p) => p.fields.label.value }),
         places: fields.array(fields.object({
           name: fields.text({ label: 'Name' }),
+          category: fields.select({ label: 'Kind of place', description: 'The heading it goes under on the days out page', options: daysOutNearbyData.categories.map((c) => ({ label: c.label, value: c.id })), defaultValue: daysOutNearbyData.categories[0].id }),
           where: fields.text({ label: 'Town or village' }),
           lat: fields.number({ label: 'Latitude', step: 0.0001 }),
           lng: fields.number({ label: 'Longitude', step: 0.0001 }),
@@ -216,6 +223,18 @@ export default config({
             source: fields.text({ label: 'Page the photo came from' }),
           }, { label: 'Photo' }),
         }), { label: 'Places', itemLabel: (p) => p.fields.name.value }),
+        more: fields.array(fields.object({
+          name: fields.text({ label: 'Name' }),
+          category: fields.select({ label: 'Kind of place', description: 'The heading it goes under on the days out page', options: daysOutNearbyData.categories.map((c) => ({ label: c.label, value: c.id })), defaultValue: daysOutNearbyData.categories[0].id }),
+          where: fields.text({ label: 'Town or village' }),
+          lat: fields.number({ label: 'Latitude', step: 0.0001 }),
+          lng: fields.number({ label: 'Longitude', step: 0.0001 }),
+          drive: fields.integer({ label: 'Minutes by car' }),
+          miles: fields.number({ label: 'Miles by road', step: 0.1 }),
+          tags: fields.multiselect({ label: 'Good for', options: daysOutNearbyData.tags.map((t) => ({ label: t.label, value: t.id })) }),
+          link: fields.text({ label: 'Official website' }),
+          osm: fields.text({ label: 'OpenStreetMap reference', description: 'e.g. way/111825274' }),
+        }), { label: 'More places, from OpenStreetMap', description: 'Shown last, as a short list', itemLabel: (p) => p.fields.name.value }),
         footnote: fields.text({ label: 'Note at the bottom', multiline: true }),
         lastChecked: fields.date({ label: 'Details last checked on' }),
       },
