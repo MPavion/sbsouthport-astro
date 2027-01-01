@@ -41,10 +41,12 @@ nav.main a.cta:hover { text-decoration: none; background: color-mix(in srgb, var
 /* Phones and tablets: two rows only. Logo, search and the button share the top row; the section links scroll sideways underneath. */
 @media (max-width: 999px) {
   html { scroll-padding-top: 108px; }
-  header.site .wrap { gap: 0 8px; flex-wrap: wrap; padding-bottom: 0; }
+  /* A grid, so the button can never drop under the logo: when space is short (narrow phone, large text) the logo shrinks. */
+  header.site .wrap { display: grid; grid-template-columns: minmax(96px, 1fr) auto auto; gap: 0 8px; padding-bottom: 0; }
+  header.site .logo { justify-self: start; min-width: 0; max-width: 100%; }
   nav.main { display: contents; }
-  nav.main .nav-search { margin-left: auto; min-width: 44px; justify-content: center; }
-  nav.main .nav-links { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 14px; font-size: 0.88rem; border-top: 1px solid rgba(255, 255, 255, 0.2); scrollbar-width: none; }
+  nav.main .nav-search { min-width: 44px; justify-content: center; }
+  nav.main .nav-links { order: 3; grid-column: 1 / -1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; gap: 0 14px; font-size: 0.88rem; border-top: 1px solid rgba(255, 255, 255, 0.2); scrollbar-width: none; }
   nav.main .nav-links a { white-space: nowrap; }
 }
 @media (max-width: 700px) {
@@ -246,10 +248,9 @@ main:has(> .hero) .owners h2::after { background: var(--amber); }
 .logo .logo-main { color: #fff; }
 /* Drawn logo (brand.logo in site.config.json). Below 1180px there is no room for the tagline beside it. */
 .logo.has-pic { flex-direction: row; align-items: center; gap: 14px; }
-.logo.has-pic img { display: block; width: auto; height: 52px; }
+.logo.has-pic img { display: block; width: auto; height: 52px; min-width: 0; max-width: 100%; object-fit: contain; object-position: left center; }
 .has-pic .logo-tag { max-width: 11ch; line-height: 1.25; }
 @media (max-width: 1179px) { .has-pic .logo-tag { display: none; } }
-@media (max-width: 359px) { .logo.has-pic img { height: 38px; } }
 .foot-logo img { display: block; width: auto; height: 76px; }
 
 /* Search pop-up */
